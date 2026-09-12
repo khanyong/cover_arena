@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "source_handoff_bytes": 123433,
+  "source_handoff_sha256": "ace246cfef9775b1672daf0a8342192f750345f1b359a7fe54f5efd49d97aaa7",
+  "approved_bytes": 22894,
+  "approved_sha256": "e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8",
+  "approved_blocks": 233,
+  "formula_blocks": 8,
+  "formula_positions": [12,14,16,18,26,118,120,122],
+  "formula_excluded_words": 3361,
+  "all_whitespace_tokens": 3406,
+  "approved_equals_working_readback": true,
+  "approved_equals_reader_readback": true,
+  "apply_trial_only_terminator_diff": true,
+  "safe_word_count_regex": "[[:space:]]+",
+  "active_row_readback_count": 233,
+  "active_word_count_mismatches": 0,
+  "local_precommit_verification": "PASS",
+  "local_postcommit_verification": "PASS",
+  "sql_readback": "PASS",
+  "scope_readback": "PASS",
+  "ui_check": "PARTIAL"
+}

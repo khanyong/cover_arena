@@ -1,0 +1,30 @@
+{
+  "status": "COMPLETE_WITHIN_TECHNICAL_REVIEW_SCOPE",
+  "completed_by": "2026-09-11T17:59:21+09:00",
+  "browser": "Existing logged-in Google Chrome, native CUA",
+  "refreshed_after_commit": true,
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-b3d54f9e",
+  "observed": [
+    "[v1] Scene 2 in navigation accessibility tree and rendered heading",
+    "Previous last sentence → target heading → first and second approved blocks",
+    "Five input labels",
+    "All seven independent formulas rendered: positions 18,23,34,95,102,108,120",
+    "Four causal hypotheses A–D",
+    "Conditional interception headings and current-front limitations",
+    "Three alternative model classes",
+    "Vance energy/hardware questions and Then build the one that can.",
+    "UNKNOWN four items and CONTROL REQUIREMENTS three lines",
+    "Approved last sentence → The Causal Limit heading → Arthur Sterling opening",
+    "Paragraph spacing in observed portions"
+  ],
+  "chapter_counter": 8623,
+  "chapter_counter_basis": "2340 + 3321 + 2962 raw whitespace tokens",
+  "screenshots": "Observed in tool responses; no image files saved",
+  "left_at_scene_start": true,
+  "user_final_review": "PENDING",
+  "limits": [
+    "Screen sampling is not full-text proof; full text checked by independent DB readback",
+    "No external reader/cache/API audit",
+    "No authentication copying, new login, or permission changes"
+  ]
+}

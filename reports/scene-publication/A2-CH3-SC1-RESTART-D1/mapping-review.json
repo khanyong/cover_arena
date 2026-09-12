@@ -1,0 +1,32 @@
+{
+  "reviewed_at": "2026-09-12",
+  "reviewer": "primary technical agent",
+  "approved_blocks_reviewed": 270,
+  "candidate_plan_blocks_reviewed": 270,
+  "manual_adjustments": 0,
+  "conclusion": "The monotonic contextual mapping follows the source scene's event order. Exact-body reuse was retained only at the corresponding dialogue or display position; rewritten and merged blocks preserve all approved text and boundaries without claiming direct literary derivation.",
+  "formula_positions": [27, 29, 160],
+  "major_sequences_checked": [
+    "Tests One through Thirteen and the Test Fourteen setup",
+    "protection trip, electrical containment, and frozen optical record",
+    "warm-up, forensic timeline, current-sharing reconstruction, and I^2R display",
+    "design review, CICC proposal, retirement decision, and final notebook record"
+  ],
+  "duplicate_exact_reuse_checks": [
+    {"approved_position": 24, "body": "\"Exactly.\"", "selected_old_position": 55, "reason": "response to the failed-to-fail exchange"},
+    {"approved_position": 37, "body": "\"Margin?\"", "selected_old_position": 95, "reason": "thermal-margin exchange before Test Twelve"},
+    {"approved_position": 49, "body": "\"Correct.\"", "selected_old_position": 139, "reason": "response to the unresolved temperature statement"},
+    {"approved_position": 108, "body": "\"Unknown.\"", "selected_old_position": 416, "reason": "response to Aris's core-state question"},
+    {"approved_position": 118, "body": "\"Safe.\"", "selected_old_position": 462, "reason": "Vance containment-status exchange"},
+    {"approved_position": 121, "body": "\"Good.\"", "selected_old_position": 469, "reason": "Vance response to postponing physics interpretation"},
+    {"approved_position": 130, "body": "\"No.\"", "selected_old_position": 507, "reason": "Aris rejects lower-current characterization"},
+    {"approved_position": 202, "body": "\"Control?\"", "selected_old_position": 760, "reason": "design review category after physics model"},
+    {"approved_position": 222, "body": "\"Good.\"", "selected_old_position": 800, "reason": "Ian accepts that CICC changes the field model"},
+    {"approved_position": 238, "body": "\"How long?\"", "selected_old_position": 862, "reason": "post-meeting capacity-requirement schedule question"},
+    {"approved_position": 246, "body": "\"Yes.\"", "selected_old_position": 880, "reason": "Sarah confirms that the optical response increased"},
+    {"approved_position": 252, "body": "\"No.\"", "selected_old_position": 895, "reason": "Sarah rejects treating the magnet/optical relation as incidental"}
+  ],
+  "low_similarity_note": "Low lexical similarity links are storage-position replacement history. They are not assertions that the approved prose was directly derived from every parent string.",
+  "cross_scene_units_used": 0,
+  "new_content_units": 0
+}

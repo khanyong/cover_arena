@@ -1,0 +1,18 @@
+{
+  "preflight": "PASS",
+  "post_commit": "PASS",
+  "blocks": 175,
+  "words_excluding_math_delimiters": 2106,
+  "raw_tokens": 2108,
+  "bytes": 14517,
+  "sha256": "78671e792ee275beb04268ca857d455fc5da553a7f2806a336f4f903af927eeb",
+  "reused": 50,
+  "new_versions": 125,
+  "lineage_edges": 323,
+  "workingEqualsApproved": true,
+  "readerEqualsApproved": true,
+  "historyEqualsOld": true,
+  "backupMapEqualsOld": true,
+  "outsideSceneUnchanged": true,
+  "versionLinksVerified": true
+}

@@ -1,0 +1,899 @@
+A1-CH4-SC2-RESTART-D1 — THE CALCULUS OF RUPTURE
+단일 최종승인·실제 반영 전달 파일 / APPROVED HANDOFF H02
+D1 검토안 작성일: 2026-09-11
+H02 최종승인 전달서 작성일: 2026-09-11
+영문 문안 버전: D1 / 전달서 버전: H02 — D2를 생성하지 않음
+문안 상태: APPROVED — FINAL MANUSCRIPT
+문안 최종 승인: GRANTED — 사용자 요청에 따른 D1 전체 확정
+작업본·기존 Reader DB 반영: AUTHORIZED — 아래 대상·사전조건·보존 범위에 한함
+실제 DB 반영 요청: PROCEED UNDER THIS H02 — 요청란 및 제8·9절 참조
+H02 작성 중 원격 DB/Reader 조회·변경: NOT PERFORMED
+실제 저장 완료·기술 화면 확인: NOT VERIFIED BY THIS HANDOFF
+사용자 localhost 최종 정독: PENDING — DB 반영 이후 단계
+Notion·Git·배포: NOT PERFORMED / NOT AUTHORIZED BY THIS HANDOFF
+
+0. 현재 효력 — 문안 최종 확정 및 기술 담당자 실제 반영 지시
+
+사용자의 현재 대화 요청 “ACT 1 / Chapter 4 — The Rupture Front / Scene 2의 최종승인본을 제공해줘.”에 따라 A1-CH4-SC2-RESTART-D1의 영문 본문 전체를 변경 없이 최종승인본으로 확정한다. 이 H02에는 문안 최종 승인, 지정 작업본 저장 및 localhost가 사용하는 기존 Reader 원격 DB의 해당 Scene 반영 승인과 실제 실행 요청을 함께 기록한다. 별도의 DB용 승인 파일은 필요하지 않다.
+
+0.1 요청란 — 기술 담당자에게 전달하는 실제 실행 지시
+
+「The Calculus of Rupture」의 A1-CH4-SC2-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고하십시오.
+
+위 문장은 검토용 예시나 미발효 양식이 아니라 이번 최종승인 전달서의 실제 요청이다. 기술 담당자는 대상 식별·사전 원문 대조·기존본 보존 조건을 충족하면 지정 범위에서 실행한다. 동일한 착수 승인을 반복 요청하지 않는다. 실제 대상 불명확·설명되지 않는 원문 차이·부분 반영·기존본 보존 불가·인증/권한 오류가 발견되면 해당 단계에서 중단하고 구체적인 근거를 보고한다. 동일 승인본이 이미 양쪽 저장 계층에 정확히 반영되어 있으면 중복 쓰기 없이 검증만 진행한다.
+
+파일 작성은 DB 실행 완료가 아니다. 이번 H02 전환은 실제 제공된 로컬 DRAFT를 읽어 지시사항의 승인 상태를 갱신하고, 저장한 최종 TXT의 영문 본문을 다시 추출해 D1과 바이트 단위로 대조하는 작업이다. 원격 DB·Reader·Notion·Git·배포는 조회하거나 변경하지 않았다. 기술 담당자의 실제 실행 결과와 사용자의 localhost 최종 정독은 각각 별도로 기록한다.
+
+0.2 본문과 원천·편집 기록의 보존
+
+기준 DRAFT: A1-CH4-SC2-RESTART-D1_COPY_ALL.txt
+기준 DRAFT 전체 크기: 56,890 bytes
+기준 DRAFT 전체 SHA-256: c4460145aab6bdc00a16e05586470dc5cb3d7d325c01f7a407396fa7d04bc31d
+기준 DRAFT는 변경 없이 보존한다. H02의 마커 사이 본문은 이 D1 본문과 정확히 같은 바이트다. 새 문장·문장부호·수식·문단 경계를 생성하지 않는다. H02는 전달서 개정이며 영문 문안은 D1이다.
+
+제2–6절의 원천·독해·실질 변경·문학적 보완·과학적 확인 한계·후속 연속성 과제는 H01 편집 당시의 기록을 그대로 보존한다. 해당 절의 “이번”, “제안”, “H01”과 과거 독해·외부 참고·산술 확인은 당시 기록을 가리키며 이번 H02에서 새로 수행한 조사로 소급하지 않는다. 제7절은 승인 상태에 관한 문구만 갱신하며 본문 검증 수치는 유지한다. 현재 승인 효력은 제0·8·9절에 따른다.
+
+이번 최종 확정은 D1에서 이미 제안한 ‘현재부터 9.6년’의 확정 카운트다운 대신 조건부 시간 계산을 사용하는 본문을 그대로 채택하는 것이다. 다른 Scene의 시간표·수치를 일괄 수정하거나 새로운 도달일을 확정하지 않는다. 뒤 원고의 9.6년 등과의 대조는 제6절의 후속 편집 과제로 유지한다. 약 0.23c의 모형 속도, 발원 시각·진로·전선 존재·고진폭 물질 효과 등 미검증 사항을 문안 승인만으로 실증 완료로 바꾸지 않는다.
+
+사용자와 편집 담당자가 문장·내용·문체·인물·과학적 해석을 결정한다. 기술 담당자는 최종 승인 본문을 바꾸지 않고 정확 저장·Version 연결·이력 보존·독립 재조회·localhost 기술 확인을 담당한다. 새 검증을 이유로 승인 영문을 임의 교정하지 않는다. 본문 변경이 필요하면 사용자에게 별도 문안 수정으로 제시하고 새 승인 본문의 해시와 경계를 확정한다.
+
+1. 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+구간: ACT 1: THE RETURNING SIGNATURE
+Chapter: Chapter 4 — The Rupture Front
+Scene: Scene 2 — The Calculus of Rupture
+문안 ID: A1-CH4-SC2-RESTART-D1
+본문 언어: English / 검토·기술 전달 언어: Korean
+
+직전 Scene: ACT 1 / Chapter 4 / Scene 1 — Topological Invariants Match
+직전 승인본: A1-CH4-SC1-RESTART-D1 / APPROVED H02
+파일: A1-CH4-SC1-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 파일: 55,487 bytes
+전체 SHA-256: 78200056ef720b531ae602e9e5b51db699ad92ea0d1ac0196b34676bdcbef0d7
+본문: 16,317 bytes / 2,332단어 / 174블록 / 독립 수식 4개
+본문 SHA-256: 262fb3980a834db7dc5358e1ed5a9385022198770afa976cc2294f2076ec7d49
+직전 승인 마지막 문장: He left the arrival time blank.
+
+최종승인 D1 첫 문장: The speed came from an angle.
+최종승인 D1 마지막 문장: He left the calendar field empty and began listing what the first machine would have to measure.
+
+직후 Scene: ACT 1 / Chapter 4 / Scene 3 — The Causal Limit
+역사적 첫 문장: Arthur Sterling's objection arrived at 05:52 the next morning.
+원문 인쇄 p442–446의 도입부를 대조했다. G/R/O/X와 인과 화살표, 05:52 메시지, Sarah의 Amsterdam 공항 접속이 이어진다. 그 Scene 전체를 편집하거나 실제 지구 도달·인과 경로 검증을 앞당기지 않는다. 다음 장면은 Act 2가 아니라 Chapter 4 Scene 3이다.
+
+기술 적용의 배경 참조 — 이번 H02의 원격 실측이 아님:
+Supabase project: khanyong_projects / iklsghevdtqqkjuaympc
+작업 Snapshot: B1_v1.1_STRUCT_DRAFT
+Snapshot ID 참고: 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+Reader document 후보: quantum-vibration-novel-en-act-4
+실제 Chapter/Scene UUID·source_path: NOT QUERIED
+실제 Reader Scene ID·JSON 경로: NOT QUERIED
+현재 DB 사전 원문·매핑·Version·hash·단어 수: NOT QUERIED
+
+위 참조값이나 Act·Chapter 번호로 내부 배열 인덱스·UUID를 추정하지 않는다. 실제 반영 전에 제목·실제 부모 계층·ID·현재 원문·앞뒤 경계를 함께 확인한다. 직전 Scene의 ID나 이미 실행된 apply.sql을 재사용하지 않는다.
+
+추가 대상 식별 참고 — 사용자 제출 보고에 한함: 직전 A1-CH4-SC1 반영 보고의 후방 경계에서 The Calculus of Rupture의 Reader Scene ID가 b3d54f9e로 보고되었다. 이번 H02 작성에서 이를 원격 재조회하지 않았으며, 기술 담당자는 실제 부모 계층·현재 본문으로 재확인한다. 이 값에서 관계형 UUID나 JSON 배열 경로를 추정하지 않는다.
+
+2. 원천과 독해 전사
+
+2.1 주원문
+표시명: The Resonance of Space20260828_1559.pdf
+실제 로컬 사본: The Resonance of Space20260828_1559(1).pdf
+PDF 전체: 2,058,930 bytes / 1,487 pages
+PDF SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b
+현재 Scene: 인쇄 p416의 [Scene 2: The Calculus of Rupture] 다음부터 p442의 다음 Scene 제목 직전까지.
+PDF viewer: p417–443 / 0-based index 416–442.
+원문 첫 문장: The speed came from an angle.
+원문 마지막 문장: And for Ian Yoo, boundary conditions had always been where control began.
+
+현재 Scene 전체를 추출하여 읽었다. 인쇄 p416–446을 렌더링하여 현재 Scene과 후속 도입부를 이미지로 확인했고, 표시 수식 12개의 표기와 분리 추출 조각을 대조했다. 측지선 편차 수식은 p428 개별 이미지로도 확인했다. OCR은 사용하지 않았다. PDF 원파일을 수정하지 않았다.
+
+2.2 독해용 전사 통계
+페이지 번호·제목을 제외한 PDF 블록 추출:
+29,607 bytes / 782개 추출 블록 / 공백 토큰 4,173개
+SHA-256: 6f84ca0f3cf22e7c689b0c39d9974dd431c100d808001610877d5c2ece677107
+
+독해용 전사본:
+29,933 bytes / 779개 독해 블록 / 독립 수식 12개
+4,168단어 — 공백 구분, 독립 $$ 토큰 제외, LaTeX 내용 포함
+4,192 전체 공백 토큰 — 독립 $$ 24개 포함
+SHA-256: 43982cb75cc3fc46a943d5793ed8614e8bec584cea0090e1c9b8e4ffcd96cfb6
+
+전사 처리:
+- 문단 내부 조판 줄바꿈은 공백으로 연결했다. footer·Scene 제목은 본문 통계에서 제외했다.
+- 줄끝 분철 9곳 처리: ninety-/seven은 원래 복합어 하이픈을 유지, charac-/teristic, reconstruc-/tion, mate-/rial, measure-/ment, under-/stand, sub-/stantially, character-/istic, infrastruc-/ture는 단어로 연결.
+- 합자 ﬀ 2곳을 ff로 전사했다.
+- 12개 표시 수식을 LaTeX로 전사했다. PDF에서 별도 블록이 된 v의 분모 T, t의 분모 c, 측지선 식의 양쪽 부분은 각각 한 수식으로 묶어 산문에 중복 계수하지 않았다.
+- 원문의 속도 수식 두 곳에 보이는 c 앞 쉼표는 독해용 전사본에 보존했다. D1의 곱셈·단위 간격 정리는 편집 단계의 표기 변경이다.
+- CONSISTENT WITH와 SIMULTANEOUS 사이 연산자는 추출문에서 U+FFFF이고 이미지에서도 명확히 복원하지 못했다. 독해용 전사에는 [UNREADABLE_OPERATOR]로 표시했다. D1의 ≠는 문맥에 따른 명시적 편집 선택이지 원문 글리프를 정확히 복원했다는 주장이 아니다.
+- 독해용 블록은 DB content_units나 매핑 수가 아니다. 독해용 해시·단어 수로 현재 DB 사전조건이나 실제 DB 감축량을 대신하지 않는다.
+
+일부 이전 첨부 만료 안내가 있었지만, 현재 Scene의 주원문 PDF와 선행 승인 TXT는 실제 로컬 파일로 확보했다. 이번 요청을 수행하기 위해 추가 업로드가 필요한 상태는 아니었다. 옛 최종조합본 TXT의 확정된 0.232c·정확한 종말시계·planetary decoherence 주장을 이번 원문에 끌어오지 않았다.
+
+2.3 선행 승인 연속성 자료
+직전 H02 외 아래 원본문과 관련 구간을 대조했다. 원파일은 변경하지 않는다.
+
+A1-CH1-SC1-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 SHA-256: c27a550240916e3e108a213decfd89c29771d4e58edebd1670bade5a31d6bddc
+본문 SHA-256: 0d4ff84977f54e56ccc1eda7f86ae24ea886b3ea67ee1d3a86bbdfa876e888f3
+기준: 제네바 3년 뒤에 시작하고, A-173 식별 후 176일째 새 관측이 도착하는 연구 진행.
+
+A1-CH1-SC2-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 SHA-256: 89a8e94e6b43b7d051882f66c35bb367456037cbfd369c7a48869bbf48a56171
+본문 SHA-256: 0e2fa40afbe9646f9685a12c1dc8203dcf019c19fa6758c9df3abd1bf987df2b
+기준: 이미 거의 6개월을 사용한 뒤 추가 약 6개월 추적. 거리 약 3광년 조건부 해석. 과도하게 정밀한 공동 오차를 확정하지 않음.
+
+A1-CH2-SC1-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 SHA-256: 9dc4f537bd9fa20a1b7cfb473083f048a78706db040df524865fbc49d68bec3b
+본문 SHA-256: 5eb0175eb339f7d6987c85c931650493db8c7ad7aa92cbdf280d9c0cce0a0910
+기준: 여섯 주의 검토. PTA 8개월 전 최초 flag를 광학 탐색 시작 전으로 되돌리지 않음.
+
+A1-CH3-SC3-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 SHA-256: 6d696801b63644d7572082761f6b0a37823b815efbe60555160cb21ae434a7ae
+본문 SHA-256: d2e4bf61624b87229c8aa76ca62677512ac7435eb17dfcdec23ef411843bd4f9
+기준: 37일 뒤의 추가 광학 epoch, 제한된 형상 대응과 공통 원인 미확립.
+
+PRO-CH2-SC2-RESTART-D1_DRAFT.md — Local Execution
+파일명에는 DRAFT가 있으나 이후 사용자 명시적 승인으로 D1은 최종 승인 상태다.
+본문 전체: 15,205 bytes
+본문 SHA-256: d3e5c55c02971b1a215e99d1b4ffb38debd83c4b9086d5a7256a52b6defa5877
+관련 내용: 강한 counter-field 작동 후 단계적 감소를 거쳐 약한 5% bias를 유지한다. 감소 시퀀스는 1분 미만이다. 따라서 현재 Scene에서 모든 counter-field가 오직 milliseconds만 존재했고 minutes는 아니었다고 서술하지 않는다.
+
+2.4 외부·논문 참고와 확인 범위
+[R1] NASA/JPL NAIF, Aberration Corrections Required Reading
+https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/req/abcorr.html
+확인: apparent/geometric 위치, reception epoch와 light-time-corrected epoch 구분, ordinary light-time approximation의 한계. 실제 A-173 거리·산란/렌즈 response·retarded epoch를 계산한 자료가 아니다. SPICE 계산을 실행하지 않았다.
+
+[R2] David Tong, General Relativity, Section 3: Introducing Riemannian Geometry
+https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S3.html
+확인: 곡률과 측지선 편차의 관계. 물질의 응력·파괴·분자 결합 붕괴는 이 식 한 개로 확정되지 않는다. 소설의 비선형 branch solution이나 물질 효과를 검증한 것이 아니다. Riemann 부호는 원문 식의 convention을 승계한다.
+
+사용자 논문 Spatial_Vibration_II_v09.3.pdf 및 Spatial_Vibration_III_v06.2.pdf의 관련 추출 부분도 참고했다. Paper II의 현상론적 진동 텐서·측지선 관계, Paper III의 speculative spatial plates/faults 및 향후 상대론적 유도·수치 검증 필요라는 범위를 확인했다. 연작 전체의 새 전수 검증을 주장하지 않으며, 논문이 현재 Scene의 0.23c·9.6년 또는 실제 천문 현상의 원인을 입증한다고 쓰지 않는다. Paper III의 위상절단·Genesis를 Book 1의 관측된 사건으로 선행 확정하지 않는다.
+
+3. Scene 기능과 원문 사건 순서
+
+핵심 선택:
+Ian은 하늘의 제한된 각도·시간 구조를, 물리적인 전파와 실제로 준비해야 할 위험으로 번역하려 한다. 동료들은 가설을 버리라고 요구하지 않는다. 위험의 가능성과 계산이 가정한 기원을 구분하라고 요구한다. Ian은 자신이 서명할 수 없는 날짜 대신 전달 가능한 조건을 남긴다. 그 제한된 문서가 Vance에게 도달하면서 '무슨 현상인가'에 더해 '그것을 시험할 장비가 존재하는가'가 행동의 질문이 된다.
+
+원문의 주요 순서 유지:
+08:21 다섯 입력표 / Marovic·Kovacs / Sterling의 여섯 단어 메시지
+→ 거리·각도·주기로부터 약 0.23c의 모형 속도
+→ T0+3.04 historical reception과 지연시각 / 최초검출과 onset 구분
+→ 네 인과 가설 / A 선호와 미확립
+→ 09:03 Sterling / 유한 stress-energy와 비선형 branch / analogy·mechanism 구분
+→ 조건부 Earth-intercept 계산과 빛이 먼저 도착했다는 문제
+→ geodesic deviation / 고진폭 미관측 / 물질 영향 미측정
+→ 인과 방향·radial motion의 비식별 / inward가설 재한정
+→ 네 시간의 대안모형 비교 / 세 viable phenomenological classes
+→ 15:46 다음 유효 관측창이 필요함 / VLBI·PTA의 부족한 공간 제약
+→ 다섯 쪽 internal note / 12명 배포 / 23분 이내 Vance 반응
+→ How much energy? / And how large does the hardware have to be?
+→ 소형 코일과 collider infrastructure / 단순 스케일업 실패
+→ 세 문단의 불가능성 답변 / 40초 뒤 Then build the one that can.
+→ Denver 제안 / Sarah의 출발 / 잘못된 물리를 위한 장비를 만들 위험
+→ OBSERVATION·MODEL·INFERENCE·UNKNOWN / CONTROL REQUIREMENTS
+→ 날짜를 확정하지 않은 채 최초 실험 장치의 측정 요구로 이동.
+
+원문의 08:21·09:03·15:46은 모두 유지했다. 수식·입력표·모형 명칭을 없애서 발견을 모호하게 만들지 않는다. 'Good'을 반복하는 문답은 압축하고, 질문이 계산의 사용 범위를 실제로 바꾸도록 연결했다.
+
+4. 실질적인 변경 — 원문에서 발견한 사실로 가장하지 않음
+
+4.1 거리 정밀도와 각도→속도의 조건
+원문의 3.020±0.010 ly를 앞서 승인한 약 3 ly의 조건부 거리로 승계했다. 1.15°±0.09°, 97±5 days와 약 0.23c는 유지한다. θ는 lowest-order transport reconstruction의 공간 특성척도이며 직접 관측한 물리적 wavelength가 아니다. theta를 radian으로 써 λ≈Dθ에 넣고 동일한 traveling pattern의 공간·시간 척도라는 가정 아래 나눈다. 시선방향 운동과 투영이 관계를 바꿀 수 있음을 명시한다.
+
+v_pattern과 v_front를 별도 기호로 분리했다. pattern-speed를 실제 에너지/정보 전파나 radial front 속도와 자동 동일시하지 않는다. v_front=v_pattern은 constant-speed inward benchmark에서만 추가하는 가정이다. 분산관계·branch coupling·관측 response가 제공되지 않아 실제 동일성을 계산하지 않았다.
+
+4.2 ±0.02c의 지위 변경
+원문은 distance·theta·period·재구성 family를 전파한 전체 오차처럼 ±0.02c를 제시한다. D1은 이 수치를 거리변환과 투영을 고정한 제한된 fit uncertainty로 남기고, 거리 해석·branch 식별의 불확실성까지 포함한 범위가 아니라고 명시한다. 이는 주장 강도를 줄이는 새 편집 제안이며, 실제 공분산 자료로 재계산한 결과가 아니다.
+산술 참고만 수행: D=3 ly, θ=1.15°, T=97일, 365.25일/년일 때 λ≈0.0602139 ly, v≈0.226733c. D를 고정하고 θ·T 오차가 독립이라고 가정하는 예시의 1차 전파 오차는 약0.0212474c다. 이 계산은 원문의 값이 대략적인 차원·산술과 양립함을 보일 뿐, 실제 자료에서 독립성과 오차막대가 검증됐다는 뜻이 아니다. 본문에는 새 정밀 예시값을 추가하지 않았다.
+
+4.3 T0+3.04는 현재시각도 onset도 아니다
+원문 자체가 T0+3.04를 최초 robust optical exposure의 과거 reception epoch로 설명한다. 이 값을 삭제하거나 현재 연구가 제네바3.04년 후에 이루어졌다고 바꾸지 않았다. 표제에 FIRST ROBUST OPTICAL RECEPTION EPOCH를 붙였다.
+직전 승인 흐름과 충돌하는 것은 본문 중간의 'Geneva was approximately three and a half years earlier'다. 현재 연구는 제네바3년 후 시작한 뒤 약176일+추가약6개월+여섯 주 검토+37일 관측 등의 진행이 있었다. 여기서 현재를 다시3.5년으로 되돌릴 수 없다. 실제 정확한 달력 날짜는 제공되지 않아 새 날짜를 발명하지 않았다.
+
+4.4 retarded state와 source emission의 구분
+t_emit 표기를 t_R로 바꿔 '배경 별빛이 추정된 foreground region에서 변위를 얻은 시점'임을 명시했다. 별빛을 최초로 방출한 extragalactic source 자체가3광년 거리에 있다고 서술하지 않는다. 이 localized-screen 해석과 ordinary light propagation은 가정이다. distributed path effect, moving lens, nonlinear path shortening이면 같은 식을 무조건 쓰지 않는다.
+원문의 T0+0.02 및7.3일은 원문도 정밀 결론으로 거부한다. D1에서는 과도한 차감값을 쓰려다가 멈추는 동작으로 압축하고 'near Geneva under the conversion'만 유지한다. sampled state가 nearT0에 있더라도 onset이나 정확한 동시발생은 확립되지 않는다. PTA backward sensitivity도 onset의 증명/반증이 아니다.
+
+4.5 '현재부터9.6년±1년'을 승계하지 않음 — 중요 줄거리 변경 제안
+이 변경은 압축만이 아니다. 원문의 9.6년은 약3.02/.23=13.13년에서 현재까지3.5년을 뺀 값이다. 앞선 승인된 경과 기간과 맞지 않는3.5년을 유지하지 않는다. 이를 맞추기 위해 launch를 늦추거나 D·v·현재 달력 날짜를 새로 만들지 않는다.
+D1은 t_remaining≈D/v_front−(t_now−t_launch)를 제시한다. constant speed, 직선 inward path, 유효 D가 실제 경로 길이를 뜻함, v_front와 pattern-speed의 대응, 발원 시각이라는 조건이 모두 필요하다. 파괴적 전선 존재와 진로가 미확립이라는 모형 수준의 불확실성은 단일±1년으로 대표할 수 없다.
+추가 가정 t_launch=t_obs,1−D/c를 넣는 경우에만 t_remaining≈D(1/v_front−1/c)−(t_now−t_obs,1)로 쓸 수 있다. D≈3 ly, v_front≈.23c의 예시는 총경로약13년, 최초 수신 당시 약10년을 주며, 수신 이후 연구에 쓴 시간은 다시 빼야 한다. 이는 '지금부터10년'이라는 새 확정 시계가 아니다. 최초검출된 remote state를 launch로 두는 가정도 본문에 공개했다.
+
+현재부터9.6년,115개월,±1년,current distance2.2ly는 미검증 정확값으로 남기지 않았다. 당장의 긴급성은 사라지지 않는다: 이미 빛의 이동과 연구에 시간이 지났고, 후보가 맞다면 장치를 만들 시간은 인간의 산업·조달 시간척도다. 다만 하나의 확정된 현재 도달 날짜는 비워 둔다.
+
+저자 결정이 필요한 후속 파급:
+Book 1의 향후9.6년·9.5년·정확한 project year/countdown과 이를 회수하는 문장들은 다음 편집에서 같은 정의로 대조해야 한다. 이번 H01을 읽는 기술 담당자가 전체 원고의 숫자를 일괄 치환해서는 안 된다. 9.6을 반드시 유지하려면 현재시각·launch·거리·front-speed의 공동 Canon을 사용자와 별도로 확정해야 하며, 이번에 그 결과를 만들어 넣지 않았다.
+
+4.6 공분산과 중복 계산
+같은 benchmark에서 v_pattern=Dθ/T를 그대로 v_front로 사용하면 D/v_front=T/θ가 되어 D는 총경로시간 식에서 약분된다. 거리와 속도를 독립 오차로 취급하면 같은 정보를 중복 반영할 수 있다. 본문에는 중복 의존성을 명시하고, 실제 공분산·통계적 신뢰구간은 새로 계산하지 않았다. light-time항과 launch가 포함되면 D의 영향은 여전히 남는다.
+
+4.7 인과 모형과 비선형 branch
+A–D 네 인과 가설과 A에 대한 Ian의 선호를 유지한다. 다만 3광년의 비국소 connection을 loop 측정으로 직접 확립했다고 쓰지 않는다. 약 동시성의 시간오차가 light-travel time보다 충분히 작다는 조건일 때 conventional signaling 문제가 생긴다고 한정한다. 다음 Scene의 causal diagram과 검증을 이번에 완성하지 않는다.
+원문의 finite-energy/finite-stress 뒤 'Do not call it massless'는 유한 에너지가 곧 질량의 증거인 것처럼 읽힐 수 있어 제거했다. geometric이라는 말이 에너지-운동량을 없애 주지 않으며, 이 값이 직접 측정된 것인지가 질문이다.
+MSV 비선형 branch, crack·combustion analogy, rupture front working name은 유지한다. 위상적 전환·0.23c·대형장치를 논문이나 현실의 검증된 기술로 표현하지 않는다.
+
+4.8 측지선·물질·위험
+원문 표시식의 측지선 편차를 유지했다. 곡률에 의한 상대 free-fall acceleration과 실제 재료의 구속·응력·파괴 응답을 구분했다. curvature gradient 하나만으로 모든 물질의 파괴를 확정하지 않는다. 분자 결합 효과에는 차등힘과 복원력 비교가 필요하며 해당 진폭은 미측정이다. destructive front, nuclear disintegration, 모든 분자의 해체가 관측된 것으로 쓰지 않는다. 현재 낮은 진폭의 finite-stress 해석도 MSV 모형 안의 해석이다.
+
+4.9 대안과 내부 보고서
+원문의 네 시간 비교와 static/expanding/transverse/local/reference/unspecified alternative의 역할, 최종 세 phenomenological classes, 다음 optical epoch에서의 분기된 예측을 유지했다. 'fewest parameters'는 작업상 우선순위이지 절대적인 모델선택 정리나 확률이 아니다. 추가한 rival prediction을 첫 페이지에 놓는 행동은 문학적 보완이다. 새 적합도·Bayes factor·p-value는 만들지 않았다.
+다섯 쪽 internal note와 제목은 유지하고 원문의 아홉 결론을 여덟 문단으로 정리했다. 내향분기 우선순위와 대안 존속을 한 문단으로 합쳤으며, retarded onset을 sampled state로, 9.6년을 조건부 경로시간/경과시간 식으로 변경했다. 실제 문서 조판이나 관측 논문을 생성한 것은 아니다.
+
+4.10 물류·장비·미래 사건
+회의는 Hidden Node 내부의 인터넷 연결이 아니라 위층 network room에서 exported plots를 보며 진행하도록 위치를 명확히 했다. 현재 장면의 가상 운영 설정이며 실제 사용자 시스템 변경은 아니다. 원문의 first hour 불참은 09:03 접속과 08:21 시작 사이가 42분인 점을 고려해 'opening discussion'으로 바꿨다.
+12명 배포, 23분 이내 Vance 메시지, 두 질문, 40초 뒤 답신, Denver 선택은 유지한다. Sarah의 'even ten-percent chance'는 계산된 확률로 오해될 수 있어 숫자를 제거하고, 다음 시험에 장비가 필요하다는 말로 바꿨다. 의사결정의 계기가 남지만 투자 확약·계약·예산집행을 새로 만들지 않는다.
+원문의 'first fourteen coil tests' 농담은 앞으로 올 Test Fourteen과 현재 이력을 혼동하지 않도록 삭제했다. 열네 번의 실제 시험이 이미 있었다고 쓰지 않는다.
+NGC counter-field는 오직 milliseconds만 존재했다는 주장을 제거했다. 선행 승인된 강한 과도 작동 → 단계적 ramp-down → 5% weak bias를 승계한다. 강한 구간과 유지 구간 어느 것도 대규모 장기 field를 실증하지 않는다.
+원문의 세 답변과 Vance의 Then build the one that can.을 유지한다. 도체·응력·열·지연 때문에 단순 scale-up이 실패하는 기술적 전환과, 실용 시스템이 없다는 말을 보내는 인간적 비용을 남긴다.
+
+4.11 새로운 문학적 동작·내면
+다음은 이번에 새로 쓴 보완이며 원문에서 발견한 사건이나 새로운 독립 증거라고 하지 않는다.
+- 방정식의 숫자보다 가정이 더 많은 공간을 차지하고, Ian이 전날 그 가정을 다른 페이지에 두어 그림을 쉽게 만들었던 내면.
+- 어머니가 함께 놓았던 custody/furnace 기록의 기억을 자신이 직접 개입한 Geneva에 적용하기 더 어렵다고 느끼는 순간. 남편 생존 단서나 새 신원 의심을 만들지 않는다.
+- reception시각·Geneva시각 사이에 빛의 이동 가정을 따로 놓는 행동.
+- 기관의 정보 제한을 비판해 온 자신도 보고서에 무엇을 쓰지 않을지 고르고 있음을 느끼되, 계산의 조건은 함께 공개한다는 구분.
+- 대안의 다음-epoch 예측을 관측요청 첫 페이지에 놓음.
+- 전류를 줄이면 열margin은 좋아지고 목표field는 사라지는 worksheet 동작. 이는 기존 architecture failure를 장면화한 것이며 실제 실험이나 새수치를 측정한 사건이 아니다.
+- 재앙가설을 보내는 것보다 '살 수 있는 기계가 없다'는 제한을 보내기가 더 어려운 Ian, 약속을 추가하지 않고 송신하는 행동.
+- 마지막에 컴퍼스를 두지만 front의 출발시간을 그 바늘로 정하지 않으며, 첫 장치가 측정해야 할 것을 쓰기 시작함.
+
+5. 유지한 주요 문장·표시와 의미 경계
+
+아래는 이번 편집에서 확인·선정한 유지문이다. 원격 protected_assets 레지스터 231개를 전수 조회했다는 뜻이 아니다. curly quote를 straight quote로 쓰는 D1의 문체 표기와 철자 보존을 구분한다.
+
+The speed came from an angle.
+Call me when you have propagation.
+It is a hypothesis with a calendar attached.
+The simplest causal model is only simple after you assume the most extraordinary part.
+An empty box labeled 'something else' is not a predictive model.
+WE ARE NOT OBSERVING THE CURRENT FRONT POSITION.
+CURRENT FRONT DISTANCE: MODEL EXTRAPOLATION ONLY.
+No destructive front has been observed.
+How much energy?
+And how large does the hardware have to be?
+The Geneva configuration cannot be scaled directly.
+A practical system does not currently exist.
+Then build the one that can.
+
+세 제어 요구문은 원문 문구 그대로 유지한다:
+Cancellation must survive outside the collider.
+The field must be carried by hardware, not assumption.
+The machine must fail safely before the geometry does.
+
+네 UNKNOWN은 그대로 유지한다:
+Whether there is a front.
+Whether it is moving toward Earth.
+Whether Geneva caused it.
+Whether it can be stopped.
+
+이 요구문은 실현된 장비 기능이 아니다. Geneva가 astronomical nonlinear branch의 상쇄 가능성을 이미 답했다는 결론으로 올리지 않는다. Ian은 불확실성을 모두 수용한 인물로 완성되지 않고, 조건을 기록하면서도 언젠가 빈칸을 없앨 수 있기를 원한다.
+
+6. 다음 Scene 및 이후에 남기는 연속성 과제
+
+- 즉시 후속은 The Causal Limit이다. 원문의 G/R/O/X, 05:52 메시지와 인과 화살표 검사를 그 장면에서 수행한다.
+- 후속 도입부의 3.020±0.010, T0+3.04 이후 retarded onset·동시성 확정, 현재부터 9.6년이라는 주장을 이번 D1의 정의와 대조해야 한다. 물리적 onset을 새로 측정한 근거가 없으면 conditional sample epoch와 구분한다.
+- Sarah는 본 장면 끝에 Coats를 떠나는 원문 흐름을 유지한다. 다음 날 Amsterdam에서 미국행 지연을 겪는 도입과 양립한다. 실제 항공편·새 출발 시각은 만들지 않았다.
+- 다음 장면에서 planetary control의 finite-speed causal limit을 정의할 때, 0.23c의 모형 속도와 실제 명령·신호의 전달속도를 혼합하지 않는다. 이번에 global feedback의 해결을 추가하지 않았다.
+- 미래 장비·Denver·Vance 계약·Aris 소재 한계를 앞당겨 완성하지 않는다. 현재 코일의 실패와 practical system의 부재가 다음 개발의 출발점이다.
+- 발원 시각·진로·물리 거리·front speed가 확정되기 전, 오래된 9.6년을 뒤 원고 전체에 다시 사용하거나 임의의 다른 수치로 일괄 치환하지 않는다. 사용자와 후속 편집에서 공통 시각표를 별도로 확정한다.
+- 소유하고 있는 자료가 raw data여도 측정·모형·원인·예측 성공을 구분한다. 현재 D1에서 실제 fit·covariance·relativistic branch·forecast confidence를 계산했다고 주장하지 않는다.
+
+7. 최종승인 D1 본문 검증 기준
+
+문안: A1-CH4-SC2-RESTART-D1 / APPROVED H02
+D1 본문: 21,947 bytes
+D1 최종승인 단어 수: 3,307
+D1 전체 공백 토큰: 3,321 — 독립 $$ 14개 포함
+콘텐츠 블록: 248개
+산문·대화·표시·서신 블록: 241개
+독립 수식: 7개 — 위치 18·23·34·95·102·108·120번
+본문 SHA-256: df85ad6a379e7f6b0974fb13b475c6c2039997fe6a1acb21af73e87ac0fa4d37
+원문 독해 비교: 4,168→3,307단어 / 861단어 감축 / 약20.66%
+인코딩·경계: UTF-8, BOM 없음, LF, 블록 사이 LF LF, 끝 LF 1개
+첫 문장: The speed came from an angle.
+마지막 문장: He left the calendar field empty and began listing what the first machine would have to measure.
+
+이 수치는 아래 마커 사이 영어만 대상으로 한다. 지시문·장면 제목·출처·마커 자체는 포함하지 않는다. 공백 분리의 단어 수는 수식 안 LaTeX 토큰을 포함하고 독립된 $$ 토큰만 제외한다. 원문 독해 전사 통계와 현행 DB 통계는 별개다.
+
+본문 canonical serialization: UTF-8, BOM 없음, LF만 사용. 각 블록 사이 LF LF, 본문 마지막 LF 정확히1개. $$행을 포함한 표시 수식은 각각 하나의 블록이다. 테이블·입력표·가설명·메시지·조건문은 최종승인 D1에서 정한 개별 콘텐츠블록으로 보존한다.
+
+마커 규칙: 이 파일에서 독립된 BEGIN MANUSCRIPT는 정확히1개, 독립된 END MANUSCRIPT도 정확히1개다. BEGIN행 바로다음바이트부터 END행직전까지를 본문으로 취득한다. 앞뒤trim이나 공백/Unicode/LaTeX/줄바꿈정규화를 먼저하지 않는다. 표시수식을 HTML/KaTeX로 보여줄 수 있으나 원본문문자열과 경계는 보존한다.
+
+8. 승인된 기술 저장·실행 규칙 — 이번 H02에서 발효
+
+8.1 승인과 대상 확인
+이번 H02의 D1 전체 영문은 최종 승인됐으며 제0·9절의 실제 반영 지시가 발효되어 있다. 기술 담당자는 A1-CH4-SC2-RESTART-D1_APPROVED_COPY_ALL.txt의 독립 마커 사이 본문만 사용한다. 과거 H01·다른 Scene·예전 Block별 수정안·PDF 전사본을 새 승인 본문에 혼합하지 않는다. 승인 파일을 확인한 것과 실제 반영 완료는 구분한다.
+실제 제목·부모 계층·Scene UUID·Reader Scene ID·JSON 경로·현재 작업본과 Reader의 전체 본문·앞뒤 경계·이전 적용 여부를 새로 조회한다. 지정 원문과 설명되지 않는 차이, 대상 불명확, 부분 반영이 있으면 덮어쓰지 말고 해당 단계에서 중단해 구체적인 차이를 보고한다. 과거 PDF 해시는 현재 DB 사전 해시로 사용하지 않는다. 잠긴 Canon 이력에 따른 차이는 정확한 단위·이전 Version·변경 기록으로 설명하고, 양쪽 preimage를 각각 보존한다.
+
+8.2 중복 방지와 Version
+동일 최종승인 본문이 양쪽에 이미 정확히 반영되어 있으면 추가 Version·lineage·checkpoint를 만들지 않고 독립 재조회·화면 확인만 진행한다. 첫·마지막 문장만 맞는 것으로 전체 동일성을 대신하지 않는다. 한 저장 계층만 반영되어 있거나 보존·연결 상태가 설명되지 않으면 자동 재적용하지 않는다.
+본문 문자 일치만으로 다른 문맥의 반복 발화를 동일 Unit으로 취급하지 않는다. 변경 없는 같은 맥락의 Version은 가능한 경우 재사용하고, 변경·병합된 본문에만 필요한 새 Version을 만든다. 248개는 승인 본문의 블록 수이지 신규 Version 목표 수가 아니다. 정확한 계보는 확정 본문과 현재 단위 대응을 검토해 정하며, 저장 위치 대체 이력과 문학적 직접 유래를 혼동하지 않는다. 모든 단위·부모 참조를 실제 대상 Scene 범위와 대조한다.
+
+8.3 변경 범위와 기존본 보존
+B1_v1.1_STRUCT_DRAFT와 localhost가 실제로 읽는 기존 Reader의 해당 Scene에만 적용한다. 제목·에피그래프·다른 Scene·순서·소속은 바꾸지 않는다. 로컬 파일만 저장하거나 관계형 작업본만 바꾸고 끝내지 않는다.
+변경 전 작업본 매핑과 Reader Scene 전체 JSON을 각각 보존한다. 서로 다른 역사적 원문을 한 가지로 정규화하여 보존하지 않는다. 기존 Version·lineage·잠긴 Snapshot·기존 publicationHistory를 소급 변경하지 않는다. 제외된 기존 매핑과 Version은 삭제하지 않으며 승인 본문을 한 개의 거대한 문단으로 합치지 않는다. checkpoint는 보존한 실제 범위로 설명하고 전체 DB·시스템 백업으로 부르지 않는다. 승인 Scene이나 작업 Snapshot을 자동 잠그지 않는다.
+새 Version·계보·대상 Scene publication 메타데이터와 실제 포함 매핑에 따른 작업 Snapshot 집계/manifest 갱신은 승인된 해당 Scene 저장에 필요한 범위로 한정한다. 집계 규칙·null-Version 처리·수식 구분자 포함 여부를 기록하고 기존 Snapshot의 canonical/current-release/primary-working 지정은 유지한다.
+
+8.4 payload·트랜잭션·시험
+승인 원문과 실제 저장 payload의 바이트 동일성을 원격 쓰기 전에 검사한다. 문자열 치환·템플릿 처리 과정에서 $$가 $로 변하거나 LaTeX의 역슬래시가 손실되지 않도록 한다. 본문에 trim, Unicode·공백·인용부호·개행·수식 정규화를 적용하지 않는다.
+승인 범위에서만 원자적 트랜잭션·제한된 잠금·실패 시 중단하는 사전조건을 사용한다. 시험 절차가 외부 호출 trigger나 비트랜잭션 부작용을 일으키지 않는지도 실제 정의로 검토한다. 조건이 맞는 경우 ROLLBACK 시험 → 독립 조회로 사전 상태 유지 확인 → 동일 승인 payload의 COMMIT → 커밋 후 독립 재조회 순서로 진행한다. 사전조건이 변하면 그대로 덮어쓰지 않는다. 단순 ROLLBACK이 모든 외부효과를 되돌린다고 가정하지 않는다.
+이미 실행된 다른 Scene의 apply.sql, P0·Gateway·Recovery·Exact Import·baseline을 이번 원고 반영에 사용하지 않는다. 이 절의 COMMIT은 지정 DB 트랜잭션의 커밋이며 Git 커밋 승인이 아니다.
+
+8.5 독립 재조회와 원문 검증
+커밋 후 별도의 읽기로 작업본과 Reader의 포함 블록을 실제 위치 순서대로 재구성한다. 블록 사이 LF LF, 마지막 LF 한 개로 연결한 결과가 이 H02의 승인 본문과 바이트 단위로 같아야 한다. 제7절의 21,947 bytes·3,307 승인 단어·3,321 공백 토큰·248블록·7개 수식 위치 및 본문 SHA-256을 확인한다.
+블록 순서·경계·수식·표시·실제 Version ID와 계보, 기존본 보존, 명시된 메타데이터/집계 외 대상 밖 원고 보존을 검증한다. 로컬 payload가 맞는 것으로 실제 DB 재조회를 대신하지 않는다. 전체 역사적 계보·잠긴 매핑에 대한 전역 감사 여부는 실제 수행 범위에 맞춰 별도로 기록한다.
+
+8.6 localhost 기술 확인과 사용자 최종 검수
+순서: Supabase 작업본·기존 Reader 반영 → 독립 재조회 → localhost 기술 확인 → 사용자 최종 정독.
+사용자 정독은 DB 반영 이후다. 사용자 검수가 아직 끝나지 않았다는 이유로 이미 승인된 DB 반영을 보류하지 않는다. 기존 로그인 세션을 사용하는 것과 인증 상태를 다른 세션으로 복사하는 일을 구분한다. 신규 로그인·인증 복사·권한 확대·토큰 발급은 이 전달서로 자동 승인하지 않는다.
+localhost에서 첫·마지막 문장, 일곱 수식, 다섯 입력표, 네 인과 가설, 세 대안, 조건부 시간 표제, Vance 메시지, 네 UNKNOWN과 세 CONTROL REQUIREMENTS, 앞뒤 Scene 경계를 확인한다. 수식은 18·23·34·95·102·108·120번의 독립 블록이다. t_R, v_pattern/v_front, remaining-time 식과 측지선 편차의 원문·첨자·연산자·구분자를 보존하고 원시 $$가 화면에 노출되지 않는지 확인한다. 표시된 Chapter 전체/공백 토큰 카운터를 승인 Scene의 단어 수와 혼동하거나 카운터에 맞춰 본문을 바꾸지 않는다.
+인증 또는 도구 문제로 화면을 확인하지 못하면 해당 검수만 PARTIAL로 남기고 정확히 저장된 원고를 자동 복원·중복 반영하지 않는다. 전체 본문의 바이트 대조와 화면 표본 확인을 서로 대신하지 않는다. 외부 로그인 독자 화면·캐시·API 접근통제는 별도 확인 범위로 기록한다. 공유 원격 Reader 갱신을 localhost 전용 저장으로 표현하지 않는다.
+최종 기술 보고 상태: 기술 반영 완료 / 사용자 localhost 최종 검수 대기.
+
+8.7 범위 밖
+제목·다른 Scene·잠긴 이력·스키마·RLS·권한·credential·Gateway 001–003·P0·Recovery·Exact Import·migration 이력·기존 baseline/apply.sql 재실행·Git commit/push·main 병합·배포·Notion 갱신·Scene 자동 잠금은 이번 실행 범위에 포함하지 않는다. 원고 저장 승인과 스키마 베이스라인 등록·전체 복구의 의미를 혼동하지 않는다. 범위 밖 작업이 필요하면 별도 승인을 받는다.
+
+9. 최종 승인·실행 문구 — 발효
+
+아래는 제0.1절과 같은 실제 실행 지시다. 이 파일 하나에 승인과 요청을 함께 포함하며 대화 메시지로도 한 번에 복사해 전달할 수 있다.
+
+[발효된 최종 승인 및 실제 반영 지시]
+「The Calculus of Rupture」의 A1-CH4-SC2-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고하십시오.
+[발효된 최종 승인 및 실제 반영 지시 끝]
+
+기술 담당자의 다음 보고는 같은 범위의 착수 여부를 다시 묻는 질문이 아니라, 실제 대상의 반영·독립 재조회·localhost 확인 결과 또는 구체적인 차단 사유여야 한다. 실제 사전조건 오류나 승인 범위 밖 작업에 필요한 확인을 생략하라는 지시는 아니다.
+
+10. 실제 수행 및 상태 구분
+
+10.1 H01 편집 당시의 기록 — 이번 H02의 새 수행으로 소급하지 않음
+역사적 원문 전체 독해·수식 이미지 대조: H01 REPORTED COMPLETE
+선행 승인본·다음 Scene 도입부 대조: H01 REPORTED COMPLETE WITH CONTINUITY FINDINGS
+제한된 외부 참고·논문 관련 구간 참고·산술 예시 계산: H01 REPORTED COMPLETE WITH LIMITATIONS
+D1 전체 영문 작성 및 단일 TXT 재추출 대조: H01 REPORTED COMPLETE
+당시 문안 최종 승인·DB 실행 권한: 미승인. 현재 효력은 이번 H02 제0·8·9절이 대체한다.
+실제 천문 원자료·공분산·MSV 비선형 수치해·도달예측 검증: NOT PERFORMED
+
+10.2 이번 H02 작성·검증
+실제 제공된 D1 DRAFT 원파일 읽기: COMPLETE
+문안 최종 확정: APPROVED — 본문 변경 없음
+작업본·기존 Reader DB 반영 승인: GRANTED WITH THE CONDITIONS IN THIS HANDOFF
+기술 담당자 실제 반영 요청란: ACTIVE / NOT EMPTY
+최종 TXT 저장 후 본문 재추출·D1 바이트 대조: COMPLETE
+본문 SHA-256·블록·수식 위치·단어/토큰·bytes 검증: PASS
+제2–6절 원천·편집 기록·검증 한계: H01과 바이트 단위 동일하게 보존
+기준 DRAFT 원파일의 전체 bytes·SHA-256 유지: PASS
+과거 PDF·논문·외부 참고의 재취득·새 독해/실증 검증: NOT PERFORMED
+직전 H02: 기술 전달 형식 참고를 위해 로컬 파일을 읽음. 변경 없음.
+원격 DB/Reader 실측·변경: NOT PERFORMED
+기술 담당자의 실제 저장 완료: NOT VERIFIED BY THIS HANDOFF
+localhost 기술 화면 확인: NOT PERFORMED BY THIS HANDOFF
+사용자 localhost 최종 정독: PENDING — DB 반영 이후
+Notion·Git·배포: NOT PERFORMED / NOT AUTHORIZED BY THIS HANDOFF
+
+10.3 기술 담당자 실행 후 보고 기준
+- 실제 Scene UUID·부모 계층·Reader Scene ID·JSON 경로와 대상 확인 근거.
+- 기존 작업본·Reader 원문 및 각각의 보존 범위·참조 ID. Canon 등 차이는 구체적인 기존 기록으로 설명.
+- 승인 원본문과 양쪽 독립 재조회 결과의 전체 바이트 동일성·검증 통계·수식 위치.
+- 실제 재사용·신규 Version·lineage·포함/제외 매핑 수와 연결 검증. 248개를 신규 Version 목표로 사용하지 않음.
+- 대상 밖 보존의 실제 검사 범위와 전역 감사 미수행 등 한계.
+- 실제 트랜잭션 시작·커밋 후 독립 조회·화면 확인 시각을 구분. 트랜잭션 시작 시각을 정확한 커밋 완료 시각으로 표시하지 않음.
+- localhost 첫·끝, 일곱 수식, 주요 표시, 앞뒤 Scene 경계 확인과 사용자 정독 경로.
+- 동일 승인본이 이미 반영되어 있었으면 추가 쓰기 0건 및 검증만 수행한 사실.
+- 화면 검사만 실패하면 해당 항목을 PARTIAL로 남기고 자동 복원·중복 적용하지 않음.
+- 완료 상태: 기술 반영 완료 / 사용자 localhost 최종 검수 대기.
+
+아래부터 최종승인 D1 영문 소설 본문이다. 독립된 두 마커 사이만 저장 대상으로 사용한다. 마커·제목·위 지시사항은 본문에 넣지 않는다.
+
+BEGIN MANUSCRIPT
+The speed came from an angle.
+
+Ian disliked that. Speeds were supposed to come from distance and time. This calculation required both, but neither entered it without a model.
+
+At 08:21, he stood in the network room above the Hidden Node and stared at five sheets Sarah had laid beside the exported plots.
+
+DISTANCE SCALE: APPROXIMATELY 3 ly — GEOMETRIC INTERPRETATION
+
+ANGULAR SCALE: 1.15° ± 0.09° — TRANSPORT MODEL
+
+CHARACTERISTIC PERIOD: 97 ± 5 days
+
+FIRST ROBUST OPTICAL RECEPTION EPOCH: APPROXIMATELY T0 + 3.04 years
+
+GENEVA: T0
+
+"Start again."
+
+"We have done this twice."
+
+"The second time you called something a front. Explain it without the noun."
+
+Marovic watched from one screen, Kovacs from another. Sterling had declined the opening discussion. His message contained six words.
+
+Call me when you have propagation.
+
+Ian pointed to the distance. "About three light-years, if the parallax-like term maps to a physical region. The separate reductions don't justify the narrow combined error we first wanted."
+
+"And the angle?" Marovic asked.
+
+"The characteristic scale from the lowest-order phase-transport reconstruction. Not a directly observed wavelength."
+
+He wrote:
+
+$$
+\lambda_{\mathrm{model}} \approx D\theta
+$$
+
+With theta in radians, the small-angle mapping gave roughly six hundredths of a light-year. It required a localized geometry at the inferred distance, not merely five displaced sources.
+
+"The time scale comes from the discrete optical epochs," he said. "The PTA supports the same low-frequency band with larger uncertainty. It doesn't sharpen the period."
+
+"What lets you divide them?" Sarah asked.
+
+"If they describe the spatial and temporal scales of the same traveling pattern. The mapping treats the period as evolution at a fixed region. Motion along the line of sight could change that relation."
+
+$$
+v_{\mathrm{pattern}} \approx \frac{D\theta}{T} \approx 0.23c
+$$
+
+The value stayed on the screen. The restricted fit gave an uncertainty of about 0.02c with the distance conversion and projection fixed. That was not an uncertainty on whether the conversion was physical, or on the choice of a propagating branch.
+
+"Now tell us what that number is not," Sarah said.
+
+"Not a tracked object velocity. Not measured radial motion. Not a demonstrated speed of energy or information."
+
+"And not yet the speed of a front."
+
+"No. A conditional pattern-speed scale."
+
+He wrote the qualification beside it. The digits occupied less space than the assumptions. He had made the calculation easier to read last night by putting those elsewhere.
+
+The fourth sheet disturbed him more.
+
+T0 + 3.04 years.
+
+This dated an exposure, not their present meeting: the first optical epoch in which the anomaly could be distinguished from the historical baseline without using later measurements. It was not a measured onset.
+
+For a localized disturbance about three light-years away, ordinary light travel would put the sampled state roughly three years before reception.
+
+$$
+t_{R} \approx t_{\mathrm{obs}}-\frac{D}{c}
+$$
+
+Here R meant the proposed region where the background light acquired the distortion, not the much more distant sources that emitted it. The approximation assumed the distance conversion and ordinary propagation along that part of the path.
+
+The inferred epoch lay near Geneva's. Ian began subtracting the old central values to hundredths of a year, then stopped. The distance model and sparse observations did not support a difference of days.
+
+"A sampled state near that epoch," Marovic said. "Not proof it began then."
+
+Sarah wrote:
+
+CONSISTENT WITH ≠ SIMULTANEOUS
+
+"I know," Ian said.
+
+"That one is for future you."
+
+"Can the PTA date an earlier beginning?" Kovacs asked.
+
+"No. Sensitivity deteriorates backward until we can't distinguish the component from noise and sampling effects."
+
+"Then it cannot establish either that the phenomenon began at Geneva or that it didn't."
+
+Ian kept the reception date on its own sheet. Moving it beside Geneva would not close the years between the instruments. He put the light-travel assumption between them instead.
+
+Below the plots he wrote four possibilities.
+
+A — Geneva seeded the distant disturbance.
+
+B — The distant disturbance produced or triggered Geneva.
+
+C — Both are responses to a third process.
+
+D — The structural correspondence has no common physical cause.
+
+"Keep D," Marovic said.
+
+"The temporal coincidence makes it less attractive."
+
+"Under the distance model. It doesn't eliminate it."
+
+Sarah pointed to A. "Why is this first?"
+
+"The simplest causal model is that the Geneva collision seeded the fault."
+
+She waited. He heard what he had omitted.
+
+"My preferred model. Geneva is the earliest high-amplitude local manifestation we've instrumented. The reduced structures are compatible. My equations admit a locally forced transition coupled to a nonlocal topological state."
+
+"That last part is doing enormous work," Marovic said. "Did Geneva measure such a connection?"
+
+"No."
+
+He left A at the top without writing TRUE beside it.
+
+His mother had once made him keep a custody entry beside a furnace record that contradicted it. Neither sheet had told them who had made the discrepancy. He could repeat the lesson easily now. Applying it to Geneva was harder. This was the event in which he had acted, not only the record someone had given him.
+
+Sterling joined at 09:03.
+
+"Do you have propagation?"
+
+"A model-dependent pattern speed," Sarah said.
+
+Ian gave him the value and the restricted error. Sterling asked about the projection before asking to see the curve.
+
+"No radial track?"
+
+"No."
+
+"Then show me what your equations permit."
+
+Ian opened the effective MSV branch diagram. In its ordinary stable regime, finite-energy perturbations decayed or dispersed. Above a critical combination of phase curvature and coherent geometric stress, that solution lost stability and another nonlinear branch became available.
+
+"Energy?" Sterling asked.
+
+"Finite in the model. The stress-energy doesn't vanish when we call the disturbance geometric."
+
+"Have you measured it?"
+
+"Not independently."
+
+The curve separated from the ordinary solution. It did not run to infinity. It entered another state, whose leading boundary propagated at a speed set by the assumed coupling and local conditions.
+
+"And point two three c?"
+
+"The pattern scale we'd ask that branch to reproduce. Identifying it with the boundary speed requires the response model. It isn't an identity."
+
+Ian changed the title.
+
+MODEL-INFERRED NONLINEAR BRANCH
+
+He used a crack as an analogy: the boundary moved through material without one atom traveling at the crack's speed. A combustion front was not a molecule flying at flame speed. His candidate was a transition between geometric configurations, not a projectile.
+
+"Analogy," Sarah said. "Not mechanism."
+
+"Yes."
+
+"Then 'rupture' is public poison," Sterling said.
+
+"The paper says nonlinear branch front."
+
+Marovic laughed. "No journalist will print that."
+
+"Good."
+
+Sarah looked at Ian's notebook. "And there?"
+
+"Rupture front."
+
+Sterling closed his eyes briefly. "Of course."
+
+Ian opened the worksheet he had not sent. The arrival field in his notebook remained blank, but he had been working around it on another page.
+
+"You already calculated arrival," Sarah said.
+
+"Conditional cases."
+
+"Arrival of what?" Sterling asked.
+
+"His model."
+
+Ian began with an assumed launch at the inferred region and a straight inward path of length D. For this trial only, the boundary maintained the pattern-speed value throughout the journey. Neither the direction nor that equality had been measured.
+
+$$
+t_{\mathrm{total}} \approx \frac{D}{v_{\mathrm{front}}}, \qquad t_{\mathrm{remaining}} \approx \frac{D}{v_{\mathrm{front}}}-(t_{\mathrm{now}}-t_{\mathrm{launch}})
+$$
+
+About thirteen years for the full path at the illustrative values. Not thirteen years from the meeting. In this particular substitution, D also appeared inside the speed estimate; treating distance and speed as independent errors would count the same information twice.
+
+"Launch date?" Sarah asked.
+
+"Geneva, in the first case."
+
+"Which puts your preferred causal history into the clock before we've tested it."
+
+Marovic leaned toward her camera. "And the light has already traveled. You're not seeing the proposed region as it is now."
+
+If launch coincided with the remote state sampled by the first robust exposure, the front would already have traveled for roughly three years when those photons reached them. Under that extra assumption, the remaining interval could also be written:
+
+$$
+t_{\mathrm{remaining}} \approx D\left(\frac{1}{v_{\mathrm{front}}}-\frac{1}{c}\right)-(t_{\mathrm{now}}-t_{\mathrm{obs},1})
+$$
+
+The first term was about a decade. The time since that exposure still had to be subtracted. Observation windows, review, and new measurements had consumed part of it. They did not get those months back when a model acquired a name.
+
+"That's a case," Marovic said. "The first detected state need not mark launch."
+
+Ian added the condition. Changing the launch epoch shifted the intercept. Changing the relationship between pattern and boundary speed could do much more. A narrow fit error could not contain the possibility that no front existed.
+
+WE ARE NOT OBSERVING THE CURRENT FRONT POSITION.
+
+He wrote the extrapolation beneath it:
+
+$$
+D_{\mathrm{remaining}} \approx D-v_{\mathrm{front}}(t_{\mathrm{now}}-t_{\mathrm{launch}})
+$$
+
+CURRENT FRONT DISTANCE: MODEL EXTRAPOLATION ONLY.
+
+No single present distance followed until he supplied the launch history. The empty arrival field had looked like unfinished arithmetic. Now the missing information had names.
+
+"Months, then," he said. "We could express the cases in months."
+
+"People hear months as a schedule," Sarah said.
+
+"It could be one."
+
+"It is a hypothesis with a calendar attached."
+
+He had spent years asking institutions to stop withholding information. Now he was choosing what not to put in a report. The resemblance made him uncomfortable until he looked at the conditions he had written. They would go out with the calculation. Anyone receiving it could ask a question he had failed to ask himself.
+
+A decade was small enough for Ian to imagine using it badly. A bridge, a reactor, years spent waiting for another instrument. He looked toward the stairs leading down to his equipment. The uncertainty did not give the hardware more time. It did not tell him how much time to demand.
+
+Kovacs asked what a high-amplitude branch would do to Earth.
+
+"Only what the model supports," Sterling said.
+
+Ian displayed neighboring geodesics, not broken cities.
+
+$$
+\frac{D^2\xi^\mu}{D\tau^2}=-R^\mu{}_{\nu\alpha\beta}u^\nu\xi^\alpha u^\beta
+$$
+
+The curvature governed relative free-fall acceleration. Whether an extended object strained or broke also depended on its material response, constraints, and how the field varied across it and through time.
+
+"Magnitude?"
+
+"Unknown in the high-amplitude branch. We haven't measured that state astronomically."
+
+"Mechanical loading first," Sarah said. "Not a picture of nuclear disintegration."
+
+"No. Bond-scale disruption would require differential forces large enough to overcome the restoring forces. We haven't established that regime."
+
+In the current MSV reconstruction, the weak astronomical response lay below the proposed transition threshold. Its finite inferred stress-energy did not establish a destructive front. The danger belonged to an extrapolated solution.
+
+"A precursor?" Kovacs asked.
+
+"Possibly. Or a low-amplitude state with no such transition ahead of it."
+
+Sterling returned to the chronology.
+
+"You place the remote state near the Geneva epoch across three light-years. Yet you call Geneva the seed. If those epochs really coincide within much less than the light-travel time, ordinary signaling cannot connect them."
+
+"The local state may have coupled through the topological configuration."
+
+"Which you measured?"
+
+Ian stopped. The loops on his plots had not spanned three light-years.
+
+"No."
+
+"The simplest causal model is only simple after you assume the most extraordinary part."
+
+Ian looked at A. Leaving the assumption visible had not made it easier to defend.
+
+"The alternatives don't erase the angular and temporal scales," he said.
+
+"No," Sarah answered. "They may erase the inward motion."
+
+He pointed to the phase gradient, then the Geneva orientation. She asked whether either could distinguish a radial front from geometry evolving in place. He reopened the projection. The astrometric field constrained transverse structure. The distance conversion and timing support supplied no direct radial track.
+
+"Not uniquely."
+
+He placed a heading above the extrapolation rather than over the observations.
+
+IF INWARD-PROPAGATING BRANCH MODEL IS CORRECT
+
+MODEL-PROJECTED EARTH INTERCEPT — LAUNCH HISTORY REQUIRED
+
+The possibility remained serious. It was not the only account left on the table.
+
+For the next four hours they tried alternatives. A static geometry required substantially more freedom to reproduce the temporal evolution. An expanding shell fit almost as well, but predicted different curvature at the next epoch. A transverse sheet remained possible at a restricted orientation. A localized oscillator could reproduce the period but needed separate tuning for the transport-mode correspondence.
+
+The tested common-reference explanations remained constrained, not universally eliminated. A generic third cause supplied no prediction to compare.
+
+Sarah said, "An empty box labeled 'something else' is not a predictive model."
+
+"You added OTHER to the wall."
+
+"As a warning. Not a paper."
+
+Three viable phenomenological classes remained in their working set.
+
+1. INWARD NONLINEAR BRANCH
+
+2. EXPANDING / OBLIQUE GEOMETRIC SHELL
+
+3. LOCALIZED EVOLVING SOURCE WITH UNKNOWN COUPLING TO GENEVA
+
+The inward branch used the fewest adjustable parameters in the fits they had tried. That placed it first in the work plan, not beyond the assumptions written beside it.
+
+At 15:46, Sterling asked what would distinguish the first two.
+
+"The next spatial phase epoch. At the fixed reference positions, the inward fit predicts increasing angular phase gradient. The expanding fit predicts curvature changing in the opposite sense."
+
+"When?"
+
+"The next useful optical window. Months."
+
+VLBI lacked the necessary reference geometry. The PTA could update the time dependence, not supply the missing spatial resolution. They had no faster substitute.
+
+"Then you wait," Sterling said.
+
+Ian looked at his conditional time scale. "We don't have time."
+
+"You have a test that could change what you build. Months of verification are cheaper than years spent building for the wrong model."
+
+"He's right," Sarah said.
+
+"I know."
+
+Ian saved both next-epoch predictions. His preferred curve was no more expensive to draw than its rival. Making either one into a machine would be another matter. He put the rival on the first page of the observation request.
+
+That evening the group completed a five-page internal note. No press release. Its title filled more space than Ian wanted to give it.
+
+Preliminary Kinematic Constraints on a Candidate Nonlinear Geometric Branch Associated with the A-173 / NGC Cross-Domain Anomaly
+
+"Nobody will read this."
+
+"Excellent," Sarah said.
+
+The conclusions kept the observations, conversions, and extrapolations apart.
+
+The fitted angular scale and optical period admit a conditional pattern-speed scale near 0.23c. The approximately 0.02c restricted fit uncertainty does not include uncertainty in the distance interpretation, projection, or branch identification.
+
+No radial front velocity has been directly measured.
+
+Under the localized-distance and ordinary light-travel interpretation, the first robust optical exposure samples a remote state near the Geneva epoch. It does not establish the remote onset.
+
+The inward branch uses the fewest adjustable parameters in the tested working set. Alternative geometries and causal histories remain viable.
+
+A constant-speed inward benchmark gives a total path time of roughly thirteen years, or roughly a decade after the associated light reception before subtracting subsequent elapsed time. No unique present-day intercept is established.
+
+No destructive front has been observed.
+
+The weak astronomical response maps to finite stress-energy below the proposed critical regime within the current MSV reconstruction.
+
+The physical effect of a high-amplitude branch on matter is unmeasured.
+
+Ian read the sixth conclusion again. It made the claim smaller without making the decision comfortable.
+
+They sent the note to twelve people. Within twenty-three minutes Sarah's phone vibrated.
+
+How much energy?
+
+She turned it face down. Ian noticed.
+
+"Who?"
+
+"Vance."
+
+"How did he get it?"
+
+"Sterling."
+
+"Why?"
+
+"Because the next question needs hardware as well as astronomy. That doesn't mean he's buying your conclusion."
+
+Another message arrived.
+
+And how large does the hardware have to be?
+
+Ian left the network room for the laboratory. The compact cryogenic stand occupied a corner: short winding, vacuum jacket, plumbing, local phase electronics. Months of work had bought him effects barely above the noise floor.
+
+Geneva had offered cold magnets, installed correctors, synchronized RF, power and metrology within an operating collider complex. His successful intervention had borrowed infrastructure he had not built. It did not fit on this bench.
+
+Sarah followed him.
+
+"Well?"
+
+"The current system cannot scale."
+
+"Why?"
+
+"Field uniformity. Stored energy. Cryogenic losses. Conductor strain. Actuator latency."
+
+"Which fails first?"
+
+"Depends on the architecture."
+
+"Then energy isn't the whole question."
+
+Ian looked at the winding. "What is?"
+
+"Metal. Among other things your equations let us specify before we can manufacture them."
+
+He opened the local stabilization record. The high-demand transient had given way to staged reduction and a weak five-percent hold. Neither the brief peak nor the later bias demonstrated sustained control of a large region. They had stabilized one experimental insert, not projected a field across a city or a planet.
+
+He began a scaling envelope. Conductor volume, stored energy, cooling, supports, control channels. Increasing the current did not preserve the margins. Repeating the small device did not establish a common field between copies.
+
+The design did not miss by a factor of two. It failed as an architecture.
+
+Ian lowered the proposed current in the worksheet. The thermal margin improved and the requested field disappeared. He restored it. The failure returned. Sarah did not reach for the keyboard. For once, he wanted her to point to a setting he had overlooked. She was waiting for him to report what the calculation had already said.
+
+"Now answer him," Sarah said.
+
+Ian typed:
+
+The Geneva configuration cannot be scaled directly.
+
+The controlling limitation is not only energy. The present architecture fails on conductor stress, cryogenic stability, field geometry, and response latency before reaching the required scale.
+
+A practical system does not currently exist.
+
+He read the last line with his hand on the mouse. Asking someone to consider a catastrophe had been easier than telling him there was nothing available to buy. Sarah waited. He sent the limits without adding a promise beneath them.
+
+Vance replied forty seconds later.
+
+Then build the one that can.
+
+Sarah took her coat from the chair.
+
+"Denver."
+
+"Why do you assume I agreed?"
+
+"You've been designing it since the number appeared. Start with something we can test."
+
+Ian looked back at the winding. There was no shield in the room. There was equipment that might let a small claim fail without taking the laboratory with it. Even that would need work.
+
+At the door Sarah paused. Rain crossed Paisley in thin gray sheets.
+
+"You said Geneva seeded the fault."
+
+"Preferred model."
+
+"If you're wrong, we could spend billions building for the wrong physics."
+
+"And if I'm right?"
+
+"Then you still need a machine that works. A decade on a worksheet isn't much time to invent one."
+
+After she left, Ian returned to the Hidden Node. He kept the intercept expression open without filling the calendar field. The day had supplied more conditions, not the permission to erase them.
+
+OBSERVATION
+
+Angular displacements and timing residuals retain the reported cross-domain correspondence under the tested reductions.
+
+MODEL
+
+The geometric distance conversion and local evolution model admit a pattern-speed scale near 0.23c.
+
+The inward branch is the lowest-parameter candidate in the current working set, not an observed radial trajectory.
+
+INFERENCE — CONDITIONAL
+
+If the pattern scale specifies an inward boundary speed, a path of about three light-years takes roughly thirteen years at the illustrative constant speed.
+
+Remaining time depends on launch history and elapsed time, not on when we noticed the calculation.
+
+UNKNOWN
+
+Whether there is a front.
+
+Whether it is moving toward Earth.
+
+Whether Geneva caused it.
+
+Whether it can be stopped.
+
+At seventeen he would have wanted the gaps removed before leaving the table. He still wanted that. He could now write what they were without believing they would stay open forever.
+
+On a fresh page he wrote:
+
+CONTROL REQUIREMENTS
+
+Geneva had shown that an intervention could change part of the measured local response. It had not tested cancellation of the astronomical candidate. He wrote the next lines as requirements, not results.
+
+Cancellation must survive outside the collider.
+
+The field must be carried by hardware, not assumption.
+
+The machine must fail safely before the geometry does.
+
+Ian set the compass beside the page. He could not choose the front's launch time by fixing a point on paper. He could choose the conditions under which he would try to build.
+
+He left the calendar field empty and began listing what the first machine would have to measure.
+END MANUSCRIPT

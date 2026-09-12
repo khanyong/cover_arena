@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "approved": {
+    "blocks": 233,
+    "formula_positions": [
+      12,
+      14,
+      16,
+      18,
+      26,
+      118,
+      120,
+      122
+    ],
+    "bytes": 22894,
+    "sha256": "e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8",
+    "all_whitespace_tokens": 3406,
+    "prose_words": 3361
+  },
+  "preimage": {
+    "blocks": 942,
+    "bytes": 29908,
+    "sha256": "11047e39eee7f186b95b7739faf1dd3257f426e854bd30db41a945e7777cf9e0",
+    "all_whitespace_tokens": 4277,
+    "all_version_word_counts_correct": true
+  },
+  "plan": {
+    "reused_versions": 64,
+    "new_versions": 169,
+    "lineage_edges": 587,
+    "excluded_preserved_maps": 709,
+    "reused_token_sum": 276,
+    "new_token_sum": 3130
+  },
+  "sql": {
+    "apply_bytes": 233395,
+    "trial_bytes": 233397,
+    "payload_bytes": 216271,
+    "apply_trial_only_terminator_diff": true,
+    "safe_space_regex": true
+  },
+  "aggregates": {
+    "snapshot_pre_stored": 201892,
+    "target_pre_stored": 4277,
+    "target_post_expected": 3406,
+    "outside_stored_unchanged": 197615,
+    "snapshot_post_expected_stored": 201021,
+    "outside_raw_unchanged": 197661,
+    "snapshot_post_expected_raw": 201067,
+    "outside_mismatch_count_unchanged": 7,
+    "outside_delta_unchanged": 46
+  }
+}

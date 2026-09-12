@@ -1,0 +1,25 @@
+{
+  "reviewer": "primary agent",
+  "independent_agent_review": false,
+  "method": "Read approved blocks and mapped old passages; manual correction of moved radio-method, institutional-dependency, machine-memory and final reflection passages. Low lexical similarity denotes positional replacement, not direct literary derivation.",
+  "changes": {
+    "52": "270–276",
+    "53": "262–269 moved after metadata",
+    "54": "277–280",
+    "104": "461,469–472",
+    "110": "466–468",
+    "111": "489–495",
+    "128": "549–553",
+    "135": "579–581",
+    "136": "574–576"
+  },
+  "math": "4 approved rewrites; exact text preserved",
+  "scope": "All unit and parent references within target scene",
+  "counts": {
+    "reuse": 42,
+    "new": 94,
+    "lineage": 443,
+    "excluded": 445,
+    "unreferenced": 96
+  }
+}

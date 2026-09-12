@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "logicalTitleCorrections": 2,
+  "readerRows": 1,
+  "readerTitleFields": 2,
+  "workingOverrideRows": 2,
+  "paragraphVersionsUnchanged": true,
+  "lineagesUnchanged": true,
+  "allMapsExceptTwoTitleOverridesUnchanged": true,
+  "snapshotsUnchanged": true,
+  "sharedContentUnitsUnchanged": true,
+  "readerExceptTwoTitlesUnchanged": true,
+  "otherDocumentsUnchanged": true,
+  "userLocalhostReview": "PENDING"
+}

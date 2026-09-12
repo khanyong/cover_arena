@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "mode": "post-commit",
+  "blocks": 174,
+  "words": 2332,
+  "bytes": 16317,
+  "math_positions": [
+    10,
+    17,
+    28,
+    37
+  ],
+  "sha256": "262fb3980a834db7dc5358e1ed5a9385022198770afa976cc2294f2076ec7d49",
+  "reused": 69,
+  "new": 105,
+  "lineages": 398,
+  "workingEqualsApproved": true,
+  "readerEqualsApproved": true,
+  "historyEqualsOld": true,
+  "backupMapEqualsOld": true,
+  "outsideSceneUnchanged": true,
+  "versionLinksVerified": true,
+  "precommit_payload_check": "PASS after local correction before any DB writes",
+  "independent_agent_review": false,
+  "limits": "Not a global audit of all old lineage or all locked snapshot mappings; UI is sample verification, full equality is from DB readback."
+}

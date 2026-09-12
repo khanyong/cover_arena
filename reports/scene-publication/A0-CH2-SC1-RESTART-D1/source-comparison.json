@@ -1,0 +1,154 @@
+{
+  "status": "EXPLAINED_PREIMAGE_DIFFERENCES",
+  "queried_at": "2026-09-06T14:25:39.175586+00:00",
+  "old_blocks": 779,
+  "old_words": 3909,
+  "current_working_bytes": 26289,
+  "current_reader_bytes": 26288,
+  "current_working_sha256": "0909f72bec808c27191fdde2a7404572fc98f65e1526be5fd60cd2a6fc8ec259",
+  "current_reader_sha256": "5bd67e1d4017bcbb0646746b00ce86bc42840c94a7341720b3b7a8dbb69f0737",
+  "differences": [
+    {
+      "position": 206,
+      "reader": "\"Yes. Yoo Seo-yeon.\"",
+      "working": "\"Yes. Jeon Seo-yeon.\"",
+      "working_version": {
+        "id": "d7da8489-a52b-4b44-bead-a5d1af88a158",
+        "body_hash": "65a4eefd358f749a329b2e76f51453d3",
+        "created_at": "2026-09-03T14:40:15.668035+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 3,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "\"Yes. Jeon Seo-yeon.\"",
+        "base_version_id": "21f5b9f2-1bac-5fa7-8dd4-ffdfaed7828f",
+        "paragraph_unit_id": "f2cf438e-2d22-5ba5-b638-1b48362469e0"
+      }
+    },
+    {
+      "position": 208,
+      "reader": "\"Kim Ji-man's spouse.\"",
+      "working": "\"Yoo Ji-man's spouse.\"",
+      "working_version": {
+        "id": "6b30f9ed-4ad6-4ee8-8885-ef5c2e5d2103",
+        "body_hash": "7bc640f4780390410e986616f1c0c07e",
+        "created_at": "2026-09-03T14:40:15.594065+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 3,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "\"Yoo Ji-man's spouse.\"",
+        "base_version_id": "a7e398f2-6b9e-5a0a-a4bf-fe994f37005d",
+        "paragraph_unit_id": "c7449dd1-a54d-5ab4-8b37-a649813d4f35"
+      }
+    },
+    {
+      "position": 486,
+      "reader": "\"We have an order to interview Mrs. Yoo and secure digital devices relevant to the Helios investigation.\"",
+      "working": "\"We have an order to interview Ms. Jeon and secure digital devices relevant to the Helios investigation.\"",
+      "working_version": {
+        "id": "4bca078a-d183-4d87-9380-27a72e7b6c69",
+        "body_hash": "8cc97c78c90d8a26c54ee84728eae191",
+        "created_at": "2026-09-03T14:40:15.329111+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 17,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "\"We have an order to interview Ms. Jeon and secure digital devices relevant to the Helios investigation.\"",
+        "base_version_id": "979b8023-b3f2-5303-9da1-71c214a5b1d0",
+        "paragraph_unit_id": "a970bc3e-26c6-5515-b348-7ca4ffdd6925"
+      }
+    },
+    {
+      "position": 506,
+      "reader": "\"Mrs. Yoo, we need your cooperation.\"",
+      "working": "\"Ms. Jeon, we need your cooperation.\"",
+      "working_version": {
+        "id": "431c00c3-b33e-4de5-a666-ad9942505bd4",
+        "body_hash": "b820d8bdfa7d3fd1289a81f683cb4a55",
+        "created_at": "2026-09-03T14:40:15.634016+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 6,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "\"Ms. Jeon, we need your cooperation.\"",
+        "base_version_id": "14a8ea01-349a-5566-83e8-776634869e1f",
+        "paragraph_unit_id": "f1482416-73d9-549d-9b95-9d3f1f841de0"
+      }
+    },
+    {
+      "position": 554,
+      "reader": "\"That is privileged pending clarification of Mr. Kim's custody status.\"",
+      "working": "\"That is privileged pending clarification of Mr. Yoo's custody status.\"",
+      "working_version": {
+        "id": "f2a99307-3b2b-4e4f-8c10-8e23043491fe",
+        "body_hash": "4cab88c7cece069a17fae17f34ec45ab",
+        "created_at": "2026-09-03T14:40:14.511725+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 10,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "\"That is privileged pending clarification of Mr. Yoo's custody status.\"",
+        "base_version_id": "5e25546f-2add-562e-9666-c0730f825afb",
+        "paragraph_unit_id": "4a94fdeb-89da-5583-b2ce-329d494b4ef7"
+      }
+    },
+    {
+      "position": 635,
+      "reader": "\"Mrs. Yoo, I strongly recommend that you and your son remain reachable.\"",
+      "working": "\"Ms. Jeon, I strongly recommend that you and your son remain reachable.\"",
+      "working_version": {
+        "id": "6e759417-af90-4c17-83c4-31042b1b0dff",
+        "body_hash": "705278c23ff8f5eeff5451474e4d146c",
+        "created_at": "2026-09-03T14:40:14.717672+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 12,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "\"Ms. Jeon, I strongly recommend that you and your son remain reachable.\"",
+        "base_version_id": "4a412ae4-2542-5741-912a-720f365b892b",
+        "paragraph_unit_id": "56467651-f4e5-5b16-9a64-d88fc93e1160"
+      }
+    },
+    {
+      "position": 714,
+      "reader": "The document stated that Kim Ji-man was being held as a material witness and person of investigative interest in connection with a national-security inquiry related to the Helios incident.",
+      "working": "The document stated that Yoo Ji-man was being held as a material witness and person of investigative interest in connection with a national-security inquiry related to the Helios incident.",
+      "working_version": {
+        "id": "46fc8518-931e-4a44-9344-1cbc0df8a11e",
+        "body_hash": "6dfc23c045789b3bcc500d8580ad8552",
+        "created_at": "2026-09-03T14:40:15.05258+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 29,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "The document stated that Yoo Ji-man was being held as a material witness and person of investigative interest in connection with a national-security inquiry related to the Helios incident.",
+        "base_version_id": "c333ded9-6426-5424-8547-e3eec6c45c1f",
+        "paragraph_unit_id": "89658820-267c-50ef-b8c6-84cb33c3d560"
+      }
+    }
+  ],
+  "unexplained_body_differences": 0,
+  "source_evidence": [
+    "exports/B1_v1.0_LOCKED.clean.md",
+    "exports/B1_v1.0_LOCKED.scene-hashes.json",
+    "docs/novel_v2/act0.md",
+    "reports/pass-2a-canon-normalization-audit.json",
+    "scripts/execute-pass2a-canon-normalization.ts:15"
+  ],
+  "known_chapter_title_difference": {
+    "handoff": "Chapter 2 — The Shadow Quarantine",
+    "reader": "Chapter 1: The Architectural Flaw",
+    "target_scene_id": "f53f1704",
+    "action": "Explicitly excluded from authorization; preserve all Act, Chapter, Scene titles and array structure."
+  },
+  "preservation": "Preserve historical Reader preimage including old names; preserve Canon-normalized working preimage separately. No automatic name/honorific changes.",
+  "source_limit": "PDF is editorial source, not database byte preimage. Existing historical Git/docs source and recorded Canon history explain stored difference."
+}

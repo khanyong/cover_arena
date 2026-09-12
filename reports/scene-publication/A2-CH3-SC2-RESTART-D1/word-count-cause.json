@@ -1,0 +1,14 @@
+{
+  "mode": "READ ONLY",
+  "queried_at": "2026-09-12T11:52:54.506766+00:00",
+  "stored_sum": 965,
+  "total_deficit": 1892,
+  "new_version_rows": 147,
+  "faulty_pattern_count_sum": 965,
+  "sql_faulty_pattern_literal": "s+",
+  "sql_correct_pattern_literal": "\\s+",
+  "correct_whitespace_token_sum": 2857,
+  "stored_matches_correct_count_rows": 5,
+  "stored_matches_faulty_pattern_rows": 147,
+  "stored_mismatch_correct_count_rows": 142
+}

@@ -1,0 +1,23 @@
+{
+  "status": "COMPLETE_WITHIN_REQUESTED_TECHNICAL_SCOPE",
+  "checked_at": "2026-09-09T10:00:29.804Z",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-039dff61",
+  "method": "Existing logged-in Google Chrome, refresh, accessibility tree and direct screenshots via CUA; no edit controls.",
+  "observed": [
+    "Sidebar and body [v1] Scene 1 Bureaucratic Suppression",
+    "Previous final sentence -> Chapter 2 -> target title -> first and second paragraphs",
+    "Five NULLs, ALTERNATIVE, Stage 1-3 individual AX blocks",
+    "19:21,23:46,09:00 and baseline completed status in AX",
+    "All three math equations rendered with subscripts, plus/minus, exponent -7 and Hz; no raw $$",
+    "Three institutional objection headings in screenshot",
+    "Technical note full single paragraph in screenshot",
+    "Sterling notice title and sentence in AX",
+    "Last sentence -> Arrival and the Hidden Node -> The Geneva data arrived at 04:18. in screenshot"
+  ],
+  "chapter_word_counter": 7763,
+  "user_final_review": "PENDING",
+  "screenshots_saved": false,
+  "auth_changes": false,
+  "external_access_checked": false,
+  "left_at": "Target first paragraph with Chapter title and previous boundary visible"
+}

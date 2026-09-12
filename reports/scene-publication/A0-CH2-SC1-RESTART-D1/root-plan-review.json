@@ -1,0 +1,76 @@
+{
+  "version": "A0-CH2-SC1-RESTART-D1",
+  "reviewed_at": "2026-09-06 14:36:27 UTC",
+  "reviewer": "root",
+  "scope": "Technical source-to-version mapping; not editorial revision",
+  "result": "PASS",
+  "reviewed_new_version_parent_groups": 187,
+  "approved_blocks": 367,
+  "exact_reuse": 180,
+  "source_copy_exact": true,
+  "distinct_preimages_explained_by_existing_canon_positions": [
+    206,
+    208,
+    486,
+    506,
+    554,
+    635,
+    714
+  ],
+  "replacement_slots": [
+    {
+      "approved": 174,
+      "old": 416,
+      "note": "New author-supplied YESTERDAY heading replaces old formatting transition; not exact reuse."
+    },
+    {
+      "approved": 180,
+      "old": 426,
+      "note": "New author-supplied TODAY heading replaces formatting-transition slot; old version also parent of approved185. Immutable old version permits explicit multi-child ancestry."
+    },
+    {
+      "approved": 197,
+      "old": 442,
+      "note": "New author-supplied dialogue replaces Ian reaction slot. Exact approved punctuation is a period inside quotes; no punctuation change."
+    }
+  ],
+  "repeated_heading_choices": {
+    "mother_known_events": {
+      "approved": 173,
+      "old": 415
+    },
+    "mother_unconfirmed": {
+      "approved": 186,
+      "old": 428
+    },
+    "ian_known": {
+      "approved": 205,
+      "old": 456
+    },
+    "ian_unconfirmed": {
+      "approved": 209,
+      "old": 467
+    },
+    "ian_thought": {
+      "approved": 210,
+      "old": 464
+    }
+  },
+  "separate_notebook_and_spoken_units": [
+    {
+      "approved_notebook": 305,
+      "primary_old": 646,
+      "additional_spoken_parent": 617,
+      "spoken_reuse_approved": 290
+    },
+    {
+      "approved_notebook": 306,
+      "primary_old": 648,
+      "additional_spoken_parent": 622,
+      "spoken_reuse_approved": 292
+    }
+  ],
+  "known_duplicate_chapter_title": "Preserve Chapter 1: The Architectural Flaw; no title repair authorized",
+  "no_manuscript_changes": true,
+  "no_remote_execution_yet": true
+}

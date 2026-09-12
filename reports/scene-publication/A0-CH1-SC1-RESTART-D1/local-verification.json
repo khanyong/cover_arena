@@ -1,0 +1,62 @@
+{
+  "recorded_at": {
+    "current_time": "2026-09-06 12:17:13 UTC"
+  },
+  "preflight": {
+    "status": "PASS",
+    "mode": "preflight",
+    "version": "A0-CH1-SC1-RESTART-D1",
+    "bytes": 13234,
+    "sha256": "cfd969990aed3881603d823aac0a77452e65bf9764d65249f2603cb39ca06094",
+    "proseBlocks": 225,
+    "displayEquations": 0,
+    "contentBlocks": 225,
+    "words": 2091,
+    "exactHandoffExtraction": true,
+    "distinctPreimageHashesVerified": true,
+    "exactCanonDifferencePositions": [
+      8,
+      236
+    ],
+    "sqlPayloadApprovedExact": true,
+    "sqlPayloadPlanExact": true,
+    "sqlPayloadPreimageExact": true,
+    "reusedVersions": 145,
+    "newVersions": 80,
+    "lineageEdges": 176,
+    "excludedMaps": 179,
+    "unreferencedOldUnits": 83
+  },
+  "post_commit": {
+    "status": "PASS",
+    "mode": "post-commit-readback",
+    "version": "A0-CH1-SC1-RESTART-D1",
+    "bytes": 13234,
+    "sha256": "cfd969990aed3881603d823aac0a77452e65bf9764d65249f2603cb39ca06094",
+    "proseBlocks": 225,
+    "displayEquations": 0,
+    "contentBlocks": 225,
+    "words": 2091,
+    "exactHandoffExtraction": true,
+    "distinctPreimageHashesVerified": true,
+    "exactCanonDifferencePositions": [
+      8,
+      236
+    ],
+    "sqlPayloadApprovedExact": true,
+    "sqlPayloadPlanExact": true,
+    "sqlPayloadPreimageExact": true,
+    "reusedVersions": 145,
+    "newVersions": 80,
+    "lineageEdges": 176,
+    "excludedMaps": 179,
+    "unreferencedOldUnits": 83,
+    "workingReadbackExact": true,
+    "readerReadbackExact": true,
+    "rawReaderPreimagePreserved": true,
+    "oldWorkingCanonVersionsPreserved": true,
+    "excludedMapsPreserved": true,
+    "savedLineageExact": true,
+    "outsideScenePreserved": true
+  }
+}

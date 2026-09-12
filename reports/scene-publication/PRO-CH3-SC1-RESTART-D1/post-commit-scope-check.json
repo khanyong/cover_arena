@@ -1,0 +1,18 @@
+{
+  "queried_at": "2026-09-06T08:47:38.239745+00:00",
+  "scene_titles": [
+    "[Scene 1: The Official Record]",
+    "[Scene 2: Exile and the Geometric Boundary]"
+  ],
+  "chapter_titles": [
+    "Opening Chapter",
+    "Chapter 1: The Cathedral in the Molasse",
+    "Chapter 2: The Feedback and the Quench",
+    "Chapter 3: The Interpretive Monopoly"
+  ],
+  "new_lineage_count": 173,
+  "new_version_count": 100,
+  "document_restored_preimage_md5": "39dac494d0d90c8da0c40022d61f1b6c",
+  "reader_version_mapping_mismatches": 0,
+  "outside_target_within_document_unchanged": true
+}

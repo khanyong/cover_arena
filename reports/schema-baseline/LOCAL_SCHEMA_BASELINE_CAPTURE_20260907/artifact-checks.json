@@ -1,0 +1,96 @@
+{
+  "checked_at_utc": "2026-09-07T15:01:43.050Z",
+  "report_root": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907",
+  "artifacts": [
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/preflight.json",
+      "bytes": 9160,
+      "sha256": "aaaa816623a0d7f5f511c516cdfe2024564a2c633e9b1efc6dc7608a3795e231"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/safe-link.py",
+      "bytes": 3443,
+      "sha256": "685e018118236bf5135a3e81c3dc77a136ba1c6252d7186c27a6f107bdcc3e88"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/post-link.json",
+      "bytes": 3867,
+      "sha256": "a6c0c0cb83fdb9e4d9d86b39954388f8dda14d8d9adf5b9b0382dc014c2bc525"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/result.md",
+      "bytes": 12271,
+      "sha256": "44e1b0daf75d098ae93f5f7f184ab3d8bac0ed512bfe1d21f293104fb80317b7"
+    }
+  ],
+  "manifest_self_hash_excluded": true,
+  "authorization_source": {
+    "path": "/Volumes/ACASIS/Downloads_ACASIS/Office/LOCAL_SCHEMA_BASELINE_CAPTURE_AUTHORIZATION_20260907_COPY_ALL.txt",
+    "bytes": 18033,
+    "sha256": "fb200252c187647140bae35966fca30b84cf0bd1a3dddab1af445bc1bf287988"
+  },
+  "config": {
+    "path": "supabase/config.toml",
+    "bytes": 492,
+    "sha256": "036acf9475213ca71f725ab15fc2605cd17277ced6ba8d19a0aa2a9c748c7a19"
+  },
+  "migration_files": [],
+  "secret_scan": {
+    "status": "NO_FINDINGS_IN_REVIEWED_SCOPE",
+    "scope": [
+      "supabase/config.toml",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/preflight.json",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/safe-link.py",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/post-link.json",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/result.md",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/artifact-checks.json"
+    ],
+    "patterns": [
+      "jwt",
+      "supabase_access_token",
+      "supabase_secret_key",
+      "private_key",
+      "password_bearing_database_url",
+      "literal_secret_assignment"
+    ],
+    "finding_count": 0,
+    "findings": [],
+    "values_displayed": false,
+    "limitations": "Pattern-based scan only; no generated SQL or remote function/default/comment bodies exist in this task. Not a whole-repository secret audit."
+  },
+  "registry_override": {
+    "process_present": false,
+    "existing_dotenv_candidates": [
+      {
+        "path": ".env.local",
+        "assignment_count": 0
+      },
+      {
+        "path": ".env",
+        "assignment_count": 0
+      }
+    ]
+  },
+  "git_branch": "chore/supabase-migration-baseline",
+  "git_after": [
+    "?? reports/scene-publication/A0-CH1-SC1-RESTART-D1/",
+    "?? reports/scene-publication/A0-CH1-SC2-RESTART-D1/",
+    "?? reports/scene-publication/A0-CH2-SC1-RESTART-D1/",
+    "?? reports/scene-publication/PRO-CH2-SC1-RESTART-D1/",
+    "?? reports/scene-publication/PRO-CH3-SC1-RESTART-D1/",
+    "?? reports/scene-publication/PRO-CH3-SC2-RESTART-D1/",
+    "?? reports/schema-baseline/"
+  ],
+  "tracked_diff_name_status": "",
+  "tracked_diff_stat": "",
+  "ignored_metadata": [
+    "supabase/.temp/project-ref",
+    "supabase/.temp/postgres-version",
+    "supabase/.temp/gotrue-version",
+    "supabase/.temp/pooler-url",
+    "supabase/.temp/cli-latest"
+  ],
+  "db_pull_executed": false,
+  "remote_history_prompt_presented": false,
+  "remote_history_prompt_answer": null
+}

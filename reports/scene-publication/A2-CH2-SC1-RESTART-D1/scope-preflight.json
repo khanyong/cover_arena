@@ -1,0 +1,3262 @@
+{
+  "next": {
+    "id": "2571b97a",
+    "title": "[Scene 2: The Phase Fold]",
+    "number": 2,
+    "paragraphs": [
+      {
+        "id": "9b0ee19d",
+        "versions": {
+          "v_en": {
+            "author": "Kwang Yong Yoo",
+            "content": "The delay grew by four picoseconds.\n\nThat was the first problem.\n\nAt 08:12 the next morning, the auxiliary phase-control amplitude increased by ten percent.\n\nThe response should have increased by roughly the same fraction if Ian's low-field model was correct.\n\nThe previous valid measurement blocks had produced a mean differential shift in the mid-twenties of picoseconds.\n\nTen percent more control amplitude should have added only a few picoseconds.\n\nIt did.\n\nSarah looked at the blinded result.\n\n\"Twenty-six point eight.\"\n\nIan checked the uncertainty.\n\n\"Expected range.\"\n\nAris stood behind the cryogenic console.\n\n\"Hardware?\"\n\n\"Stable.\"\n\n\"Temperature?\"\n\n\"Stable.\"\n\n\"Strain?\"\n\n\"Stable.\"\n\n\"AC loss?\"\n\n\"Up.\"\n\n\"How much?\"\n\n\"About where I expected it.\"\n\nIan looked at him.\n\n\"Number.\"\n\nAris gave it.\n\nSmall.\n\nMeasurable.\n\nFar below the current-sharing margin.\n\nSarah closed the block.\n\n\"Next ten.\"\n\nAris nodded.\n\nIan said nothing.\n\nFor once, no one had to argue him downward.\n\nAt twenty percent above the original control amplitude, the delay moved again.\n\nThirty-one picoseconds.\n\nAt thirty percent:\n\nthirty-six.\n\nAt forty:\n\nforty-one.\n\nThe relationship was not exact.\n\nIt did not need to be.\n\nWithin the measurement and control uncertainties, the effect remained approximately monotonic with the applied phase-control state.\n\nSarah plotted amplitude only after the fifth randomized block had closed.\n\nThe points formed an ugly line.\n\nIan liked it.\n\nPerfect lines usually meant someone had made a mistake.\n\nAris looked at the graph.\n\n\"That's your model?\"\n\n\"Low-field approximation.\"\n\n\"How long does it stay linear?\"\n\n\"I don't know.\"\n\n\"Good.\"\n\nIan looked at him.\n\nAris smiled.\n\n\"I'm learning your language.\"\n\nThey continued.\n\nAt fifty percent above baseline control amplitude, the differential delay reached forty-seven picoseconds.\n\nThe absolute group-delay chain moved in the same direction.\n\nLower precision.\n\nConsistent magnitude.\n\nThe reverse-direction test began that afternoon.\n\nSarah had insisted on it during the original design.\n\nA second optical transmitter sat at the far end of the kilometer path.\n\nThe same fiber could be interrogated in the opposite direction through wavelength-separated channels, with independent launch and receive electronics.\n\nNot simultaneous at identical wavelength.\n\nThat would complicate interference and isolation.\n\nBut close enough in time to test reciprocity.\n\nIan watched the first reverse block.\n\nField off.\n\nNominal.\n\nField on.\n\nDelay decreased.\n\nHe leaned closer.\n\nSarah said:\n\n\"Do not react.\"\n\n\"I didn't.\"\n\n\"You moved seven centimeters.\"\n\nThe reverse-direction shift closed at forty-six picoseconds.\n\nForward direction:\n\nforty-seven.\n\nWithin combined uncertainty.\n\nIan stared at the values.\n\n\"If this were launch electronics—\"\n\n\"It shouldn't be reciprocal,\" Sarah said.\n\n\"If it were receiver timing—\"\n\n\"Different receiver.\"\n\n\"Clock?\"\n\n\"Independent local chain.\"\n\n\"Thermal?\"\n\nAris answered.\n\n\"Still there as a candidate, but wrong sign and wrong timing under the calibrated thermal injections.\"\n\nIan nodded.\n\nThe list of ordinary explanations had not reached zero.\n\nIt had become expensive.\n\nAt 18:40, Sarah changed the phase pattern.\n\nNot amplitude.\n\nPattern.\n\nThe auxiliary winding and RF phase actuators could produce two control states with nearly identical RMS current and comparable dissipative loading but opposite phase orientation in Ian's model.\n\nCall them +P and -P.\n\nThe hardware cared little.\n\nSimilar current.\n\nSimilar heat.\n\nSimilar electromagnetic stress.\n\nThe geometry model cared completely.\n\nIan predicted opposite-sign propagation shifts.\n\nSarah randomized the states.\n\nNo field-off trials this time.\n\nOnly +P and -P.\n\nTwenty blocks.\n\nIan saw only trial numbers.\n\nTrial 1:\n\npositive shift.\n\nTrial 2:\n\nnegative.\n\nTrial 3:\n\nnegative.\n\nTrial 4:\n\npositive.\n\nBy trial six, he knew what the randomization probably was.\n\nThat bothered him.\n\n\"Stop the block.\"\n\nSarah looked through the analysis-booth window.\n\n\"Why?\"\n\n\"I can infer the state.\"\n\n\"From the optical result?\"\n\n\"Yes.\"\n\n\"That's what we're testing.\"\n\n\"It means I'm no longer blind.\"\n\nSarah considered it.\n\nThen nodded.\n\n\"Fair.\"\n\nShe removed Ian from the classification stage.\n\nThe rest of the block was processed automatically under the frozen analysis.\n\nHe waited outside.\n\nForty-three minutes later Sarah emerged with the result.\n\n\"+P and -P separate cleanly.\"\n\n\"Sign reversal?\"\n\n\"Yes.\"\n\n\"Amplitude?\"\n\n\"Nearly symmetric.\"\n\nAris joined them.\n\n\"Thermal load was symmetric too.\"\n\nIan looked at him.\n\n\"Within?\"\n\n\"Four percent.\"\n\n\"Enough to create the optical difference?\"\n\n\"No.\"\n\nSarah added:\n\n\"And the delay changes sign while the dissipative load does not.\"\n\nIan looked toward the sealed kilometer.\n\nThe experiment had become much harder to explain as heat.\n\nThe next morning they crossed fifty picoseconds.\n\nNo one celebrated.\n\nAt fifty-six, Aris stopped the ramp.\n\nIan looked at him.\n\n\"Why?\"\n\n\"Because my AC-loss curve is beginning to move faster than yours.\"\n\n\"The margin is still large.\"\n\n\"Today.\"\n\n\"We're below current sharing.\"\n\n\"Yes.\"\n\n\"Then—\"\n\n\"Look at this.\"\n\nAris put the loss plot beside the delay plot.\n\nThe optical response remained approximately linear.\n\nThe auxiliary winding's AC loss did not.\n\nIt had begun curving upward.\n\nNot catastrophically.\n\nEnough.\n\n\"You want another ten percent,\" Aris said.\n\n\"Yes.\"\n\n\"I want five.\"\n\nIan looked at the two plots.\n\nFive percent.\n\nSarah said nothing.\n\nIan nodded.\n\n\"Five.\"\n\nAris looked mildly disappointed.\n\n\"You were supposed to argue.\"\n\n\"I can if necessary.\"\n\n\"No.\"\n\nAt the next control level, the differential delay reached:\n\n59.6 ps\n\nThe verification chain returned:\n\n58.9 ps\n\nReverse direction:\n\n59.2 ps\n\nSarah stared at the three numbers.\n\nIan did not.\n\nHe was looking at the mechanical metrology.\n\nLaser fiducials tracked the endpoints of the fiber enclosure.\n\nAdditional strain gauges tracked the mandrel.\n\nAn external interferometric reference monitored the enclosure geometry.\n\nNothing had moved enough.\n\nNot remotely.\n\nThe maximum measured endpoint displacement during the control transition was less than a micron after thermal correction.\n\nThe fiber's mechanical strain changed within the noise envelope.\n\nYet the light crossed the path almost sixty picoseconds earlier.\n\nIan wrote on the board:\n\n$$ \\Delta t \\approx -60,\\mathrm{ps} $$\n\nThen beneath it:\n\nIf interpreted as an equivalent change in fiber propagation length at fixed group index:\n\n$$ \\Delta L_{\\mathrm{equiv}} \\approx \\frac{c,\\Delta t}{n_g} $$\n\nUsing:\n\n$$ n_g \\approx 1.4682 $$\n\ngave:\n\n$$ |\\Delta L_{\\mathrm{equiv}}| \\approx 12.3,\\mathrm{mm} $$\n\nAris looked at the value.\n\n\"Twelve millimeters.\"\n\n\"Equivalent fiber propagation length.\"\n\n\"Say the whole thing.\"\n\nIan sighed.\n\n\"Twelve point three millimeters of equivalent fiber length at unchanged nominal group index.\"\n\n\"And physical contraction?\"\n\n\"Less than measurement sensitivity. Certainly nowhere near twelve millimeters.\"\n\n\"Good.\"\n\nSarah pointed at the board.\n\n\"And if someone calls it eighteen millimeters?\"\n\nIan knew why.\n\nVacuum distance corresponding to sixty picoseconds was approximately eighteen millimeters.\n\n$$ c|\\Delta t| \\approx 18,\\mathrm{mm} $$\n\nHe wrote beneath it:\n\n18 mm vacuum optical-path equivalent; 12.3 mm equivalent physical fiber length at n_g = 1.4682. Neither is a measured contraction.\n\nAris nodded.\n\n\"Now nobody has an excuse.\"\n\n\"They will still get it wrong.\"\n\n\"Yes.\"\n\nIan wanted to increase the control amplitude again.\n\nSarah refused.\n\n\"Why?\"\n\n\"Because we have the target.\"\n\n\"The target wasn't sixty.\"\n\n\"It was the interesting envelope.\"\n\n\"Not the scientific limit.\"\n\nAris said:\n\n\"The hardware limit comes later.\"\n\nIan looked between them.\n\n\"We need scaling.\"\n\n\"We have scaling,\" Sarah said.\n\n\"Low-field.\"\n\n\"Yes.\"\n\n\"I need to know where linearity breaks.\"\n\nAris nodded.\n\n\"Eventually.\"\n\n\"Then why stop?\"\n\n\"Because today we're testing propagation.\"\n\nHe pointed toward the auxiliary winding.\n\n\"Tomorrow we can test how much heat you're willing to buy for another picosecond.\"\n\nIan looked back at the fiber.\n\nThe delay had changed by roughly one part in eighty thousand.\n\nSmall.\n\nBut no longer fragile.\n\nThey had crossed the original expected range.\n\nThe effect reversed with phase orientation.\n\nAppeared in both directions.\n\nSurvived independent timing chains.\n\nDid not require physical shortening of the glass.\n\nAnd remained present under a conventional artifact budget already pushed below the pre-registered limit.\n\nIan said:\n\n\"One more test.\"\n\nSarah frowned.\n\n\"Which?\"\n\n\"Remove the kilometer.\"\n\nThey replaced the fiber path with a short reference assembly.\n\nSame launch electronics.\n\nSame receivers.\n\nSame timing system.\n\nSame phase-control hardware active nearby.\n\nSame randomized +P / -P sequence.\n\nNo kilometer spool inside the controlled geometry.\n\nIf the measured delay came from electromagnetic coupling into electronics, clock phase pickup, or control-synchronous processing error, some fraction should remain.\n\nThe block ran.\n\nResult:\n\nno comparable shift.\n\nA few picoseconds of structured noise.\n\nBelow threshold.\n\nThey inserted a one-hundred-meter control fiber routed outside the primary phase-control volume.\n\nAgain:\n\nno sixty-picosecond response.\n\nSarah looked at Ian.\n\n\"Spatial dependence.\"\n\n\"Yes.\"\n\n\"Not simply control-electronics state.\"\n\n\"Yes.\"\n\nAris said:\n\n\"Put the kilometer back.\"\n\nIan looked at him.\n\n\"Already?\"\n\n\"I want my bay.\"\n\nThe next experiment used the full kilometer again, but only half of the wound path lay inside the strongest modeled control region.\n\nThe rest remained physically in the enclosure but was displaced from the dominant field geometry through a reconfigured winding arrangement.\n\nIan predicted a reduced effect.\n\nNot exactly half.\n\nThe phase-control field was not uniform enough for that.\n\nSarah froze the prediction before the run.\n\nThe measured delay shift fell.\n\nTo thirty-four picoseconds.\n\nThey reconfigured again.\n\nDifferent overlap.\n\nForty-eight.\n\nAnother.\n\nTwenty-seven.\n\nThe delays followed the modeled spatial weighting better than they followed total current, total heat, or total electromagnetic energy in the auxiliary hardware.\n\nIan stared at the final comparison.\n\nThat was the first result that felt less like metrology and more like geometry.\n\nSarah saw his face.\n\n\"Say nothing.\"\n\n\"I wasn't.\"\n\n\"You were about to name it.\"\n\nIan looked at the spatial-overlap plot.\n\n\"Phase fold.\"\n\nSarah closed her eyes.\n\nAris looked interested.\n\n\"What does that mean?\"\n\nIan pointed to the fiber.\n\n\"The glass isn't folding.\"\n\n\"Good start.\"\n\n\"The phase-control state changes the effective mapping between position along the optical path and accumulated propagation phase.\"\n\nAris waited.\n\nIan continued.\n\n\"Two endpoints remain mechanically fixed. The fiber between them remains physically present. But the optical phase accumulates as if part of the path contributes less propagation delay.\"\n\nSarah said:\n\n\"Under the model.\"\n\n\"Yes.\"\n\nAris looked at the kilometer enclosure.\n\n\"So nothing disappears.\"\n\n\"No.\"\n\n\"Nothing gets mechanically shorter.\"\n\n\"No.\"\n\n\"Light doesn't locally break the vacuum speed limit.\"\n\n\"Not established.\"\n\n\"But from A to B, the trip takes less time.\"\n\n\"Yes.\"\n\nAris nodded.\n\n\"Phase fold.\"\n\nSarah looked at him.\n\n\"Don't encourage him.\"\n\n\"It's better than 'conditional nonlinear geometric hazard.'\"\n\n\"Almost anything is.\"\n\nIan wrote the term in the notebook.\n\nWORKING SHORTHAND: PHASE FOLD\n\nThen immediately below it:\n\nNot a literal fold in the fiber.\n\nSarah saw.\n\n\"Keep that.\"\n\nThe mathematical description Ian preferred was more precise.\n\nIn ordinary propagation through the fiber, accumulated phase along path coordinate s was approximately:\n\n$$ \\Phi = \\int \\beta(s),ds $$\n\nWhere beta was the local propagation constant.\n\nKnown changes in temperature, strain, wavelength, and refractive index changed beta.\n\nBut those ordinary variables did not explain the observed magnitude or phase-sign reversal.\n\nIan introduced an effective geometric weighting term:\n\n$$ \\Phi_{\\mathrm{eff}} = \\int \\beta(s),\\mathcal{C}(s),ds $$\n\nUnder ordinary conditions:\n\n$$ \\mathcal{C}(s) \\approx 1 $$\n\nInside the controlled phase region, the fitted effective value fell slightly below unity.\n\nNot zero.\n\nNot negative.\n\nA tiny reduction integrated across a kilometer was enough to remove tens of picoseconds.\n\nSarah looked at the equation.\n\n\"Observed?\"\n\n\"No.\"\n\n\"Then label it.\"\n\nIan added:\n\nC(s) is a phenomenological connectivity weighting inferred from propagation measurements, not a directly measured local metric component.\n\nShe nodded.\n\nAris read it.\n\n\"Connectivity.\"\n\n\"Yes.\"\n\n\"Not refractive index.\"\n\n\"Not under the current model.\"\n\n\"What's the difference to the photon?\"\n\nIan thought.\n\n\"Refractive index changes local propagation behavior of the medium. This model says the medium stays locally ordinary while the integrated relation between points changes.\"\n\nAris frowned.\n\n\"That sounds suspiciously like saying magic without saying magic.\"\n\n\"It's why we need another test.\"\n\nThey removed the fiber entirely from the next test.\n\nNot from the experiment.\n\nFrom the interpretation.\n\nA free-space optical path inside a vacuum tube crossed a short region of the phase-control field.\n\nMuch shorter effective interaction length.\n\nThe expected effect was therefore far smaller.\n\nClose to the metrology limit.\n\nSarah did not expect a result.\n\nIan did.\n\nThe first block showed nothing.\n\nSecond:\n\nnothing.\n\nThird:\n\na small delay shift with the correct sign.\n\nBelow pre-registered detection threshold.\n\nFourth:\n\nsame sign.\n\nStill below.\n\nFifth:\n\nmixed.\n\nIan looked disappointed.\n\nSarah closed the dataset.\n\n\"Not detected.\"\n\n\"Trend is correct.\"\n\n\"Not detected.\"\n\n\"More integration could—\"\n\n\"New experiment.\"\n\nIan stopped.\n\nThe kilometer had amplified the effect by integrating a tiny change over a long path.\n\nThe short free-space test did not yet have the sensitivity.\n\nThat was scientifically useful.\n\nIt prevented them from claiming a universal propagation anomaly from one architecture.\n\nIan wrote:\n\nFREE-SPACE TEST: INCONCLUSIVE\n\nAris looked at him.\n\n\"That hurt?\"\n\n\"Yes.\"\n\n\"Good.\"\n\nTwo days later, Elena Marovic joined remotely for the internal review.\n\nShe had no stake in the hardware.\n\nSarah wanted her because of that.\n\nMarovic read the report.\n\n\"Sixty picoseconds.\"\n\n\"Approximately.\"\n\n\"One kilometer.\"\n\n\"Yes.\"\n\n\"Equivalent fiber length change twelve point three millimeters.\"\n\n\"Only as propagation equivalence.\"\n\n\"I read the warning.\"\n\n\"Good.\"\n\nMarovic scrolled.\n\n\"Forward and reverse.\"\n\n\"Yes.\"\n\n\"Independent group-delay verification.\"\n\n\"Yes.\"\n\n\"Field pattern reversal changes sign.\"\n\n\"Yes.\"\n\n\"Dummy heating fails.\"\n\n\"Yes.\"\n\n\"Physical length stable.\"\n\n\"Within measurement limits.\"\n\n\"Short control path outside the field volume fails to reproduce it.\"\n\n\"Correct.\"\n\n\"Spatial overlap with modeled control field scales the response.\"\n\n\"Correct.\"\n\nShe stopped.\n\n\"Have you changed spacetime?\"\n\nIan said:\n\n\"We have changed effective propagation time in a way not accounted for by tested conventional mechanisms.\"\n\nMarovic smiled.\n\n\"Sarah trained you well.\"\n\nIan ignored that.\n\nMarovic continued.\n\n\"And the short vacuum test?\"\n\n\"Inconclusive.\"\n\n\"Good.\"\n\nIan frowned.\n\n\"You all need another adjective.\"\n\n\"No.\"\n\nShe looked at the report.\n\n\"This is enough to become dangerous.\"\n\nVance attended the final ten minutes.\n\nHe entered, read the executive summary, and asked:\n\n\"Can another lab reproduce it?\"\n\nIan answered:\n\n\"Not yet.\"\n\n\"Can we build them one?\"\n\nSarah said:\n\n\"Yes.\"\n\n\"How long?\"\n\n\"Measurement package can be duplicated quickly. Phase-control hardware longer.\"\n\nAris answered:\n\n\"Six to eight weeks for a proper independent rig if we don't steal components from this one.\"\n\nVance nodded.\n\n\"Do it.\"\n\nIan looked at him.\n\n\"Before we've finished interpretation?\"\n\n\"Especially before.\"\n\n\"Where?\"\n\nVance looked at Sarah.\n\n\"Not another Atlas building.\"\n\nShe nodded.\n\n\"Different power.\"\n\n\"Different staff.\"\n\n\"Different environmental control.\"\n\n\"Different measurement electronics.\"\n\nIan said:\n\n\"Same field-control design?\"\n\n\"Initially,\" Sarah said. \"Otherwise we don't know what we're replicating.\"\n\nIan nodded.\n\nVance asked:\n\n\"Europe?\"\n\nMarovic said through the screen:\n\n\"Not my lab.\"\n\n\"Why?\"\n\n\"I helped design the analysis.\"\n\nVance nodded.\n\n\"Good answer.\"\n\nSarah suggested a separate cryogenic photonics facility in the Netherlands.\n\nIan said:\n\n\"Independent enough.\"\n\nVance looked toward an aide outside the room.\n\n\"Reserve it.\"\n\nThen he left.\n\nNo celebration.\n\nAnother queue moved.\n\nThat evening, Ian entered the empty test bay alone.\n\nThe one-kilometer enclosure sat beneath dim service lighting.\n\nThe auxiliary winding was de-energized.\n\nMain bias current had been brought down through controlled decay.\n\nThe fiber's propagation time had returned to baseline.\n\n$$ \\Delta t \\rightarrow 0 $$\n\nNo hysteresis beyond the measured thermal recovery.\n\nNo permanent mechanical change.\n\nNo residual shortening.\n\nNo altered refractive-index signature.\n\nThe kilometer had returned to itself.\n\nIan walked along the enclosure.\n\nOne meter.\n\nTen.\n\nThe rest hidden in coils.\n\nThe path still existed.\n\nEvery centimeter of glass.\n\nNothing missing.\n\nDuring the control state, however, light had behaved as though the route between fixed endpoints were slightly shorter in propagation terms.\n\nIan opened his notebook.\n\nHe wrote:\n\nPHASE FOLD — WORKING DEFINITION\n\nA reversible control state in which the accumulated optical propagation delay between fixed endpoints is reduced without a corresponding measured reduction in the physical length of the transmission medium.\n\nThen:\n\nCurrent maximum validated shift: approximately 60 ps over 1 km SMF-28 under the present field geometry.\n\nThen:\n\nEquivalent to approximately 12.3 mm of fiber propagation length at fixed nominal group index.\n\nThen:\n\nNo claim of local superluminal propagation.\n\nNo claim of literal material contraction.\n\nNo claim yet of a spacetime metric modification.\n\nHe stared at the disclaimers.\n\nThey surrounded the result.\n\nThey did not weaken it.\n\nThey defined it.\n\nAris entered carrying two helmets.\n\nIan looked at him.\n\n\"What are those?\"\n\n\"Tomorrow's work.\"\n\n\"I don't need a helmet for fiber.\"\n\n\"No.\"\n\nAris placed one on the bench.\n\n\"Tomorrow we stop asking what happens to light.\"\n\nIan looked toward him.\n\n\"What happens tomorrow?\"\n\n\"We increase field.\"\n\n\"How much?\"\n\n\"Enough to make the conductor start voting.\"\n\nIan looked at the helmet.\n\n\"Why the helmet?\"\n\nAris smiled.\n\n\"Because your equations are leaving the optical table.\"\n\nHe turned toward the high-bay doors.\n\nBeyond them, technicians were assembling the next superconducting test article.\n\nLarger winding.\n\nHigher current.\n\nMore stored energy.\n\nMore strain.\n\nMore ways for a correct equation to become an incorrect machine.\n\nIan looked once more at the sealed kilometer.\n\nThe first experiment had crossed the six-month gate early.\n\nCollider-independent response.\n\nBlind.\n\nRepeatable.\n\nReversible.\n\nNot yet understood.\n\nThe phase fold was real enough to build the next experiment around.\n\nWhether the hardware would survive it was another question.\n\nThe glass had answered Ian.\n\nNow the metal would.",
+            "version": "v_en",
+            "createdAt": "2026-08-28 12:00"
+          }
+        },
+        "activeVersion": "v_en"
+      }
+    ]
+  },
+  "previous": {
+    "id": "7795c33b",
+    "title": "[Scene 2: Apocalypse and Latency]",
+    "number": 2,
+    "paragraphs": [
+      {
+        "id": "fcf0a8be-1c6f-59d6-97ca-75a7b2c3c768",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "At 08:00 the next morning, Marcus Vance wrote one word on the conference-room wall.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6a2fdd34-3203-56ce-9145-3557c229d945"
+      },
+      {
+        "id": "66ede25b-9f6d-5959-86b3-4c76a9a09984",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "APOCALYPSE",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "f0d4d0fd-4c51-580a-8c3d-9137ee5d4f8b"
+      },
+      {
+        "id": "d862a6d2-4440-5bf6-a3ae-fd18101f0e00",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"No,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "fbbd42a2-d732-4777-9a4e-6057bae3bb1f"
+      },
+      {
+        "id": "bb073bbc-ace8-5f01-b9cb-ea8f677a885d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance turned. \"No?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c0929642-6e6b-4b7c-9a71-1b25b13a717c"
+      },
+      {
+        "id": "50f898b0-25a5-5b7a-ba47-84a2a7c457e6",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"That is not what the model says.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "e1e93e6a-1878-5b8d-be9d-35c0758e33a1"
+      },
+      {
+        "id": "a7a51116-0adb-5bf6-8fcf-29cde038adf2",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Good.\" He handed Ian the marker. \"Fix it.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b55fc375-7179-4db0-a647-c2ec29762686"
+      },
+      {
+        "id": "09f8bb73-aa9d-5fc5-91ec-556317db2112",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian erased the word. Sarah waited beside her open laptop. At the far end of the table, Aris turned a section of superconducting cable between his hands.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "071e1063-fcd0-4638-a954-0c76f9342b4f"
+      },
+      {
+        "id": "dde5c530-2fd1-57ef-a46b-73c76abe63f2",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "CONDITIONAL NONLINEAR GEOMETRIC HAZARD",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "fd503ab0-1165-585d-8e83-d3fbb2d65f07"
+      },
+      {
+        "id": "076e2b1c-29d9-5ff9-850f-e16da398ee28",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Terrifying,\" Aris said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "28e5fd7e-a39f-425a-bf95-e6364d6d88e1"
+      },
+      {
+        "id": "b72bb9d1-c225-5525-842c-ab7c7c524c3f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"It's accurate.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "973e4330-e5c5-5cf5-97ca-5f7cd19750f7"
+      },
+      {
+        "id": "2cf76f1e-9251-5faf-b9b3-2fc9e4688664",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"It's anaesthetic.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "fe8aab54-3e05-59f9-80f9-d0b51ac478b7"
+      },
+      {
+        "id": "14eb9d3d-f6b3-54e6-97d7-2bd45fa2553d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian put three columns below it.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ce11fee4-7c52-46a5-8953-487bfeb2bc88"
+      },
+      {
+        "id": "fbd7609f-a0d1-56aa-8d77-f2bfede3a5be",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "OBSERVED",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "af071b9b-7d29-50bf-b1f8-2e9241318014"
+      },
+      {
+        "id": "f2d34edd-2ffa-579e-bf68-a816b7fb51bf",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "MODEL-INFERRED",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6945e75e-641e-5ace-ba46-28e85f1d25fa"
+      },
+      {
+        "id": "f8e17a5c-615c-555f-8c70-ed7998e2252f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "UNKNOWN",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b557449d-38a5-5828-8f3c-1fa613026a9a"
+      },
+      {
+        "id": "53170239-b1f6-5ff4-aef8-722de1cbca22",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "He began with the measured optical and timing residuals at Geneva. Their growth had stopped after counter-field activation; a finite residual remained. The leading divergence belonged to the model used to describe the growth, not an infinity a detector had measured.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b4cb0fd5-c3ed-4a5a-a5ad-221ea46c3a49"
+      },
+      {
+        "id": "52880f00-9074-5bc3-9feb-0071a99c60b0",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Cause?\" Vance asked.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "a91baeaf-45ee-42e0-b509-b727bf180d4f"
+      },
+      {
+        "id": "07a93717-dd4c-54c0-a495-6a73766eed2b",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Open. The local intervention changed the recorded response. That doesn't establish what produced the anomaly.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "a6531610-0c29-4190-8994-ce3ecb280b33"
+      },
+      {
+        "id": "e1f95663-f87a-5f48-9d64-c86f67c6b68b",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "He added the later optical displacements and the PTA residual. Their broad directional and temporal compatibility belonged with the tested comparisons. The reconstructed transport structure and selected mode ratios needed their model assumptions; the PTA supplied no second spatial loop.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "deb0d798-5a34-477f-a9cd-c713f3c7f132"
+      },
+      {
+        "id": "c128284a-c39a-53a0-a052-d5176db617bb",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Probability they're unrelated?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ceef809c-5156-5009-b4c5-ebb97b12d390"
+      },
+      {
+        "id": "1448b0d1-169c-52a4-b453-7ed7eb191a4a",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Depends on the null family.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "f463d241-84ca-5946-8b24-ea14b38bf981"
+      },
+      {
+        "id": "18f5e73e-6681-5c41-b7d3-0f1c08973d7a",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Your best number.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "65b249df-e790-5d14-9c68-3acac2094925"
+      },
+      {
+        "id": "d51f9f93-9649-5774-bc48-a4d169a4fc35",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Give him the defensible answer, not the impressive one,\" Sarah said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "dba8e608-d4e7-4323-bbad-722955f53a6b"
+      },
+      {
+        "id": "ab550e79-52b5-5e52-8f2b-68c8cc5465bc",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"The correspondence is difficult to reproduce under the tested nulls. I can't turn that into a universal probability of common origin.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "e9c36189-866e-4027-a182-24a56c2320c2"
+      },
+      {
+        "id": "8db837a5-5e58-5181-a809-15cd2cdf4224",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance waited while Ian wrote the limitation. He did not ask for fewer words.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "21b07c9f-e1ec-4b3d-8b01-3700db87efa9"
+      },
+      {
+        "id": "d9e67fc4-fad5-50ff-8f65-cac25777470e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Under MODEL-INFERRED, Ian placed the conditional distance of about three light-years and a pattern-speed scale around 0.23c. Under UNKNOWN he put radial motion toward Earth, the existence of a front, its destructive state, and Geneva's causal role.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "84420e54-b563-4edf-9eb2-720848c1727b"
+      },
+      {
+        "id": "5c431367-c264-5fe1-a799-60254bc8253e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"The bad case?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "69ac78f6-6a9c-40fc-b36e-48bde0b95f93"
+      },
+      {
+        "id": "eb1df626-7ed2-59e0-8b2d-7d47872141f5",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"An inward nonlinear branch. What we're seeing could be a low-amplitude precursor.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "007c04fd-deb4-47a2-9e19-76ff7e4d773a"
+      },
+      {
+        "id": "a0457357-cd37-5c31-a15e-1820c76e6540",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"How long?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "88b7741a-c3c8-49ff-bd33-87f7e43f8d1c"
+      },
+      {
+        "id": "e24bef51-ee66-54df-8d27-929a285e87df",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"No measured intercept date. The calculation needs a launch history, a path, and a front-speed law. The pattern speed doesn't supply all three.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "12d0c0de-2e02-4318-a245-caa056f4371d"
+      },
+      {
+        "id": "b5001fdf-fb14-513b-9915-b510fbaf0a89",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Earlier than your illustrative case? Later?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "dad703df-a8d8-42cc-b0c3-e9199cadc241"
+      },
+      {
+        "id": "2054c1e2-2e89-5b91-925e-51e1221d1bbc",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Either. Or no intersection.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ce76c2ac-c571-4bd1-b300-fd134da122ed"
+      },
+      {
+        "id": "58628ff1-0066-5ff5-a74e-87accf18ba3f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance looked at the empty space after the question. Ian kept the marker away from it. Giving him a date would make the rest of the meeting easier. It would also give every schedule in the room a false starting point.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ce4b8f97-035e-42af-bd80-8b7b363c685f"
+      },
+      {
+        "id": "55a8d6b0-3d7f-5a8f-9929-6f33c228d621",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance wrote:",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c0db5828-fdd1-4597-a959-b8aec9776d7f"
+      },
+      {
+        "id": "677aa4e7-102d-53e6-8a41-f2eefe2748f3",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "IF WRONG",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "eb40b61b-d9f8-518c-9504-ba93a73fa592"
+      },
+      {
+        "id": "59b85147-aa91-5aa6-bdfb-e951824d2a01",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "MONEY LOST",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "15eae20c-ecc7-54d5-83b1-0ac5cd97c55a"
+      },
+      {
+        "id": "2480f4f1-1107-555e-8996-fd006275f880",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"And people hurt if we run an unsafe experiment,\" Sarah said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "2b833f9f-1656-4a6d-bb02-1d3c8d66516c"
+      },
+      {
+        "id": "b5e4a920-8da4-5a61-bdae-1476cee7a37c",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"That isn't an acceptable way to buy information. Put safety in the gate.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "04d597a2-c7aa-43a2-b9e8-506b870939b8"
+      },
+      {
+        "id": "43dfd28f-23f4-5a77-afe3-569a5cf429cf",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "He wrote:",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "8fcd8cb4-2627-4ae5-bded-9afeea6f75fe"
+      },
+      {
+        "id": "0f6105de-07fb-561b-9e22-9c0ade3ee283",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "IF RIGHT",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "d95238ad-7f33-5ea9-a5cf-319a78ddac24"
+      },
+      {
+        "id": "93ec31de-a12a-54e4-93e2-831c82ef680c",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Then he waited for them to supply the consequence.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b8669d64-36b9-4bc5-a1cf-8bbf7c6311c6"
+      },
+      {
+        "id": "c0e3288c-0368-5926-9d65-e73b583c1a78",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"If the high-amplitude branch behaves as the equations allow, extended structures could experience differential loading they can't sustain,\" Sarah said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "4209a088-188b-4efc-b2ca-b51049c56260"
+      },
+      {
+        "id": "3cb06a73-2861-5142-ac15-e54800012d7c",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Buildings? Vehicles? People?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "522d06c5-c07e-4d59-8d10-8a16b12ff2c6"
+      },
+      {
+        "id": "60aec1c1-946b-5c83-9109-b1ea47f90211",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Potentially. We don't know the gradient scale,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "5069fce2-82df-438c-aae4-e53ba37fe48b"
+      },
+      {
+        "id": "c64a7c82-243b-58f9-9c04-0946e03fe27b",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Atmosphere? Oceans? An uninhabitable planet?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6489993c-e77b-4a54-9747-801c6919b84a"
+      },
+      {
+        "id": "8de8b4ea-5f43-5e77-944b-2366fa99a18c",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Unknown.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b331ea76-6f4f-5335-bfc3-f6855102124d"
+      },
+      {
+        "id": "4c7f3543-3600-554b-89c6-793701b74d18",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "CONSEQUENCE POTENTIALLY EXTREME",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "15353692-84a2-5575-83a8-8e2ac6c93065"
+      },
+      {
+        "id": "73085934-be3d-5efd-9fe7-5022f5bbd1ce",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "MAGNITUDE UNRESOLVED",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ce0ff874-7594-5496-8ddf-faa0436905a2"
+      },
+      {
+        "id": "4bd32f76-e3b1-5f00-a716-4057519e81b3",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"You sound pleased,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c749aceb-20de-4b7d-bf88-5dfe6c73512d"
+      },
+      {
+        "id": "2538253e-55b2-5dce-ae3c-822903594fef",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Because uncertainty is cheaper than false precision. This is enough to ask what waiting costs. Not enough to build a shield.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c339f9f0-d0f0-4137-80a8-0f328d48964d"
+      },
+      {
+        "id": "f003f615-9f91-541a-ab70-84cc9ec9ff52",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance opened the project timeline.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6a83992b-ce7f-441b-8961-0ed8d110171f"
+      },
+      {
+        "id": "4ecda318-1289-5c2a-8098-2821fee17ba3",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "TODAY",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "376b2d52-9693-5d7c-bf55-241576aed88f"
+      },
+      {
+        "id": "3ac97f68-65f5-5507-bb50-135525c63832",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "+6 MONTHS",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c115ca0a-2992-5b81-8cd2-037c4e78c0b2"
+      },
+      {
+        "id": "73468f70-dae4-58af-8220-f4124d20e2b1",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "+18 MONTHS",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ff3a8610-2f40-542c-9602-e9d6ada5abc5"
+      },
+      {
+        "id": "b89b4c6e-2704-516f-a3b0-39eb95146cbf",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "+36 MONTHS",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "86f46043-9045-5c5b-b10a-3e0a295fb172"
+      },
+      {
+        "id": "2a1dc587-3621-5f37-947e-1322695ad713",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "+60 MONTHS",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "2a26ac06-b113-5d1d-99ee-dfe076ecbafe"
+      },
+      {
+        "id": "0fb80608-5b3c-586b-9390-d921f147e792",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Separate bars ran beneath it.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "432fe678-096e-4eb8-bdef-90d611fc1484"
+      },
+      {
+        "id": "a303c09b-53a4-586a-b3d1-9d7e4ce7038b",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "PHYSICS VALIDATION",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "92fd907d-ebe3-57aa-abf7-7a9ee8bb8e5c"
+      },
+      {
+        "id": "b297659b-fbb2-5d47-a888-c2d9bc925cc9",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "CONDUCTOR QUALIFICATION",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "eeb6a4ad-0a75-571e-b423-7ba3fe4e3f50"
+      },
+      {
+        "id": "093f2c1d-03d1-56c3-b29b-4e9eaa003a6b",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "CRYOGENICS",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "a81e7e37-620e-5169-becb-1274ce8fc6e4"
+      },
+      {
+        "id": "5bbebdfd-05bc-5947-a439-e0cbcb6aab74",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "POWER ELECTRONICS",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "3c8bb2e7-71a9-5875-9d62-a75e105922fa"
+      },
+      {
+        "id": "f3867880-bfab-50c8-94c4-173f81cf3684",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "CONTROL ARCHITECTURE",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "5e5fa22e-4023-539e-bf84-9c933ce43574"
+      },
+      {
+        "id": "46fe862d-b6d6-5039-9bd3-3e09bd4a55be",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "TOOLING",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b33591a4-87f0-54e0-9691-218c31df145c"
+      },
+      {
+        "id": "c33ff05c-2f44-590a-a1dd-b2ab083ad365",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "SECOND-SOURCE DEVELOPMENT",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "9d9a9803-829b-5497-8679-da6d67366dd5"
+      },
+      {
+        "id": "a6aa672b-203f-5586-8e90-44817be0905a",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "MANUFACTURING SCALE",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "9e6e78f3-f721-59d5-ad2d-938a946400b6"
+      },
+      {
+        "id": "8dfad367-31dd-580d-8401-b78b27a3d0ed",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Before I arrived?\" Ian asked.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "3bcb3e93-0f05-42a4-b497-adb3380d78f1"
+      },
+      {
+        "id": "d3b4c83d-1c36-535c-bdb3-3b0ab33e68cc",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Lead-time planning. Not a completed requirements schedule. Eighteen includes yesterday's correction. The later dates still need their dependencies checked.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "14a96bd5-48d7-4c64-bb7e-ad3d5182c206"
+      },
+      {
+        "id": "4cfcb0b5-4e7b-5a9b-bc0e-6b9c9a184e64",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Aris described months for lab-scale strand, longer for qualification. Cabling, jacketing, reaction, joints, and cryogenic integration could take years if they designed the architecture while ordering it. A second source would need qualification too.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "e9d6d41b-595f-4557-8446-21e739bac83a"
+      },
+      {
+        "id": "be81a9ca-7910-5c81-ba6e-1fa9d78fbc11",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"You're still reserving Nb3Sn capacity before down-select,\" Ian said. \"We could choose high-temperature superconductors.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6283e3f7-f995-49c2-bb66-d7e541ec48b3"
+      },
+      {
+        "id": "a71902f1-4326-5a38-a555-d2fc0e8f14e3",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Then some of the reservation is wasted,\" Vance said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "04367b19-88ba-4e49-b29e-4810520c00cc"
+      },
+      {
+        "id": "96ae62e4-d6ef-5306-a96f-35100b172111",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"You're comparing money with a hypothetical catastrophe.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "f4c72d86-2faf-4715-b4dd-d0cc372ec432"
+      },
+      {
+        "id": "3f22fd55-25df-5e25-8f3d-545833cf5fa7",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"I'm comparing a loss we can limit with time we can't recover.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "1656daf6-19ca-47af-a5a7-486f0b3723ea"
+      },
+      {
+        "id": "b9be3a34-fe2d-55a8-80ee-95c8755f1483",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "He displayed two lists. The first heading was REVERSIBLE.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "97854d2f-466a-4ba0-96af-ce4d8870005f"
+      },
+      {
+        "id": "29001eb9-5a51-5618-9ae1-0938b73891c6",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "reserve furnace slots",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b16c096b-b779-5a28-b3e7-8525cec9bb33"
+      },
+      {
+        "id": "657fb1ff-dca7-5568-aeca-fbe10f75139f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "buy raw conductor inventory",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "5e004db3-a846-57b2-a90b-04a4cc3343cf"
+      },
+      {
+        "id": "811b4f7f-221b-5d29-b732-d47c7dc17f45",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "fund alternate supplier qualification",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ade26aaf-fe53-5219-942f-bda0216ce6cf"
+      },
+      {
+        "id": "c81b5113-18f2-517f-a1ad-60ef807914c8",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "reserve cryogenic engineering capacity",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "3fa7e980-bfdb-5bf5-8eb1-a87abd0643f3"
+      },
+      {
+        "id": "38a84c98-bdcb-5eca-8b44-dc25e72267ff",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "build generic high-current test stands",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "dcbb1a23-5c6c-5b4c-9848-893426b6abeb"
+      },
+      {
+        "id": "02c0b6b6-68e8-57e7-97d3-4483960f09a3",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "procure metrology hardware",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ed1c1083-a61c-5439-90e2-bb4f40d11130"
+      },
+      {
+        "id": "e2ce8625-ff8b-5b00-855f-2d81402fedf7",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "hire scarce specialists",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "fc016887-a88f-5dab-bf88-d6541fd57c8b"
+      },
+      {
+        "id": "5d4cff4c-b45b-58c1-b724-e2f6e443955c",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"You don't get the money back because another project can use the equipment,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "bc18c33c-ae6f-450c-9aa7-afb391ebff38"
+      },
+      {
+        "id": "d8d10b61-6e3b-5691-ba8f-bf904068f6ba",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance replaced the heading.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "668b7d28-9618-4497-a6f3-cc20181a42ff"
+      },
+      {
+        "id": "0032eaec-1c02-5ea4-ac86-8edc181d2beb",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "REUSABLE CAPACITY / LIMITED COMMITMENT",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "f6a9ca4b-413f-462f-91b1-736c6a6ba740"
+      },
+      {
+        "id": "2e5c5734-6d86-5a7e-9301-b967490a3b9f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"No. We still need costs and exit terms.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "964ea7cc-3fa8-4095-90e5-68148fd5df01"
+      },
+      {
+        "id": "ec2ac896-3c0b-50a7-bad8-a1786ae971e8",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "The second list remained:",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "495d15fa-47ec-4281-9a18-3675cef5ff0e"
+      },
+      {
+        "id": "0fba77a6-3ac5-52d2-831d-60853a0a25c5",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "LESS REVERSIBLE",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "5f9f1588-dab3-56b9-b721-b9eadf4da4c4"
+      },
+      {
+        "id": "a6fc0997-b4bd-5489-89a6-8a3959464069",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "dedicated factory",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "d4ea26a6-b711-5723-b6d9-a0bde1f632ec"
+      },
+      {
+        "id": "3d91e594-c310-5bfb-8116-0ffc154d9550",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "architecture-specific tooling",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "536a003f-6333-556d-88f0-a83b9cab3243"
+      },
+      {
+        "id": "9ef68dc2-8e4d-5126-befa-febc364bd44a",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "full-rate production contracts",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "4042624d-d564-568d-a3d2-d2452aad71d8"
+      },
+      {
+        "id": "d3e248b9-fd6e-531e-aa5b-b3d75bc852f3",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "site construction",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b7e1c53a-196f-550c-8147-39810f06bcf7"
+      },
+      {
+        "id": "000836be-c4f7-57b2-888a-96f6dd1b56ec",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "regulatory commitments",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "223e3e83-7d97-55cf-b854-25fa6fc0c1bd"
+      },
+      {
+        "id": "bb5ee853-f16e-5c20-bcad-020c8f3fd728",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "orbital deployment infrastructure",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "cee15003-b13b-520f-8a2e-de07bfded619"
+      },
+      {
+        "id": "92d8f99d-faf7-5186-8093-7333c72e4511",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"First list, selectively,\" Vance said. \"Second list, not yet.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "afbb440c-3f07-42cb-a84a-512aa565c39e"
+      },
+      {
+        "id": "aa2f4abc-4f63-5241-ac85-e39272d9fdc3",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian had expected to argue him down from a planetary system. It was absent even from the request. The smaller list was harder to refuse without deciding which parts of his own experiment he was willing to delay.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "76fffe96-6cd1-4335-8c1d-e1995aa2734e"
+      },
+      {
+        "id": "47b8356a-ee2d-5ca5-91b2-4581fa6b8828",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "He marked the metrology hardware, then stopped at the furnace slots. One purchase could serve several investigations. The other might wait for a conductor they never chose. He asked Vance to leave them as separate decisions. Vance drew a line between them. Ian had not approved either purchase, but his objection now had a place in the plan.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "1df5fd9b-63e8-474d-8144-a61422b2d4a0"
+      },
+      {
+        "id": "567dae70-2636-58bb-a3b6-a944bf883ea3",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Sarah turned her laptop toward them.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "7237a737-d8c0-47dd-bc73-ea7cba2aa3a5"
+      },
+      {
+        "id": "7340b944-f32e-58db-aaa0-c07724b21956",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"He isn't the only one with latency. Fifty kilohertz: twenty microseconds between samples. An event just after one waits almost a full period.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "bf4f159b-b1aa-45df-991d-f5f31e7ae915"
+      },
+      {
+        "id": "65f53b73-5e1d-5202-8e9a-d5a066fb8fd7",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Then eighteen in the bench path,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "488e06fb-b65e-4bda-b013-bb61db8093d1"
+      },
+      {
+        "id": "ade4eb41-e056-54d5-b33c-4daf32bc326f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"From sampled input to drive command. Roughly thirty-eight including that sampling wait. Not a worst-case bound on the entire machine. Anything outside the measured path still counts.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "7a7d1f5b-9a72-444c-9f90-11324909159f"
+      },
+      {
+        "id": "36b8c392-11d2-54e8-aa28-cc1035130bda",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Power stage, current rise, useful field response,\" Aris said. \"Those don't happen because the command arrived.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b18f6c4d-08b5-4dcd-b572-c1700968c119"
+      },
+      {
+        "id": "8b794525-3916-5329-b0ae-210601d27d8b",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Sarah kept them separate on the diagram.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "430dbfb7-7a40-4444-b481-6a09e20f5138"
+      },
+      {
+        "id": "fbf396e1-bec4-5c02-a03e-0e9b5b524b86",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Control latency and industrial latency aren't the same problem,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "bff4a211-e7ab-4f52-a57e-6f6b618ec6fb"
+      },
+      {
+        "id": "def25fbf-de1d-5078-9505-55a8b5831625",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"No,\" Vance said. \"The analogy doesn't give me a transfer function. It tells me to ask what arrives too late.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "33dd411a-e806-4d18-b9a4-9de22ad2cb02"
+      },
+      {
+        "id": "28bb5722-65a3-5715-aa79-24e7b094bd68",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Usually the part you needed,\" Aris said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "08f352cc-88e0-41ed-9b4f-a76054e0555f"
+      },
+      {
+        "id": "2467fb49-e871-54d7-bbb3-4f73c2c2d935",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance returned to the six-month mark.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "7d09e65e-3397-4d5e-8748-f55a0eb8565e"
+      },
+      {
+        "id": "ace452cb-846a-5a0f-bec9-c3ed893aa31d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"What do we gain by waiting?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "3a6aa7b3-9c11-4e13-b3de-438c715db7e4"
+      },
+      {
+        "id": "63ab6415-a9a1-596c-a5fb-3670be7f900e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Potentially better discrimination between the inward branch and an expanding shell. Better spatial reconstruction. A revised speed scale. The inward model could die.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "81c76767-febe-4a9e-8777-eb50f1739a1a"
+      },
+      {
+        "id": "cc022a2e-67a0-5092-b33b-c59dbb320463",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Good. What happens to conductor qualification meanwhile?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "9e971503-2a70-4040-aaf9-f3799770532d"
+      },
+      {
+        "id": "bf4554bf-44c3-56a1-a7c5-927f4c81a045",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Nothing unless we start,\" Aris said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c9449cf1-5118-48bb-99f8-96ac3144191c"
+      },
+      {
+        "id": "881527b2-3ef3-549e-9358-5aef5b1c1fd1",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Sarah could develop generic control and power modules without fixing the final topology. Much of the cryogenic test capacity could serve several candidates. Improved metrology would remain useful even without an Earth-intercept model.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "0e19133c-4228-41ff-b495-cb79e55aab60"
+      },
+      {
+        "id": "a2fff52a-9b02-5d53-820e-3d9437962544",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Six months building the wrong hardware isn't free either,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "5527593d-d81a-43d9-82d4-ff0c5f0f6611"
+      },
+      {
+        "id": "97f41fb0-8adf-5d17-a103-767a32fca893",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Correct. Which pieces serve both outcomes?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "3a262121-1b45-4d55-a032-493ab21a5d40"
+      },
+      {
+        "id": "e41554bd-06e4-5ddf-98e1-967d425eba8e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "He returned to the first list. The collider-independent experiment remained worth doing if the inward branch failed. A result on one local apparatus would not establish planetary protection, but it could determine whether that apparatus deserved another test.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "54ae4c84-a2e8-4ae6-8749-924706ee6945"
+      },
+      {
+        "id": "ff1affe6-ed79-5aee-bbaf-ea7188cdd467",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Aris set down the cable.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "08c3d550-94e1-4363-ac15-56a24dfb49b6"
+      },
+      {
+        "id": "30cdfb06-c11b-5e60-a2ca-990dca498bce",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"We also need hardware data before you can specify the factory. Reaction changes residual strain. Cooldown changes dimensions. Joints add resistance. Local current sharing can begin before the average model warns you.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "7146a5db-c3eb-4653-85cc-a1cd6e964daa"
+      },
+      {
+        "id": "89d41f1e-58a9-553e-b47d-7428d15d76a5",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"I can model those.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "e65fc971-659c-43d8-b470-b759a31681d0"
+      },
+      {
+        "id": "3b80a756-f005-5007-b3e9-1e98a3f5fb95",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"With values we have to measure. Which tests give you them?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "52afb264-f056-454b-aaf8-39a1f60bb545"
+      },
+      {
+        "id": "81227035-a7f2-54d1-9895-9b645150398e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian opened yesterday's clamp sketch. He still owed Aris a load case. Manufacturing was not a later inconvenience he could keep outside the proposal until the physics was finished.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "7f0cddf2-020a-42ae-910e-ea8087d2414c"
+      },
+      {
+        "id": "b9f2da7b-4551-5caa-ad56-1bf98d1e270a",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"When can we start?\" Vance asked.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "f7bef97e-1ecb-48f8-a7c6-d3b03a76355e"
+      },
+      {
+        "id": "2df9daab-78de-5529-bb22-8ac67a92fb45",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"If we settle the optical protocol this week, baseline characterization starts in days,\" Sarah said. \"Phase-control integration follows.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "88e6a3b1-4b1d-4836-accb-9646b22043e6"
+      },
+      {
+        "id": "70e07664-f57d-576c-aec9-07185cdbbfbc",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"The new high-field cryogenic prototype isn't the first test's gating item,\" Aris said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "9633a730-34e6-45b3-868f-d4c81a1d3a0b"
+      },
+      {
+        "id": "1d0ecfae-0d9d-5bc8-a039-321235c9e904",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Lower field,\" Ian said. \"A delay measurement, not a shield.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "34cf917d-89ca-4f30-bc40-173eaa8eb41b"
+      },
+      {
+        "id": "f6f8eb44-327e-550a-a647-f83aa72fb491",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"What can it falsify?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "bef93dd1-91e5-5aea-ab65-18a14c01b7f9"
+      },
+      {
+        "id": "0c3ee071-3556-53d0-86e2-65cf942529a1",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"A specified low-field implementation, if we establish sensitivity to the response it claims and don't find it. Thermal, refractive-index, magnetic, vibration, electronics, and timing-reference effects have to be bounded.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "15470355-229e-4540-913a-ecc4fc572dd1"
+      },
+      {
+        "id": "5576d4b7-c0b1-5542-94df-11d36ba6b25d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"And if it predicts no minimum we can resolve?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "65b30947-962d-4f21-8b41-534d3092a33e"
+      },
+      {
+        "id": "464ba9d5-cc54-5691-b289-476d0f438122",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian looked at the unfinished protocol.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "99d618b5-237e-44b4-a406-63d59031f891"
+      },
+      {
+        "id": "3d75a600-8a5b-5633-8654-d77a6c6fe22d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Then non-detection can't rule out the whole theory. It can still fail the funding gate.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "5181306c-2cd8-424d-9d9d-4acdf7320b57"
+      },
+      {
+        "id": "2062f1f8-0bee-5e9e-bccf-6496c323c37e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Sarah nodded. \"We need a scientific conclusion and a spending decision. They don't have to be the same sentence.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "2f2419a8-4d50-4ad3-a079-6272ebd7825b"
+      },
+      {
+        "id": "13c6c3ba-8a55-57d0-8978-7ed884fb80d7",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Would you stop?\" Vance asked her.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "dbd1f61f-463a-4dce-9462-d2fdf71a7cc1"
+      },
+      {
+        "id": "397f9c12-33ed-55c0-90ee-3c0fb3ed8e9b",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"If the agreed criterion fails, no scaling of that architecture. We report what sensitivity we achieved and what it excludes.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "de733e6d-3fe1-4dfb-93ed-e6f2910f4450"
+      },
+      {
+        "id": "d6d3f0d0-eb40-50e5-8f50-7b5d8b1bdcab",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"What if it's just below threshold?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "95ab8c29-b076-4113-bdfd-9a5df49c3367"
+      },
+      {
+        "id": "857df785-1917-52c4-9756-17be54dcbf00",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Then it's below threshold.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "0547d119-d0c8-5b19-ade0-0080ed45106f"
+      },
+      {
+        "id": "e3310a54-455d-51d7-9239-ae8b1a462d73",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"And Ian predicts something smaller afterward?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "7cbc498f-8465-4e62-a529-86687afbddd8"
+      },
+      {
+        "id": "7830fdec-b413-5a37-b964-44721ffd4fa4",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"New experiment. The old result stays.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "8b7371c8-3299-4d30-9625-15dd8fe91385"
+      },
+      {
+        "id": "4ed0ea0e-d45b-5c16-be97-b8bf13238836",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian had accepted stopping rules before. This one would close work other people had begun for him. He left the condition in the proposal.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b29cf899-92df-4cb8-b9bc-9702fa94817a"
+      },
+      {
+        "id": "0a785ff4-63ac-5b70-bc5d-c7639aab88e3",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"You like gates,\" he said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "4244b47e-5194-4db7-848b-1589a9993f21"
+      },
+      {
+        "id": "c3c893ab-8e24-5c9d-86ed-3eba1c95836a",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Because they prevent sunk cost from becoming theology.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6a959561-f0fa-5e6c-b9f6-0a3523e9f610"
+      },
+      {
+        "id": "0992b394-5ee4-5a7d-8d64-88b209bef42f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance drew a line at +6 MONTHS.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "0d61cced-a064-4609-a39f-f9a3872a47ce"
+      },
+      {
+        "id": "25063a9c-623a-56d9-a0e0-36a6ae259bec",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "DECISION GATE ONE",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "fc046b7d-be6e-4378-aeb5-bacbd1234556"
+      },
+      {
+        "id": "85dc45dc-ed87-5e88-bd04-f459a574f402",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "REQUIRED BY GATE",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "7153c12f-933e-52e4-b8a6-fc4b0e49467e"
+      },
+      {
+        "id": "4dfefcee-4eee-5d47-9c6a-f9f464e5a008",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "reproducible collider-independent response in a specified observable",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "43e76aab-b7ba-4e89-80f2-883c652dd44d"
+      },
+      {
+        "id": "a1d23bdd-c5ab-5b5f-96db-6d5c7984c4cc",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "masked artifact tests with a declared uncertainty budget",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b6ecf77d-1d0e-496b-8b65-e44ded7576b1"
+      },
+      {
+        "id": "2327176f-1a6c-5d56-9cf3-e20432e1db76",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "controlled cancellation in a declared local observable under measured conditions",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "247dd701-1cb0-4b71-a48c-225b7db35fa8"
+      },
+      {
+        "id": "9e1aec44-5c95-5bbc-94ab-a8ea629904f0",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "quantified hardware failure envelope",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "66879d60-66f7-5b3e-8869-a04e304cf81b"
+      },
+      {
+        "id": "16ef8692-3573-54c6-abfb-41c814352660",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "credible path to higher field without immediate materials failure",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "061545ca-d288-5c6f-bfd3-063e9bc81891"
+      },
+      {
+        "id": "665adbda-5e90-56f5-a14b-c31a60462fe0",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Define credible,\" he told Aris.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "474b5f39-c6d7-452e-bc11-2649ecdc574d"
+      },
+      {
+        "id": "3fff91ba-6aaa-569c-b367-623e1a4b3b7f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Enough pulse cycles on at least one conductor and cooling architecture to characterize its degradation. A next load case we can defend. Not proof the next machine survives.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "daaa7e23-d311-4ff6-8eb9-bdd556ec02af"
+      },
+      {
+        "id": "1ea045b9-fd89-56d5-b538-23f1175c5f26",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"One successful shot isn't enough,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "3b84dd45-80fb-4094-94ab-30bb19565442"
+      },
+      {
+        "id": "1cacc7eb-3438-5c54-b182-398913da70ad",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Put the cycle requirement in before we run it.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "0f6427eb-30a4-4bc4-8244-bd77ff8df9c4"
+      },
+      {
+        "id": "74642979-28ff-5c54-8cfa-8a5fd83020f5",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Sarah added two lines.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "eb624fa2-55d2-41ee-a103-87b86eba6b25"
+      },
+      {
+        "id": "ed61de4b-4973-5c84-b318-6929f652506d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "safe shutdown under specified sensor-dropout and single-actuator-fault tests",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "fb22e5be-cde1-48ed-b8b9-4a08d9562d6e"
+      },
+      {
+        "id": "db808c96-ca3c-5cde-b3c7-1b74a6332cf8",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "internal replication with a separately built measurement chain",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "7e422aca-e9fd-4617-be1d-f29fe8835f3e"
+      },
+      {
+        "id": "04dffa8d-8538-5c78-b2b7-e877ea578615",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Separate construction doesn't remove shared calibration,\" she said. \"We record that too.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "e6912198-602c-4504-b98a-b0b64fdc9139"
+      },
+      {
+        "id": "458f6c43-3048-5779-afe4-6bb55aa3a095",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian read the cancellation line again. \"First establish a response. Then show the control changes it, rather than the readout.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6a51dcca-a85c-411f-bfbb-06b72bcfa25a"
+      },
+      {
+        "id": "fa82005a-a3e0-5cf9-9a1b-92438c3aa743",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Sarah put the measurement requirement beside it. \"That is part of the test, not a result we already have.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "274e8b56-bb61-42d1-86c7-16b6c77fedfd"
+      },
+      {
+        "id": "4ea3d010-abdd-5021-ad33-d688b15950ba",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "The detail was not finished. The gate now named the evidence they had to specify, rather than guaranteeing they could obtain it by drawing a line through a calendar.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "52b135c9-1782-45c7-bed9-c413aac27017"
+      },
+      {
+        "id": "78acb484-03a6-501b-b31f-4c5f8a4e90db",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"If we pass?\" Ian asked.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "27dd5f9e-f7e7-4497-9b64-1546e641a171"
+      },
+      {
+        "id": "8b26b1b8-5518-5312-853d-80141e0bfd37",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"We consider the next spend. Maybe pilot tooling. Not orbit.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "83edc524-2f58-4bce-9229-6150d2f71994"
+      },
+      {
+        "id": "1ed69def-5670-57e2-87aa-cbcef26da737",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Why not?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ed0cdc3c-0874-551e-8e48-09ecbd937876"
+      },
+      {
+        "id": "03b0b1ca-1a05-5bee-ab4d-1dd411a2ae59",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Because you haven't earned orbit. I'm limiting the loss while preserving a useful next choice. A factory does neither until you know what it must make.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "dbea0b41-9887-4876-aa7e-6c37657a9d75"
+      },
+      {
+        "id": "ce83fdf2-4b35-577c-9420-0e8fbca6887f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance was not buying Ian's conclusion.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "4e65b337-1d0c-5bb3-bdfb-e69720a28503"
+      },
+      {
+        "id": "e7c91850-08ec-512d-a675-196e602bd15b",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "He was buying time against it.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "23e9f028-ed6b-5b03-ac1d-21cce71324d0"
+      },
+      {
+        "id": "62958703-f36a-5220-a647-1863c86c2240",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Sarah looked at him. \"What probability are you using internally?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ba9aa121-7b68-4a76-96f5-7e0491f9b667"
+      },
+      {
+        "id": "474389be-fbfa-5512-85b3-43290cebfcd6",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"None I can defend as the hazard probability.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "d60a1f5a-1a58-443d-8095-5e0375aeb1aa"
+      },
+      {
+        "id": "3698ad21-13d3-528e-a8b2-41517bd8e3ad",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Then how do you allocate capital?\" Ian asked.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6b2e2ddb-921f-4342-9bc3-729fdb685612"
+      },
+      {
+        "id": "44b4324f-0a17-5657-8803-fa938cfbde7e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"By regret. What do I wish I hadn't bought if this hazard model is wrong? Some conductor capacity. The metrology and people may still have work. Then the opposite case: we're right, but waited two years. What can't I buy back?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "0d9521d7-8d70-450d-9db5-3e464898b412"
+      },
+      {
+        "id": "db57c05a-c349-5b64-9dd3-1c079d59a388",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Time,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "68b67117-397e-40ae-8b97-c8713eb76bd7"
+      },
+      {
+        "id": "58073a06-3ea2-5f56-b087-55880022b45e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"That isn't a calculation that justifies any amount. It is why I want a limited first phase.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6b550acb-1faf-4c55-9527-80ea52cd16d1"
+      },
+      {
+        "id": "79417987-e60d-5a2e-8dfb-72790d190608",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Aris said, \"You can't refinance time.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ba8c10df-8e5a-493b-9107-ab0870ffbec1"
+      },
+      {
+        "id": "e94994f6-e1b6-5772-91c1-731bac3a51aa",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Sarah looked at Vance. \"You've used that line before.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "f26a9f14-03c6-416a-a488-13a0d1bf1896"
+      },
+      {
+        "id": "b52c8ccd-d4a5-5d0a-9d55-efc4ed3aa86d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Many industries make the same mistake,\" Vance said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "8c32601d-559e-4e8f-8ca8-3b07383b4ecb"
+      },
+      {
+        "id": "1e8c09af-0868-5cdc-ac81-9f59064af408",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Aris took his coffee downstairs.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "f734a946-e2dd-4e3f-8f42-198fddd5c43f"
+      },
+      {
+        "id": "1f76483e-6de2-596f-bed7-cd9e1b5cc1b0",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian went to the window. Below, technicians mapped temperature sensors along the fiber enclosure. Another team worked on the reference path; a third fitted vibration monitors. The assembly was still being prepared for installation. Nothing below required them to settle the origin of the sky anomaly before checking a connection.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ab2fa34f-8553-4314-8f33-1743a2120e08"
+      },
+      {
+        "id": "19233ea8-f0bd-5b3e-a19a-4998cac685f5",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance joined him.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "8e2152db-8337-4a87-9b87-fe2a351d6eb1"
+      },
+      {
+        "id": "08c42117-1df3-5324-acc0-f5c19fa55f89",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"You dislike people acting before the science is complete.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "cbd8e64a-9008-4c2e-873b-555282aa079b"
+      },
+      {
+        "id": "7d426490-b3fb-5b0d-b719-32a31653aea5",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Action creates incentives. To prove the decision justified.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "710b066e-7697-4155-be4f-38057da078e0"
+      },
+      {
+        "id": "ffb49b7d-75f8-5237-8478-55a61b801411",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"So does waiting. After three years, the people who chose to wait may prefer evidence that says they were right.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c10eab57-3610-41c1-8a2e-0ce90e346d14"
+      },
+      {
+        "id": "55665804-b2f6-5e52-9aa9-2c9e4f6ab2f5",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Then how do you keep the purchases out of the verdict?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ffa1996e-092f-404d-87d5-6297633a19d7"
+      },
+      {
+        "id": "aeaf6d8b-9e4e-5adb-b0b6-5f1fb2406ec1",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"The people holding manufacturing reservations don't approve the science gate.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "9c373a9d-dfb6-4068-a493-95086148da76"
+      },
+      {
+        "id": "ceb007a3-33c6-5bd6-8cdd-9adb5e86a205",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Independent technical review,\" Sarah said from the table.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "66d3bf13-dee1-4ea4-a66b-cb6d5aa47d37"
+      },
+      {
+        "id": "c9e9d62a-ab18-5ee3-829a-386bc09db6ab",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Sterling's people. Kovacs. Marovic,\" Vance said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "18df2644-9240-4786-bf2d-5f040886aa65"
+      },
+      {
+        "id": "f5181877-9667-57ac-a230-b23b1ad78c68",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"They already know our results. Some helped produce them,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "0953757c-9177-4e3b-b0c0-526a5fb3f442"
+      },
+      {
+        "id": "4ca74f13-596a-5334-af86-da7e8111ccd7",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Then disclose their roles and bring in people who didn't. No one gets to validate his own work by changing seats.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c6fc496e-11cc-48d9-9085-1d73435958c3"
+      },
+      {
+        "id": "171c3a70-971e-5bf1-9de5-96026bac405f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"And if the review kills it?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "9a855f8a-fe40-4496-975b-43461658f2dc"
+      },
+      {
+        "id": "40102681-6547-5bcf-8f14-1d3eae19c32d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"We stop the relevant spend. I'll argue whether the test was good. Not that the money already spent makes it good.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "786a1cd9-ac62-4a14-8ddc-36081a6c2248"
+      },
+      {
+        "id": "6212fe61-8169-50e6-b583-d4204f28a3d2",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian turned from the glass.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "e0ee4fe9-5f5a-4ee1-b9f7-e6af9ba2e98b"
+      },
+      {
+        "id": "fd88db48-da44-57e6-8b38-a42a842aff2d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance said, \"If I cannot kill a program because I spent money on it, I shouldn't run programs.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "bb7897f6-5e71-422d-8d87-91a71a7b74dc"
+      },
+      {
+        "id": "4fb35254-1a5a-5ca5-b46a-fba631990019",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian had no reply ready. He wrote the sentence in the margin beside the gate. Vance could be held to it later; believing it now was not the same thing as seeing him do it.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "2057cf6a-4d54-4a18-891c-8d68dff16d30"
+      },
+      {
+        "id": "bd303e94-eb23-52ec-9509-73baa9e0b138",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Aris returned through the side door.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "98c1094d-9e2d-4e75-96ac-2f5638d22044"
+      },
+      {
+        "id": "458e86b2-fc6f-5abb-8805-51af1cb13754",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"The baseline team needs the thermal envelope.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "cb49ad4f-4484-4e63-8e7a-2fb003c07347"
+      },
+      {
+        "id": "5e933504-f3dd-55c6-acb7-263812bde49f",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian gave his provisional tolerance.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c8940cb5-4121-4b62-b1c1-148c6f0a27eb"
+      },
+      {
+        "id": "2c079670-fbb0-5439-a7c3-096a72bf7f46",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Too loose. A kilometer gives temperature and index changes plenty of glass to work on.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b60b8eb5-29dc-4b8c-ae5e-461edf725101"
+      },
+      {
+        "id": "9c3834d0-7baf-5ad6-b73b-86055d475b76",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"We need environmental residuals comfortably below the acceptance threshold,\" Sarah said. \"Not merely below the signal we'd like.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "10a9453f-b7a3-48d6-a453-ef8476359f46"
+      },
+      {
+        "id": "db453976-af4e-57bb-8a46-4181c23db074",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Sixty picoseconds was an interesting scale,\" Ian said. \"Not a guaranteed prediction.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "f1e3ad3a-54ee-45a0-9f6c-0cb2e84a4fbf"
+      },
+      {
+        "id": "ccc98283-7894-55c4-96d4-2fe3d74243f1",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Then define what we have to beat,\" Aris said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "eb2958c5-125f-45a8-b3d5-829eed660cb3"
+      },
+      {
+        "id": "7190d9b4-33af-5991-a5a9-a6aad2d615d5",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"A threshold set from the measured baseline and uncertainty budget before we expose the test outcome. Not sixty divided until we like the answer.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "7b492e5f-d61d-4fb7-9685-1f5cf23cdf2a"
+      },
+      {
+        "id": "dfa869d7-3437-5110-abab-bae6788debb0",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"And the thermal system?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ac607a4c-3ba0-47a8-af76-ee93ecfb6ad2"
+      },
+      {
+        "id": "521efec3-9381-52e2-8927-c8b9d39ce4e8",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Has to meet the resulting budget. I haven't given you that number yet.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "4c1ba5b2-3f8a-4315-a6ff-66f5f59b128c"
+      },
+      {
+        "id": "76a39701-4931-5553-8af7-67b7a0904298",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Aris remained beside his chair. Ian brought the protocol onto the screen rather than offer another tolerance. Temperature gradients, thermo-optic response, expansion, reference-arm matching, pressure, connectors, and clock stability all had places to fill. A separately measured chain would need its own characterization.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6bc0af22-f0e1-43c3-8943-d8ec6970c4e4"
+      },
+      {
+        "id": "6b40dbf7-805e-5179-91d3-3ee4e29ffc64",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "No final threshold was entered. The discussion had left the hypothetical front and reached a question the people downstairs actually needed answered. Vance had stopped speaking. Aris did not move until Ian marked which inputs he still needed from the baseline team.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "bb807319-2206-4f9a-99e7-89366f3a01fe"
+      },
+      {
+        "id": "60d70415-ec5d-53de-af04-00f9497936f7",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "At 11:26, Vance ended the meeting because another team needed the room.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "f2bee11b-a58b-49dd-a2c5-c987f6402604"
+      },
+      {
+        "id": "d142c259-5633-5c00-b6dd-a3c9a61404f1",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Through the glass, Ian saw people waiting with drawings. He had been about to ask for another hour. Vance closed the project timeline instead of sending them away. The columns stayed on the writing wall.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6f0c91cc-333b-4e74-8e32-217ad751069c"
+      },
+      {
+        "id": "c50d5df2-f42c-55c2-9f08-b93a45f1a1b9",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"We haven't decided funding,\" Ian said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "6eb98f71-078d-4da8-9a80-b0711d2796e6"
+      },
+      {
+        "id": "85630b43-48aa-5422-b6ce-6bc1c56018c5",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Vance handed Sarah a tablet. She read it.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "c7926b88-ce2f-4065-ab8a-a184de334ae2"
+      },
+      {
+        "id": "987fe22c-356a-5680-88aa-f738e909161e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Phase one approved.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "40446acc-18b8-4970-9dac-ea379d724ad9"
+      },
+      {
+        "id": "80b2fa46-8475-5e8f-bdce-199fec92f548",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"How much?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "1d172542-5ae7-54e5-a174-9b328b2ca25d"
+      },
+      {
+        "id": "915558bf-b0ec-51bf-b043-89219875eeb2",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Six months,\" Vance said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "3b0eba5a-e9b2-452b-a3bc-a1519bd5dd47"
+      },
+      {
+        "id": "a42be6e3-83f7-5145-9072-2187d681e79c",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"That isn't an amount.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "de5e67b4-42e7-4993-ab33-62a0b4c800bf"
+      },
+      {
+        "id": "464862f5-bfb5-5f72-8d64-4c46aaaa1c92",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"The authorization covers the scope. Six months is the review point, not permission to spend whatever it takes.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "0678b604-3cf5-4229-bdbd-5a43e9f9a8a3"
+      },
+      {
+        "id": "1036c14c-ba8d-568b-a497-5680033265f0",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "He listed the optical test, local controls, two conductor-development paths, cryogenic test capacity, a separate metrology chain, and supplier-qualification reservations.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "b66ae25f-fbb7-42ac-8224-7baae65fcbaa"
+      },
+      {
+        "id": "dc7ba5be-4eef-5ff5-b992-a2cdf0973021",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Factory? Orbital program?\" Ian asked.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "a9810671-81ff-47ae-8ae6-5489801cdfcc"
+      },
+      {
+        "id": "505f4931-c6fd-55b4-84e1-a580a1e5ef76",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Neither.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "ae1ac011-d2a9-4b9a-b0dc-62acde7a695c"
+      },
+      {
+        "id": "66ed27c1-4680-5f20-a9f0-7ea79a83bb1e",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Planetary shield?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "d88181c4-789b-5ba8-a7cb-211c3ff36121"
+      },
+      {
+        "id": "0a69f012-ab5b-5695-97d0-c3ca67e47bcf",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"You haven't earned a meter of shield.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "1e0daeda-6454-5ee5-bbac-111efa497710"
+      },
+      {
+        "id": "5150eee7-f669-584d-9a07-d9b3e6bd9604",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian looked down at his protocol. It was still incomplete. The approval had not made its blank fields easier to fill; it had made people available to help fill them. He gathered the pages in their original order.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "dd5004a3-ce4b-49d8-ab54-ababdd05be5a"
+      },
+      {
+        "id": "121570eb-10d7-5268-b7a1-d6ab953b9da7",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "While Sarah and Aris gathered their things, he stayed by the wall. APOCALYPSE remained faintly visible under the newer writing.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "9cebf6dd-0fba-47d8-9f40-9781111bdd21"
+      },
+      {
+        "id": "57f8a7e6-7c38-59f4-b782-6f18266280cf",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"You're still angry,\" Vance said.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "aea498a3-3983-43fa-b313-9a0231c3fe5f"
+      },
+      {
+        "id": "97792315-292c-5664-b1b3-c6740e3f68fb",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"It contaminates the discussion.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "63ce4c49-58d1-5974-a964-fea8074124cb"
+      },
+      {
+        "id": "a387190b-7f03-5a93-8560-f2c2c575fb32",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"I wanted to see how you'd behave around the word. You corrected me. You could have used fear to get money.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "a631fa8b-0e9d-4393-b800-49a75072f33e"
+      },
+      {
+        "id": "4a513dd1-b77d-53a7-bd10-ff22bab07c95",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"Did I pass?\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "cd9fb53c-0bcb-44b5-af9f-29de7b5a14a2"
+      },
+      {
+        "id": "82920838-8486-5d87-90b5-2006043a7a24",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"This morning.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "16886191-51d0-4888-999f-e1dfa9ae844b"
+      },
+      {
+        "id": "8fc220cb-bb6a-50de-858e-dc9218364155",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian kept his hand on the back of the chair. Being tested without warning did not become agreeable because Vance liked the result.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "903e5b65-8c06-4b6c-8cc3-f453179093db"
+      },
+      {
+        "id": "5681446e-5442-543e-b906-2247c305cc9d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "At the door, Vance stopped.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "19f9ff29-b27a-433d-af16-432506e0de4c"
+      },
+      {
+        "id": "debbc628-1d00-572c-95e2-d78f2b4dbce0",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"If you ever become more certain in front of investors than you are in front of Sarah, I stop funding you.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "3d108ec2-200b-5fc7-b0e5-b1082197cc73"
+      },
+      {
+        "id": "a953113d-3c2c-5162-ba8b-f3f2faad8172",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian looked up.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "2e6bde1c-2c1e-4385-bc44-8190bbc0b67d"
+      },
+      {
+        "id": "2d3a78e6-6003-5dc4-b3d1-2508e2cb4d71",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "\"If you tell the scientists 'unknown' and tell the capital committee 'probable,' you're done.\"",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "8b484dab-37ff-5deb-9ac8-e9a9373341b6"
+      },
+      {
+        "id": "c098c22f-d100-5ffe-a3b2-fadadd8c8181",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "After Vance left, Ian copied the three headings before yielding the room.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "dc18d979-8d45-4925-8496-24145d7c3faa"
+      },
+      {
+        "id": "07d0f47a-762c-515c-bbc6-142376c108e0",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "OBSERVED",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "49adfff3-a0fb-59f2-8fc4-83686f578be5"
+      },
+      {
+        "id": "9e8d3a72-a0ec-58a7-ba7a-72627d4ac354",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "MODEL-INFERRED",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "e7f4bad1-13cb-56c9-9669-5ce851c9e41a"
+      },
+      {
+        "id": "d9df54e9-5a68-5b53-a083-3cbf50843837",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "UNKNOWN",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "eab86f9b-b8ad-5fa9-bf59-e74d1a17f6f9"
+      },
+      {
+        "id": "8829bfdd-ee3f-5134-9815-4716eb72f076",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Nothing had moved between them because the first phase had been funded. Below them he wrote:",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "606dfb00-ce6c-40a2-8d20-473d15129b5b"
+      },
+      {
+        "id": "a0ee8908-9b47-5da3-8ec8-470c3a6621ba",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "LATENCY",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "2a49a6a6-7d31-577d-b92f-91d8d1d1e300"
+      },
+      {
+        "id": "5bc886bd-b7f0-5062-bb92-2925d71a4cb0",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Physics latency: time required for evidence to reduce uncertainty.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "0536e92b-ca14-5876-b678-02cdb95d602e"
+      },
+      {
+        "id": "60a91f24-1473-5cbc-82e6-c584c90bcc6d",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Control latency: time required for a machine to detect and respond.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "a9d8c09e-c218-5bc6-87cf-d0dbb7d61dd6"
+      },
+      {
+        "id": "f9c3ce92-e4ea-5828-8828-5233d78572af",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Industrial latency: time required for society to create the machine.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "3d266ecf-80d1-5929-99e6-dc9968de17d2"
+      },
+      {
+        "id": "86150cb5-22a3-53ac-b866-33f6a87fd37a",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "The three delays did not obey one equation. Each could outlast the decision it was meant to serve.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "426adaff-d289-4b43-a640-7368027c226c"
+      },
+      {
+        "id": "b5870862-6873-552b-af24-b2a58fab4eb2",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Waiting is also a control decision.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "0cae0ec9-26b6-5972-a995-fbf7267a0e8e"
+      },
+      {
+        "id": "d3c4131c-decf-565a-aa74-1dce8911eb84",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "He left a space beneath it.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "704db072-e7f5-4fb6-84e2-81dca01073ba"
+      },
+      {
+        "id": "f58fa0bb-a05b-5db8-b143-e5d1998e00e7",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "But acting early does not make the model more true.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "d38bc275-07ec-56a3-8e3d-19e9b8698a42"
+      },
+      {
+        "id": "9b6343a7-41f5-5394-8c63-ab35018eed79",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Below the conference room, the optical team closed the environmental enclosure. Commercial glass, polymer coating, steel support, sensors, and a reference path. The next test would begin there, not around a planet.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "62acfe5a-f2fa-4189-a1d1-fe4caec1b4d8"
+      },
+      {
+        "id": "a057feaa-6842-5d7a-b4b8-2fa15935b068",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "Ian watched until the last panel was secured. He wanted the experiment to be allowed to fail.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "83927877-ff53-4f09-bf21-71e3ee9df2c4"
+      },
+      {
+        "id": "9875b39c-5ee1-520c-a267-3376a138dedf",
+        "versions": {
+          "A2-CH1-SC2-RESTART-D1": {
+            "note": "A2-CH1-SC2-RESTART-D1",
+            "content": "And somewhere beneath that discipline, deeper and less respectable, another part of him was already calculating what came after success.",
+            "version": "A2-CH1-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T04:34:13.758635+00:00"
+          }
+        },
+        "activeVersion": "A2-CH1-SC2-RESTART-D1",
+        "revisionVersionId": "8cff69fe-44be-5425-87d9-79d4f111dca6"
+      }
+    ],
+    "publication": {
+      "applied_at": "2026-09-12T04:34:13.758635+00:00",
+      "checkpoint_id": "623e22d3-50a0-446a-8344-fb0c7c65bfeb",
+      "approved_sha256": "31ef02bab5df8f4ad37c745dc4a8ff90b1eef9d27f0b5df3fb0ff9be54eb9b09",
+      "editorial_version": "A2-CH1-SC2-RESTART-D1",
+      "working_snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710"
+    },
+    "publicationHistory": [
+      {
+        "scene": {
+          "id": "7795c33b",
+          "title": "[Scene 2: Apocalypse and Latency]",
+          "number": 2,
+          "paragraphs": [
+            {
+              "id": "28c8f256",
+              "versions": {
+                "v_en": {
+                  "author": "Kwang Yong Yoo",
+                  "content": "At 08:00 the next morning, Marcus Vance wrote one word on the conference-room wall.\n\nAPOCALYPSE\n\nIan looked at it.\n\n\"No.\"\n\nVance turned.\n\n\"No?\"\n\n\"That is not what the model says.\"\n\n\"Good.\"\n\nHe handed Ian the marker.\n\n\"Fix it.\"\n\nIan erased the word.\n\nFor several seconds he stood in front of the blank wall.\n\nSarah sat at the table with a laptop open.\n\nAris occupied the far end with coffee and a section of superconducting cable he appeared to have brought for no reason other than to keep touching something physical.\n\nIan wrote:\n\nCONDITIONAL NONLINEAR GEOMETRIC HAZARD\n\nAris read it.\n\n\"Terrifying.\"\n\n\"It's accurate.\"\n\n\"It's anaesthetic.\"\n\nVance sat.\n\n\"Good. Start there.\"\n\nIan did not show an image of Earth breaking apart.\n\nHe showed three columns.\n\nOBSERVED\n\nMODEL-INFERRED\n\nUNKNOWN\n\nSarah saw them and said nothing.\n\nApproval.\n\nIan began with the first.\n\n\"At Geneva, we recorded a local metrology anomaly during the NGC incident.\"\n\nVance listened.\n\n\"A locally calculated counter-field reduced the leading divergent behavior.\"\n\n\"Observed?\" Vance asked.\n\n\"Yes.\"\n\n\"Cause?\"\n\n\"Unknown.\"\n\nIan continued.\n\n\"Independent optical astrometry later identified a slowly evolving angular displacement field. Pulsar-timing archives contain a low-frequency residual statistically compatible with the same broad sky direction and temporal band.\"\n\n\"Observed?\"\n\n\"The residuals are observed. Their common physical origin is inferred.\"\n\nVance nodded.\n\nIan moved to the next point.\n\n\"The Geneva and astronomical datasets share a reduced geometric structure across closed-loop transport, selected eigenmode ratios, and characteristic temporal behavior.\"\n\n\"Probability they're unrelated?\"\n\n\"Depends on the null family.\"\n\n\"Your best number.\"\n\nIan hesitated.\n\nSarah said:\n\n\"Give him the defensible answer, not the impressive one.\"\n\nIan looked toward Vance.\n\n\"Under the tested joint null ensembles, correspondence as strong as the observed one is difficult to reproduce. But I cannot give you a universal probability that they share one cause.\"\n\nVance nodded again.\n\nNo frustration.\n\nNo demand for a cleaner number.\n\nIan continued.\n\n\"Under a parallax-like interpretation, the astronomical feature maps to approximately three point zero two light-years.\"\n\n\"Observed distance?\"\n\n\"Model-dependent distance.\"\n\n\"Good.\"\n\n\"The spatial and temporal structure admits a characteristic pattern speed around point two three c.\"\n\n\"Observed velocity?\"\n\n\"No.\"\n\nVance glanced at the columns.\n\nIan corrected himself before he was asked.\n\n\"Model-inferred pattern speed.\"\n\n\"And radial motion toward Earth?\"\n\n\"Unknown.\"\n\n\"Front exists?\"\n\n\"Unknown.\"\n\n\"Destructive state?\"\n\n\"Unknown.\"\n\n\"Geneva caused it?\"\n\n\"Unknown.\"\n\nAris lifted his coffee.\n\n\"Efficient briefing.\"\n\nIan ignored him.\n\nVance looked at the wall.\n\n\"So what exactly is the bad case?\"\n\nIan opened the nonlinear branch model.\n\n\"If the inward-propagating interpretation is correct, the astronomical disturbance may represent a low-amplitude precursor associated with a nonlinear geometric branch.\"\n\n\"May.\"\n\n\"Yes.\"\n\n\"And?\"\n\n\"The projected Earth-intercept time is approximately nine and a half years from now under the current central model.\"\n\nVance looked at Sarah.\n\nShe said:\n\n\"Broad uncertainty. Roughly a year at this stage, mostly model-driven.\"\n\n\"Could be earlier?\"\n\n\"Yes.\"\n\n\"Later?\"\n\n\"Yes.\"\n\n\"Could never happen?\"\n\nIan answered.\n\n\"Yes.\"\n\nVance leaned back.\n\n\"So the apocalypse is conditional.\"\n\nIan frowned.\n\n\"I wouldn't use the word.\"\n\n\"Neither would I in public.\"\n\nVance looked at the erased wall.\n\n\"But internally I need to distinguish this from a better telescope.\"\n\nHe stood and wrote:\n\nIF WRONG\n\nThen beneath it:\n\nMONEY LOST\n\nBelow that:\n\nIF RIGHT\n\nHe stopped.\n\nLooked at Ian.\n\n\"What do I write?\"\n\nIan said nothing.\n\nVance waited.\n\nSarah answered first.\n\n\"If the high-amplitude branch behaves the way Ian's current equations allow, extended structures may experience incompatible local free-fall conditions.\"\n\n\"Meaning?\"\n\n\"Mechanical failure.\"\n\n\"Buildings?\"\n\n\"Potentially.\"\n\n\"Vehicles?\"\n\n\"Potentially.\"\n\n\"People?\"\n\nSarah looked at Ian.\n\nHe answered.\n\n\"We do not know the gradient scale.\"\n\nVance nodded.\n\n\"So I don't write 'everyone dies.'\"\n\n\"No.\"\n\n\"Planet uninhabitable?\"\n\n\"Unknown.\"\n\n\"Atmosphere?\"\n\n\"Unknown.\"\n\n\"Oceans?\"\n\n\"Unknown.\"\n\n\"Good.\"\n\nIan looked at him.\n\n\"You keep saying good.\"\n\n\"Because uncertainty is cheaper than false precision.\"\n\nVance turned back to the wall.\n\nUnder IF RIGHT, he wrote:\n\nCONSEQUENCE POTENTIALLY EXTREME\n\nThen he added:\n\nMAGNITUDE UNRESOLVED\n\nHe sat again.\n\n\"That is enough.\"\n\nIan stared at the phrase.\n\n\"Enough for what?\"\n\n\"To decide whether waiting has a cost.\"\n\nVance opened a second wall panel.\n\nA timeline appeared.\n\nNot the rupture model.\n\nThe project.\n\nAcross the top:\n\nTODAY\n\n+6 MONTHS\n\n+18 MONTHS\n\n+36 MONTHS\n\n+60 MONTHS\n\nBelow it ran separate horizontal bars.\n\nPHYSICS VALIDATION\n\nCONDUCTOR QUALIFICATION\n\nCRYOGENICS\n\nPOWER ELECTRONICS\n\nCONTROL ARCHITECTURE\n\nTOOLING\n\nSECOND-SOURCE DEVELOPMENT\n\nMANUFACTURING SCALE\n\nIan looked at it.\n\n\"You built this after yesterday?\"\n\n\"No.\"\n\n\"When?\"\n\n\"Before you arrived.\"\n\n\"Using what assumptions?\"\n\n\"Lead times.\"\n\n\"Not requirements.\"\n\n\"Correct.\"\n\nIan frowned.\n\nVance continued.\n\n\"I don't need to know your final coil geometry to know that qualified superconducting manufacturing capacity does not appear in six weeks.\"\n\nAris said:\n\n\"Especially if you want repeatability.\"\n\nVance pointed at the conductor bar.\n\n\"Aris.\"\n\n\"Lab-scale strand procurement, months. New production qualification, longer. Kilometer-scale cable with tight statistics, specialized cabling, jacketing, reaction history, joints, cryogenic integration—years if you're inventing the architecture while ordering it.\"\n\n\"Second source?\"\n\n\"Longer.\"\n\nIan said:\n\n\"You're assuming Nb3Sn survives down-select.\"\n\n\"No,\" Vance said.\n\n\"I'm assuming something difficult will need to carry very high current in a controlled field environment.\"\n\n\"It could be HTS.\"\n\nAris nodded.\n\n\"It could.\"\n\n\"Then your Nb3Sn capacity reservation becomes wasted.\"\n\n\"Some of it.\"\n\nVance looked at Ian.\n\n\"How much does being wrong cost?\"\n\n\"I don't know.\"\n\n\"Less than being three years late?\"\n\nIan did not answer.\n\nVance continued.\n\n\"That's the decision.\"\n\nIan stood.\n\n\"No. You're comparing money with a hypothetical catastrophe.\"\n\n\"I'm comparing reversible loss with irreversible delay.\"\n\n\"They're not the same.\"\n\n\"Exactly.\"\n\nVance brought up another list.\n\nREVERSIBLE\n\nreserve furnace slots\n\nbuy raw conductor inventory\n\nfund alternate supplier qualification\n\nreserve cryogenic engineering capacity\n\nbuild generic high-current test stands\n\nprocure metrology hardware\n\nhire scarce specialists\n\nThen:\n\nLESS REVERSIBLE\n\ndedicated factory\n\narchitecture-specific tooling\n\nfull-rate production contracts\n\nsite construction\n\nregulatory commitments\n\norbital deployment infrastructure\n\nVance pointed to the first list.\n\n\"I want these.\"\n\nThen the second.\n\n\"Not yet.\"\n\nIan looked at him.\n\n\"You aren't funding the planetary system.\"\n\n\"We don't have a planetary system.\"\n\n\"Yesterday you had production-readiness dates.\"\n\n\"I have calendar placeholders.\"\n\n\"That's not the same thing.\"\n\n\"No.\"\n\nVance smiled faintly.\n\n\"You're learning.\"\n\nSarah turned her laptop toward Ian.\n\nA control diagram occupied the screen.\n\n\"He's not the only one with latency.\"\n\nIan looked at it.\n\n\"The fifty-kilohertz loop.\"\n\n\"Yes.\"\n\nSampling every twenty microseconds.\n\nLocal processing and actuator command after a sample:\n\nunder twenty microseconds in the current bench implementation.\n\nWorst-case detection depended on where the event occurred relative to the next sample.\n\nSarah pointed.\n\n\"If the field changes just after a sample, the controller waits almost one full sample period before it even sees it.\"\n\nIan nodded.\n\n\"So worst-case sample-to-detection adds up to roughly twenty microseconds.\"\n\n\"Then compute and actuation.\"\n\n\"About eighteen in the current path.\"\n\n\"Which makes?\"\n\nIan answered.\n\n\"Roughly thirty-eight microseconds worst-case, assuming no additional actuator rise-time limitation.\"\n\nSarah looked at Vance.\n\n\"Latency.\"\n\nVance nodded.\n\n\"Exactly.\"\n\nIan frowned.\n\n\"No.\"\n\nBoth looked at him.\n\n\"Those are different problems.\"\n\nSarah said:\n\n\"Obviously.\"\n\n\"Control latency is causal response delay.\"\n\nVance replied:\n\n\"And industrial latency is resource-response delay.\"\n\n\"Metaphor.\"\n\n\"Yes.\"\n\nIan looked at him.\n\nVance continued.\n\n\"A control system fails when the state changes faster than the machine can respond.\"\n\nSarah nodded.\n\nVance pointed to the project timeline.\n\n\"An industrial system fails when need changes faster than production can respond.\"\n\nAris said:\n\n\"Same result.\"\n\nIan looked toward him.\n\nAris drank his coffee.\n\n\"You find out what you needed after the failure.\"\n\nVance returned to the conditional timeline.\n\n\"Suppose we wait six months.\"\n\n\"For the next optical window?\" Ian asked.\n\n\"For whatever makes you more confident.\"\n\nIan considered it.\n\n\"We should have better discrimination between the inward branch and expanding-shell models.\"\n\n\"Good.\"\n\n\"Possibly improved speed estimate.\"\n\n\"Good.\"\n\n\"Better spatial transport reconstruction.\"\n\n\"Good.\"\n\n\"Maybe the inward model dies.\"\n\nVance nodded.\n\n\"Best case.\"\n\nIan looked at him.\n\n\"Best?\"\n\n\"If it dies, we stop worrying about one failure mode.\"\n\n\"Another may replace it.\"\n\n\"Maybe.\"\n\nVance pointed toward the timeline.\n\n\"What happens to conductor qualification while we wait?\"\n\nAris answered.\n\n\"Nothing, unless we start it.\"\n\n\"Power-electronics architecture?\"\n\nSarah said:\n\n\"We can develop generic modules without committing to the final field topology.\"\n\n\"Cryogenics?\"\n\nAris shrugged.\n\n\"Large parts are reusable across candidate systems.\"\n\n\"Metrology?\"\n\nSarah said:\n\n\"Definitely useful.\"\n\nVance looked at Ian.\n\n\"So six months of waiting is not free.\"\n\n\"It improves the science.\"\n\n\"Yes.\"\n\n\"And six months of building the wrong hardware isn't free either.\"\n\n\"Correct.\"\n\n\"Which pieces are useful under both outcomes?\"\n\nIan looked at the first list again.\n\nThat was the part Vance had constructed carefully.\n\nNot a shield.\n\nCapabilities.\n\nIf the inward-front model died, a high-current superconducting test program remained useful for local cancellation physics.\n\nImproved metrology remained useful.\n\nFast distributed control remained useful.\n\nOptical phase tests remained useful.\n\nCryogenic systems remained useful.\n\nEven a failed conductor route generated material data.\n\nIan said:\n\n\"The collider-independent experiment survives.\"\n\n\"Exactly.\"\n\n\"The local cancellation program survives.\"\n\n\"Exactly.\"\n\n\"Planetary manufacturing does not.\"\n\n\"Which is why we're not building it.\"\n\nIan sat.\n\nAris placed his conductor sample on the table.\n\n\"There's another reason not to wait.\"\n\nIan looked at him.\n\n\"Hardware ignorance.\"\n\n\"Meaning?\"\n\n\"We don't know the real requirements yet because your equations haven't met enough bad metal.\"\n\n\"I can calculate stress.\"\n\n\"No.\"\n\nAris leaned forward.\n\n\"You can calculate stress in the model you have.\"\n\nIan's expression tightened.\n\nAris continued.\n\n\"Then we wind it. Reaction changes residual strain. Cooldown changes dimensions. Cable doesn't sit exactly where CAD put it. Joints add resistance. Helium distribution isn't uniform. Lorentz loading moves the winding. Current redistributes. Sensors have finite bandwidth. Protection arrives late. One region reaches current sharing before your average model says it should.\"\n\n\"I know manufacturing tolerances exist.\"\n\n\"That sentence is how physicists say they don't know manufacturing tolerances.\"\n\nSarah looked away.\n\nIan saw her trying not to smile.\n\nAris continued.\n\n\"You need test data before you can tell Vance what factory to reserve.\"\n\nIan said:\n\n\"Which argues against procurement.\"\n\n\"Against architecture-specific procurement.\"\n\nAris tapped the first list.\n\n\"Not against learning faster.\"\n\nVance looked at Ian.\n\n\"How long until your first collider-independent test?\"\n\nIan looked toward Sarah.\n\nShe answered.\n\n\"If we freeze the optical-delay-line protocol this week, initial baseline characterization starts in days. Phase-control hardware integration after that.\"\n\nAris added:\n\n\"Cryogenic coil prototype is not the gating item for the first optical experiment.\"\n\nIan nodded.\n\n\"The first test doesn't require full field amplitude.\"\n\n\"Exactly,\" Sarah said.\n\nVance asked:\n\n\"What can it falsify?\"\n\nIan answered.\n\n\"If we fail to produce a reproducible propagation-delay anomaly after controlling thermal expansion, refractive-index changes, magnetic effects, vibration, electronics drift, and timing-reference error, then the local cancellation architecture does not generalize in its current form.\"\n\nVance looked at Sarah.\n\n\"Would you stop?\"\n\nShe answered immediately.\n\n\"Yes.\"\n\nIan looked at her.\n\nShe continued.\n\n\"If the pre-registered threshold fails, we stop that architecture.\"\n\n\"What if the effect is just below threshold?\"\n\n\"Then it's below threshold.\"\n\n\"And Ian says the model predicts a little less?\"\n\n\"New experiment.\"\n\n\"Not reinterpretation?\"\n\n\"No.\"\n\nVance nodded.\n\n\"Good.\"\n\nIan said:\n\n\"You are enjoying this.\"\n\nVance looked at him.\n\n\"I like gates.\"\n\n\"Why?\"\n\n\"Because they prevent sunk cost from becoming theology.\"\n\nThe room became quiet.\n\nIan thought of Geneva.\n\nOf Sterling.\n\nOf himself.\n\nHe said nothing.\n\nVance walked to the wall and drew a vertical line at +6 MONTHS.\n\n\"Decision Gate One.\"\n\nThen beneath it:\n\nREQUIRED BY GATE\n\nreproducible collider-independent geometric response\n\nblind artifact exclusion\n\ncontrolled cancellation\n\nquantified hardware failure envelope\n\ncredible path to higher field without immediate materials failure\n\nHe looked at Aris.\n\n\"Five?\"\n\nAris frowned.\n\n\"Too ambitious if 'credible' means proven.\"\n\n\"Define credible.\"\n\n\"At least one conductor and cooling architecture survives enough pulse cycles to tell us scaling isn't absurd.\"\n\nVance rewrote it.\n\nIan said:\n\n\"Pulse count matters.\"\n\nAris looked at him.\n\n\"Yes.\"\n\n\"One successful shot is not enough.\"\n\n\"Now he really is learning.\"\n\nIan ignored him.\n\nSarah added:\n\n\"Local control must demonstrate safe shutdown under sensor dropout and one actuator fault.\"\n\nVance wrote it.\n\n\"Anything else?\"\n\nIan looked at the board.\n\n\"Independent replication.\"\n\n\"At six months?\"\n\n\"At least internal replication using a separately built measurement chain.\"\n\nSarah nodded.\n\n\"Yes.\"\n\nVance added it.\n\nThen stepped back.\n\n\"Good.\"\n\nIan studied the gate.\n\n\"What happens if we pass?\"\n\n\"We spend more.\"\n\n\"How much?\"\n\n\"Depends what you prove.\"\n\n\"Factory?\"\n\n\"Maybe pilot tooling.\"\n\n\"Orbital nodes?\"\n\n\"No.\"\n\n\"Why not?\"\n\n\"Because you haven't earned orbit.\"\n\nIan looked at him.\n\nVance continued.\n\n\"You keep assuming capital wants the biggest possible project.\"\n\n\"Doesn't it?\"\n\n\"No.\"\n\nVance sat again.\n\n\"Capital wants asymmetry.\"\n\nIan waited.\n\n\"Small loss if wrong. Large advantage if right.\"\n\nHe pointed toward the six-month gate.\n\n\"This is asymmetric.\"\n\nThen toward a hypothetical factory.\n\n\"That is not. Not yet.\"\n\nIan considered the logic.\n\nIt was not belief.\n\nIt was options.\n\nReserve what could not be created quickly.\n\nDelay what could still be changed later.\n\nVance was not buying Ian's conclusion.\n\nHe was buying time against it.\n\nSarah asked:\n\n\"What probability are you using internally?\"\n\nVance looked at her.\n\n\"None.\"\n\nIan frowned.\n\n\"That's impossible.\"\n\n\"No.\"\n\n\"You have to weight the scenarios.\"\n\n\"Eventually.\"\n\n\"Then how do you allocate capital now?\"\n\nVance pointed toward the two lists.\n\n\"By regret.\"\n\nIan looked at him.\n\nVance continued.\n\n\"Suppose the hazard is false. What do I regret buying?\"\n\n\"Conductor capacity.\"\n\n\"Some.\"\n\n\"Research equipment.\"\n\n\"Useful elsewhere.\"\n\n\"Staff.\"\n\n\"Useful.\"\n\n\"Cryogenics.\"\n\n\"Useful.\"\n\n\"Supplier qualification.\"\n\n\"Useful.\"\n\nIan saw the pattern.\n\nVance continued.\n\n\"Now suppose the hazard is real and we wait two years.\"\n\nIan looked toward the timeline.\n\nVance answered his own question.\n\n\"I regret time.\"\n\nAris said:\n\n\"You can't refinance time.\"\n\nSarah looked at Vance.\n\n\"You've used that line before.\"\n\n\"Many industries make the same mistake.\"\n\nIan walked to the window.\n\nBelow, the high bay was active.\n\nThe one-kilometer optical-fiber enclosure had been moved into position.\n\nTechnicians were mapping temperature sensors along its length.\n\nOne team worked on the differential reference path.\n\nAnother installed vibration monitors.\n\nNo one below appeared to care whether the rupture model was true.\n\nThey cared whether the experiment was ready.\n\nVance joined Ian at the glass.\n\n\"You're uncomfortable.\"\n\n\"With what?\"\n\n\"People acting before the science is complete.\"\n\n\"Yes.\"\n\n\"Why?\"\n\n\"Because action creates incentives.\"\n\n\"To prove the action justified.\"\n\n\"Exactly.\"\n\nVance nodded.\n\n\"Good.\"\n\nIan looked at him.\n\n\"You agree.\"\n\n\"Of course.\"\n\n\"Then why create the incentive?\"\n\n\"Because inaction creates one too.\"\n\nIan frowned.\n\nVance continued.\n\n\"If we wait three years, everyone responsible for waiting will prefer evidence that says waiting was wise.\"\n\nIan looked back at the bay.\n\n\"So?\"\n\n\"So separate the teams.\"\n\n\"How?\"\n\n\"Your science gates are not approved by the same people who own the manufacturing reservations.\"\n\nSarah, overhearing, said:\n\n\"Independent technical review.\"\n\nVance nodded.\n\n\"Sterling's people. Kovacs. Marovic. Whoever hates the result enough to attack it properly.\"\n\nIan said:\n\n\"And if they kill it?\"\n\n\"We stop the relevant spend.\"\n\n\"No argument?\"\n\n\"I'll argue about whether their test was good.\"\n\nIan looked at him.\n\n\"But not because you've already invested.\"\n\n\"If I cannot kill a program because I spent money on it, I shouldn't run programs.\"\n\nThat was the first thing Marcus Vance said that Ian believed immediately.\n\nAris entered through the side door.\n\n\"Fiber baseline team wants the final thermal envelope.\"\n\nSarah looked at Ian.\n\nHe gave the number.\n\nAris shook his head.\n\n\"Too loose.\"\n\nIan frowned.\n\n\"The expected signal is well above—\"\n\n\"Not if thermal coefficient and refractive-index drift conspire over a kilometer.\"\n\nSarah nodded.\n\n\"We need differential cancellation below the target by at least an order of magnitude.\"\n\nIan looked at both of them.\n\n\"You've already decided the target.\"\n\n\"You gave us sixty picoseconds as the interesting scale,\" Sarah said.\n\n\"Interesting, not predicted.\"\n\n\"Then what do you want?\"\n\nIan thought.\n\n\"Pre-register a detection threshold independent of the expected value.\"\n\nSarah nodded.\n\n\"Good.\"\n\nAris said:\n\n\"And build the thermal system to beat that threshold.\"\n\nIan looked at him.\n\n\"How much?\"\n\n\"That's what I'm asking.\"\n\nThe discussion shifted immediately.\n\nTemperature stability.\n\nFiber thermo-optic coefficient.\n\nMechanical expansion.\n\nReference-arm matching.\n\nPressure sensitivity.\n\nConnector repeatability.\n\nClock stability.\n\nThe apocalypse disappeared.\n\nThat was what struck Ian.\n\nOne moment they had been discussing a possible planetary hazard.\n\nThe next they were arguing over fractions of a degree and picoseconds.\n\nBut the scale of the consequence did not change the scale of the first experiment.\n\nReality still had to be crossed one measurement at a time.\n\nAt 11:26, Vance ended the meeting.\n\nNot because they were finished.\n\nBecause another team needed the room.\n\nIan looked at the clock.\n\n\"That's it?\"\n\n\"For this meeting.\"\n\n\"We haven't decided funding.\"\n\nVance handed Sarah a tablet.\n\nShe read the authorization.\n\nIan looked at her.\n\n\"What?\"\n\n\"Phase-one approved.\"\n\n\"How much?\"\n\n\"Enough.\"\n\nVance answered.\n\n\"Six months.\"\n\n\"That's not an amount.\"\n\n\"It's the amount that matters.\"\n\nIan stared at him.\n\nVance continued.\n\n\"Collider-independent optical test. Local control architecture. Two conductor-development paths. Cryogenic test capacity. Independent metrology chain. Supplier qualification reservations.\"\n\n\"Factory?\"\n\n\"No.\"\n\n\"Orbital program?\"\n\n\"No.\"\n\n\"Planetary shield?\"\n\nVance smiled.\n\n\"You haven't earned a meter of shield.\"\n\nIan nodded slowly.\n\nThat felt right.\n\nAs the others left, Ian remained at the wall.\n\nThe erased word APOCALYPSE was still faintly visible beneath the newer writing.\n\nVance noticed him looking at it.\n\n\"You're still angry I wrote that.\"\n\n\"It contaminates the discussion.\"\n\n\"Maybe.\"\n\nIan turned.\n\n\"Why do it?\"\n\n\"Because people behave differently around the word.\"\n\n\"Exactly.\"\n\n\"I wanted to see how you behaved.\"\n\nIan's expression hardened.\n\n\"And?\"\n\n\"You corrected me.\"\n\n\"Obviously.\"\n\n\"You could have used fear.\"\n\n\"For what?\"\n\n\"Money.\"\n\nIan looked at him.\n\nVance continued.\n\n\"You didn't.\"\n\n\"That surprises you?\"\n\n\"It reassures me.\"\n\nIan said nothing.\n\nVance walked toward the door.\n\nThen stopped.\n\n\"One thing, Ian.\"\n\n\"What?\"\n\n\"If you ever become more certain in front of investors than you are in front of Sarah, I stop funding you.\"\n\nIan stared at him.\n\nVance continued.\n\n\"If you tell the scientists 'unknown' and tell the capital committee 'probable,' you're done.\"\n\nThen he left.\n\nIan stood alone.\n\nHe looked at the wall.\n\nOBSERVED\n\nMODEL-INFERRED\n\nUNKNOWN\n\nThe three columns had survived the meeting.\n\nNothing had moved from one to another simply because money entered the room.\n\nThat mattered.\n\nHe opened his notebook.\n\nAt the top of a fresh page he wrote:\n\nLATENCY\n\nThen beneath it:\n\nPhysics latency: time required for evidence to reduce uncertainty.\n\nControl latency: time required for a machine to detect and respond.\n\nIndustrial latency: time required for society to create the machine.\n\nHe stared at the three lines.\n\nDifferent systems.\n\nSame problem.\n\nA state changed.\n\nA response followed.\n\nIf the response came too late, the correctness of the response no longer mattered.\n\nHe added:\n\nWaiting is also a control decision.\n\nThat sentence felt dangerous.\n\nHe drew a line beneath it.\n\nThen:\n\nBut acting early does not make the model more true.\n\nBoth sentences stayed.\n\nBelow the conference room, the optical team closed the environmental enclosure around the kilometer of fiber.\n\nThe spool was physically ordinary.\n\nCommercial single-mode glass.\n\nPolymer coating.\n\nSteel support.\n\nTemperature sensors.\n\nA reference path.\n\nNothing about it resembled a device for engineering spacetime.\n\nThat was appropriate.\n\nGeneva had begun inside a hundred-kilometer machine.\n\nThe next test would begin inside one kilometer of glass.\n\nIf nothing happened, the six-month gate might close.\n\nIf something did, every lead-time chart on Marcus Vance's wall would become more important.\n\nIan watched the technicians finish sealing the enclosure.\n\nFor the first time since Geneva, he did not want the anomaly to appear.\n\nHe wanted the experiment to be allowed to fail.\n\nAnd somewhere beneath that discipline, deeper and less respectable, another part of him was already calculating what came after success.",
+                  "version": "v_en",
+                  "createdAt": "2026-08-28 12:00"
+                }
+              },
+              "activeVersion": "v_en"
+            }
+          ]
+        },
+        "preserved_at": "2026-09-12T04:34:13.758635+00:00",
+        "checkpoint_id": "623e22d3-50a0-446a-8344-fb0c7c65bfeb"
+      }
+    ]
+  },
+  "triggers": [
+    {
+      "table": "paragraph_versions",
+      "function": "CREATE OR REPLACE FUNCTION public.fn_prevent_paragraph_version_mutation()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nBEGIN\n    RAISE EXCEPTION 'paragraph_versions records are immutable and cannot be updated or deleted. (id: %)', OLD.id;\nEND;\n$function$\n",
+      "definition": "CREATE TRIGGER trg_prevent_paragraph_version_mutation BEFORE DELETE OR UPDATE ON public.paragraph_versions FOR EACH ROW EXECUTE FUNCTION fn_prevent_paragraph_version_mutation()"
+    },
+    {
+      "table": "revision_content_map",
+      "function": "CREATE OR REPLACE FUNCTION public.fn_prevent_locked_content_map_mutation()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nDECLARE\n    target_snapshot_id UUID;\n    target_state TEXT;\nBEGIN\n    IF TG_OP = 'DELETE' THEN\n        target_snapshot_id := OLD.snapshot_id;\n    ELSE\n        target_snapshot_id := NEW.snapshot_id;\n    END IF;\n\n    SELECT state INTO target_state\n    FROM public.revision_snapshots\n    WHERE id = target_snapshot_id;\n\n    IF target_state IN ('locked', 'archived') THEN\n        RAISE EXCEPTION 'Cannot modify content map for a % revision snapshot (snapshot_id: %)', target_state, target_snapshot_id;\n    END IF;\n\n    IF TG_OP = 'DELETE' THEN\n        RETURN OLD;\n    ELSE\n        RETURN NEW;\n    END IF;\nEND;\n$function$\n",
+      "definition": "CREATE TRIGGER trg_prevent_locked_content_map_mutation BEFORE INSERT OR DELETE OR UPDATE ON public.revision_content_map FOR EACH ROW EXECUTE FUNCTION fn_prevent_locked_content_map_mutation()"
+    },
+    {
+      "table": "revision_snapshots",
+      "function": "CREATE OR REPLACE FUNCTION public.fn_prevent_snapshot_unlock()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nBEGIN\n    IF OLD.state = 'locked' AND NEW.state != 'locked' THEN\n        RAISE EXCEPTION 'Snapshot % is permanently locked and cannot be changed back to %.', OLD.code, NEW.state;\n    END IF;\n    RETURN NEW;\nEND;\n$function$\n",
+      "definition": "CREATE TRIGGER trg_prevent_snapshot_unlock BEFORE UPDATE ON public.revision_snapshots FOR EACH ROW EXECUTE FUNCTION fn_prevent_snapshot_unlock()"
+    }
+  ],
+  "hierarchy": [
+    {
+      "id": "73a67014-cd4a-5b6b-a04d-b871dd914f24",
+      "title": "[Scene 1: The Sealed Kilometer]",
+      "unit_type": "scene",
+      "created_at": "2026-09-03T01:56:57.932793+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:5:ch:2:sc:1",
+      "source_path": "act-5/ch-2/sc-1",
+      "original_position": 1,
+      "original_parent_id": "9490bc34-fa07-5715-94f8-633dee1d677e"
+    },
+    {
+      "id": "9490bc34-fa07-5715-94f8-633dee1d677e",
+      "title": "Chapter 2: The Optical Delay Line",
+      "unit_type": "chapter",
+      "created_at": "2026-09-03T01:56:57.932793+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:5:ch:2",
+      "source_path": "act-5/ch-2",
+      "original_position": 2,
+      "original_parent_id": "97ada920-0018-5af7-8b60-c0228f0c7ff4"
+    },
+    {
+      "id": "97ada920-0018-5af7-8b60-c0228f0c7ff4",
+      "title": "ACT 2: THE IMPOSSIBLE INVESTMENT",
+      "unit_type": "act",
+      "created_at": "2026-09-03T01:56:57.534299+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:5",
+      "source_path": "act-5",
+      "original_position": 5,
+      "original_parent_id": null
+    }
+  ],
+  "queried_at": "2026-09-12T05:27:20.949562+00:00",
+  "matrices_hash": "d0e07891a5c201ccfd7f70c9414f1fb5",
+  "working_map_hash": "e36c24ec64ca98d6666b941720413c40",
+  "other_snapshots_hash": "cc7e25bee0158bdc6afa7c9b6fe00da5"
+}

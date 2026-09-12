@@ -1,0 +1,800 @@
+A1-CH4-SC3-RESTART-D1 — THE CAUSAL LIMIT
+단일 최종승인·실제 반영 전달 파일 / APPROVED HANDOFF H02
+D1 검토안 작성일: 2026-09-11
+H02 최종승인 전달서 작성일: 2026-09-11
+영문 문안 버전: D1 / 전달서 버전: H02 — D2를 생성하지 않음
+현재 문안 상태: APPROVED — FINAL MANUSCRIPT
+문안 최종 승인: GRANTED — 사용자 요청에 따른 D1 전체 확정
+작업본·기존 Reader DB 반영: AUTHORIZED — 지정 대상·사전조건·보존 범위에 한함
+실제 DB 반영 요청: PROCEED UNDER THIS H02 — 요청란 및 제8·9절 참조
+H02 작성 중 원격 DB·Reader 조회·변경: NOT PERFORMED
+실제 저장 완료·기술 화면 확인: NOT VERIFIED BY THIS HANDOFF
+사용자 localhost 최종 정독: PENDING — DB 반영 이후 단계
+Notion·Git·배포: NOT PERFORMED / NOT AUTHORIZED BY THIS HANDOFF
+
+0. 현재 효력 — 문안 최종 확정 및 기술 담당자 실제 반영 지시
+
+사용자의 현재 대화 요청 “최종 승인본을 제공해줘”에 따라 A1-CH4-SC3-RESTART-D1의 영문 본문 전체를 변경 없이 최종승인본으로 확정한다. 이 H02에는 문안 최종 승인, 지정 작업본 저장 및 localhost가 사용하는 기존 Reader 원격 DB의 해당 Scene 반영 승인과 실제 실행 요청을 함께 기록한다. 별도의 DB용 승인 파일은 필요하지 않다.
+
+0.1 요청란 — 기술 담당자에게 전달하는 실제 실행 지시
+
+「The Causal Limit」의 A1-CH4-SC3-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고하십시오.
+
+위 문장은 검토용 예시나 미발효 양식이 아니라 이번 최종승인 전달서의 실제 요청이다. 기술 담당자는 대상 식별·사전 원문 대조·기존본 보존 조건을 충족하면 지정 범위에서 실행한다. 동일한 착수 승인을 반복 요청하지 않는다. 실제 대상 불명확·설명되지 않는 원문 차이·부분 반영·기존본 보존 불가·인증/권한 오류가 발견되면 해당 단계에서 중단하고 구체적인 근거를 보고한다. 동일 승인본이 이미 양쪽 저장 계층에 정확히 반영되어 있으면 중복 쓰기 없이 검증만 진행한다.
+
+파일 작성은 DB 실행 완료가 아니다. 이번 H02 전환은 실제 제공된 로컬 DRAFT를 읽어 지시사항의 승인 상태를 갱신하고, 저장한 최종 TXT의 영문 본문을 다시 추출해 D1과 바이트 단위로 대조하는 작업이다. 원격 DB·Reader·Notion·Git·배포는 조회하거나 변경하지 않았다. 기술 담당자의 실제 실행 결과와 사용자의 localhost 최종 정독은 각각 별도로 기록한다.
+
+0.2 본문과 원천·편집 기록의 보존
+
+기준 DRAFT: A1-CH4-SC3-RESTART-D1_COPY_ALL.txt
+기준 DRAFT 전체 크기: 49,201 bytes
+기준 DRAFT 전체 SHA-256: d8d4c5557018f5cc76239b180299b193feeabda3b4c4b769a7d53f520229ba4d
+기준 DRAFT는 변경 없이 보존한다. H02의 마커 사이 본문은 이 D1 본문과 정확히 같은 바이트다. 새 문장·문장부호·수식·문단 경계를 생성하지 않는다. H02는 전달서 개정이며 영문 문안은 D1이다.
+
+제1–7절은 H01의 대상·앞뒤 경계·원천·독해·실질 변경·핵심 문구·문학적 보완·과학적 확인 한계·후속 연속성 과제·D1 검증값을 바이트 단위로 그대로 보존한다. 해당 절의 “이번”, “제안”, “현재 D1” 및 과거 독해·외부 참고·PDF 렌더링 기록은 H01 편집 당시 기록이다. 이번 H02에서 새로 원문 PDF·외부 자료·현행 DB를 조회한 것으로 소급하지 않는다. 현재 승인 효력은 제0·8·9절에 따른다.
+
+이번 최종 확정은 D1의 G/R/O/X 구분, 조건부 약 3광년 해석, 과거 광학 수신 시각과 발원 시각의 분리, 특정 사건 쌍에 대한 공간꼴 조건과 그 불확실성 한계, 국소 제어의 과거 이력 의존성 미검증을 모두 유지한다. 문안 승인은 실제 천문자료의 결합 불확실성·인과 경로·국소 제어 재현성이 검증되었다는 뜻이 아니다. 현재부터 9.6년이라는 확정 카운트다운을 복원하지 않고, 다른 Scene의 거리·시간·수치를 일괄 수정하지 않는다.
+
+ACT 2 도입의 Sarah 체류기간 “Four days” 등 제6절의 후속 과제도 해결된 것으로 표시하지 않는다. Denver의 실제 도착·실험·예산·계약을 이 장면에 새로 추가하지 않는다. 네 Denver objective는 승인된 실험 목표이며 달성된 결과가 아니다.
+
+사용자와 편집 담당자가 문장·내용·문체·인물·과학적 해석을 결정한다. 기술 담당자는 최종 승인 본문을 바꾸지 않고 정확 저장·Version 연결·이력 보존·독립 재조회·localhost 기술 확인을 담당한다. 기술 검증을 이유로 승인 영문을 임의 교정하지 않는다. 본문 변경이 필요하면 별도 문안 수정으로 제시하고 사용자 승인과 새 본문 해시·경계를 확정한다.
+
+1. 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+구간: ACT 1: THE RETURNING SIGNATURE
+Chapter: Chapter 4 — The Rupture Front
+Scene: Scene 3 — The Causal Limit
+문안 ID: A1-CH4-SC3-RESTART-D1
+본문 언어: English
+검토·기술 전달 언어: Korean
+
+직전 Scene: ACT 1 / Chapter 4 / Scene 2 — The Calculus of Rupture
+직전 문안: A1-CH4-SC2-RESTART-D1 / APPROVED H02
+직전 승인 파일: A1-CH4-SC2-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 크기: 66,900 bytes
+전체 SHA-256: 9fe550a69378365144ab6352e9a62e413c5bc2ebe51f48c5f0813b7e53c12901
+본문 크기: 21,947 bytes / 3,307단어 / 248블록 / 독립 수식 7개
+본문 SHA-256: df85ad6a379e7f6b0974fb13b475c6c2039997fe6a1acb21af73e87ac0fa4d37
+직전 마지막 문장: He left the calendar field empty and began listing what the first machine would have to measure.
+
+현재 D1 첫 문장: Arthur Sterling's objection arrived at 05:52 the next morning.
+현재 D1 마지막 문장: The second was why he was going to Denver.
+
+직후 Scene: ACT 2: THE IMPOSSIBLE INVESTMENT / Chapter 1 — The Predator of Logistics / Scene 1 — The Man Who Owns Delay
+역사적 첫 문장: Denver appeared beneath Ian as a problem in scale.
+현재 장면은 ACT 1의 마지막 Scene이다. 다음은 ACT 2의 도입부이며 이번 파일은 그 Scene을 수정하거나 포함하지 않는다.
+
+기술 적용 배경 참조 — 이번 원격 실측 아님:
+Supabase project: khanyong_projects / iklsghevdtqqkjuaympc
+작업 Snapshot: B1_v1.1_STRUCT_DRAFT
+Snapshot ID 참고: 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+Reader document 참고: quantum-vibration-novel-en-act-4
+Reader Scene ID 참고: 52902ef2 — 직전 Scene의 사용자 제출 반영 보고에 나온 후방 경계 식별자일 뿐, 이번에 재조회하지 않음.
+관계형 Scene UUID·실제 source_path·Chapter UUID·Reader JSON 배열 경로: NOT QUERIED
+현행 양쪽 DB 원문·Version·매핑·본문 해시·집계: NOT QUERIED
+
+위 참고값에서 내부 배열 인덱스나 UUID를 추정하지 않는다. 최종 승인 후 기술 담당자는 제목·실제 부모 계층·ID·저장된 원문·앞뒤 경계를 함께 대조한다. 직전 Scene의 ID·apply.sql을 사용하지 않는다.
+
+2. 원천과 독해 전사
+
+2.1 주원문
+표시명: The Resonance of Space20260828_1559.pdf
+실제 로컬 사본: The Resonance of Space20260828_1559(1).pdf
+PDF 전체: 2,058,930 bytes / 1,487 pages
+PDF SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b
+원문 범위: 인쇄 p442의 [Scene 3: The Causal Limit] 다음부터 p461의 마지막 문장까지.
+PDF viewer p443–462 / 0-based 442–461.
+다음 장면 시작: 인쇄 p462 / PDF viewer p463.
+
+현재 Scene 전체를 추출하여 읽었다. 인쇄 p442–463을 렌더링하여 현재 Scene과 다음 도입부의 조판을 확인했고, 다음 Scene의 도입 텍스트는 p466까지 확인했다. 두 수식의 형태와 분모 분리, 읽히지 않는 연산자를 화면과 대조했다. OCR을 사용하지 않았다. PDF 원파일은 변경하지 않았다.
+
+일부 과거 첨부에 만료 안내가 있었지만, 이번에 필요한 주원문 PDF와 직전 승인 TXT는 실제 로컬 파일로 확보했다. 이번 편집을 위해 재업로드가 필요한 상태는 아니다. 확보하지 않은 과거 파일까지 전수 재검토했다고 주장하지 않는다.
+
+2.2 독해용 전사 — 운영 DB 원문이 아님
+페이지 번호·제목 제외 원시 추출:
+20,723 bytes / 595개 추출 블록 / 공백 토큰 2,953개
+SHA-256: 8fe0504687387d1794fcdd6b3cd9ef149cf58f895b300d5d6d0bbbf604a37a5f
+
+독해용 전사:
+20,781 bytes / 594개 독해 블록 / 독립 수식 2개
+2,953단어 — 독립 $$ 토큰 제외 / 전체 공백 토큰 2,957개
+SHA-256: 5ab5d6ab343b319755363017a160ba951eeeef0fe1e2750c02aadaa51690a750
+
+처리 내역:
+- 문단 내부 조판 줄바꿈을 공백으로 연결했다. 서로 다른 서사 문단을 독해 단계에서 합치지 않았다.
+- recon-/structed, infrastruc-/ture, bound-/ary의 세 줄끝 분철을 연결했다.
+- 합자 ﬀ 한 곳을 ff로 전사했다.
+- 거리 수식과 retarded-time 수식을 LaTeX로 전사했다. 별도로 추출된 분모 c를 해당 분수에 포함하여 산문으로 중복 계수하지 않았다.
+- 원시 182번 추출 블록의 DETECTABLE ONSET과 PHYSICAL ONSET 사이 연산자가 U+FFFF로 추출됐다. 렌더링으로도 원래 기호를 확정하지 못하여 독해 전사에는 [UNREADABLE_OPERATOR]라고 남겼다. D1의 ≠는 문맥에 따른 명시적 편집 선택이다.
+- 독해 전사에서는 원문의 곡선형 따옴표를 유지했다. 새 D1은 기존 승인 원고와 같은 straight-quote 방식으로 작성했다. 이 변경을 운영 원문의 자동 정규화 승인으로 사용하지 않는다.
+- 독해용 단어 수와 블록 수는 PDF 조판·전사의 산물이다. 현행 DB 본문 계수, paragraph Version 수, 사전 SHA-256으로 대신하지 않는다.
+
+2.3 기준의 우선순위
+직전 APPROVED H02의 문안과 그 안의 연속성 제한을 현재 장면에 승계했다. 이번에는 위 H02를 직접 읽고 본문·전체 파일 해시를 확인했다. 그 전달서가 인용한 선행 장면의 모든 원파일을 새로 전수 검사했다는 뜻은 아니다.
+
+기존 영문원고통합검증가이드라인의 관측·추론·모형·미확립 구분, 과잉 반복 압축과 인물 행동을 통한 감정 표현 원칙을 참고했다. 과거 전역 감사의 Scene별 exact-text 자산 전체 원본을 이번에 확보하여 교차 감사한 것은 아니다. 제5절의 ‘유지한 핵심 문장’은 실제 원문에서 확인한 보존 문구이며, 새 공식 보호 레지스트리 등록이 아니다.
+
+2.4 외부 참고 — 일반 개념만 확인
+[R1] David Tong, General Relativity, Section 1, A Particle in Minkowski Spacetime.
+https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S1.html
+평탄한 시공간 근사에서 시간꼴·공간꼴·빛꼴 분리와 광속 경계의 의미를 확인했다. 현재 Scene의 부등식은 이 근사의 조건을 풀어 쓴 편집상 명시화다. 소설 속 실제 곡률·전역 위상·전체 경로를 계산한 것이 아니며, A-173과 Geneva의 결합 불확실성을 수치적으로 검증하지 않았다.
+
+[R2] NASA/JPL NAIF, Aberration Corrections Required Reading.
+https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/req/abcorr.html
+수신 시각과 유한한 빛 이동시간을 고려한 시각, 기하학적 위치와 관측되는 위치의 구분을 참고했다. 여기서 R을 배경 광원의 발광점이 아닌 가정된 전경 왜곡 영역으로 한정하는 것은 직전 승인본을 승계한 편집이다. 실제 SPICE 계산·새 천문 측정·광경로 적분을 수행하지 않았다.
+
+사용자 논문 전체, 초광속 연결의 상대론적 완성, 전선의 존재·도달시각·물질 효과를 새로 검증한 작업이 아니다. 외부 자료를 소설의 허구적 분석 결과를 입증하는 근거로 사용하지 않는다.
+
+3. 장면 기능과 사건의 보존
+
+핵심 변화:
+Ian은 제네바를 천문학적 현상의 ‘씨앗’이라고 부르는 데 필요한 보이지 않는 인과 경로를 인정한다. 그것이 불확실하다는 이유로 모든 행동을 멈추는 대신, 기원을 완전히 알지 못해도 정당화할 수 있는 가장 작은 국소 재현 실험을 선택한다. 그의 목적은 여전히 불확실성을 줄이는 것이며, 모형을 포기하거나 시리즈 전체의 통제욕을 극복하지 않는다.
+
+원문 사건 순서:
+05:52 Sterling의 G/R/O/X 도식과 통화
+→ R–O 관측·G–R 인과 경로·PTA 관측의 차이
+→ 독립된 단말을 Hidden Node 밖으로 옮김
+→ 8분 뒤 Amsterdam의 Sarah 합류, 지연된 미국행 항공편
+→ 조건부 거리와 과거 광학 수신 시각을 통한 retarded-time 해석
+→ 빛원뿔, 통상적인 두 사건 간 신호의 제약
+→ 미확립 비국소 연결·공통 원인·더 이른 영향의 대안
+→ seeded 문장의 재작성
+→ 원인 규명과 제어 실험의 구분
+→ 관측/검증된 비교 5항목, 모형 4항목, 미확립 8항목
+→ Denver·Vance·Aris 대화, 고진폭 물질 영향 제한
+→ Sarah의 탑승과 통화 종료
+→ Sterling과 최소 실험·금속에 관한 마지막 대화
+→ 개인 노트 CAUSAL LIMIT
+→ 정오 Marovic와 불확실한 위험·긴 제작시간·지출의 대화
+→ 원래 cartridge는 Coats에 남기고 검증된 연구 사본과 서류를 준비
+→ 컴퍼스, 국소 metrology 재생, 네 Denver 시험 목표
+→ 17:18 택시·Coats 출발
+→ 시작 원인을 모른다는 문장과 국소 반응을 바꾼 개입을 안다는 문장.
+
+05:52, 17:18, Sarah의 8분 뒤 합류, 정오 Marovic, 같은 오후의 포장 순서는 유지했다. 전후 장면에 필요한 실제 Denver 도착, 예산 승인, 계약 체결, 장비 시험을 이번 Scene에 앞당기지 않았다.
+
+4. 실질적인 편집 변경 — 단순 압축과 구분
+
+4.1 실선 R–O도 모든 경로를 실측했다는 뜻은 아님
+원문 G/R/O/X와 실선·파선·점선 구조를 유지했다. 다만 ‘We measured R to O’ 뒤에, 실제 관측은 수신한 빛의 각도 변위이고 R의 국소화·거리·빛이 왜곡을 얻은 영역은 해석이라는 제한을 추가했다. 더 멀리 있는 배경 광원을 약 3광년 위치의 발광체로 옮기지 않는다. PTA는 별도 timing observable이지 동일 광경로나 G–R 전파를 재측정한 것이 아니다.
+
+도입의 ‘Not as an email. As a diagram.’은 암호화 첨부로 도식을 받는 사건을 부정하지 않도록 ‘attachment contained no letter’로 압축했다. 전달 수단을 새로 확정하지 않았다.
+
+4.2 빛원뿔의 조건과 불확실성 범위
+원문의 D≈3.020±0.010 ly는 직전 승인본에 맞춰 조건부 약 3광년으로 표현했다. T0+3.04 years는 오래된 첫 robust optical reception 시각으로 유지하며 현재 날짜나 onset으로 사용하지 않는다.
+
+유지·정리한 식: t_R ≈ t_obs − D/c.
+추가한 식: c|t_R−T0| < D.
+
+두 번째 식은 원문의 45도 인과 도식을 명시적으로 정의한 조건이다. 축을 광년·년으로 정해 같은 빛속도 척도를 쓴다는 설명을 넣었다. 통상적 전파와 평탄한 시공간 근사를 전제로 하며, 곡률이 큰 전역 시공간이나 미검증 비국소 위상 경로에 자동 적용하지 않는다.
+
+원문의 ‘거의 같은 T0에 있는 두 점’이라는 예시를 보존했다. 그러나 한 대표값 도식이 결합 불확실성 전체의 인과 배제를 증명한 것처럼 읽히지 않도록 ‘Across the whole uncertainty range?’라는 반론을 추가했다. 현재 자료에는 이를 새로 확인할 확률분포·경로·공분산이 없으므로 새로운 통계적 배제율을 만들지 않았다.
+
+D1의 제외 대상은 위 공간꼴 조건을 만족하는 ‘G의 T0 사건과 R의 선택된 원격 사건’ 사이의 통상 신호다. R의 전체 과거나 더 이른 신호·공통 원인을 통째로 제외하지 않는다. 유사한 epoch가 곧 물리적 동시 발생을 증명하는 것도 아니다.
+
+4.3 detectable state와 물리적 onset
+FIRST DETECTABLE STATE ≠ PHYSICAL ONSET을 사용한다. 원문의 읽히지 않는 연산자는 ≠로 편집 선택했고, onset이라는 단어를 반복해 첫 관측을 기원으로 승격하는 것을 피했다. PTA 감도가 낮아지는 과거는 후보가 존재하지 않았다는 증명이 아니다. 더 이른 R의 영향이 통상적인 속도로 G에 도달할 가능성은 원문대로 유지한다.
+
+원문의 ‘nulls에서 less likely’는 선호 원인이 참일 사후확률로 읽히지 않게 tested nulls에서 재현하기 어렵다는 수준으로 표현했다. 새로운 확률·오차·사건 시각은 만들지 않았다.
+
+4.4 seeded의 미확립은 이미 직전 Scene에서 알고 있음
+직전 승인본에서 Ian은 이미 preferred model이라고 한정했다. 이번 장면에서 처음 모형이라는 말을 배운 인물로 되돌리지 않는다. 그는 미확립을 알면서도 목록 첫 줄에 Geneva를 놓았고, 이번에는 그 주장의 구체적인 인과 비용을 적는다. 원문의 ‘지우고 다시 쓰기’는 이전 문장을 읽을 수 있게 취소선으로 남기는 행동으로 바꿨다.
+
+4.5 출발 원인을 모르고도 시험할 수 있다는 것과 과거 이력 무관성은 다름
+원문은 counter-field가 local geometry에 반응했으므로 history에 반응하지 않았다고 설명한다. 한 사건에서 이것은 분리 검증되지 않았다. D1에서는 더 작은 실험을 시작할 근거는 남기되, 유사한 관측 trace가 언제나 같은 제어 가능한 상태를 뜻하지는 않고 history dependence를 무시할 수 없다고 명시했다.
+
+Sprinkler 비유는 원문대로 남기지만 다른 상태에서 제어가 작동한다는 증거는 아니라는 짧은 반론을 붙였다. ‘We protect against an observable state, not a preferred history.’는 시험 설계의 원칙이지 물리적 memorylessness의 증명으로 쓰지 않는다.
+
+‘Geneva가 원인이 아니면 전체 보호계획도 바뀌지 않는다’는 포괄적 답 대신, 첫 실험의 필요는 유지되지만 inward branch가 틀리면 행성 규모 보호 구조는 잘못일 수 있다는 원문의 두 번째 제한을 앞의 답과 일관되게 연결했다. 재현성과 이후 보호효과는 시험 과제다.
+
+4.6 세 목록의 증거 등급
+WHAT HAS BEEN OBSERVED를 MEASUREMENTS AND TESTED COMPARISONS로 바꿨다. 5개 항목의 기능은 유지한다. 한 관측·특정 모형하 비교·다른 관측망을 전부 직접 observation으로 승격하지 않는다.
+- 제네바 국소 계측, leading growth 중단, 남은 finite residual.
+- 천문학적 구조의 부분적·모형 조건부 양립.
+- PTA의 별도 관측 사슬과 남은 reference dependence.
+- 광학/제네바 transport와 PTA의 공간 loop 미확립.
+
+모형 4항목, 미확립 8항목도 유지했다. 제한된 fit의 약 0.02c 오차는 거리/전파 해석까지 포함한 전체 오차가 아니다. 원문의 '~9.6 years from present'를 복원하지 않았다. launch history·path·front-speed law가 있어야 하는 계산으로 남기고 calendar field는 비워 둔다. 후속 장면의 다른 수치를 자동 교정하지 않는다.
+
+4.7 물질 영향과 국소 실험의 의미
+미관측 고진폭 branch를 이미 나타난 재앙으로 서술하지 않는다. 분자·원자·핵 붕괴를 주장하지 않는 원문의 제약은 보존했다. 자유낙하 궤적의 차이가 구속된 구조물에 하중을 줄 수 있지만 재료·경계조건·크기를 알아야 한다는 표현은 직전 승인본에 맞춘 구체화다. 관측된 피해를 확보하지 못했다는 것과 모든 영역에 피해가 없었다는 전수 측정을 구분한다.
+
+국소 intervention·잔차 변화가 다음 실험의 근거다. astronomy cancellation, 전체 ontology, 같은 모형이면 어디서든 작동하는 shield를 입증한 것이 아니다.
+
+4.8 위험을 근거로 움직이는 것과 진실 확정
+원문의 ‘Capital could move long before proof. Science could not.’라는 절대적 대립을 바꿨다. Vance의 지출 결정과 Ian의 실험 제안은 완전한 원인 규명 이전에도 가능하지만, 둘 다 위협의 측정 확률을 만들어내지 않는다. 임의의 probability×consequence 수치나 예산·계약을 추가하지 않았다.
+
+4.9 반복·시간·컴퍼스
+같은 단문을 Yes/No/Good으로 재확인하는 반복은 줄이고 중요 교정과 선택 앞뒤에는 짧은 문장을 남겼다. 설명·내면은 조금 긴 문단으로 합쳤다. 새 문단 경계는 D1의 편집 결과이며 향후 기술 담당자가 다시 분할할 수 없다.
+
+원문의 ‘three weeks of evidence’, 정확한 ‘three years earlier/for three years’는 앞선 승인본의 길어진 연구시간을 되돌리지 않도록 제거·완화했다. 새로운 연령이나 달력 날짜를 부여하지 않았다.
+원문의 ‘compass had not been used in months’는 직전 승인본에서 그 도구를 다룬 사실과 맞지 않아, 전날 요구조건 옆의 컴퍼스를 넣는 행동으로 바꿨다.
+모든 외부 의존성이 처음 생기는 것처럼 서술하지 않는다. Marovic·PTA·중앙 archive의 도움은 이미 있었고, 이제 물리적 제작자·공장·재료·자본 의존이 더해진다.
+
+5. 유지한 핵심 문구와 새 문학적 보완
+
+다음은 실제 원문에서 확인해 D1에 유지한 핵심 문구다. 따옴표의 ASCII 표기는 새 D1의 조판 선택이며 원시 PDF 글리프 전체의 byte identity 주장이 아니다. 별도 보호 자산 레지스트리의 전수 확인은 수행하지 않았다.
+
+Which arrow have you measured?
+I like things you can't hide assumptions inside.
+But do not call the extraordinary term free.
+No mechanism for such linkage has been observed.
+We protect against an observable state, not a preferred history.
+So we build the smallest experiment that distinguishes control laws before we build a shield.
+You need their metal.
+The NGC had selected a control law. It had not selected an ontology.
+Structural correspondence does not define a causal arrow.
+No planetary architecture until local physics survives adversarial hardware testing.
+I don't know what started it.
+I know what changed it.
+The first sentence was science.
+The second was why he was going to Denver.
+
+네 Denver objective는 원문의 문구를 그대로 유지했다. 각각 목표이지 이미 달성한 결과가 아님을 D1에서 명시한다.
+
+새 문학적 보완 — 원자료에 있던 사건·관측으로 주장하지 않음:
+- Ian은 자신이 preferred model이라고 이미 한정했는데도 Geneva를 첫 줄에 놓았음을 인식한다.
+- 구조적 대응은 그대로인데 자신의 가장 짧은 설명에서 화살표가 사라졌다는 내면.
+- 지운 seeded 문장을 알아볼 수 있게 남기고, 그 한 단어보다 긴 미확립 조건을 적는 행동.
+- 고진폭 위험을 unknown으로 옮겨도 가능성 자체가 사라지는 것은 아니라는 자각.
+- Sterling이 더 싼 이유로 틀렸기를 바랐지만, 그의 도식을 Denver에 함께 가져가는 선택.
+- Marovic 통화 뒤 conditional intercept보다 실험 목표를 자료 첫머리에 배치.
+- 연구 사본을 넣고 원래 cartridge는 남아 있는지 다시 확인하는 행동. 기존 custody 사건을 보완할 뿐 신규 원자료를 만든 것이 아니다.
+- 앞밤 요구조건 옆의 컴퍼스를 챙기되 새 원을 그리지 않음.
+- 실험목표의 마지막 줄을 Sarah가 좋아할 것을 알면서 먼저 저장함.
+- 실험실 문을 확인하고 택시로 내려가는 동작, 가방을 자신과 함께 두는 선택.
+- 결말의 두 노트 문장 앞에 ‘Sector Four, the measured local response’라는 범위를 명시. 우주적 기원을 알고 바꿨다는 뜻으로 읽히지 않게 함.
+
+Ian은 불확실성을 완전히 받아들이거나 통제욕을 극복하지 않는다. 결과가 목록을 줄여주기를 원하지만, 현재 자료가 그 결말을 보장하지 않는다는 것을 기록한 채 움직인다. 원문 마지막 두 노트 문장과 마지막 두 서술 문장은 유지한다.
+
+6. 후속 연속성·미해결 과제
+
+6.1 즉시 후속
+ACT 2 / Chapter 1 / Scene 1 — The Man Who Owns Delay.
+원문 첫 문장: Denver appeared beneath Ian as a problem in scale.
+Denver의 실제 도착, Atlas campus, Vance·Aris의 장비/자금 평가를 이번 Scene으로 가져오지 않는다. 다음 원문의 DENVER TEST OBJECTIVE와 ‘Do not confuse capital with validation.’은 이번 Scene의 제한된 목표와 연결한다.
+
+6.2 Sarah의 Four days
+다음 Scene의 인쇄 p465에서 Sarah는 Denver에 온 지 ‘Four days’라고 답한다. 현재 Scene은 같은 날 아침 Amsterdam에서 Sarah가 탑승하고 Ian이 17:18에 택시로 출발하는 흐름이다. 두 문장 사이 전체 여행 일정이 없으므로 여기서 모순이 확정됐다고 단정하지 않는다. 다만 그 차이를 설명할 경유·체류·날짜 전환은 원문에서 현재 확보된 구간에 없으므로, 다음 Scene 편집에서 확인해야 한다. 이번에는 3일 지연이나 다른 출국일을 임의로 만들지 않고 그 대사도 몰래 수정하지 않았다.
+
+6.3 인과와 시각
+약 3광년의 조건부 해석, 관측 수신 시각, sampled remote state, onset, launch와 현시점은 구분한다. 공간꼴 예시에 대한 통상 신호 배제는 전체 원격 현상의 과거를 배제하지 않는다. 전체 불확실성을 관통하는 배제 검증은 새 원자료·모형 명세가 필요하며 본문 승인으로 완료되지 않는다.
+후속의 9.6년·9.5년·T0+3.5·3.020±0.010 ly 재사용은 별도 점검 대상으로 남긴다. 이번 파일이 일괄 교체 스크립트를 승인하지 않는다.
+
+6.4 작은 실험과 본권의 한계
+아직 Denver 실험은 시작되지 않았다. 광학 delay line, Test Fourteen, 큰 하중 실험, CICC, 다중 노드, 행성 방어·국소 무오류 제어를 성공으로 선행 확정하지 않는다. 기술적으로 별도 승인된 저장 구조나 기존 P0 보안 작업을 소설의 새 사건으로 섞지 않는다.
+근본 원인, 비국소 인과 경로, 결정론적 ontology는 미확립이다. 원문의 retained phrases와 무관하게 실제 동등한 상태에서 다른 제어법을 비교하는 일은 다음 단계다.
+
+7. D1 검증값
+
+원문 독해 비교: 2,953단어
+D1: 2,522단어
+감축: 431단어 / 약 14.60%
+전체 공백 토큰: 2,526개 — 독립 $$ 토큰 4개 포함
+콘텐츠 블록: 197개
+산문·대화·문서·표시 블록: 195개
+독립 수식: 2개
+수식 위치: 34·39번 — 1-based
+본문 크기: 16,167 bytes
+본문 SHA-256: 5cecd7602d1eaf5cdb288951c8748eb48143f3afce0642eaee4b2dc124d68de5
+인코딩: UTF-8, BOM 없음
+개행: LF
+블록 구분: LF LF
+본문 끝: LF 1개
+문자형 backslash-n-backslash-n 문단 구분자: 없음
+
+수식 1: t_R ≈ t_obs − D/c. 원문의 retarded-time 관계를 유지하고 sampled foreground region의 시각으로 한정한다.
+수식 2: c|t_R−T0| < D. 원문 도식의 공간꼴 조건을 추가로 명시한다.
+기존 거리 수식은 본문의 ‘about three light-years’ 조건부 설명으로 이동했다. 독립 수식 개수가 우연히 2개로 같아도 두 수식이 모두 원문 그대로라는 뜻은 아니다.
+
+2,953단어는 독해 전사의 계수이지 현재 DB의 단어 수가 아니다. 197개는 새 D1 블록 수이지 신규 DB Version 197개를 만들라는 지시가 아니다.
+
+8. 승인된 저장·검증 규칙 — 지정 Scene 실제 반영 지시 발효
+
+8.1 본문 추출
+본문으로 저장할 것은 파일 마지막의 독립된 시작 마커 다음 LF부터 독립된 끝 마커 직전까지다. 첫 문장 앞에 빈 줄을 추가하지 않고 마지막 문장 뒤 LF 1개를 유지한다. 본문 내부 문단·대화·시간·숫자·화살표·라벨·수식은 그대로 보존한다. 제목·이 문서의 설명·승인문·마커를 Reader 본문에 넣지 않는다.
+
+8.2 대상·기존본 대조
+실행 시점에 실제 부모 계층·Chapter와 Scene 제목·ID·현재 양쪽 전체 원문·앞뒤 경계·이미 적용된 동일 문안 여부를 확인한다. PDF 독해본 SHA를 DB precondition으로 사용하지 않는다. Reader와 작업본의 차이는 과거 승인된 Canon/구조 이력으로 정확히 설명되는 범위만 분리 기록하고 각 원상태를 보존한다. 설명되지 않는 차이·대상 중복·부분 적용이면 덮어쓰지 않고 구체적 차이를 보고한다.
+
+8.3 보존·Version
+변경 전 작업본 매핑과 Reader Scene 전체를 각각 보존한다. 잠긴 기준본·과거 Version·lineage·publicationHistory를 소급 변경하지 않는다. 같은 문구라도 다른 발화·문맥의 문단을 임의로 동일 Unit으로 처리하지 않는다. 문맥상 같은 기존 버전은 재사용하고 변경된 승인 블록에만 필요한 새 Version과 계보를 만든다. 삭제·합쳐진 기존 매핑의 제외와 실제 삭제를 구분한다. 새 본문을 기존 단위 개수에 맞춰 자르지 않는다.
+
+기술 계보는 저장 위치·교체·병합의 이력이며 저자가 실제로 그 문구에서 파생해 썼다는 문학적 단정이 아니다. 범위 밖 Scene의 Unit이나 이미 실행된 SQL을 끌어오지 않는다. 전체 작업본 체크포인트를 만들더라도 그것을 전체 시스템 백업으로 부르지 않는다.
+
+8.4 원문과 전송 payload
+SQL/전송 payload 생성 시 원본문의 바이트를 먼저 대조한다. 특히 문자열 치환 때문에 $$가 $로 바뀌지 않도록 처리하고 모든 수식 블록을 검증한다. 통과하지 않은 payload를 원격에 실행하지 않는다. 자동 줄바꿈·스마트 따옴표·Unicode 정규화·마크다운 escape 추가·문단 합치기를 금지한다.
+
+8.5 트랜잭션과 실행 범위
+기술 담당자는 현행 보호 trigger와 대상 구조를 확인하고 제한된 잠금·사전조건·원자적 갱신·기존본 보존을 적용한다. 시험 및 실행에 필요한 SQL은 해당 Scene용으로 검토한다. 다른 작업의 apply.sql, P0/Gateway/Recovery/Exact Import SQL을 실행하지 않는다.
+하나의 실패를 이유로 스키마·권한·RLS·인증·키·트리거를 풀지 않는다. rollback 시험이 있다고 모든 외부 부수효과가 되돌아간다고 단정하지 않고 실제 쓰기 경로의 영향 범위를 사전에 확인한다.
+
+8.6 커밋 후 독립 재조회
+작업본의 포함 블록과 Reader의 실제 본문 블록을 각각 순서대로 읽고 LF LF로 이어 마지막 LF 1개를 붙인다. 두 재구성 원문 모두 승인 원문과 바이트 단위로 대조한다. hash를 맞추기 위한 사후 정규화는 하지 않는다.
+검증 기준: 197블록 / 2,522단어 / 전체 토큰 2,526 / 16,167 bytes / 수식 34·39 / 제7절 본문 SHA.
+실제 Reader Version 연결, 기준·부모 관계, 대상 밖 본문·제목·매핑·역사적 기록 보존과 checkpoint를 독립 재조회로 확인한다. 확인하지 못한 전역 범위를 PASS로 확대하지 않는다.
+
+8.7 localhost 확인의 순서
+실제 DB 반영 → 독립 재조회 → localhost 기술 확인 → 사용자 최종 정독.
+사용자가 화면에서 최종본을 보려면 Reader DB 반영이 먼저 필요하다. 이 H02는 문안 최종 확정과 지정 Scene의 실제 반영 지시를 포함한다. 아직 사용자 화면 검수가 없다는 이유로 승인된 DB 반영을 보류하지 않는다. 파일 저장이나 관계형 작업본 갱신만으로 끝내지 않고 localhost가 실제로 읽는 기존 Reader의 해당 Scene까지 반영한다.
+
+화면 확인:
+- 직전 He left the calendar field empty and began listing what the first machine would have to measure. 다음의 올바른 Chapter/Scene 경계.
+- 승인 첫 문장, G/R/O/X 독립 라벨과 Which arrow have you measured?
+- 독립 수식 34·39의 분수·아래첨자·절댓값·부등호. 원시 $$가 그대로 노출되지 않는지.
+- 조건문과 G→R / R→G 라인, FIRST DETECTABLE STATE ≠ PHYSICAL ONSET의 ≠·화살표 표시.
+- MEASUREMENTS AND TESTED COMPARISONS의 5항목, MODEL-INFERRED의 4항목, UNKNOWN의 8항목.
+- DENVER TEST OBJECTIVE와 OBJECTIVE 1–4, No planetary architecture… 문장.
+- 마지막 두 노트 문장, 마지막 The second was why he was going to Denver., 다음 ACT 2/Chapter 1/Scene 1 첫 문장.
+
+화면 단어 수는 다른 Scene과 $$ 토큰을 포함할 수 있으므로 본문 승인 통계와 비교 범위를 분리한다. [v1] 같은 반영 배지는 사용자 최종 검수 완료 표시가 아니다.
+
+브라우저 세션 문제로 화면 확인이 실패하면 화면 검수만 PARTIAL로 기록한다. 정확히 저장된 본문을 자동 복원하거나 중복 반영하지 않는다. 인증 복사·새 토큰 발급·공유 범위 확대를 화면 검수의 우회 수단으로 사용하지 않는다. 원격 Reader를 바꾼 뒤 별도 배포가 없었다는 이유만으로 외부 독자에게 비공개라고 단정하지 않는다.
+
+8.8 중복 적용과 종료 상태
+동일 최종승인본이 이미 양쪽에 정확히 저장됐다면 새 Version·lineage·checkpoint를 중복 생성하지 않는다. 실제 상태를 조회·검증하여 보고한다. 부분 반영은 임의 복구가 아니라 별도 원인 확인 대상이다.
+기술 종료 상태: 기술 반영 완료 / 사용자 localhost 최종 검수 대기.
+사용자 정독 전까지 FINAL USER ACCEPTANCE는 PENDING으로 남긴다. Scene·Snapshot 자동 잠금, canonical/current-release 변경, Git commit/push, main merge, 배포·Notion 갱신은 이 작업에 포함하지 않는다.
+
+9. 최종 승인 및 실제 반영 지시 — ACTIVE / APPROVED H02
+
+현재 문안: A1-CH4-SC3-RESTART-D1 / APPROVED.
+승인 본문: 아래 독립 마커 사이의 전체 영문 — 197블록, 2,522단어, 16,167 bytes.
+본문 SHA-256: 5cecd7602d1eaf5cdb288951c8748eb48143f3afce0642eaee4b2dc124d68de5
+
+9.1 최종 승인·실행 문구
+
+「The Causal Limit」의 A1-CH4-SC3-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고하십시오.
+
+9.2 승인 단계와 수행 범위
+
+문안 최종 승인: GRANTED.
+B1_v1.1_STRUCT_DRAFT의 지정 Scene 저장: AUTHORIZED — 사전조건 통과 후.
+localhost가 사용하는 기존 Reader 원격 DB의 지정 Scene 반영: AUTHORIZED — 사전조건 통과 후.
+해당 반영의 정확성을 확인하는 독립 재조회·localhost 기술 확인: AUTHORIZED.
+실제 저장 완료: 이번 파일 생성만으로 확정하지 않음.
+사용자 localhost 최종 정독·수용: PENDING — DB 반영 이후.
+
+허용되는 쓰기는 이 Scene의 승인 본문 저장, 필요한 Version·매핑·계보, 기존본 보존과 그 반영에 직접 필요한 publication 메타데이터·작업 Snapshot 집계 갱신에 한정한다. 새 집계를 위해 원고를 수정하지 않으며, 다른 Scene의 기존 매핑과 잠긴 이력은 유지한다. 현재 원격 구조를 확인하기 전 존재하지 않는 필드·함수·UUID를 가정하지 않는다.
+
+제목·다른 Scene·잠긴 이력의 소급 변경, 스키마·권한·RLS·인증·키·보호 trigger 변경, Gateway·Migration Baseline·Recovery·과거 실패 Import와 이미 실행한 apply.sql의 재실행, Git 커밋·푸시·main 병합·배포, Notion 갱신·공유 범위 확대, Scene·Snapshot 자동 잠금은 이 지시에 포함하지 않는다. 지정 Scene을 승인본 그대로 저장하는 절차와 과거 복구/Import 스크립트의 재개를 혼동하지 않는다.
+
+9.3 중단·재개·결과 보고
+
+대상과 전체 기존 원문을 대조하고 기존 적용 여부를 확인한 뒤 실행한다. 설명되지 않는 차이·부분 반영·인증/권한 문제·보존 불가가 있으면 해당 단계에서 중단하고 실제 차이를 보고한다. 이미 정확히 반영된 본문에는 새 Version·lineage·체크포인트를 중복 생성하지 않는다.
+
+본문 바이트 대조가 통과했으나 브라우저 세션이나 도구 문제로 화면에 도달하지 못했다면 화면 검수만 PARTIAL로 기록한다. 정확히 저장된 본문을 자동 복원하거나 재적용하지 않으며, 사용자 검수를 앞당겨 완료 처리하지 않는다.
+
+결과 보고에는 실제 Scene·Reader 식별자, 승인 본문과 독립 재조회 양쪽의 전체 대조, 본문/전달서 해시 구분, Version 재사용·생성·제외 매핑·부모 연결, 기존본과 대상 밖 내용 보존 범위, 실제 트랜잭션 시작과 독립 재조회 시각, localhost 확인 구간과 한계를 기재한다. 다른 Scene의 실행시각·체크포인트·집계를 복사하지 않는다. 기술 완료 상태는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 보고한다.
+
+10. H02 작성·검증 종료 기록
+
+D1 영문 본문: 기존 검토안과 바이트 단위 동일.
+H02 변경 범위: 파일 상단·제0절 승인/요청 효력, 제8절 실행 상태 문구, 제9절 활성 승인 지시, 제10절 작성·검증 기록.
+제1–7절: 기존 H01 텍스트 그대로 보존.
+기존 DRAFT 원파일: 변경 없이 보존.
+단일 최종승인 TXT 생성·마커 사이 본문 재추출 대조: COMPLETE.
+
+본문 검증 기준:
+전체 콘텐츠 블록: 197개.
+산문·대화·문서·표시 블록: 195개.
+독립 수식: 2개 — 34·39번.
+승인 단어 수: 2,522개 — 공백 구분, 독립 $$ 토큰 제외, 수식 내용 포함.
+전체 공백 토큰: 2,526개 — 독립 $$ 토큰 4개 포함.
+본문 크기: 16,167 bytes.
+본문 SHA-256: 5cecd7602d1eaf5cdb288951c8748eb48143f3afce0642eaee4b2dc124d68de5
+UTF-8, BOM 없음, LF, 블록 사이 LF LF, 끝 LF 1개.
+
+문안 최종 승인 및 지정 작업본·Reader 실제 반영 승인: GRANTED / AUTHORIZED.
+이번 H02 작성 중 원격 DB·Reader 원문/매핑/UUID 조회: NOT PERFORMED.
+이번 H02 작성 중 원격 DB·Reader 변경: NONE.
+실제 반영 완료 및 localhost 기술 확인: NOT VERIFIED BY THIS HANDOFF.
+사용자 localhost 최종 정독·수용: PENDING.
+Notion·Git·스키마·권한·배포 변경: NONE.
+천문자료·결합 불확실성·인과 경로·제어 재현 시험: 새로 수행하지 않음.
+H01에 기록된 PDF 독해·렌더링·외부 참고 검토: 당시 기록으로 보존; 이번에 재수행했다고 주장하지 않음.
+
+이 파일의 본문 SHA-256은 영문 원고만의 해시다. 지시사항을 포함한 파일 전체 SHA-256과 혼동하지 않는다. 최종 전달 TXT 전체 해시는 자기참조를 피하기 위해 파일 내부에 넣지 않고 저장 후 별도의 로컬 검증 기록과 응답에서 제공한다.
+
+영문 본문 시작 — 다음 독립 마커부터 읽기용 원고
+
+BEGIN MANUSCRIPT
+Arthur Sterling's objection arrived at 05:52 the next morning.
+
+The encrypted attachment contained no letter. Ian opened it in the upstairs network room at Coats Observatory: four points, connected by arrows.
+
+G — Geneva
+
+R — Remote anomaly region
+
+O — Earth observer
+
+X — Unknown
+
+R to O was solid, labeled Photons. G to R and R to G were dashed. Dotted lines connected X to both. Beneath them Sterling had written:
+
+Which arrow have you measured?
+
+Ian called him.
+
+"You are awake."
+
+"You sent it at five fifty-two."
+
+"I assumed you would be."
+
+Ian looked at the diagram. "We measured R to O."
+
+"What did you measure?"
+
+"Astrometric displacement in arriving light. We infer R under the localized-distance model. We haven't surveyed that path."
+
+"Then the solid line needs that qualification."
+
+The background sources were much farther away. R marked the proposed region where their light acquired the distortion, not where the sources emitted it. Ian added the distinction beside the line.
+
+"The PTA supports the timing."
+
+"A separate observable. It doesn't measure the G-to-R arrow either. What crossed between those two events?"
+
+"We haven't measured anything crossing. In either direction."
+
+"Then why does your notebook call Geneva the seed?"
+
+"You haven't seen my notebook."
+
+"I know you."
+
+Ian had called it his preferred model yesterday. He had still placed it first.
+
+"Geneva is the earliest high-amplitude manifestation we've instrumented."
+
+"Early in your records. Not necessarily early in the physics. Open the chronology."
+
+Ian carried the secure terminal downstairs, stopping outside the Hidden Node. The call stayed separate from its isolated systems. He set the screen beside the optical, PTA, Geneva, and branch-model timelines.
+
+Sarah joined eight minutes later from an airport lounge in Amsterdam. Her flight to the United States was delayed. She looked at Sterling's diagram.
+
+"Four circles and three kinds of arrows. Good."
+
+"You like anything that removes my nouns."
+
+"I like things you can't hide assumptions inside."
+
+Sterling asked Ian to place the observations in time.
+
+About three light-years under the geometric interpretation. About three years from R to O under ordinary light propagation. The first robust optical reception epoch was approximately T0 + 3.04 years. That was an old exposure, not the date of this call or a measured onset.
+
+$$
+t_R \approx t_{\mathrm{obs}}-\frac{D}{c}
+$$
+
+The conversion placed the sampled remote state near the Geneva epoch. It did not locate the event to hundredths of a year. Ian wrote the distance and propagation assumptions beneath it.
+
+"Now draw the causal cone."
+
+He put G at T0 and R near the same time, separated by the assumed distance. He scaled the axes in light-years and years so the ordinary light paths ran at forty-five degrees. The illustrative points lay outside each other's light cones.
+
+For that approximation, the condition was:
+
+$$
+c\lvert t_R-T_0\rvert < D
+$$
+
+"For event placements satisfying that inequality, could a signal at or below c connect them?" Sterling asked.
+
+"No. In either direction."
+
+"Across the whole uncertainty range?"
+
+Ian looked at the conditional distance. He had drawn two points, not propagated the joint uncertainty through the test.
+
+"We haven't established that."
+
+"Then don't let the drawing do it."
+
+Sarah leaned toward her camera. "Keep the exclusion attached to the event pair. Not the entire history of R."
+
+He wrote:
+
+IF THE LOCALIZED DISTANCE, RETARDED EPOCH, AND ORDINARY PROPAGATION MODEL PLACE THE EVENTS SPACELIKE:
+
+G AT T0 → R AT THE SAMPLED EPOCH: NO ORDINARY CAUSAL SIGNAL
+
+R AT THE SAMPLED EPOCH → G AT T0: NO ORDINARY CAUSAL SIGNAL
+
+Nothing about the structural match had weakened while he wrote. It was his shortest account of it that had lost an arrow.
+
+"What remains?" Sterling asked.
+
+"The distance conversion could be wrong. Or the mapping from the exposure to a localized event. The correspondence could have no common cause."
+
+"It remains hard to reproduce under the tested nulls," Sarah said. "That isn't the same as eliminating it."
+
+"Or G and R are manifestations of a pre-existing connected state."
+
+"A topology you haven't measured across that distance," Sterling said.
+
+"Yes. Or an earlier common process. X. Or the physical connection doesn't follow the separation we're assuming."
+
+"All require tests."
+
+Sarah pointed to R. "An earlier influence from that region could still reach Geneva conventionally. We don't know when the process began. What you've excluded in the drawing is a signal between those two particular events."
+
+The PTA record had already failed to supply an onset. Below the diagram he wrote:
+
+FIRST DETECTABLE STATE ≠ PHYSICAL ONSET
+
+"Now tell me Geneva seeded it," Sterling said.
+
+Ian began with simplest, then stopped.
+
+"Your version needs an unobserved connection to make those near-contemporaneous events causal. It may be elegant. It may even be correct. But do not call the extraordinary term free."
+
+Ian found seeded in his notes. He had put the missing mechanism inside the verb. He struck through the sentence without obscuring it and wrote beneath it:
+
+A candidate causal model links the Geneva event and the remote anomaly through a nonlocal geometric state.
+
+No mechanism for such linkage has been observed.
+
+He had not withdrawn the candidate. He had made the unsupported part longer than its name.
+
+A boarding announcement sounded behind Sarah. She muted the call. When she returned, Ian was still holding the pen over G.
+
+"You wanted Geneva to be first."
+
+"Why would I want that?"
+
+"Because causes are easier to control than correlations. If Geneva started it, you can hope the machine contains the way back."
+
+He looked toward the stairs. Last night he had been listing what another machine would have to measure.
+
+"We measured a counter-field response."
+
+"Locally. In one event, with its own boundary conditions. That's the part we can test elsewhere."
+
+"The cause matters for control."
+
+"It may. We don't need the whole origin story before asking whether we can reproduce the response. A sprinkler doesn't reconstruct the lightning strike before acting on a fire."
+
+"Spacetime isn't a fire."
+
+"It's an analogy, Ian."
+
+Sterling almost smiled.
+
+"It isn't evidence that the same control will work in another state," she continued. "That is why we're proposing a test."
+
+Ian turned to the requirements page.
+
+"We protect against an observable state, not a preferred history."
+
+"Then set the boundaries," Sterling said.
+
+He opened a clean page. This time he did not put every surviving result under observation.
+
+MEASUREMENTS AND TESTED COMPARISONS
+
+1. Optical and timing metrology recorded an anomaly at Geneva.
+
+2. Its leading growth stopped during the local counter-field intervention. A finite residual remained.
+
+3. Reduced astronomical structure is compatible with parts of the Geneva reconstruction under the declared models and tests.
+
+4. PTA residuals support broad directional and low-frequency compatibility through a separate measurement chain with remaining reference dependencies.
+
+5. Transport comparisons between optical and Geneva reconstructions survive the tested alternatives. The PTA has not supplied the same spatial loop.
+
+WHAT IS MODEL-INFERRED
+
+1. A localized geometric interpretation maps the remote structure to roughly three light-years.
+
+2. Mapped spatial and temporal scales give a pattern-speed scale near 0.23c. The restricted fit uncertainty near 0.02c does not include uncertainty in that interpretation.
+
+3. A nonlinear branch is the lowest-parameter candidate in the tested working set, not a uniquely identified cause.
+
+4. An inward-front benchmark permits an Earth-intercept calculation only after specifying the launch history, path, and front-speed law.
+
+He left the calendar field empty. Sarah did not ask him to fill it.
+
+WHAT IS UNKNOWN
+
+Whether a physical front exists.
+
+Whether it has radial motion toward Earth.
+
+Whether the distance mapping corresponds to a localized physical region.
+
+Whether Geneva and the remote anomaly share a cause.
+
+Which event, if either, is causally prior.
+
+Whether the high-amplitude branch is destructive to matter.
+
+Whether the Geneva counter-field response generalizes beyond that interaction region.
+
+Whether we can stop it.
+
+The last sentence still made him look back toward the apparatus. Sarah's gate announcement came again.
+
+"Five minutes."
+
+"Denver?" Sterling asked. "Vance?"
+
+"Unfortunately. I'm enthusiastic about his factories. The rest is under review."
+
+"Thorne will be there?"
+
+"Already is."
+
+Ian looked up. "You know Aris?"
+
+"Everyone who has broken enough superconducting hardware knows Aris Thorne."
+
+"That's almost praise," Sarah said.
+
+"It isn't."
+
+Ian reopened the branch model. The line about damage to matter had held his attention through the exchange.
+
+"Don't invent consequences," Sarah said.
+
+"The observed state maps below the critical branch in this reconstruction. The destructive regime is an extrapolation."
+
+None of their observations established disrupted stars, catastrophic energy deposition, or anomalous ionization caused by the candidate. The absence of such a result was not a measurement of every possible material effect.
+
+"What are you afraid of?" Sterling asked.
+
+"Differential acceleration across extended matter. At sufficient magnitude, incompatible free-fall tendencies can load a constrained structure. Its response would depend on the material and boundary conditions."
+
+"Scale?"
+
+"Unmeasured. We can't claim molecular, atomic, or nuclear disruption."
+
+"Structures first," Sarah said.
+
+Ian left the high-amplitude effects under unknown. Onscreen the model still admitted them. Moving the sentence had not removed the possibility; it had removed his permission to describe it as something seen.
+
+Sarah's feed froze. When it returned, she was standing.
+
+"Send me Thorne's specifications," Ian said.
+
+"He doesn't have specifications for your machine."
+
+"Then what am I reviewing?"
+
+"His failures. You need to know why the hardware you want doesn't exist."
+
+"I know why."
+
+"You know why yours doesn't. Aris has a longer collection."
+
+She picked up her bag. The call disconnected, leaving Sterling in the other quadrant.
+
+"She is right."
+
+"I know."
+
+"That must be exhausting."
+
+Ian capped his pen.
+
+"If Geneva was not the cause," Sterling asked, "does your plan change?"
+
+"Not the first experiment. We still have a local intervention to investigate."
+
+"And its dependence on history?"
+
+"We haven't shown it can be ignored. A similar trace need not be the same controllable state."
+
+"If the inward branch is wrong?"
+
+Ian looked at the list of unknowns.
+
+"Then planetary protection may be the wrong architecture. A repeatable local response would still be worth testing. Protection against a recurrence would need its own evidence."
+
+The drawing no longer offered him a reason to build a shield. It did not remove the question on the bench.
+
+"So we build the smallest experiment that distinguishes control laws before we build a shield."
+
+Sterling waited. Ian found no condition he wanted to take back.
+
+"Now I believe Denver may be useful."
+
+"I don't need your permission."
+
+"No. You need their metal."
+
+After the call Ian returned to the Hidden Node. Astrometry had measured where light appeared. Timing had measured when pulses arrived. Geneva had recorded an intervention and a changed local response. None established the origin of the astronomical candidate.
+
+He opened the notebook to a line from his early work at Coats.
+
+The NGC had selected a control law. It had not selected an ontology.
+
+Under CAUSAL LIMIT he wrote:
+
+Structural correspondence does not define a causal arrow.
+
+For the spacelike event placements, a direct causal link requires assumptions beyond ordinary point-to-point propagation. Earlier influences and common causes remain open.
+
+He kept Sterling's diagram with the new page. He would have preferred the man to be wrong for a less expensive reason. Instead, he was taking the objection to Denver with the result.
+
+At noon, Elena Marovic called.
+
+"I heard you're going to Denver. Bad idea."
+
+"Why?"
+
+"Americans."
+
+He waited. She smiled.
+
+"Also because Vance will ask for certainty."
+
+"I won't give it."
+
+"I believe that less than I should."
+
+"We don't have a causal direction or radial front motion. The intercept depends on a launch history we haven't measured. What do you think I'm going to tell him?"
+
+"That the danger is uncertain but the engineering lead time is long."
+
+Ian said nothing.
+
+"If you wait for certainty, you may lose the time needed to test a useful response. That doesn't establish the danger. It's a reason to consider a bounded experiment."
+
+"Not certainty. Risk."
+
+"And what the next expenditure would let you learn."
+
+Vance could commit money before the cause was established. Ian could propose an experiment before then too. Neither decision supplied a measured probability for the threat. He put the test objective ahead of the conditional intercept in the package he would take.
+
+That afternoon he packed clothes, his laptop, encrypted project drives, and printed calibration records. The Sector Four cartridge stayed at Coats. Sarah had insisted, and he agreed. The copy he had kept through exile did not have to travel whenever he did.
+
+For Denver he prepared a mirrored research copy, checked the hashes, and recorded the read-only export and custody. He laid the verified drive in his bag, then checked again that the cartridge was not beside it. The original remained where he had put it.
+
+The silver drafting compass lay beside last night's requirements. He considered leaving it, then placed it in the side pocket. He did not draw another circle.
+
+Before leaving for Glasgow Airport, he entered the Hidden Node once more and opened the local metrology trace. The residual rose. The counter-field acted. The growth flattened; a finite offset remained.
+
+He stopped playback. That sequence supported the investigation of an intervention, not mastery of every cause that had brought the machine there. The astronomical correspondence mattered too. It had not been an astronomical cancellation test.
+
+He opened a file.
+
+DENVER TEST OBJECTIVE
+
+He typed Do not reproduce the catastrophe, then deleted it. It described what frightened him, not what the experiment should establish.
+
+OBJECTIVE 1: Reproduce measurable local geometric response outside collider infrastructure.
+
+OBJECTIVE 2: Demonstrate controlled cancellation under independently measured boundary conditions.
+
+OBJECTIVE 3: Separate field-generation limits from conductor, cryogenic, structural, and latency limits.
+
+OBJECTIVE 4: Establish safe failure envelope before scale-up.
+
+No planetary architecture until local physics survives adversarial hardware testing.
+
+These were objectives, not promised results. Sarah would approve of the last line. He saved it before deciding whether that annoyed him.
+
+At 17:18, the taxi arrived. Ian stood beneath the observatory dome with one bag. Paisley was wet. He had used Coats to choose which dependencies entered his work. Other observers and the central archive had already crossed that boundary. Now he needed factories, conductors, cryogenics, power electronics, capital, and people whose machinery he had not designed.
+
+He checked the laboratory door, then went down the steps. The driver opened the boot. Ian kept the bag with him.
+
+Before the taxi moved, he looked back. He still did not know whether Geneva had caused the anomaly, whether it was moving toward Earth, or whether a rupture front existed outside his equations. He wanted Denver to reduce that list. The papers in his bag did not promise it would.
+
+What Geneva gave him was narrower: an intervention that had changed part of the measured local response. Enough to justify another test, not a theory of everything or a shield.
+
+The taxi pulled away. Ian opened the notebook on his knee. Beneath the unresolved arrows he marked the scope: Sector Four, the measured local response.
+
+I don't know what started it.
+
+Then:
+
+I know what changed it.
+
+The first sentence was science.
+
+The second was why he was going to Denver.
+END MANUSCRIPT

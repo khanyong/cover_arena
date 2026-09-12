@@ -1,0 +1,30 @@
+{
+  "verified_at": "2026-09-12T12:54:52.179Z",
+  "status": "PASS",
+  "manuscript_unchanged": true,
+  "correction": {
+    "changed_links": 142,
+    "stable_links": 88,
+    "excluded_unchanged": 585,
+    "new_versions": 142,
+    "new_lineage": 142,
+    "target_word_count_before": 1291,
+    "target_word_count_after": 3183,
+    "snapshot_word_count_before": 200000,
+    "snapshot_word_count_after": 201892,
+    "whole_raw_tokens_unchanged": 201938,
+    "outside_residual_deficit": 46
+  },
+  "checks": {
+    "active_230_each_correct": true,
+    "working_reader_approved_sha256": true,
+    "old_versions_unchanged": true,
+    "old_lineage_unchanged": true,
+    "correction_base_and_lineage": true,
+    "reader_revision_only_plus_history": true,
+    "checkpoint_preimage": true,
+    "snapshot_recalculation": true,
+    "manifest_unchanged": true,
+    "outside_scope_unchanged": true
+  }
+}

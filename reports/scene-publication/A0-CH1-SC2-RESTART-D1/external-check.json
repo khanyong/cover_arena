@@ -1,0 +1,49 @@
+{
+  "version": "A0-CH1-SC2-RESTART-D1",
+  "verificationScope": "Post-COMMIT anonymous external route access in an independent clean browser session",
+  "requestedUrl": "https://khanyong-portfolio.vercel.app/novel/quantum-vibration-novel/en",
+  "checkedAtUtc": "2026-09-06T13:41:25.665Z",
+  "finalUrl": "https://khanyong-portfolio.vercel.app/auth",
+  "title": "로그인 - Cover Battle Arena 100",
+  "documentReadyState": "complete",
+  "networkIdleWait": "Done",
+  "visibleHeading": "🔐 로그인",
+  "visibleControls": [
+    {"type": "email", "placeholder": "이메일을 입력하세요", "valueLength": 0},
+    {"type": "password", "placeholder": "비밀번호를 입력하세요", "valueLength": 0},
+    {"type": "submit", "text": "로그인"},
+    {"type": "submit", "text": "계정이 없으신가요? 회원가입"},
+    {"type": "link", "text": "← 메인 페이지로 돌아가기", "href": "/"}
+  ],
+  "visibleBody": "🔐 로그인\n\nCover Battle Arena 100에 로그인하세요\n\n이메일\n비밀번호\n로그인\n계정이 없으신가요? 회원가입\n← 메인 페이지로 돌아가기\n\n로그인 - Cover Battle Arena 100",
+  "rawBodyText": "🔐 로그인Cover Battle Arena 100에 로그인하세요이메일비밀번호로그인계정이 없으신가요? 회원가입← 메인 페이지로 돌아가기{\"props\":{\"pageProps\":{}},\"page\":\"/novel/[...slug]\",\"query\":{},\"buildId\":\"xk7KVkOii6qHyr-HuAPFr\",\"nextExport\":true,\"autoExport\":true,\"isFallback\":false,\"scriptLoader\":[]}로그인 - Cover Battle Arena 100",
+  "manuscriptChecks": {
+    "scope": "document.body.textContent after networkidle and document.readyState complete",
+    "firstSentence": "The first warning was a vibration nobody on the street understood.",
+    "firstSentenceFound": false,
+    "lastSentence": "He had not yet learned what people would do to make a center disappear.",
+    "lastSentenceFound": false,
+    "sceneTitle": "The Collapse",
+    "sceneTitleFound": false
+  },
+  "manuscriptVisible": false,
+  "result": "REDIRECTED_TO_SIGN_IN",
+  "browserTool": "agent-browser",
+  "browserSession": "a0-ch1-sc2-anon-postcommit-20260906",
+  "browserLaunchResult": "launched browser",
+  "browserSessionClosed": true,
+  "closeCommandResult": "Browser closed",
+  "closureRecordedAtUtc": "2026-09-06T13:41:43Z",
+  "credentialsUsed": false,
+  "authenticationStateCopied": false,
+  "profileRestoreStateOrCdpArgumentsUsed": false,
+  "limitations": [
+    "This records the observed anonymous external page route after COMMIT, not a comprehensive access-control or API security audit.",
+    "Raw body means the settled DOM document.body.textContent, including its script text; raw HTTP response bodies, API response payloads and transient earlier page states were not captured.",
+    "Authenticated external manuscript rendering, paragraph boundaries and external cache state were not tested in this clean session.",
+    "No credentials were entered, no cookies or authentication state were copied, no existing profile or CDP session was used, and no token Reader route was visited.",
+    "No deployment, authentication change, access-control change, manuscript mutation or database write was performed by this verification.",
+    "The existing user browser, previous Scene verification sessions and localhost development server were not controlled or closed.",
+    "The final URL, title, input metadata, visible text and settled DOM text were read from the browser; no screenshot file was saved."
+  ]
+}

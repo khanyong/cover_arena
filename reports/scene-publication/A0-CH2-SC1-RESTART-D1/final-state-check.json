@@ -1,0 +1,31 @@
+{
+  "version": "A0-CH2-SC1-RESTART-D1",
+  "scope": {
+    "queried_at": "2026-09-06T15:00:37.00183+00:00",
+    "scene_titles": [
+      "[Scene 1: The Raid]",
+      "[Scene 2: The Official Verdict]"
+    ],
+    "chapter_titles": [
+      "Chapter 1: The Architectural Flaw",
+      "Chapter 1: The Architectural Flaw",
+      "Chapter 2: The Shadow Quarantine",
+      "Chapter 4: Escape Velocity"
+    ],
+    "new_lineage_count": 404,
+    "new_version_count": 187,
+    "document_restored_preimage_md5": "fcc0bb616a78915842515003132341e7",
+    "reader_version_mapping_mismatches": 0,
+    "outside_target_within_document_unchanged": true
+  },
+  "state": {
+    "queried_at": "2026-09-06T15:00:46.701124+00:00",
+    "lineage_count": 1464,
+    "reader_sha256": "7e39b3a31ea435c829709af348167368bb75d1663689933890feda60bb53fc54",
+    "working_manifest": "8f2827158ca57360e47fb8c47e432b3df3b7c414b3a998e261864874cfc3fe45",
+    "new_version_count": 187,
+    "reader_updated_at": "2026-09-06T14:43:17.564064+00:00",
+    "paragraph_versions_count": 46320
+  },
+  "all_expected_values_unchanged": true
+}

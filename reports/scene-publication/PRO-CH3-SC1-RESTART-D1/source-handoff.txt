@@ -1,0 +1,495 @@
+【최종 승인본 · 사이트 반영 단일 전달 파일】
+
+문안 버전: PRO-CH3-SC1-RESTART-D1
+최종 승인 기준일: 2026-09-06 KST
+문안 상태: APPROVED — FINAL
+승인 근거: 사용자가 이 대화에서 “최종 승인본으로 다시 txt파일을 제공해줘”라고 명시적으로 확정 요청함.
+파일 용도: 최종 승인 문구, 반영 위치, 저장 규칙, 검증 기준 및 영문 본문 전체를 함께 전달하는 단일 TXT.
+이번 파일 생성으로 사이트·DB에 실제 적용된 내용: 없음.
+
+1. 최종 승인 및 반영 지시
+
+“PRO-CH3-SC1-RESTART-D1의 아래 전체 영문 본문을 최종 승인본으로 확정한다. 해당 Scene의 B1_v1.1_STRUCT_DRAFT 작업본 저장과 기존 Reader 원격 DB 반영을 승인한다. 기술 담당자는 승인된 내용을 수정하지 않고 저장·표시·버전관리한다. 별도 배포, main 병합, 접근 권한 변경 및 다른 Scene 변경은 이번 승인에 포함하지 않는다.”
+
+이 승인 문구는 사용자 확정을 반영한 현행 지시이며, 승인 대기용 예시 문구가 아니다. 이전 검토용 파일의 DRAFT·미승인 표기는 이 파일로 대체한다. 동일 문안의 승인을 다시 요구하지 않는다. 새로운 문안 변경이 필요하면 이 승인본을 덮어쓰지 말고 편집 담당에게 보고한다.
+
+2. 반영 위치와 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English
+구간: PROLOGUE: THE NODE
+Chapter: Chapter 3 — The Interpretive Monopoly
+Scene: Scene 1 — The Official Record
+관계형 Scene ID: 7f4ea026-c161-5929-884e-aa03c9a2fa53
+작업 Snapshot: B1_v1.1_STRUCT_DRAFT
+작업 Snapshot ID: 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+Reader document: quantum-vibration-novel-en-act-2
+Reader Scene ID 및 JSON 경로: 이번 파일 작성에서 조회하지 않음. 기술 담당자가 제목·계층·현행 원문과 함께 대조하여 식별한다. 사용자용 Chapter 번호로 배열 인덱스를 추정하지 않는다.
+위 식별자는 기존 전달 기록에 따른 정보이며 이번 파일 작성에서 원격 상태를 재확인한 것이 아니다.
+직전 장면: Chapter 2, Scene 2 — Local Execution
+직후 장면: Chapter 3, Scene 2 — Exile and the Geometric Boundary
+적용 범위: “The NGC did not return to normal operation.”부터 “Access to its meaning did not.”까지 해당 Scene 전체.
+이번 승인은 Local Execution 등 다른 Scene 검토안의 승인을 대신하지 않는다.
+
+3. 저장·게재 규칙
+
+- BEGIN MANUSCRIPT와 END MANUSCRIPT가 각각 단독 줄로 표시된 구간 사이의 영문 본문만 저장한다. 지시문, 승인문구, 제목, 구분자는 원고 본문에 넣지 않는다.
+- 직전 검토안의 영문 본문을 추가 교정 없이 그대로 확정했다. 철자, 이름, 문장부호, 따옴표, 대시, 수식, 공백, 대문자 상태 표시, 문단 경계를 임의로 수정·정규화·병합·분할하지 않는다.
+- 화면의 자동 줄바꿈은 저장 문단의 분할과 구분한다. 표시를 위해 저장된 원고 문자를 바꾸지 않는다.
+- 적용 전 대상 Scene, 현행 원문, 적용 이력을 대조한다. 지정 원문과 불일치하면 추정하여 덮어쓰지 말고 차이를 보고한다. 이미 승인 본문과 동일하면 중복 적용하거나 불필요한 Version을 만들지 않는다.
+- 기존 원고·버전·계보·잠긴 기준본을 보존한다. 변경 없는 블록은 기존 Version을 재사용하고, 승인된 변경에만 필요한 새 Version과 계보를 기록한다. 207개 콘텐츠 블록은 신규 DB Version 207개 생성 지시가 아니다.
+- 저장 구조와 승인 문단 경계가 충돌하면 본문을 저장 편의에 맞춰 바꾸지 말고 기술적 충돌을 보고한다.
+- 에피그래프, Chapter·Scene 제목, 앞뒤 Scene과 다른 원고는 변경하지 않는다. 이전 Block별 수정안이나 다른 검토문을 섞지 않는다.
+- 작업본 저장과 기존 Reader DB 반영은 승인되어 있다. 별도 배포, main 병합, 접근 권한 확대는 승인하지 않는다. 기존 Reader 데이터 갱신으로 외부 독자 화면에 노출되는지는 별도로 확인해 보고한다. 배포를 하지 않았다는 사실을 비공개 상태의 증거로 사용하지 않는다.
+- 본문 반영 후 작업본과 Reader를 독립적으로 재조회하여 아래 기준으로 대조한다. 화면 표시·수식 렌더링 검증은 원문 동일성 검증과 별도로 수행한다.
+- 개발 담당자는 내용 편집을 하지 않는다. 본문 외 기술 업무를 이유로 다른 원고나 시스템 전체를 변경하지 않는다.
+
+4. 승인 본문 검증 기준
+
+인코딩: UTF-8 / BOM 없음
+줄바꿈: LF
+콘텐츠 블록 사이: 빈 줄 1개 (LF LF)
+본문 끝: LF 1개
+본문 바이트 수: 13,600
+공백 구분 단어 수: 1,961 — 수식 내용 포함, $$ 구분자 제외
+산문·대화·상태 표시 블록: 205
+독립 $$ 수식 블록: 2
+전체 콘텐츠 블록: 207
+본문 SHA-256: b23988a375f6ea3e7d77a76895ddea4fa82c2b823fd1ba8ec48e92f95a37754c
+문자형 \n\n 문단 구분자: 0
+
+위 해시는 통합 TXT 전체가 아니라 구분자 사이의 영문 본문에 대한 값이다. BEGIN MANUSCRIPT 단독 줄 다음부터 END MANUSCRIPT 단독 줄 직전의 LF 1개까지 추출한 UTF-8 바이트를 비교한다. 비교 전에 문장부호, LaTeX, 철자, 공백 등을 정규화하지 않는다.
+
+저장 구조가 블록 배열이면 포함 블록을 실제 표시 순서로 읽고 LF LF로 연결한 뒤 마지막 LF 1개를 붙여 대조한다. 두 수식과 상태 표시 문단도 독립된 승인 블록으로 유지한다. 단어 수 카운터 차이를 해결하려고 본문을 변경하지 않는다.
+
+비교 원문 출처: [EN] The Resonance of Space_ Architects of Spacetime_PROLOGUE_ THE NODE-4.txt
+이전 편집 전달문에 기록된 비교 원문 Scene: 2,576단어 / 378블록 / 2수식
+이전 편집 전달문에 기록된 비교 원문 Scene SHA-256: 19bee4c05c44eb8418eb8983d8da0fd0471a18f974fa13b91f3c7f29dd82c61f
+위 비교 원문 값은 이전 전달문의 기록을 유지한 것으로, 이번 파일 생성에서 원격 DB의 현행 원문이나 그 해시를 검증했다는 뜻이 아니다. 실제 반영 직전에 별도 대조한다.
+
+5. 기술 담당자 완료 보고 항목
+
+- 실제 적용 대상 Scene과 작업 Snapshot.
+- 작업본 저장 / 기존 Reader DB 반영의 개별 결과.
+- 기존본 보존 위치와 신규 Version·재사용 Version·계보 처리 내역.
+- 독립 재조회한 작업본·Reader 본문의 바이트 수, SHA-256, 콘텐츠 블록 수, 수식 수.
+- 승인본과의 내용·순서·문단 경계 일치 여부.
+- 대상 밖 원고와 잠긴 기준본 보존 여부.
+- 로그인 화면, 수식 렌더링, 외부 비로그인 표시의 각 확인 결과와 미검증 항목.
+
+다음 구분자 사이에는 최종 승인된 영문 본문만 있다.
+
+BEGIN MANUSCRIPT
+The NGC did not return to normal operation.
+
+By 10:20 Central European Time, the collider was in extended technical shutdown. Sector Four was sealed under radiological, cryogenic, and structural safety protocols. The damaged insert remained electrically isolated. Helium recovery systems stabilized the cavern while remote inspection drones mapped its interior.
+
+The public explanation was simple.
+
+A superconducting magnet quench had propagated through an experimental insert during a maximum-energy commissioning run. The protection architecture had prevented catastrophic equipment loss. Several components had sustained severe thermal and mechanical damage. No personnel had been injured.
+
+Every sentence was true.
+
+None explained what had happened.
+
+In the control center, forensic reconstruction panels had replaced the live displays. Frozen timelines, event logs, actuator histories, and optical residuals filled the screens.
+
+Sarah Hayes stood at the center of the lower tier. She had been awake for twenty-seven hours. Her hair was tied back with antistatic fabric from an equipment kit. A half-finished coffee sat beside the keyboard. She flexed her right hand. The fine tremor had not stopped.
+
+The task was no longer to save the machine.
+
+It was to establish what the machine had measured.
+
+She had divided the surviving data into three classes.
+
+The primary particle streams showed no clear exotic resonance, no spectacular energy excess, no conventional signature that explained the metrology failure. Whatever had happened had left the most familiar channels almost undisturbed.
+
+Machine-state telemetry recorded magnet currents, RF phase, quench voltages, actuator commands, cryogenic pressure, beam position, and protection triggers. These records established how the NGC had responded.
+
+The third class contained the independent optical baselines, clock comparisons, local phase-metrology traces, and the Sector Four FPGA ring buffer. Sarah kept these separate from the particle reconstruction. They were the measurements for which the machine model had no adequate account.
+
+Sarah reconstructed the intervention and protection sequence. Central timestamps had become unreliable during the anomaly. She did not force them onto a common clock.
+
+Instead, she used hardware events recorded within the same Sector Four timing domain.
+
+Counter-field activation.
+
+Residual plateau.
+
+Beam dump.
+
+Energy extraction.
+
+Immediately after the solver's fitted asymptotic amplitudes matched, growth stopped in both the optical and timing residuals. The quench continued. The local path measurements stabilized long enough for protection to complete its sequence.
+
+She ran the reconstruction again with one sensor family removed. Then with another.
+
+The sequence survived.
+
+At the rear of the room, Ian Yoo stood before a glass board covered in equations.
+
+He had stopped trying to explain the entire event.
+
+For six months, he had argued that Epsilon rested on the wrong physical assumption. The morning's failure had given him grounds to repeat the argument. Instead, he had spent the intervening hours examining what his own model had failed to predict.
+
+He had written the counter-term again:
+
+$$ C_s(r) = +\frac{A}{r^2} + c_0 + \mathcal{O}(r^2) $$
+
+Below it, the sum:
+
+$$ Q_s(r) + C_s(r) = (q_0 + c_0) + \mathcal{O}(r^2) $$
+
+The runaway had stopped. The finite residual did not match his closure condition.
+
+Ian stared at q_0 + c_0. It had not vanished with the leading terms.
+
+Sarah approached.
+
+"You've been looking at that for an hour."
+
+"It should be smaller."
+
+"Should according to what?"
+
+"My closure condition."
+
+"Your closure condition is part of the model."
+
+She pointed at the metrology trace.
+
+"The instrument doesn't care what your closure condition says."
+
+"No."
+
+"So stop trying to make it disappear."
+
+Ian said nothing.
+
+"The runaway stopped when the counter-field acted," she said. "This survived."
+
+He enlarged the local reconstruction. The residual retained a coherent spatial pattern. Its amplitude had decayed after beam extraction, but not immediately. For several seconds, the local metrology retained a weak phase deformation before returning toward baseline.
+
+Sarah had tested the obvious explanations. Thermal contraction did not reproduce the timing. Mechanical relaxation did not match the spatial pattern. Residual magnetic fields were too small to account for the effect. The independent reference chain excluded the clock drift she had tested.
+
+The residual remained.
+
+Ian followed the trace with one finger.
+
+"If the leading divergence was local and the residual wasn't..."
+
+"We don't know that."
+
+"The residual persisted after the interaction ended."
+
+"Locally."
+
+"It had a phase velocity."
+
+"Model-derived."
+
+"It propagated across the Sector Four baselines."
+
+"Across the baselines we actually had."
+
+She held his gaze.
+
+"Do not turn six sensors into the universe."
+
+Ian lowered his hand.
+
+The security door on the upper level opened. Sterling entered with two senior directors and the facility's legal counsel. Conversations stopped. A systems technician minimized a private analysis window.
+
+Sterling descended to the lower tier. He looked older than he had that morning, but not defeated.
+
+The collider built to test his model was shut down. An alternative control law he had prohibited from the central network had helped prevent further damage. The raw data from that intervention was still on Sarah's screen.
+
+Sterling looked focused.
+
+"Dr. Hayes. The archive."
+
+"Primary event storage is intact. Central timestamps after the anomaly onset are unreliable. The raw streams are preserved."
+
+"Sector Four local data?"
+
+"Partially."
+
+Sterling looked toward Ian.
+
+"Define partially."
+
+Sarah answered before Ian could.
+
+"A circular sandbox buffer. Actuator commands, local optical phase metrology, sensor timestamps, and the final milliseconds of protection telemetry."
+
+"Full detector archive?"
+
+"No."
+
+"Independent event reconstruction?"
+
+"No. It was never designed for that."
+
+The local record could show what the sandbox had seen and commanded. It could not reproduce the whole experiment. Ian did not possess a complete alternative archive that he could take to another laboratory and ask them to reconstruct independently.
+
+Sterling turned to counsel.
+
+"Then the central archive remains the authoritative experimental record."
+
+"Authoritative?" Ian asked.
+
+"Complete."
+
+"Those are not the same word."
+
+"No. They are not."
+
+Counsel shifted beside the console. Sterling asked Sarah for the particle channels. Standard distributions filled the screen.
+
+"Any statistically significant new particle signature?"
+
+"No."
+
+"Independent evidence of a persistent post-event spacetime deformation?"
+
+"The metrology residual is independently measured."
+
+"Inside the affected machine. Any external observatory? Another laboratory? A second accelerator?"
+
+"No."
+
+"Then we have one damaged machine, one unprecedented control failure, and one successful emergency intervention using an unvalidated model."
+
+"Five optical baselines and an independent timing network measured the deviation."
+
+"Inside one instrument."
+
+"That does not make them false."
+
+"I did not say false. It makes the interpretation underdetermined."
+
+"Epsilon drove the instability."
+
+"Its corrections were phase-correlated with the growth."
+
+"It amplified the field."
+
+"That is an inference."
+
+"The simplest causal model."
+
+"Perhaps."
+
+Sterling gestured at the reconstruction.
+
+"A successful prediction does not grant ownership of every consequence surrounding it. The scientific record must distinguish observation from interpretation."
+
+For a moment, Sarah thought he was agreeing with her.
+
+Then he continued.
+
+"And the public record must distinguish established observation from an interpretation that could not yet survive independent reproduction."
+
+He faced the directors.
+
+"All raw machine data will be preserved."
+
+Ian's expression changed.
+
+"You expected me to erase it?"
+
+Ian did not answer.
+
+"I am not interested in destroying measurements. I am interested in preventing one unreproduced event from becoming a universal claim."
+
+"The local buffer?" Sarah asked.
+
+"It stays with the incident archive. Access is restricted to the technical review group until the safety investigation is complete."
+
+"For how long?" Ian asked.
+
+"As long as it requires."
+
+"Months?"
+
+"If necessary."
+
+"Years?"
+
+"If necessary."
+
+Ian stepped toward him.
+
+"You are quarantining the only dataset that falsified your control model."
+
+"I am quarantining an accident investigation."
+
+"You know exactly what this is."
+
+"No, Dr. Yoo. That is the entire point."
+
+Sterling pointed at the residual.
+
+"The machine left its predicted operating envelope. The leading instability stopped during your intervention. Neither observation proves a deterministic spatial substrate."
+
+"I never said today alone proved the whole framework."
+
+"You have said exactly that in every form except those words."
+
+Ian's hand moved toward his coat pocket. The silver compass was there. He did not take it out.
+
+The finite residual was still visible between them. Neither man had explained it.
+
+"I will authorize an internal working group to analyze the residual," Sterling said.
+
+"Under your framework."
+
+"Under every framework that can make a falsifiable prediction."
+
+"Including mine?"
+
+Sterling hesitated.
+
+"Your equations may be submitted."
+
+"Submitted."
+
+"Yes."
+
+Ian gave a short, humorless exhale. His equations could enter the investigation. The decision had said nothing about admitting him to it.
+
+Sarah turned to the local archive panel.
+
+"The sandbox buffer is volatile. Maintenance power cycling will wipe it."
+
+Sterling looked toward the infrastructure team.
+
+"When?"
+
+"Remote safety shutdown in forty minutes."
+
+"Then we export now," Sarah said.
+
+"Do it."
+
+She connected a ruggedized solid-state diagnostic cartridge. It could hold the Sector Four execution record. Not the detector archive. Not the whole event.
+
+SECTOR FOUR LOCAL RING BUFFER
+
+ACTUATOR COMMAND STREAM
+
+PHASE-METROLOGY TRACE
+
+LOCAL PROTECTION TELEMETRY
+
+TRANSFER IN PROGRESS
+
+The progress bar advanced.
+
+"One institutional copy," Sterling said.
+
+"And one technical safety copy."
+
+"Why two?"
+
+"The incident archive goes offline during the forensic rebuild. Engineering keeps a field diagnostic copy for hardware reconstruction."
+
+Standard practice. Sterling nodded.
+
+"Both logged."
+
+When the first transfer completed, Sarah handed the cartridge to the incident-record officer. She inserted a second. Ian watched. She kept her attention on the progress bar.
+
+The second transfer completed. She labeled the cartridge:
+
+SECTOR 4A — LOCAL EXECUTION / ENGINEERING
+
+She placed it beside her terminal.
+
+Sterling asked a director to prepare the preliminary statement.
+
+"During a maximum-energy commissioning run, the NGC experienced an unanticipated instability in a Sector Four experimental insert, followed by a superconducting magnet quench and loss of timing coherence across portions of the local control network."
+
+The director typed.
+
+"Automated and local protection systems successfully terminated the beam and prevented wider facility damage. The cause remains under investigation."
+
+Sarah glanced at Ian. The statement named the systems. It did not name the disputed control law.
+
+"And the spatial anomaly?" he asked.
+
+"Not established for public release."
+
+"It was measured."
+
+"By a damaged instrument during an unreproduced event."
+
+"Five optical baselines. Independent timing."
+
+"Inside the same experimental complex."
+
+"So you will call it instrumentation failure."
+
+"No."
+
+Sterling answered before Ian could continue.
+
+"I will call it unresolved."
+
+Ian stopped.
+
+"We will not tell the public that the universe tore open under Geneva."
+
+"Because that sounds inconvenient?"
+
+"Because we do not know that it happened."
+
+Sarah looked from the local trace to the archive access panel. She could defend the limit Sterling placed on the claim. The restriction on who could test it had no end date.
+
+Ian was arguing for the observation to be heard. Sterling was demanding that its meaning survive independent reproduction. The measurements would remain with the institution that controlled access to that test.
+
+Sterling studied the residual once more.
+
+"Dr. Hayes. Isolate the anomaly-related raw channels from the automated public reconstruction pipeline."
+
+"Isolate?"
+
+"Keep generating the standard high-level products. Do not propagate the geometric residual into external datasets before review determines whether it is physical, instrumental, or algorithmic."
+
+"Raw data stays intact?"
+
+"Yes."
+
+"Nothing deleted?"
+
+"Nothing."
+
+Sarah entered the routing change.
+
+The raw anomaly packet remained in protected storage. Public reconstruction would show the quench, timing failure, and emergency beam abort. It would not show the unresolved spatial residual.
+
+ANOMALY CHANNELS: RESTRICTED
+
+PUBLIC HIGH-LEVEL PRODUCT: EXCLUDED
+
+Ian watched the fields change.
+
+"You didn't erase the evidence."
+
+"No."
+
+"You just removed the question."
+
+"I removed an unverified interpretation from a public data product."
+
+The trace was still on Sarah's screen. The engineering cartridge lay beside her keyboard.
+
+To Sterling, the distinction between a measurement and a public interpretation was everything.
+
+To Ian, the restriction had made the distinction useless. The people permitted to judge his model would also decide who could test it.
+
+Behind them, the forensic archive continued writing to protected storage.
+
+The measurement survived.
+
+Access to its meaning did not.
+END MANUSCRIPT

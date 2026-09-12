@@ -1,0 +1,30 @@
+{
+  "completed_at": "2026-09-09T06:24:59.643Z",
+  "status": "COMPLETE",
+  "method": "Existing logged-in Google Chrome via CUA, refreshed; accessibility text and actual screenshots observed. No edit controls used.",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-74eb2b3c",
+  "checks": {
+    "sidebar_v1": true,
+    "title": true,
+    "first_and_second_blocks": true,
+    "previous_scene_boundary": true,
+    "sarah_messages": true,
+    "candidate_18441": true,
+    "control_100000_and_417": true,
+    "math_19": true,
+    "math_80": true,
+    "math_116": true,
+    "math_118": true,
+    "not_discovery": true,
+    "marovic_messages": true,
+    "prediction_rules": true,
+    "last_sentence": true,
+    "next_scene_boundary": true,
+    "observed_paragraph_spacing": true
+  },
+  "screenshots": "Observed in tool responses; not saved as image files",
+  "limits": "Not a whole-character UI comparison. Full body comparison done independently against DB. No external-domain/API-access audit. User final review pending.",
+  "chapter_counter": 5444,
+  "chapter_counter_explanation": "2723 raw whitespace tokens in this scene (2715 plus 8 $$ tokens) + 2721 in unchanged next scene.",
+  "handoff": "Existing Chrome positioned at scene start; browser Find highlight may remain."
+}

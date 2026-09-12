@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "transaction_termination": "COMMIT",
+  "transaction_started_at": "2026-09-12T16:18:58.991162+00:00",
+  "phase_completed_at": "2026-09-12T16:19:08.357591+00:00",
+  "checkpoint_id": "4eade0a2-efdb-4be3-857b-ae43c44d6326",
+  "new_versions": 169,
+  "reused_versions": 64,
+  "lineage_edges": 587,
+  "scene_tokens": 3406,
+  "snapshot_expected_word_count": 201021,
+  "snapshot": {
+    "id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "code": "B1_v1.1_STRUCT_DRAFT",
+    "state": "draft",
+    "word_count": 201021,
+    "manifest_hash": "5bb112d2129f199afa8e5e7a43465b88a772cffd2285b87262d9aacd7f141456",
+    "updated_at": "2026-09-12T16:18:58.991162+00:00",
+    "is_canonical": true,
+    "is_primary_working": true,
+    "is_current_release": false,
+    "locked_at": null
+  }
+}

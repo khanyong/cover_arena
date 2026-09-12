@@ -1,0 +1,5002 @@
+[
+  {
+    "map": {
+      "unit_id": "22250a05-2ea4-52be-8111-71deb37fedd8",
+      "position": 601,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c116ba56-51d8-5c4c-80b0-b918b8b7cf23"
+    },
+    "version": {
+      "id": "c116ba56-51d8-5c4c-80b0-b918b8b7cf23",
+      "body_hash": "7a0af8e6b0120ca9bb931d43af688804",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "almost sixty percent.",
+      "base_version_id": null,
+      "paragraph_unit_id": "22250a05-2ea4-52be-8111-71deb37fedd8"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "6f7fd9b4-0bbd-5c08-b856-1192957ffff5",
+      "position": 602,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a506752e-0de9-5628-9d42-1563b494765c"
+    },
+    "version": {
+      "id": "a506752e-0de9-5628-9d42-1563b494765c",
+      "body_hash": "04823a7fbffe6100759db150e157d7b3",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "He looked at the model.",
+      "base_version_id": null,
+      "paragraph_unit_id": "6f7fd9b4-0bbd-5c08-b856-1192957ffff5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c57c93d3-2bfc-5802-947d-52c244bbbebc",
+      "position": 603,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "be7b3f3e-816d-50c0-b255-d0700d4b7e21"
+    },
+    "version": {
+      "id": "be7b3f3e-816d-50c0-b255-d0700d4b7e21",
+      "body_hash": "bf1cb651b0b6113244ce2d58bddd12f7",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No fitting.",
+      "base_version_id": null,
+      "paragraph_unit_id": "c57c93d3-2bfc-5802-947d-52c244bbbebc"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "7068f330-1e42-5bdc-9e28-e6fa79e0178a",
+      "position": 604,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ebb7e101-9ca0-566e-a5cd-c8f3b4523114"
+    },
+    "version": {
+      "id": "ebb7e101-9ca0-566e-a5cd-c8f3b4523114",
+      "body_hash": "b18a9f46eee80c39d5f4031aece9d0cb",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No celebration.",
+      "base_version_id": null,
+      "paragraph_unit_id": "7068f330-1e42-5bdc-9e28-e6fa79e0178a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "cfc421f9-9c10-57da-bb2e-a2c59d99515a",
+      "position": 605,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b9f2ca1d-17d9-5506-9b1f-f0510b9b14a5"
+    },
+    "version": {
+      "id": "b9f2ca1d-17d9-5506-9b1f-f0510b9b14a5",
+      "body_hash": "df4278d0582bd1087b7b39fb1b02089b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Next.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "cfc421f9-9c10-57da-bb2e-a2c59d99515a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "b803f09a-246a-5092-8108-8ef4f3cdd736",
+      "position": 606,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "757547f4-7764-5ac8-a44f-17733cb8c986"
+    },
+    "version": {
+      "id": "757547f4-7764-5ac8-a44f-17733cb8c986",
+      "body_hash": "2c80f560701a4f224a627de1fbbd1dc4",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah checked every gate.",
+      "base_version_id": null,
+      "paragraph_unit_id": "b803f09a-246a-5092-8108-8ef4f3cdd736"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "ad338347-7e98-587a-9b8d-34e13a625925",
+      "position": 607,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "88c1b490-914c-5707-b3df-bfc918332457"
+    },
+    "version": {
+      "id": "88c1b490-914c-5707-b3df-bfc918332457",
+      "body_hash": "92a9cc4bce236eb99a7e3e8a12d9c736",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Then:",
+      "base_version_id": null,
+      "paragraph_unit_id": "ad338347-7e98-587a-9b8d-34e13a625925"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c19f17c1-6f63-5e4d-836a-468545ca80e3",
+      "position": 608,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "063f7107-d307-58c6-abce-f6af6288aedc"
+    },
+    "version": {
+      "id": "063f7107-d307-58c6-abce-f6af6288aedc",
+      "body_hash": "40f9c7ce49e577fa4eccf421c6072a7b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Ninety-two point five.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "c19f17c1-6f63-5e4d-836a-468545ca80e3"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1488b436-e639-5ccb-b5f5-3b324ad598d3",
+      "position": 609,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5d8724fd-26f4-5a36-a7b2-087c93e8fd8e"
+    },
+    "version": {
+      "id": "5d8724fd-26f4-5a36-a7b2-087c93e8fd8e",
+      "body_hash": "14e60920fe79d11e77113118f16a1222",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Load:",
+      "base_version_id": null,
+      "paragraph_unit_id": "1488b436-e639-5ccb-b5f5-3b324ad598d3"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "89dcc9b1-a2ce-5bb0-b1f3-4c8c646686c2",
+      "position": 610,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "0feea786-70e3-5d4f-b2aa-2d5fb2067fc5"
+    },
+    "version": {
+      "id": "0feea786-70e3-5d4f-b2aa-2d5fb2067fc5",
+      "body_hash": "40faf751be28f65039b5c038220b5720",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "6.14 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "89dcc9b1-a2ce-5bb0-b1f3-4c8c646686c2"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "e3985615-078b-5610-a939-a9bf64be0203",
+      "position": 611,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "316ab6d1-1629-567a-91cc-ac494afaf390"
+    },
+    "version": {
+      "id": "316ab6d1-1629-567a-91cc-ac494afaf390",
+      "body_hash": "cf29afd06c1146b93e65a2e436d85792",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Ninety-five.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "e3985615-078b-5610-a939-a9bf64be0203"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "18b424ae-74a1-5f69-80f9-fa2dab79e9d0",
+      "position": 612,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "02ee0aff-3c86-5ec0-9f4f-4076ea293971"
+    },
+    "version": {
+      "id": "02ee0aff-3c86-5ec0-9f4f-4076ea293971",
+      "body_hash": "c921057ae7de0c761bf584591aceda7c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The display moved.",
+      "base_version_id": null,
+      "paragraph_unit_id": "18b424ae-74a1-5f69-80f9-fa2dab79e9d0"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f7754f3c-4345-5081-8d22-d3b64091cdc3",
+      "position": 613,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f3f0a51f-84a9-5b39-8d3d-a619bc675746"
+    },
+    "version": {
+      "id": "f3f0a51f-84a9-5b39-8d3d-a619bc675746",
+      "body_hash": "2f83b0a78ee0730dbf1d23938fd98bca",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Five.",
+      "base_version_id": null,
+      "paragraph_unit_id": "f7754f3c-4345-5081-8d22-d3b64091cdc3"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "fc88596a-aa87-5924-a628-344504290766",
+      "position": 614,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "19df53d3-4496-5724-9e46-94a0302ad6c2"
+    },
+    "version": {
+      "id": "19df53d3-4496-5724-9e46-94a0302ad6c2",
+      "body_hash": "f4b64ead8802362d29078e71b61d6285",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Four.",
+      "base_version_id": null,
+      "paragraph_unit_id": "fc88596a-aa87-5924-a628-344504290766"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "0b0c50ad-3b63-56f8-acbe-2a6b66aca65a",
+      "position": 615,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5ce10cdb-da80-5469-87b9-a1a700e58666"
+    },
+    "version": {
+      "id": "5ce10cdb-da80-5469-87b9-a1a700e58666",
+      "body_hash": "18a0885ee194bc552e2f1adeaafb806d",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Three point eight.",
+      "base_version_id": null,
+      "paragraph_unit_id": "0b0c50ad-3b63-56f8-acbe-2a6b66aca65a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "8a0f0443-5601-534f-9658-1635308a1d62",
+      "position": 616,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7216e37c-21e9-5503-a106-48e7dfe93843"
+    },
+    "version": {
+      "id": "7216e37c-21e9-5503-a106-48e7dfe93843",
+      "body_hash": "eda657e340ae3d27b3d9987c0a2b9ce4",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Then stabilized.",
+      "base_version_id": null,
+      "paragraph_unit_id": "8a0f0443-5601-534f-9658-1635308a1d62"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1fdbcccf-0670-5380-81b2-8fddf75ec5cf",
+      "position": 617,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "fb974dac-48d5-5d2d-affa-75d3a302c46e"
+    },
+    "version": {
+      "id": "fb974dac-48d5-5d2d-affa-75d3a302c46e",
+      "body_hash": "2ce1b02754fcb4b2258009d7add0aa28",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "3.76 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "1fdbcccf-0670-5380-81b2-8fddf75ec5cf"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "08213a9f-7fe4-5df7-89c8-9e977a83eb48",
+      "position": 618,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "06a06456-0305-55b8-a385-84be62834eaa"
+    },
+    "version": {
+      "id": "06a06456-0305-55b8-a385-84be62834eaa",
+      "body_hash": "c2144bd4042167f064bd383566c7dce5",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The safety chains barely carried anything.",
+      "base_version_id": null,
+      "paragraph_unit_id": "08213a9f-7fe4-5df7-89c8-9e977a83eb48"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "885dbf27-df5c-5400-a490-d3694e6b21f1",
+      "position": 619,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "3478b716-87b1-5979-88b8-bb8d7dc9de16"
+    },
+    "version": {
+      "id": "3478b716-87b1-5979-88b8-bb8d7dc9de16",
+      "body_hash": "d2975d745eda808a7ab6f0d192091819",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 13,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The suspension system had relaxed upward enough that their small preloads approached zero.",
+      "base_version_id": null,
+      "paragraph_unit_id": "885dbf27-df5c-5400-a490-d3694e6b21f1"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "7f9bba1f-904a-556c-8a96-bd93f4889cb0",
+      "position": 620,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f218e414-75e3-5fb5-9f58-bc4caa8e3156"
+    },
+    "version": {
+      "id": "f218e414-75e3-5fb5-9f58-bc4caa8e3156",
+      "body_hash": "c676bf4b1512abb868967871042e1513",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah said:",
+      "base_version_id": null,
+      "paragraph_unit_id": "7f9bba1f-904a-556c-8a96-bd93f4889cb0"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "374d92c9-a1a3-5f26-a2d4-709a0a5d6c74",
+      "position": 621,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "33c126da-5fdc-50d4-8a12-e7e431ebed82"
+    },
+    "version": {
+      "id": "33c126da-5fdc-50d4-8a12-e7e431ebed82",
+      "body_hash": "832635dae9d7143fa280d5da9e412ae4",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Chain A two newtons.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "374d92c9-a1a3-5f26-a2d4-709a0a5d6c74"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "0f9c27c8-fb65-54c0-8421-97ba61752087",
+      "position": 622,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2f9c3393-bca6-5c5d-a88d-123c7f3504bb"
+    },
+    "version": {
+      "id": "2f9c3393-bca6-5c5d-a88d-123c7f3504bb",
+      "body_hash": "27e1df1c0b1ff4937e26894ba1a6091b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Chain B three.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "0f9c27c8-fb65-54c0-8421-97ba61752087"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "4eae68bd-fb35-5fd8-844c-1e545f2268cf",
+      "position": 623,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c519f57f-5a2e-586d-b1bb-df9db87f2de5"
+    },
+    "version": {
+      "id": "c519f57f-5a2e-586d-b1bb-df9db87f2de5",
+      "body_hash": "743cce1e881bf9453af96456110a83ed",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Aris looked at the cylinder on video.",
+      "base_version_id": null,
+      "paragraph_unit_id": "4eae68bd-fb35-5fd8-844c-1e545f2268cf"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "8644acb0-7e63-540f-8292-300bf3a491e7",
+      "position": 624,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "9c5eeab5-4231-5c09-9b56-624accf24fb0"
+    },
+    "version": {
+      "id": "9c5eeab5-4231-5c09-9b56-624accf24fb0",
+      "body_hash": "a178b55674dc3fc9890ecf8e78dc26df",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "It did not look lighter.",
+      "base_version_id": null,
+      "paragraph_unit_id": "8644acb0-7e63-540f-8292-300bf3a491e7"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "d7cbca1e-d3c6-503e-b9f3-1445d06fb0c5",
+      "position": 625,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e20e7a7a-8211-5f74-9ebf-8b3ed4dcd485"
+    },
+    "version": {
+      "id": "e20e7a7a-8211-5f74-9ebf-8b3ed4dcd485",
+      "body_hash": "1ea33e1cd00e9c99f25d6dbd21f324cd",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Objects did not have expressions.",
+      "base_version_id": null,
+      "paragraph_unit_id": "d7cbca1e-d3c6-503e-b9f3-1445d06fb0c5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "095d892e-e7b4-53e4-8754-480b78beadc8",
+      "position": 626,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "58f14914-bb28-51b6-b4ce-b3a11412a0bf"
+    },
+    "version": {
+      "id": "58f14914-bb28-51b6-b4ce-b3a11412a0bf",
+      "body_hash": "e77cd4ee7fe61669825640c7b3fe20b3",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Ninety-seven point five,\" Sarah said.",
+      "base_version_id": null,
+      "paragraph_unit_id": "095d892e-e7b4-53e4-8754-480b78beadc8"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "440e7aa1-1bdf-5077-9c81-66a02c588f02",
+      "position": 627,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "91394ff1-c398-557d-b64c-758885a67c03"
+    },
+    "version": {
+      "id": "91394ff1-c398-557d-b64c-758885a67c03",
+      "body_hash": "edead7fe4e0ee9e5b2e862631853f9c4",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The field changed.",
+      "base_version_id": null,
+      "paragraph_unit_id": "440e7aa1-1bdf-5077-9c81-66a02c588f02"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "02fd5351-9725-5052-bdbd-e8e4b292065c",
+      "position": 628,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c52ea6ff-a293-53ec-aaef-90116ede0451"
+    },
+    "version": {
+      "id": "c52ea6ff-a293-53ec-aaef-90116ede0451",
+      "body_hash": "9f49ddcf07520eaa17c4638b13a75741",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The load dropped below two kilonewtons.",
+      "base_version_id": null,
+      "paragraph_unit_id": "02fd5351-9725-5052-bdbd-e8e4b292065c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "8adab006-e565-55ce-8e0a-54d7e9fd409c",
+      "position": 629,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8c4516a4-a6e8-5179-9ea4-3761671d2546"
+    },
+    "version": {
+      "id": "8c4516a4-a6e8-5179-9ea4-3761671d2546",
+      "body_hash": "d1a0e2fc9a513893b6610b7edadacee2",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "1.91",
+      "base_version_id": null,
+      "paragraph_unit_id": "8adab006-e565-55ce-8e0a-54d7e9fd409c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "2c412546-524f-597e-b375-89755357bc27",
+      "position": 630,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "883c17ec-8f4f-5c9b-9275-4340bddf73a8"
+    },
+    "version": {
+      "id": "883c17ec-8f4f-5c9b-9275-4340bddf73a8",
+      "body_hash": "92a9cc4bce236eb99a7e3e8a12d9c736",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Then:",
+      "base_version_id": null,
+      "paragraph_unit_id": "2c412546-524f-597e-b375-89755357bc27"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "0d74a407-4da1-5c71-895a-1c00fc1803c0",
+      "position": 631,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "6ee8e0ca-8fa8-5838-b657-5f029f02d7c6"
+    },
+    "version": {
+      "id": "6ee8e0ca-8fa8-5838-b657-5f029f02d7c6",
+      "body_hash": "1355a6a524e7b72598f92b5930c113ce",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "1.76",
+      "base_version_id": null,
+      "paragraph_unit_id": "0d74a407-4da1-5c71-895a-1c00fc1803c0"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "893a41e0-eeff-5109-9bb6-86112f1abaaf",
+      "position": 632,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f5854f09-1b37-510f-b571-7fc5e4f9c67a"
+    },
+    "version": {
+      "id": "f5854f09-1b37-510f-b571-7fc5e4f9c67a",
+      "body_hash": "bcf4f99d900646d6d43c7ccdcf60baf4",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Hold.",
+      "base_version_id": null,
+      "paragraph_unit_id": "893a41e0-eeff-5109-9bb6-86112f1abaaf"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "edda68f6-064d-5a96-bf6a-0ee2ca9de640",
+      "position": 633,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8bf34d28-c455-5287-a6ab-96d5dde8d445"
+    },
+    "version": {
+      "id": "8bf34d28-c455-5287-a6ab-96d5dde8d445",
+      "body_hash": "9731d77f0572962059a7e19eb6bdc19f",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ian's breathing had become shallow.",
+      "base_version_id": null,
+      "paragraph_unit_id": "edda68f6-064d-5a96-bf6a-0ee2ca9de640"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "de3aebbf-1ff1-526d-8f76-abbfc7952a01",
+      "position": 634,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "51ad657d-1220-5b4a-a64c-adc895939ffb"
+    },
+    "version": {
+      "id": "51ad657d-1220-5b4a-a64c-adc895939ffb",
+      "body_hash": "7b0ed4991bbfb631a32896a0ef67a92a",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "He forced himself to slow it.",
+      "base_version_id": null,
+      "paragraph_unit_id": "de3aebbf-1ff1-526d-8f76-abbfc7952a01"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "8dd986aa-73b2-5c15-adf9-e652035b02fa",
+      "position": 635,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8ebfb67f-d9f5-5ed8-b154-3e79a3d8197d"
+    },
+    "version": {
+      "id": "8ebfb67f-d9f5-5ed8-b154-3e79a3d8197d",
+      "body_hash": "945a03ca1f9b046564b24b0950c627fe",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah looked at him once.",
+      "base_version_id": null,
+      "paragraph_unit_id": "8dd986aa-73b2-5c15-adf9-e652035b02fa"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "8290bcbf-c828-546d-a3cc-49f0e28075de",
+      "position": 636,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "91126a3d-3bf8-5ef2-8242-42d6b9acd716"
+    },
+    "version": {
+      "id": "91126a3d-3bf8-5ef2-8242-42d6b9acd716",
+      "body_hash": "068d63dfddb65ddc19a7a4589f927044",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Nothing needed to be said.",
+      "base_version_id": null,
+      "paragraph_unit_id": "8290bcbf-c828-546d-a3cc-49f0e28075de"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1aa87001-7265-56ef-a96e-451b1fb799c0",
+      "position": 637,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "adcc2d10-a247-5f4f-b07f-3a619dd27ae9"
+    },
+    "version": {
+      "id": "adcc2d10-a247-5f4f-b07f-3a619dd27ae9",
+      "body_hash": "00d0d90144828e81559e80b466cefa40",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Aris called:",
+      "base_version_id": null,
+      "paragraph_unit_id": "1aa87001-7265-56ef-a96e-451b1fb799c0"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "171eb977-a8e1-59f8-8af1-be210d19985c",
+      "position": 638,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "43da3f91-04de-57a6-8697-9cc7105f9fbb"
+    },
+    "version": {
+      "id": "43da3f91-04de-57a6-8697-9cc7105f9fbb",
+      "body_hash": "e0b7c773897906221b203a8e498d4b1c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Conductor green. Coolant stable.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "171eb977-a8e1-59f8-8af1-be210d19985c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "54b5fd8c-9712-5209-9d44-b8146a9c10c0",
+      "position": 639,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ac688322-fa13-5f54-927b-c46b3f37b033"
+    },
+    "version": {
+      "id": "ac688322-fa13-5f54-927b-c46b3f37b033",
+      "body_hash": "2ab6e88377df55b6c86409c219a0afbb",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Magnetic?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "54b5fd8c-9712-5209-9d44-b8146a9c10c0"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c8193890-3829-516e-a4b4-b991991f342a",
+      "position": 640,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f5b94880-40e7-5db5-ab04-e74c21e4d765"
+    },
+    "version": {
+      "id": "f5b94880-40e7-5db5-ab04-e74c21e4d765",
+      "body_hash": "348d8e3df7d460d91b2eb27ce6a6d050",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Thirteen-newton conservative ceiling.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "c8193890-3829-516e-a4b4-b991991f342a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "415b3992-ac85-53b1-9cab-fb1e71b2f88a",
+      "position": 641,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b5fb040d-f846-52b1-a081-e3ce4fc880fb"
+    },
+    "version": {
+      "id": "b5fb040d-f846-52b1-a081-e3ce4fc880fb",
+      "body_hash": "cc3c88ce9a54ce89321983fc89de0e75",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Frame?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "415b3992-ac85-53b1-9cab-fb1e71b2f88a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "38a0da70-d818-5245-aa51-611d67b90017",
+      "position": 642,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1a987d6a-0632-547f-b3ec-42e9a701e2a0"
+    },
+    "version": {
+      "id": "1a987d6a-0632-547f-b3ec-42e9a701e2a0",
+      "body_hash": "4fc22d7a5f40b6307ba205e9165383fe",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Stable.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "38a0da70-d818-5245-aa51-611d67b90017"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "d2e875b5-15d9-5cea-ba10-5397ea7fe110",
+      "position": 643,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a54abe63-9639-5b61-b636-a0dc127ce361"
+    },
+    "version": {
+      "id": "a54abe63-9639-5b61-b636-a0dc127ce361",
+      "body_hash": "0584a5d6004e34c4628d195426624328",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah looked at the next programmed level.",
+      "base_version_id": null,
+      "paragraph_unit_id": "d2e875b5-15d9-5cea-ba10-5397ea7fe110"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "40ebd676-c46b-5245-9864-2e94ae2f2612",
+      "position": 644,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "84952dc7-ed66-5421-952c-68bdc326432a"
+    },
+    "version": {
+      "id": "84952dc7-ed66-5421-952c-68bdc326432a",
+      "body_hash": "b0a6b63324d5d3a92b29f33b93d9fcea",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Maximum approved control state.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "40ebd676-c46b-5245-9864-2e94ae2f2612"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f5ed6848-bcaf-5ad6-b1a0-b75f406d90f2",
+      "position": 645,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "41a33de2-7c5d-50b4-9d19-8aad22c57e17"
+    },
+    "version": {
+      "id": "41a33de2-7c5d-50b4-9d19-8aad22c57e17",
+      "body_hash": "7c4bd3ea236cf32129333e144b24ee8e",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "One hundred percent.",
+      "base_version_id": null,
+      "paragraph_unit_id": "f5ed6848-bcaf-5ad6-b1a0-b75f406d90f2"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f7c5f02e-9710-5929-a90f-87fdd07a84e5",
+      "position": 646,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "6fe9eb22-bd70-520f-b62e-d91e830bf6ff"
+    },
+    "version": {
+      "id": "6fe9eb22-bd70-520f-b62e-d91e830bf6ff",
+      "body_hash": "820b599689259be85be06606fd319aed",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No one spoke.",
+      "base_version_id": null,
+      "paragraph_unit_id": "f7c5f02e-9710-5929-a90f-87fdd07a84e5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "3931d58a-db25-5420-aa91-609163f61076",
+      "position": 647,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "21e53d50-7a42-5281-998a-178130093fbc"
+    },
+    "version": {
+      "id": "21e53d50-7a42-5281-998a-178130093fbc",
+      "body_hash": "7cd6385537e09402d986deeb55d16b21",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "She executed.",
+      "base_version_id": null,
+      "paragraph_unit_id": "3931d58a-db25-5420-aa91-609163f61076"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "b2ef76bb-2028-54dc-915b-e215d7b55d17",
+      "position": 648,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "264b0cb5-f438-5574-b9b7-4fbef41cda4d"
+    },
+    "version": {
+      "id": "264b0cb5-f438-5574-b9b7-4fbef41cda4d",
+      "body_hash": "373696102a5fb3e9e0094085cfea59cc",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The support force began falling.",
+      "base_version_id": null,
+      "paragraph_unit_id": "b2ef76bb-2028-54dc-915b-e215d7b55d17"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "9a8c4a7a-3970-5488-8d1d-324354c0d7de",
+      "position": 649,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "9de08157-61e2-55b9-b8cc-60f07403470d"
+    },
+    "version": {
+      "id": "9de08157-61e2-55b9-b8cc-60f07403470d",
+      "body_hash": "807bc50a9d5597f71b04da1915584da0",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "One point five kilonewtons.",
+      "base_version_id": null,
+      "paragraph_unit_id": "9a8c4a7a-3970-5488-8d1d-324354c0d7de"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c6f9d915-3dca-5694-97f6-710894f663af",
+      "position": 650,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "3fdfae4b-82d3-58c6-84bf-d7687113ace5"
+    },
+    "version": {
+      "id": "3fdfae4b-82d3-58c6-84bf-d7687113ace5",
+      "body_hash": "900019fa233e608091ba641d50d69b81",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "One.",
+      "base_version_id": null,
+      "paragraph_unit_id": "c6f9d915-3dca-5694-97f6-710894f663af"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "697df69c-12c1-5b9d-8a86-b8a59b07a801",
+      "position": 651,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b882e195-bf0b-5372-9c77-6e65d7451b29"
+    },
+    "version": {
+      "id": "b882e195-bf0b-5372-9c77-6e65d7451b29",
+      "body_hash": "db7aa3b0d0c5c8738af292ea71877749",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Eight hundred newtons.",
+      "base_version_id": null,
+      "paragraph_unit_id": "697df69c-12c1-5b9d-8a86-b8a59b07a801"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "6c7351d6-a456-5e9a-af8b-2ac9727aad5a",
+      "position": 652,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2b02190d-d170-5a5f-9640-7a37a9022f6c"
+    },
+    "version": {
+      "id": "2b02190d-d170-5a5f-9640-7a37a9022f6c",
+      "body_hash": "d9968d09269f9e1c0c26f34d28e53fbe",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Five hundred.",
+      "base_version_id": null,
+      "paragraph_unit_id": "6c7351d6-a456-5e9a-af8b-2ac9727aad5a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "e9c3a776-157e-500e-a10a-fb6f0bb7466b",
+      "position": 653,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1e59d52a-32ba-558f-9814-61cce1f7b61c"
+    },
+    "version": {
+      "id": "1e59d52a-32ba-558f-9814-61cce1f7b61c",
+      "body_hash": "3a42751fab5893f06fce48e61e07fe53",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The descent slowed.",
+      "base_version_id": null,
+      "paragraph_unit_id": "e9c3a776-157e-500e-a10a-fb6f0bb7466b"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "10b4518e-e256-5c0f-b8a1-b415f019a335",
+      "position": 654,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c2d900c6-6565-5c63-a633-0af5d087b1a3"
+    },
+    "version": {
+      "id": "c2d900c6-6565-5c63-a633-0af5d087b1a3",
+      "body_hash": "306e23174fbd477ec11e8b4e8a12878e",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ian stared at the trace.",
+      "base_version_id": null,
+      "paragraph_unit_id": "10b4518e-e256-5c0f-b8a1-b415f019a335"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "90d8bb2a-2c27-517c-8032-c048ef20ea5f",
+      "position": 655,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c018a54a-1c4a-5da7-a2e4-5a5c22987dcd"
+    },
+    "version": {
+      "id": "c018a54a-1c4a-5da7-a2e4-5a5c22987dcd",
+      "body_hash": "87da296d2723691b690a123aad7bc9c1",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Three hundred.",
+      "base_version_id": null,
+      "paragraph_unit_id": "90d8bb2a-2c27-517c-8032-c048ef20ea5f"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "7114be3d-b4cf-5cf4-a22f-cb372e614dde",
+      "position": 656,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8e74475a-806e-5199-91e3-64a5240d4b86"
+    },
+    "version": {
+      "id": "8e74475a-806e-5199-91e3-64a5240d4b86",
+      "body_hash": "5089ad1ec773565f898f7d58a31f0ef9",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Two hundred.",
+      "base_version_id": null,
+      "paragraph_unit_id": "7114be3d-b4cf-5cf4-a22f-cb372e614dde"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "344042e0-c47d-5a9d-8de9-a4868998c962",
+      "position": 657,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5af01a9d-2dd3-55af-895f-bbe1da4c4cd5"
+    },
+    "version": {
+      "id": "5af01a9d-2dd3-55af-895f-bbe1da4c4cd5",
+      "body_hash": "e479c36f0c9b1386a3e7832cae1b0db1",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "One hundred and forty.",
+      "base_version_id": null,
+      "paragraph_unit_id": "344042e0-c47d-5a9d-8de9-a4868998c962"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "e81e0ba9-4219-5515-8c7d-c258913bcb62",
+      "position": 658,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "fb42c933-6192-50d1-bb93-0e561903120b"
+    },
+    "version": {
+      "id": "fb42c933-6192-50d1-bb93-0e561903120b",
+      "body_hash": "00c3588cff90a1fafdbe50c361722e3e",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The load cell settled.",
+      "base_version_id": null,
+      "paragraph_unit_id": "e81e0ba9-4219-5515-8c7d-c258913bcb62"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "8d3bd91e-6feb-51f2-a809-8d3c64abe5b7",
+      "position": 659,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7c5fa48c-c9b8-51bb-9980-e629dab1848c"
+    },
+    "version": {
+      "id": "7c5fa48c-c9b8-51bb-9980-e629dab1848c",
+      "body_hash": "63fd87e24f3361d83b57753e36d6b5ac",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Then drifted lower.",
+      "base_version_id": null,
+      "paragraph_unit_id": "8d3bd91e-6feb-51f2-a809-8d3c64abe5b7"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "fa554e1a-8ca7-5348-a102-12b8764399f3",
+      "position": 660,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "651a0386-e27a-5e53-ad36-d98f9e295aa0"
+    },
+    "version": {
+      "id": "651a0386-e27a-5e53-ad36-d98f9e295aa0",
+      "body_hash": "5258d4d3e4c3a51da4c986c7023be961",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "0.11 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "fa554e1a-8ca7-5348-a102-12b8764399f3"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "655271ce-2cf2-5332-8678-e08578329214",
+      "position": 661,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "4ab87003-aebd-5ef0-82c7-8c15e70b84ca"
+    },
+    "version": {
+      "id": "4ab87003-aebd-5ef0-82c7-8c15e70b84ca",
+      "body_hash": "c676bf4b1512abb868967871042e1513",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah said:",
+      "base_version_id": null,
+      "paragraph_unit_id": "655271ce-2cf2-5332-8678-e08578329214"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1be1b69d-39d6-5e2f-a585-667031336461",
+      "position": 662,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "d1112525-409d-50f6-bbae-635c32eacca5"
+    },
+    "version": {
+      "id": "d1112525-409d-50f6-bbae-635c32eacca5",
+      "body_hash": "ca09bfeaa59d0c3e8454c6013f2fd0f2",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Confirm redundant cell.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "1be1b69d-39d6-5e2f-a585-667031336461"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f88bc429-327d-5ee3-9cb7-11a9085fd4f5",
+      "position": 663,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "067dd364-1590-5fe2-97c3-4c441db89f93"
+    },
+    "version": {
+      "id": "067dd364-1590-5fe2-97c3-4c441db89f93",
+      "body_hash": "f8cb757ba78ad1ee535446ef9119fd83",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"One hundred six newtons.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "f88bc429-327d-5ee3-9cb7-11a9085fd4f5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "16eb4dfe-6a58-5caf-8a43-f87d9c537333",
+      "position": 664,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "fc6955db-dd79-54f4-b43c-ecb146d8292f"
+    },
+    "version": {
+      "id": "fc6955db-dd79-54f4-b43c-ecb146d8292f",
+      "body_hash": "8503b4fbcc99bcb060bfd11753570531",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Aris looked at the frame strain.",
+      "base_version_id": null,
+      "paragraph_unit_id": "16eb4dfe-6a58-5caf-8a43-f87d9c537333"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "6524ad49-7d01-5e5e-98f9-1f5e7d98493e",
+      "position": 665,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "405c2538-3403-5821-be20-e1a6591c3872"
+    },
+    "version": {
+      "id": "405c2538-3403-5821-be20-e1a6591c3872",
+      "body_hash": "6cd4c9d36c1f7aa33107e03d8a159cde",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Consistent.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "6524ad49-7d01-5e5e-98f9-1f5e7d98493e"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "3b52e770-3d06-5f48-bcae-f73b60d0be7b",
+      "position": 666,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "307cedb9-e564-50ad-9ae5-185ea8a6817b"
+    },
+    "version": {
+      "id": "307cedb9-e564-50ad-9ae5-185ea8a6817b",
+      "body_hash": "689cc9af79d2411dea5f209ad834cd83",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The primary cell moved again.",
+      "base_version_id": null,
+      "paragraph_unit_id": "3b52e770-3d06-5f48-bcae-f73b60d0be7b"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "bb757745-b6aa-5947-a642-44de84206783",
+      "position": 667,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "fced96c0-e37f-5649-8e9c-6caafd5c6b16"
+    },
+    "version": {
+      "id": "fced96c0-e37f-5649-8e9c-6caafd5c6b16",
+      "body_hash": "284f4f7fdb2156c034341dd3e3c7f413",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "0.09 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "bb757745-b6aa-5947-a642-44de84206783"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "4f7cd304-6cfa-52b9-8f4a-1dd31488dee5",
+      "position": 668,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f7e6d42f-cd3c-59a7-86a9-96cebb3a20d1"
+    },
+    "version": {
+      "id": "f7e6d42f-cd3c-59a7-86a9-96cebb3a20d1",
+      "body_hash": "92a9cc4bce236eb99a7e3e8a12d9c736",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Then:",
+      "base_version_id": null,
+      "paragraph_unit_id": "4f7cd304-6cfa-52b9-8f4a-1dd31488dee5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1e46c2cd-f722-5242-bacb-6faa8d717623",
+      "position": 669,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "686abc72-7d63-5423-b433-046606c9f98b"
+    },
+    "version": {
+      "id": "686abc72-7d63-5423-b433-046606c9f98b",
+      "body_hash": "c04731f8e478be263b0bbb2839c11c04",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "0.08 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "1e46c2cd-f722-5242-bacb-6faa8d717623"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "00ec513e-d719-58f3-af5f-1625a23a74c2",
+      "position": 670,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2e662a09-56ee-5094-ac7b-81d0950ae83f"
+    },
+    "version": {
+      "id": "2e662a09-56ee-5094-ac7b-81d0950ae83f",
+      "body_hash": "6bf8df86aa60a7939537345a5b948fa4",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Eighty newtons.",
+      "base_version_id": null,
+      "paragraph_unit_id": "00ec513e-d719-58f3-af5f-1625a23a74c2"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "771cec38-ef83-57ee-8a7e-6540075d742d",
+      "position": 671,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e616f1f9-b086-527c-ab12-1d698a775d84"
+    },
+    "version": {
+      "id": "e616f1f9-b086-527c-ab12-1d698a775d84",
+      "body_hash": "07cedccc766a68683c87d9e3f8972302",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Against an original nineteen thousand six hundred.",
+      "base_version_id": null,
+      "paragraph_unit_id": "771cec38-ef83-57ee-8a7e-6540075d742d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "a250f6a7-eb68-52e7-a960-3b6d0e878d02",
+      "position": 672,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b104e757-905e-5b4b-b214-f7013d627139"
+    },
+    "version": {
+      "id": "b104e757-905e-5b4b-b214-f7013d627139",
+      "body_hash": "b220246a15f9ffcd1d407eaf3384e512",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Less than half of one percent.",
+      "base_version_id": null,
+      "paragraph_unit_id": "a250f6a7-eb68-52e7-a960-3b6d0e878d02"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "ae1eee30-217a-5879-908e-18479937f58f",
+      "position": 673,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "20ff7507-ce49-5c83-884e-79cc5d00448f"
+    },
+    "version": {
+      "id": "20ff7507-ce49-5c83-884e-79cc5d00448f",
+      "body_hash": "4f36c7914daa4a5e3a0eee6587dc2095",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 12,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The conservative magnetic-force uncertainty was now a meaningful fraction of the residual.",
+      "base_version_id": null,
+      "paragraph_unit_id": "ae1eee30-217a-5879-908e-18479937f58f"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "28652b78-a9d6-5519-abfa-ac7400f50f51",
+      "position": 674,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8a8f4d12-3a52-5a76-af46-a013e41900d6"
+    },
+    "version": {
+      "id": "8a8f4d12-3a52-5a76-af46-a013e41900d6",
+      "body_hash": "f915701f11b3bb68123b68a9a82084e6",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 8,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Which meant they could not claim exact zero.",
+      "base_version_id": null,
+      "paragraph_unit_id": "28652b78-a9d6-5519-abfa-ac7400f50f51"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "3f954698-ece9-5c1b-af83-16ef27d96670",
+      "position": 675,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "40344b02-1e31-552d-962f-1f15a7bf07ff"
+    },
+    "version": {
+      "id": "40344b02-1e31-552d-962f-1f15a7bf07ff",
+      "body_hash": "da2ea18bd7f5406a09424747a08c0499",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ian knew before Sarah spoke.",
+      "base_version_id": null,
+      "paragraph_unit_id": "3f954698-ece9-5c1b-af83-16ef27d96670"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "210d7914-7017-59b7-b182-2a429d40a4da",
+      "position": 676,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "d3361b04-9364-500c-879a-33ea782c8375"
+    },
+    "version": {
+      "id": "d3361b04-9364-500c-879a-33ea782c8375",
+      "body_hash": "ae481539ffad6f2fd97e51baa3a04f3e",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 8,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Residual is not separable cleanly from conventional-force uncertainty.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "210d7914-7017-59b7-b182-2a429d40a4da"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "28420dcf-d8da-588a-ab23-848dc446daff",
+      "position": 677,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f996ed58-d277-5291-a528-5119aee0c612"
+    },
+    "version": {
+      "id": "f996ed58-d277-5291-a528-5119aee0c612",
+      "body_hash": "f1a73e3663a39416778adb917df4e5c3",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Yes.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "28420dcf-d8da-588a-ab23-848dc446daff"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "7692a6b5-1769-56b5-b22f-0588e7434e5d",
+      "position": 678,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "64db7f55-1648-5545-bfa0-31bf60d143a0"
+    },
+    "version": {
+      "id": "64db7f55-1648-5545-bfa0-31bf60d143a0",
+      "body_hash": "f853717fe9ceca0f6f41af73e425d3b6",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 12,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Then support force is consistent with near-zero within the present systematic floor.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "7692a6b5-1769-56b5-b22f-0588e7434e5d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "0aab8ae8-a2d8-5395-bffe-a650aa9acfe0",
+      "position": 679,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "555270b2-e459-532c-bae6-bd9bf3ea6e8c"
+    },
+    "version": {
+      "id": "555270b2-e459-532c-bae6-bd9bf3ea6e8c",
+      "body_hash": "f1a73e3663a39416778adb917df4e5c3",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Yes.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "0aab8ae8-a2d8-5395-bffe-a650aa9acfe0"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "6e661bbb-0f13-5506-8c4e-66bd12925d7e",
+      "position": 680,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5030d723-867f-5d92-8a6a-d3fd8c66440b"
+    },
+    "version": {
+      "id": "5030d723-867f-5d92-8a6a-d3fd8c66440b",
+      "body_hash": "a74423bedfb1c791b8a9bb9c7f72450f",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ian looked at the cylinder.",
+      "base_version_id": null,
+      "paragraph_unit_id": "6e661bbb-0f13-5506-8c4e-66bd12925d7e"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "824ad351-d612-534a-b0a9-74c7a5d6b7ef",
+      "position": 681,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "3ab9060f-1f58-5c6d-a6df-a219a6ae4159"
+    },
+    "version": {
+      "id": "3ab9060f-1f58-5c6d-a6df-a219a6ae4159",
+      "body_hash": "ff1ca0e79755883f26136dcffcb25b4b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Two thousand kilograms.",
+      "base_version_id": null,
+      "paragraph_unit_id": "824ad351-d612-534a-b0a9-74c7a5d6b7ef"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "2362eb3e-0ed7-5286-b6a5-0303b7fa12cb",
+      "position": 682,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1f77ef44-7ea8-5b48-88d7-f7a5ca854fbd"
+    },
+    "version": {
+      "id": "1f77ef44-7ea8-5b48-88d7-f7a5ca854fbd",
+      "body_hash": "4a4cfb08b66e65ded0f8c6a5773a0607",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Held at the same height.",
+      "base_version_id": null,
+      "paragraph_unit_id": "2362eb3e-0ed7-5286-b6a5-0303b7fa12cb"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "d03cca89-a5e9-56d5-94bb-ae4ab8e2d3bc",
+      "position": 683,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f9f5f095-5f7e-5ef1-ba27-44b4d61ff268"
+    },
+    "version": {
+      "id": "f9f5f095-5f7e-5ef1-ba27-44b4d61ff268",
+      "body_hash": "eceea501c5ddde7967df870339cab831",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The primary suspension carried almost nothing.",
+      "base_version_id": null,
+      "paragraph_unit_id": "d03cca89-a5e9-56d5-94bb-ae4ab8e2d3bc"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "d1e3ac33-d2e7-5659-9341-0b9af35c885d",
+      "position": 684,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e307624f-33bd-559a-b99c-4b9cd4148d77"
+    },
+    "version": {
+      "id": "e307624f-33bd-559a-b99c-4b9cd4148d77",
+      "body_hash": "66b96dbefbeb78e778ddf21dc6c142e3",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Vance spoke from the gallery.",
+      "base_version_id": null,
+      "paragraph_unit_id": "d1e3ac33-d2e7-5659-9341-0b9af35c885d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "ea83935a-674a-5e17-8683-4093c98a8957",
+      "position": 685,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "10ff9b48-c1bc-58fd-b992-bf9ea3939e45"
+    },
+    "version": {
+      "id": "10ff9b48-c1bc-58fd-b992-bf9ea3939e45",
+      "body_hash": "f2dd4c905c703ae554388d81cca1157b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"What is holding it up?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "ea83935a-674a-5e17-8683-4093c98a8957"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "69e06e01-1ac4-5f04-888d-d7c81abd86d0",
+      "position": 686,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "91c248db-fbdd-581a-81f5-a7dc99706578"
+    },
+    "version": {
+      "id": "91c248db-fbdd-581a-81f5-a7dc99706578",
+      "body_hash": "a63f20bac7d5748b9db5f9d7916120fd",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No one answered immediately.",
+      "base_version_id": null,
+      "paragraph_unit_id": "69e06e01-1ac4-5f04-888d-d7c81abd86d0"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "18f128b6-9e64-57d6-a8d6-67e6a4cba41c",
+      "position": 687,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e0d0dfed-4fd0-5104-acca-38d3e0d8ef04"
+    },
+    "version": {
+      "id": "e0d0dfed-4fd0-5104-acca-38d3e0d8ef04",
+      "body_hash": "2c88f1b86ca5d27319d70930a555db3b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Aris looked at Sarah.",
+      "base_version_id": null,
+      "paragraph_unit_id": "18f128b6-9e64-57d6-a8d6-67e6a4cba41c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "091b1c3e-0839-52d3-8d66-71b9e39f256f",
+      "position": 688,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "66f61a59-581d-53c0-85b4-ed26d2060f7d"
+    },
+    "version": {
+      "id": "66f61a59-581d-53c0-85b4-ed26d2060f7d",
+      "body_hash": "0d2c092bfc1db2b4b0a708e9f99b09e9",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah looked at Ian.",
+      "base_version_id": null,
+      "paragraph_unit_id": "091b1c3e-0839-52d3-8d66-71b9e39f256f"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c0f9f193-f5e5-5739-9b0b-338d4e87a27a",
+      "position": 689,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "bef062ea-2c3b-5a59-9f79-24d293a3309a"
+    },
+    "version": {
+      "id": "bef062ea-2c3b-5a59-9f79-24d293a3309a",
+      "body_hash": "a211a8f15430fda634350f8f37e55945",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ian said:",
+      "base_version_id": null,
+      "paragraph_unit_id": "c0f9f193-f5e5-5739-9b0b-338d4e87a27a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f6a584e6-01a9-585b-b689-6c1a0006f3b0",
+      "position": 690,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ee3d11ca-43fd-5246-82c4-f69bfd45e3db"
+    },
+    "version": {
+      "id": "ee3d11ca-43fd-5246-82c4-f69bfd45e3db",
+      "body_hash": "fc3bae2c966de8f9a50683c8f83bae96",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"We don't know yet.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "f6a584e6-01a9-585b-b689-6c1a0006f3b0"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "034e34b6-b361-5206-aaac-a6ee8673e579",
+      "position": 691,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ccf28570-2cc1-578a-9c40-d0f04834f802"
+    },
+    "version": {
+      "id": "ccf28570-2cc1-578a-9c40-d0f04834f802",
+      "body_hash": "16aaa86e79eb49997a30fc69e5084abd",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Vance nodded.",
+      "base_version_id": null,
+      "paragraph_unit_id": "034e34b6-b361-5206-aaac-a6ee8673e579"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "e1e10305-c202-5580-be57-98b88ea8d692",
+      "position": 692,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "bbc29603-946d-5fe0-8aab-1e17837af1f6"
+    },
+    "version": {
+      "id": "bbc29603-946d-5fe0-8aab-1e17837af1f6",
+      "body_hash": "b4d50fe74dd4ad7996bb8ee884de1689",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No irritation.",
+      "base_version_id": null,
+      "paragraph_unit_id": "e1e10305-c202-5580-be57-98b88ea8d692"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "b9c5a7b3-936e-5c56-a398-48eed7658b50",
+      "position": 693,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1e0e3089-8254-5c70-807b-5bdf03a9a04d"
+    },
+    "version": {
+      "id": "1e0e3089-8254-5c70-807b-5bdf03a9a04d",
+      "body_hash": "92a9cc4bce236eb99a7e3e8a12d9c736",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Then:",
+      "base_version_id": null,
+      "paragraph_unit_id": "b9c5a7b3-936e-5c56-a398-48eed7658b50"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "6257a48f-4766-582c-b625-791bf2273e15",
+      "position": 694,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "53a53ded-40bc-5986-9e8f-524b47537905"
+    },
+    "version": {
+      "id": "53a53ded-40bc-5986-9e8f-524b47537905",
+      "body_hash": "16817beb23a12ee974c02b91bd4f269b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Is the load path real?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "6257a48f-4766-582c-b625-791bf2273e15"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "489b68e2-9f43-500e-bd5e-8f14abc9ce65",
+      "position": 695,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "9bd5deae-cbad-505f-ac05-c23271598b92"
+    },
+    "version": {
+      "id": "9bd5deae-cbad-505f-ac05-c23271598b92",
+      "body_hash": "1becb661ad9acf6c49274fe09fbe8d8f",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah answered.",
+      "base_version_id": null,
+      "paragraph_unit_id": "489b68e2-9f43-500e-bd5e-8f14abc9ce65"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "b619818b-c0cd-5eb2-bb1f-81883171b71d",
+      "position": 696,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "bb3b3f98-78e0-5082-9b97-9715abfd161d"
+    },
+    "version": {
+      "id": "bb3b3f98-78e0-5082-9b97-9715abfd161d",
+      "body_hash": "f1a73e3663a39416778adb917df4e5c3",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Yes.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "b619818b-c0cd-5eb2-bb1f-81883171b71d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1dbcec20-c3ee-5ca4-aa3c-037b39351f2f",
+      "position": 697,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "97280ec1-3512-5d26-b1b5-500c6b3a5b6f"
+    },
+    "version": {
+      "id": "97280ec1-3512-5d26-b1b5-500c6b3a5b6f",
+      "body_hash": "fbb4c920e0bab56538452ef2ccac0b53",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Sensor artifact?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "1dbcec20-c3ee-5ca4-aa3c-037b39351f2f"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "ccdfe119-d231-56f6-955c-75b391dbe08d",
+      "position": 698,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "33b0a5ad-c855-5879-bbb6-3e742490e896"
+    },
+    "version": {
+      "id": "33b0a5ad-c855-5879-bbb6-3e742490e896",
+      "body_hash": "01f0c6e0e27a139ed024559afcef5283",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Redundant mechanical strain agrees.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "ccdfe119-d231-56f6-955c-75b391dbe08d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "a3908936-3b9f-5b24-b607-5f713b40c84a",
+      "position": 699,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "28089ffc-feee-584c-994b-a8bdb58a4aff"
+    },
+    "version": {
+      "id": "28089ffc-feee-584c-994b-a8bdb58a4aff",
+      "body_hash": "a9070122b8817b0280e9b8bbaaca014b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Magnetic lift?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "a3908936-3b9f-5b24-b607-5f713b40c84a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "e0c71fde-5e0e-5d61-ae90-0d065903f357",
+      "position": 700,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "4d4c4369-f00e-597e-985a-94655c5cab4d"
+    },
+    "version": {
+      "id": "4d4c4369-f00e-597e-985a-94655c5cab4d",
+      "body_hash": "0d71215f683dc8df9fb5a345e35e343a",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Aris answered.",
+      "base_version_id": null,
+      "paragraph_unit_id": "e0c71fde-5e0e-5d61-ae90-0d065903f357"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "91235edb-7192-5f23-b027-3e8cf58ab10c",
+      "position": 701,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "41e5e4c3-6105-5763-9c6f-6c24e353815e"
+    },
+    "version": {
+      "id": "41e5e4c3-6105-5763-9c6f-6c24e353815e",
+      "body_hash": "38d99d119c704a562367a24041707822",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 14,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Orders too small to explain the removed load. It can contribute to the residual.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "91235edb-7192-5f23-b027-3e8cf58ab10c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "817745f2-a622-5daf-9623-e37da9f0058b",
+      "position": 702,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "bfe31036-90be-5b04-b196-2791fa056d25"
+    },
+    "version": {
+      "id": "bfe31036-90be-5b04-b196-2791fa056d25",
+      "body_hash": "254c672625375a3986559d571d2a07a6",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Air?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "817745f2-a622-5daf-9623-e37da9f0058b"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "184c0186-2ec5-55f0-8c06-c557128c9c58",
+      "position": 703,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "bf0719c4-6cd1-519d-9cf1-725a34158352"
+    },
+    "version": {
+      "id": "bf0719c4-6cd1-519d-9cf1-725a34158352",
+      "body_hash": "0ab06f2ca6810f8d01083b3d39208ff7",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"No.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "184c0186-2ec5-55f0-8c06-c557128c9c58"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f56cea96-e837-5759-b856-0ae5b3e84b11",
+      "position": 704,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ead22c4a-f771-5aa1-8bcf-3e7c2ee0fb75"
+    },
+    "version": {
+      "id": "ead22c4a-f771-5aa1-8bcf-3e7c2ee0fb75",
+      "body_hash": "1c17eb03e56a3d0617342e30d43c378d",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Structure?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "f56cea96-e837-5759-b856-0ae5b3e84b11"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1f7579ff-26bf-504d-93f8-ca1c66b73c36",
+      "position": 705,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "26a18dc0-078c-5de1-ad61-ca67842e8bd0"
+    },
+    "version": {
+      "id": "26a18dc0-078c-5de1-ad61-ca67842e8bd0",
+      "body_hash": "1f00f8dd1cb690c2ffece69d68a9bcd2",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Unloaded.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "1f7579ff-26bf-504d-93f8-ca1c66b73c36"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "37c1bd93-1ccc-5570-b216-2aaf162ae58c",
+      "position": 706,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8ed7ccd4-1666-58f0-8bf5-6b3f8f386066"
+    },
+    "version": {
+      "id": "8ed7ccd4-1666-58f0-8bf5-6b3f8f386066",
+      "body_hash": "73d3b6859070d976b758e037f67c1e06",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Vance looked down at the tungsten.",
+      "base_version_id": null,
+      "paragraph_unit_id": "37c1bd93-1ccc-5570-b216-2aaf162ae58c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "db8a8555-1b2c-5771-9005-8a86049d085d",
+      "position": 707,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "743f7c04-aa7b-5047-8ff4-0f9311e41ede"
+    },
+    "version": {
+      "id": "743f7c04-aa7b-5047-8ff4-0f9311e41ede",
+      "body_hash": "a838a9cc61f7ac66380355515625fb4c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"So the machine isn't carrying two tons.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "db8a8555-1b2c-5771-9005-8a86049d085d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c491eca9-d6e9-580a-b204-1be824908ff5",
+      "position": 708,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "55ad0406-fd1c-5d8a-89ec-027b1004e416"
+    },
+    "version": {
+      "id": "55ad0406-fd1c-5d8a-89ec-027b1004e416",
+      "body_hash": "51017be2c0b3bdaa5f285caafa07e19c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ian corrected him.",
+      "base_version_id": null,
+      "paragraph_unit_id": "c491eca9-d6e9-580a-b204-1be824908ff5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1e2103bd-638a-57c4-808a-91782a1c865f",
+      "position": 709,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "96400b94-4a11-5c6e-b54c-5f8319e79792"
+    },
+    "version": {
+      "id": "96400b94-4a11-5c6e-b54c-5f8319e79792",
+      "body_hash": "556f3bee87dbcdb1f86645e377c53e09",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"The mechanical support system isn't.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "1e2103bd-638a-57c4-808a-91782a1c865f"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "987365b8-244d-5e33-ad38-568c411884ac",
+      "position": 710,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "0388d13f-659f-5455-ae6a-c02dcf571673"
+    },
+    "version": {
+      "id": "0388d13f-659f-5455-ae6a-c02dcf571673",
+      "body_hash": "16aaa86e79eb49997a30fc69e5084abd",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Vance nodded.",
+      "base_version_id": null,
+      "paragraph_unit_id": "987365b8-244d-5e33-ad38-568c411884ac"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "4229a5c0-6089-5bc2-a700-5d7c26f97d2f",
+      "position": 711,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "bf2aa01e-6979-591c-aa99-b589ef6eaada"
+    },
+    "version": {
+      "id": "bf2aa01e-6979-591c-aa99-b589ef6eaada",
+      "body_hash": "6f421b663074e4d758db5c4b57d44da9",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Good.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "4229a5c0-6089-5bc2-a700-5d7c26f97d2f"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "ca6fdcfb-995d-5297-9e0e-4fea365937db",
+      "position": 712,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1faf26c7-010e-54ba-a999-c1fcff710a70"
+    },
+    "version": {
+      "id": "1faf26c7-010e-54ba-a999-c1fcff710a70",
+      "body_hash": "bd0699b0d48d18f25e0380c3175c6fd5",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "He had learned too.",
+      "base_version_id": null,
+      "paragraph_unit_id": "ca6fdcfb-995d-5297-9e0e-4fea365937db"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "9d1da9e7-e85d-5a81-812c-45412cc0df61",
+      "position": 713,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "50baa76d-49d6-5ab3-9469-3a089c804daf"
+    },
+    "version": {
+      "id": "50baa76d-49d6-5ab3-9469-3a089c804daf",
+      "body_hash": "c81aede9b759d6b3b7adb5420b63ed02",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 9,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah did not allow the chains to be released.",
+      "base_version_id": null,
+      "paragraph_unit_id": "9d1da9e7-e85d-5a81-812c-45412cc0df61"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "bfeac751-d6e2-5a01-ae1c-b6cd479addf4",
+      "position": 714,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "0b1a5a64-8aa5-5bfa-b72e-ef172ea64570"
+    },
+    "version": {
+      "id": "0b1a5a64-8aa5-5bfa-b72e-ef172ea64570",
+      "body_hash": "13c9471efe4b7103aa84b807595836c7",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Not yet.",
+      "base_version_id": null,
+      "paragraph_unit_id": "bfeac751-d6e2-5a01-ae1c-b6cd479addf4"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "92a17028-2c28-50a0-83f3-30e3e5b225fc",
+      "position": 715,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7abb666f-dcdd-57c4-b717-55d99438b507"
+    },
+    "version": {
+      "id": "7abb666f-dcdd-57c4-b717-55d99438b507",
+      "body_hash": "2ba37a96fd573b383c13da70257153c2",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "First came the perturbation test.",
+      "base_version_id": null,
+      "paragraph_unit_id": "92a17028-2c28-50a0-83f3-30e3e5b225fc"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "0db251f2-1288-5ae1-a929-022c19952389",
+      "position": 716,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f4e0a1d6-f5b1-532a-b4d2-dc6bdf1ff556"
+    },
+    "version": {
+      "id": "f4e0a1d6-f5b1-532a-b4d2-dc6bdf1ff556",
+      "body_hash": "2c70dbe95b3fc8ec03830c9bdd8e68cd",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 8,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The field remained stable at maximum approved state.",
+      "base_version_id": null,
+      "paragraph_unit_id": "0db251f2-1288-5ae1-a929-022c19952389"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "8fba0f94-389d-5d02-a11c-35e5795bfc4b",
+      "position": 717,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "aeeb7bb6-1f13-52a0-a06f-6c3a04df140b"
+    },
+    "version": {
+      "id": "aeeb7bb6-1f13-52a0-a06f-6c3a04df140b",
+      "body_hash": "1de4af7f765cb501d1884d5f303f8f48",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 13,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "A small vertical actuator attached above the suspension introduced a calibrated upward displacement.",
+      "base_version_id": null,
+      "paragraph_unit_id": "8fba0f94-389d-5d02-a11c-35e5795bfc4b"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "afa74122-9f74-579b-9df6-ec2cf93d31a4",
+      "position": 718,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1c73b5b2-d102-5792-9996-b51fc5a1168c"
+    },
+    "version": {
+      "id": "1c73b5b2-d102-5792-9996-b51fc5a1168c",
+      "body_hash": "ed91660f7d4f7a643514262d1b2180db",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 18,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Normally, lifting the cylinder one millimeter required increasing tension according to the suspension stiffness and gravitational load geometry.",
+      "base_version_id": null,
+      "paragraph_unit_id": "afa74122-9f74-579b-9df6-ec2cf93d31a4"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "33cd18e5-e561-512d-9c0c-3b11947069a5",
+      "position": 719,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2aca98f8-df80-560d-a104-e69083ef2e31"
+    },
+    "version": {
+      "id": "2aca98f8-df80-560d-a104-e69083ef2e31",
+      "body_hash": "61cb35410132592371a54d6e5245347c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 14,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Now the response was dominated by the mechanical spring characteristics of the support assembly.",
+      "base_version_id": null,
+      "paragraph_unit_id": "33cd18e5-e561-512d-9c0c-3b11947069a5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "8fb8d49a-342a-55ab-ad9e-e57f1f7ae899",
+      "position": 720,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ebbdd3fc-3ada-58d3-a441-f2db5afad760"
+    },
+    "version": {
+      "id": "ebbdd3fc-3ada-58d3-a441-f2db5afad760",
+      "body_hash": "a4892b196684b8357d04040da0f699a0",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Gravity contributed almost nothing measurable.",
+      "base_version_id": null,
+      "paragraph_unit_id": "8fb8d49a-342a-55ab-ad9e-e57f1f7ae899"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f87a9082-8c00-561c-822d-53a143384ec6",
+      "position": 721,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "abca039d-cd51-5df3-bad8-9bec7bec7d2b"
+    },
+    "version": {
+      "id": "abca039d-cd51-5df3-bad8-9bec7bec7d2b",
+      "body_hash": "0e08b010fa09ac28ce96e69619d52b93",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The cylinder followed.",
+      "base_version_id": null,
+      "paragraph_unit_id": "f87a9082-8c00-561c-822d-53a143384ec6"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "fde98a41-8777-5059-8b09-e033c533b0d1",
+      "position": 722,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5071946e-a9e3-58f8-a8cb-abc4a885bf63"
+    },
+    "version": {
+      "id": "5071946e-a9e3-58f8-a8cb-abc4a885bf63",
+      "body_hash": "ae42b1cbfe2e97bc72ac51311be9c6b2",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 8,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "When the actuator returned, so did the mass.",
+      "base_version_id": null,
+      "paragraph_unit_id": "fde98a41-8777-5059-8b09-e033c533b0d1"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f4b52229-6542-5a10-9dc6-3fbc61325359",
+      "position": 723,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "9d0e8241-60e0-5657-b241-61f4b908018a"
+    },
+    "version": {
+      "id": "9d0e8241-60e0-5657-b241-61f4b908018a",
+      "body_hash": "ad2ee5f2e1f01410a261b20dd3007c6c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No sudden fall.",
+      "base_version_id": null,
+      "paragraph_unit_id": "f4b52229-6542-5a10-9dc6-3fbc61325359"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "981bb17f-8366-5f81-ba20-460d7dbe2c4c",
+      "position": 724,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b852d090-b0b1-5dd0-b050-2744fcf86fe4"
+    },
+    "version": {
+      "id": "b852d090-b0b1-5dd0-b050-2744fcf86fe4",
+      "body_hash": "f8108b7d35fb83761e2d10982419bbd9",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No anomalous acceleration.",
+      "base_version_id": null,
+      "paragraph_unit_id": "981bb17f-8366-5f81-ba20-460d7dbe2c4c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "9847960e-d021-5694-874b-898265636585",
+      "position": 725,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f96eab6d-4470-522f-a9a6-8294ab61d47b"
+    },
+    "version": {
+      "id": "f96eab6d-4470-522f-a9a6-8294ab61d47b",
+      "body_hash": "fa3070a1633cf7810328709b835ff230",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ian looked at Sarah.",
+      "base_version_id": null,
+      "paragraph_unit_id": "9847960e-d021-5694-874b-898265636585"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "6dbbb44b-7ade-533c-b449-629d0c28bfae",
+      "position": 726,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "0fbdc4a9-b1c7-5540-b1be-a0b1031a3a54"
+    },
+    "version": {
+      "id": "0fbdc4a9-b1c7-5540-b1be-a0b1031a3a54",
+      "body_hash": "ff4072635377cd333c1b4a1201a9edb7",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Now?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "6dbbb44b-7ade-533c-b449-629d0c28bfae"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "3f90b600-a77a-5501-a4de-1db8dc12cb25",
+      "position": 727,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "9a8fed3b-7781-5fd0-927d-748948a3ca6a"
+    },
+    "version": {
+      "id": "9a8fed3b-7781-5fd0-927d-748948a3ca6a",
+      "body_hash": "0ab06f2ca6810f8d01083b3d39208ff7",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"No.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "3f90b600-a77a-5501-a4de-1db8dc12cb25"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "a35e7092-2e1b-50b1-8c8a-b23d7809392e",
+      "position": 728,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "4fce027f-0e37-52e7-a8f7-2e4e4d1d9731"
+    },
+    "version": {
+      "id": "4fce027f-0e37-52e7-a8f7-2e4e4d1d9731",
+      "body_hash": "b1fb5d41a642ade7c705fee300755e29",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"What else?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "a35e7092-2e1b-50b1-8c8a-b23d7809392e"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c79a0fd4-36a3-5f4e-9156-825bdda7979e",
+      "position": 729,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "25cf56bf-cbc2-52f1-b279-0db882b2a3f2"
+    },
+    "version": {
+      "id": "25cf56bf-cbc2-52f1-b279-0db882b2a3f2",
+      "body_hash": "4bbf20c2a6c340cdbc62a0f860e192ad",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Field-off recovery.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "c79a0fd4-36a3-5f4e-9156-825bdda7979e"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "89625cac-7111-5a33-887b-daa9b1edd96d",
+      "position": 730,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e993035b-fc42-51dd-846c-bd9c51ec12d6"
+    },
+    "version": {
+      "id": "e993035b-fc42-51dd-846c-bd9c51ec12d6",
+      "body_hash": "08e5925bfe054915184c5a0e53ac2543",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "He knew she was right.",
+      "base_version_id": null,
+      "paragraph_unit_id": "89625cac-7111-5a33-887b-daa9b1edd96d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c52bebfc-0b2e-53be-852c-fd4004295681",
+      "position": 731,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c3e6cf20-ae5b-52eb-8e60-22edc1a1517f"
+    },
+    "version": {
+      "id": "c3e6cf20-ae5b-52eb-8e60-22edc1a1517f",
+      "body_hash": "a49926ddac531868bece291c9a8c7e05",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "They ramped the control field down.",
+      "base_version_id": null,
+      "paragraph_unit_id": "c52bebfc-0b2e-53be-852c-fd4004295681"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "959f03ec-b7c4-5db3-b6f2-a653f14a29e9",
+      "position": 732,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "37a5e1f9-ab84-5b0d-916d-a95a46ff37d6"
+    },
+    "version": {
+      "id": "37a5e1f9-ab84-5b0d-916d-a95a46ff37d6",
+      "body_hash": "6855d154bd68848f309fa30d64469738",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Not all at once.",
+      "base_version_id": null,
+      "paragraph_unit_id": "959f03ec-b7c4-5db3-b6f2-a653f14a29e9"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "38226a33-d8dc-5304-9b5e-26fc3c7c700e",
+      "position": 733,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ba37691d-524d-5170-8bd1-2be34aedfcd5"
+    },
+    "version": {
+      "id": "ba37691d-524d-5170-8bd1-2be34aedfcd5",
+      "body_hash": "2b6a061d31d0c9ce34e7db500112fb6b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ninety-five percent.",
+      "base_version_id": null,
+      "paragraph_unit_id": "38226a33-d8dc-5304-9b5e-26fc3c7c700e"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "d34c2b5d-0a8c-5ca9-92ad-c5e62f68f31a",
+      "position": 734,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b3a18683-8870-5328-ab3f-4a36b1c69b64"
+    },
+    "version": {
+      "id": "b3a18683-8870-5328-ab3f-4a36b1c69b64",
+      "body_hash": "db710cf1137edc7d2fb3dbbf28f1ee62",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The load returned.",
+      "base_version_id": null,
+      "paragraph_unit_id": "d34c2b5d-0a8c-5ca9-92ad-c5e62f68f31a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1e497f21-3442-56ea-ae5f-1ba766a87eaf",
+      "position": 735,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "445451f0-1aa6-59cf-807d-b6aa169df265"
+    },
+    "version": {
+      "id": "445451f0-1aa6-59cf-807d-b6aa169df265",
+      "body_hash": "915bdfe1c4389d1ea7c7c918cd8abe67",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Kilonewtons.",
+      "base_version_id": null,
+      "paragraph_unit_id": "1e497f21-3442-56ea-ae5f-1ba766a87eaf"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "710a2c12-1fe0-53db-8cfd-6ce2a0a6330e",
+      "position": 736,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "cb01a08d-76c1-5abb-9533-3130270d69d5"
+    },
+    "version": {
+      "id": "cb01a08d-76c1-5abb-9533-3130270d69d5",
+      "body_hash": "8581fa0c10c2a661759b52fcf4265d48",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "At ninety:",
+      "base_version_id": null,
+      "paragraph_unit_id": "710a2c12-1fe0-53db-8cfd-6ce2a0a6330e"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "6d4d1a91-5302-55b6-b808-0dcc23da67a7",
+      "position": 737,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "98143ec4-b5f6-5c86-9763-3f8601c9bcc4"
+    },
+    "version": {
+      "id": "98143ec4-b5f6-5c86-9763-3f8601c9bcc4",
+      "body_hash": "c5a6eb110eaaf291a579da28d16e1619",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "roughly eight.",
+      "base_version_id": null,
+      "paragraph_unit_id": "6d4d1a91-5302-55b6-b808-0dcc23da67a7"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1748a24e-aeb1-56e1-9841-f210cdb8ddea",
+      "position": 738,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "54ab84bd-4de3-528b-97d8-6f00eba97985"
+    },
+    "version": {
+      "id": "54ab84bd-4de3-528b-97d8-6f00eba97985",
+      "body_hash": "9fcb99cf133a684647a21b4045a5f04e",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "At eighty:",
+      "base_version_id": null,
+      "paragraph_unit_id": "1748a24e-aeb1-56e1-9841-f210cdb8ddea"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "049c61a2-b26d-5ee5-8567-677958af2b0a",
+      "position": 739,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f6daa317-d553-5c6e-ac0d-5726de9bcebb"
+    },
+    "version": {
+      "id": "f6daa317-d553-5c6e-ac0d-5726de9bcebb",
+      "body_hash": "1151b30ebf64e68c4f5c638b4d7384aa",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "fifteen.",
+      "base_version_id": null,
+      "paragraph_unit_id": "049c61a2-b26d-5ee5-8567-677958af2b0a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "2da7491f-829a-5793-b5e5-a1ae579d60de",
+      "position": 740,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "0b254c91-bf0f-5484-8502-27c1fe9e5e79"
+    },
+    "version": {
+      "id": "0b254c91-bf0f-5484-8502-27c1fe9e5e79",
+      "body_hash": "89e9adf3621037fd625e0bc6ded94226",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "At seventy:",
+      "base_version_id": null,
+      "paragraph_unit_id": "2da7491f-829a-5793-b5e5-a1ae579d60de"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "590c98fc-7c16-54fd-98fc-9d6cffe61372",
+      "position": 741,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ee3d94b9-821d-5fc1-b509-3069de3107ce"
+    },
+    "version": {
+      "id": "ee3d94b9-821d-5fc1-b509-3069de3107ce",
+      "body_hash": "1f9be0b9d340e04f086ea745342f9400",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "nearly eighteen.",
+      "base_version_id": null,
+      "paragraph_unit_id": "590c98fc-7c16-54fd-98fc-9d6cffe61372"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f8952a9f-b160-5d39-adb7-cdb5bf489fbf",
+      "position": 742,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "033555f3-4d91-59f1-b313-366631b01426"
+    },
+    "version": {
+      "id": "033555f3-4d91-59f1-b313-366631b01426",
+      "body_hash": "2dc88590d0f42de9afe3f4546c84eb07",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 14,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The exact path showed modest hysteresis associated with the control hardware and mechanical suspension.",
+      "base_version_id": null,
+      "paragraph_unit_id": "f8952a9f-b160-5d39-adb7-cdb5bf489fbf"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "9d8dd70a-185c-57c6-88ae-11c64892d39f",
+      "position": 743,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "00010d87-e832-5b75-86c0-29b8dd72e51c"
+    },
+    "version": {
+      "id": "00010d87-e832-5b75-86c0-29b8dd72e51c",
+      "body_hash": "270b88ad16a00aac1e4f2095072bdc97",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Nothing large enough to change the conclusion.",
+      "base_version_id": null,
+      "paragraph_unit_id": "9d8dd70a-185c-57c6-88ae-11c64892d39f"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "01e6ee7a-999a-553a-9fd4-9c3d4a5e5f8b",
+      "position": 744,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "d9c672e4-ad32-503e-90d4-9cd24163f164"
+    },
+    "version": {
+      "id": "d9c672e4-ad32-503e-90d4-9cd24163f164",
+      "body_hash": "c59bc27b5004fabf2d7ba7bf2024d6f4",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "At zero phase control:",
+      "base_version_id": null,
+      "paragraph_unit_id": "01e6ee7a-999a-553a-9fd4-9c3d4a5e5f8b"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "5259c414-0345-5795-b12b-3305900934e0",
+      "position": 745,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1b9d7c6f-9000-592d-8ae8-ef730429bf5c"
+    },
+    "version": {
+      "id": "1b9d7c6f-9000-592d-8ae8-ef730429bf5c",
+      "body_hash": "c67290dd08ca9b7fa0feaa7b11ee4aac",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "19.598 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "5259c414-0345-5795-b12b-3305900934e0"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f75b18ec-1464-5572-bef8-6096167e3a16",
+      "position": 746,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "039b3c18-cc1a-54e2-8563-529e03b85918"
+    },
+    "version": {
+      "id": "039b3c18-cc1a-54e2-8563-529e03b85918",
+      "body_hash": "096920403899c2ee87a196cf129fff9d",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 13,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The tungsten again weighed what two tons in Denver were supposed to weigh.",
+      "base_version_id": null,
+      "paragraph_unit_id": "f75b18ec-1464-5572-bef8-6096167e3a16"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "168521b5-9391-54ed-92ce-7dde6d7c7472",
+      "position": 747,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "01e42b43-14f4-5804-aaa7-40dcab11325d"
+    },
+    "version": {
+      "id": "01e42b43-14f4-5804-aaa7-40dcab11325d",
+      "body_hash": "ab1df230d2b91344fe610beed3de1c2d",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Aris looked at the support frame.",
+      "base_version_id": null,
+      "paragraph_unit_id": "168521b5-9391-54ed-92ce-7dde6d7c7472"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "cf2a4292-f60a-5c8b-a5d7-a36bc2641471",
+      "position": 748,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "be14be28-213e-5ace-8f9a-f03c17cf4794"
+    },
+    "version": {
+      "id": "be14be28-213e-5ace-8f9a-f03c17cf4794",
+      "body_hash": "c9d8c9e2be93d6a92ecfc7debae92397",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Building believes again.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "cf2a4292-f60a-5c8b-a5d7-a36bc2641471"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "91398556-9566-554e-b503-8469e457515d",
+      "position": 749,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ff21f347-c3f6-5aca-a2ef-d0217b5e9fd3"
+    },
+    "version": {
+      "id": "ff21f347-c3f6-5aca-a2ef-d0217b5e9fd3",
+      "body_hash": "74a9c61049df50fdc46e74fef129fe09",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ian exhaled.",
+      "base_version_id": null,
+      "paragraph_unit_id": "91398556-9566-554e-b503-8469e457515d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "2e199cf6-daac-5628-b366-03342283a16d",
+      "position": 750,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7981c85f-78b8-53e0-b6cf-91c95b12e762"
+    },
+    "version": {
+      "id": "7981c85f-78b8-53e0-b6cf-91c95b12e762",
+      "body_hash": "c676bf4b1512abb868967871042e1513",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah said:",
+      "base_version_id": null,
+      "paragraph_unit_id": "2e199cf6-daac-5628-b366-03342283a16d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "89e3c120-1375-5872-a588-f603b88dd7a8",
+      "position": 751,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "751cb6c7-b8b0-52f6-ac63-dd747dcf2be1"
+    },
+    "version": {
+      "id": "751cb6c7-b8b0-52f6-ac63-dd747dcf2be1",
+      "body_hash": "6b356984fcad6c608e9669939a5c1b26",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Repeat.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "89e3c120-1375-5872-a588-f603b88dd7a8"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "0ac29f7c-3fbb-5731-b356-9391d3d66b84",
+      "position": 752,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f585f472-6fae-5c68-9fc6-5110c4811deb"
+    },
+    "version": {
+      "id": "f585f472-6fae-5c68-9fc6-5110c4811deb",
+      "body_hash": "1250df6d9b5496f2ac9b8069a7007400",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ian looked at her.",
+      "base_version_id": null,
+      "paragraph_unit_id": "0ac29f7c-3fbb-5731-b356-9391d3d66b84"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "dd75a414-987c-51f0-9481-67e02c4abaf3",
+      "position": 753,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7e2c9797-bced-5b38-b569-246ef6833488"
+    },
+    "version": {
+      "id": "7e2c9797-bced-5b38-b569-246ef6833488",
+      "body_hash": "d5528284e6b478a79b15c7f1dc4dce65",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Full sequence?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "dd75a414-987c-51f0-9481-67e02c4abaf3"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "6cfdcd79-6b05-5110-94ce-abbc6111ebe5",
+      "position": 754,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7bd133ce-64d9-5864-a479-6eb8ca8c2242"
+    },
+    "version": {
+      "id": "7bd133ce-64d9-5864-a479-6eb8ca8c2242",
+      "body_hash": "f1a73e3663a39416778adb917df4e5c3",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Yes.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "6cfdcd79-6b05-5110-94ce-abbc6111ebe5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "0f13486a-70b1-5d97-bbec-cfdb86098e63",
+      "position": 755,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "01b19013-0d14-5a37-8787-b588dd4fe766"
+    },
+    "version": {
+      "id": "01b19013-0d14-5a37-8787-b588dd4fe766",
+      "body_hash": "728dc9b75a009e07726b7c1f669e3b0f",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Vance stood in the gallery.",
+      "base_version_id": null,
+      "paragraph_unit_id": "0f13486a-70b1-5d97-bbec-cfdb86098e63"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "27984973-f0f1-595a-b3aa-15bb332f2a2d",
+      "position": 756,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "dff29631-0b47-51fa-9fd1-ee0b8dd47e37"
+    },
+    "version": {
+      "id": "dff29631-0b47-51fa-9fd1-ee0b8dd47e37",
+      "body_hash": "3ce50c75ef43a56e59bc3a00fa470cca",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "He did not leave.",
+      "base_version_id": null,
+      "paragraph_unit_id": "27984973-f0f1-595a-b3aa-15bb332f2a2d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "51cde49f-d103-5122-aaf9-ad80523f3cf1",
+      "position": 757,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ecd0a8ae-a495-5360-850a-93cf7ca07367"
+    },
+    "version": {
+      "id": "ecd0a8ae-a495-5360-850a-93cf7ca07367",
+      "body_hash": "09d8865767ace792022ae55e943ff4b9",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The second full ramp took another hour.",
+      "base_version_id": null,
+      "paragraph_unit_id": "51cde49f-d103-5122-aaf9-ad80523f3cf1"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "2b69997a-ad77-5160-8498-2d31af6461c5",
+      "position": 758,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b38df61f-ad59-5823-8f9b-0ffa2598b823"
+    },
+    "version": {
+      "id": "b38df61f-ad59-5823-8f9b-0ffa2598b823",
+      "body_hash": "f6064c2cb10476e5d6632ae41ddcc649",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Same result.",
+      "base_version_id": null,
+      "paragraph_unit_id": "2b69997a-ad77-5160-8498-2d31af6461c5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "e5398a61-465c-59f2-98f4-46367f1e770f",
+      "position": 759,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "357dde2d-f054-5630-80dd-9561902e9a85"
+    },
+    "version": {
+      "id": "357dde2d-f054-5630-80dd-9561902e9a85",
+      "body_hash": "883fa701cffa798663484ca28609e184",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Not identical.",
+      "base_version_id": null,
+      "paragraph_unit_id": "e5398a61-465c-59f2-98f4-46367f1e770f"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "a6754fc2-e7bf-5eed-991d-3cfec4e0b421",
+      "position": 760,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b0be357f-65ce-50df-a260-45fdb33e4685"
+    },
+    "version": {
+      "id": "b0be357f-65ce-50df-a260-45fdb33e4685",
+      "body_hash": "62913c4cbae063eb8fa1af896da3d60b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Real experiments rarely were.",
+      "base_version_id": null,
+      "paragraph_unit_id": "a6754fc2-e7bf-5eed-991d-3cfec4e0b421"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c5c08aee-b55d-5d2b-a4bf-c186165fba78",
+      "position": 761,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "31d823d0-35d8-50d4-bc17-48509889366c"
+    },
+    "version": {
+      "id": "31d823d0-35d8-50d4-bc17-48509889366c",
+      "body_hash": "b1e19171e57501f80a0cadac10c14ae2",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Near maximum control:",
+      "base_version_id": null,
+      "paragraph_unit_id": "c5c08aee-b55d-5d2b-a4bf-c186165fba78"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "aa7bf297-a55c-502d-bbbd-23c094a8c986",
+      "position": 762,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7161c570-38e7-5135-b95a-a218bd54c06e"
+    },
+    "version": {
+      "id": "7161c570-38e7-5135-b95a-a218bd54c06e",
+      "body_hash": "11c2cfdd21f5a8ef92010886ce77ed5d",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "0.12 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "aa7bf297-a55c-502d-bbbd-23c094a8c986"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "4876d758-f9d4-5213-a8fa-628add9326fc",
+      "position": 763,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "82f62562-4eae-5feb-a3c9-b35b72b1ea41"
+    },
+    "version": {
+      "id": "82f62562-4eae-5feb-a3c9-b35b72b1ea41",
+      "body_hash": "6013e69160c98d3214acd155b3ec9795",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Third ramp:",
+      "base_version_id": null,
+      "paragraph_unit_id": "4876d758-f9d4-5213-a8fa-628add9326fc"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "3ce9c98d-e84b-5e9e-995c-b7b2c009acdf",
+      "position": 764,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c48ff18a-f50d-59b8-831b-7db9b2b42cb2"
+    },
+    "version": {
+      "id": "c48ff18a-f50d-59b8-831b-7db9b2b42cb2",
+      "body_hash": "a530791b863c4664dcb45b83de100e70",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "0.07 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "3ce9c98d-e84b-5e9e-995c-b7b2c009acdf"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "3bc6d300-cd1a-5f73-a062-5c2b505ff7c1",
+      "position": 765,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "13e4e304-9a5b-5adb-b52b-831d97e265bf"
+    },
+    "version": {
+      "id": "13e4e304-9a5b-5adb-b52b-831d97e265bf",
+      "body_hash": "ccdc7ceb1d1a1180d32fac01b880607c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Systematic floor dominated.",
+      "base_version_id": null,
+      "paragraph_unit_id": "3bc6d300-cd1a-5f73-a062-5c2b505ff7c1"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "b4d42e32-1b51-5959-9874-a94c8b092d5c",
+      "position": 766,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "239755ac-66f4-577b-afe7-9457d03f288a"
+    },
+    "version": {
+      "id": "239755ac-66f4-577b-afe7-9457d03f288a",
+      "body_hash": "38173fae64b4512938300c21f0c72c84",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The force reduction reproduced.",
+      "base_version_id": null,
+      "paragraph_unit_id": "b4d42e32-1b51-5959-9874-a94c8b092d5c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "be79d219-b3b5-5258-b67b-8c06166d2394",
+      "position": 767,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "9ff8beef-decb-5eb7-8c7e-f38de1272659"
+    },
+    "version": {
+      "id": "9ff8beef-decb-5eb7-8c7e-f38de1272659",
+      "body_hash": "a5ec8da88057324f888bc51dd507686f",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Field-off returned the original load every time.",
+      "base_version_id": null,
+      "paragraph_unit_id": "be79d219-b3b5-5258-b67b-8c06166d2394"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "da2b5aca-400f-5268-bd9b-fad6a1e771e2",
+      "position": 768,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "aa31b82c-2995-501e-a2f6-c1f248f7be53"
+    },
+    "version": {
+      "id": "aa31b82c-2995-501e-a2f6-c1f248f7be53",
+      "body_hash": "da9e945cc9e20b5c74d4c4845e73f370",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No permanent change in mass certificate.",
+      "base_version_id": null,
+      "paragraph_unit_id": "da2b5aca-400f-5268-bd9b-fad6a1e771e2"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c5be50f8-dc10-506e-8b1f-de79ea15bbff",
+      "position": 769,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "3d6a45df-44c0-5047-bc3e-679c71683e92"
+    },
+    "version": {
+      "id": "3d6a45df-44c0-5047-bc3e-679c71683e92",
+      "body_hash": "d4efed6987bb31a6b30f2d56ee41c982",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No physical alteration of the tungsten.",
+      "base_version_id": null,
+      "paragraph_unit_id": "c5be50f8-dc10-506e-8b1f-de79ea15bbff"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "3b0e1328-2300-515e-98ba-83b05bd82550",
+      "position": 770,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "756c5117-dae2-55c7-891a-98981be6ce39"
+    },
+    "version": {
+      "id": "756c5117-dae2-55c7-891a-98981be6ce39",
+      "body_hash": "2460e428e1d61e5778b39b861828b81b",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 9,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No measurable temperature shift associated with the force change.",
+      "base_version_id": null,
+      "paragraph_unit_id": "3b0e1328-2300-515e-98ba-83b05bd82550"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "97fbfa5e-41da-59c0-83f3-5d8303b80638",
+      "position": 771,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "49645111-580b-558e-af4b-f4bf4fc11bf7"
+    },
+    "version": {
+      "id": "49645111-580b-558e-af4b-f4bf4fc11bf7",
+      "body_hash": "a177b6475c14596ee57c697247fc1f02",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No disappearing matter.",
+      "base_version_id": null,
+      "paragraph_unit_id": "97fbfa5e-41da-59c0-83f3-5d8303b80638"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1a540ca1-07b9-58f3-83bc-478e6f5ad7eb",
+      "position": 772,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "21ff42ce-41e7-510e-a345-14786627c872"
+    },
+    "version": {
+      "id": "21ff42ce-41e7-510e-a345-14786627c872",
+      "body_hash": "73258f1de69368bba0e46f9c28139bc1",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No unaccounted energy release.",
+      "base_version_id": null,
+      "paragraph_unit_id": "1a540ca1-07b9-58f3-83bc-478e6f5ad7eb"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "2ead531e-8fd4-5748-a61c-2e31d41715b6",
+      "position": 773,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c5793cd2-3ee4-517c-b726-db6f67dd5b0b"
+    },
+    "version": {
+      "id": "c5793cd2-3ee4-517c-b726-db6f67dd5b0b",
+      "body_hash": "1068901d9b1f4712404c25683f385a75",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Only support load.",
+      "base_version_id": null,
+      "paragraph_unit_id": "2ead531e-8fd4-5748-a61c-2e31d41715b6"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "95b8a7e6-2997-520a-ac6e-6def9bf3f48a",
+      "position": 774,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a64e8d8b-5224-5332-84c7-2799c926ea94"
+    },
+    "version": {
+      "id": "a64e8d8b-5224-5332-84c7-2799c926ea94",
+      "body_hash": "440e4e4b3cfdab206ac81e8811f93c8c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "There was still one experiment left.",
+      "base_version_id": null,
+      "paragraph_unit_id": "95b8a7e6-2997-520a-ac6e-6def9bf3f48a"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "fbb5bc87-cb01-568b-bead-13cf0c5f2117",
+      "position": 775,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5e291ebe-7078-51d9-87a1-9de4db1094ef"
+    },
+    "version": {
+      "id": "5e291ebe-7078-51d9-87a1-9de4db1094ef",
+      "body_hash": "d232dc8177ce73543418c9e98c10ec17",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Aris had opposed it at first.",
+      "base_version_id": null,
+      "paragraph_unit_id": "fbb5bc87-cb01-568b-bead-13cf0c5f2117"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "016630ee-e850-5615-aa3f-93b1893b78b4",
+      "position": 776,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7fd6e937-6805-5336-91a1-f313ca93b518"
+    },
+    "version": {
+      "id": "7fd6e937-6805-5336-91a1-f313ca93b518",
+      "body_hash": "0b1b1323ac75f65e75c615ca573f5c32",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Not because it was unsafe.",
+      "base_version_id": null,
+      "paragraph_unit_id": "016630ee-e850-5615-aa3f-93b1893b78b4"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "a70c43a4-7a6c-51ef-867d-13ec7ff0f5c4",
+      "position": 777,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "066a1f04-9b39-57a9-bb99-fd0057000281"
+    },
+    "version": {
+      "id": "066a1f04-9b39-57a9-bb99-fd0057000281",
+      "body_hash": "91aa3f6155a5bf61e9a3f9ec4b4fd16f",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Because it offended his sense of procedure.",
+      "base_version_id": null,
+      "paragraph_unit_id": "a70c43a4-7a6c-51ef-867d-13ec7ff0f5c4"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "9c9519a9-f14b-5146-8402-48c5b11225f1",
+      "position": 778,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1569b2a3-abc1-5de4-994d-af89a7788289"
+    },
+    "version": {
+      "id": "1569b2a3-abc1-5de4-994d-af89a7788289",
+      "body_hash": "d38ec3764be98b6d7576f2da09eaf3d9",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah had sided with Ian.",
+      "base_version_id": null,
+      "paragraph_unit_id": "9c9519a9-f14b-5146-8402-48c5b11225f1"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "e1234bb5-7b56-5d37-a09b-3eb5e4dee6c6",
+      "position": 779,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f587bb6f-23f3-5624-b1d8-d043994e77be"
+    },
+    "version": {
+      "id": "f587bb6f-23f3-5624-b1d8-d043994e77be",
+      "body_hash": "f9bdab32fc4cc4ca00244342497429f3",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "That was rare enough that Aris reconsidered.",
+      "base_version_id": null,
+      "paragraph_unit_id": "e1234bb5-7b56-5d37-a09b-3eb5e4dee6c6"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "07b435b4-af48-5b2d-ba0f-d4813583b7e9",
+      "position": 780,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b6f0dcc7-2f17-561e-bd1f-28f99ad5aa32"
+    },
+    "version": {
+      "id": "b6f0dcc7-2f17-561e-bd1f-28f99ad5aa32",
+      "body_hash": "d9234bb1dd684e0409d2ed28c1a087d0",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 18,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The safety chains could not prove weightlessness while preloaded, because even tiny tension might carry the residual load.",
+      "base_version_id": null,
+      "paragraph_unit_id": "07b435b4-af48-5b2d-ba0f-d4813583b7e9"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "4be6d098-46ce-57fd-bded-d139471efa7d",
+      "position": 781,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2660b3a5-6d3f-54a3-b079-0644d8cbe4b6"
+    },
+    "version": {
+      "id": "2660b3a5-6d3f-54a3-b079-0644d8cbe4b6",
+      "body_hash": "d1aa6a0d883d27bc9d84f378cea615dd",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 7,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "So the chains needed to become slack.",
+      "base_version_id": null,
+      "paragraph_unit_id": "4be6d098-46ce-57fd-bded-d139471efa7d"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "30156fa9-f7ed-50e4-b4f9-02cf8429a12c",
+      "position": 782,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "3bb6d4c4-0b08-5d4a-8313-717c121a0f81"
+    },
+    "version": {
+      "id": "3bb6d4c4-0b08-5d4a-8313-717c121a0f81",
+      "body_hash": "3c69c3eb74ef31401ae9b3709c5351bb",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Not removed.",
+      "base_version_id": null,
+      "paragraph_unit_id": "30156fa9-f7ed-50e4-b4f9-02cf8429a12c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "94153166-7f9a-55d7-8df5-b2c24491cbfd",
+      "position": 783,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5a0746df-fd60-5e1f-9810-8ba367155a5b"
+    },
+    "version": {
+      "id": "5a0746df-fd60-5e1f-9810-8ba367155a5b",
+      "body_hash": "612437d42a5b842e5499dd72d0e67470",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Never removed.",
+      "base_version_id": null,
+      "paragraph_unit_id": "94153166-7f9a-55d7-8df5-b2c24491cbfd"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "859ef74e-0ec7-5703-b343-319d78f56871",
+      "position": 784,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "4079fc56-8152-573b-983b-22ba519f239d"
+    },
+    "version": {
+      "id": "4079fc56-8152-573b-983b-22ba519f239d",
+      "body_hash": "2dfa2480e61969d329cfaa2b19a8fc68",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Slack.",
+      "base_version_id": null,
+      "paragraph_unit_id": "859ef74e-0ec7-5703-b343-319d78f56871"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c7a42529-4a45-56c8-a3b9-9c4555d092c2",
+      "position": 785,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c2ff68a5-512b-5bee-94a0-816c2bb02bdb"
+    },
+    "version": {
+      "id": "c2ff68a5-512b-5bee-94a0-816c2bb02bdb",
+      "body_hash": "d6100a82ff5122d8c55899be3c83ed92",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 27,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Each had an electronically controlled take-up mechanism capable of lowering its hook position by a few centimeters while remaining ready to arrest motion if the cylinder dropped.",
+      "base_version_id": null,
+      "paragraph_unit_id": "c7a42529-4a45-56c8-a3b9-9c4555d092c2"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "143f4469-6fe4-567a-bf26-531263685365",
+      "position": 786,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5e4a8bfb-4b8e-5d1b-8263-3b1402be8143"
+    },
+    "version": {
+      "id": "5e4a8bfb-4b8e-5d1b-8263-3b1402be8143",
+      "body_hash": "7f366fa73cf9fc7c5bd3cda1c092b663",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 15,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The primary suspension would remain connected but would also be unloaded through a compliant coupling.",
+      "base_version_id": null,
+      "paragraph_unit_id": "143f4469-6fe4-567a-bf26-531263685365"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "96cfdef7-1889-5eed-a73e-1b94d4d46ae5",
+      "position": 787,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f84faa32-4ecd-5b0b-84a3-052d07c1ab9c"
+    },
+    "version": {
+      "id": "f84faa32-4ecd-5b0b-84a3-052d07c1ab9c",
+      "body_hash": "e2535b8dadfd53df22a79c1cd77c75ee",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The cradle remained below.",
+      "base_version_id": null,
+      "paragraph_unit_id": "96cfdef7-1889-5eed-a73e-1b94d4d46ae5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "0f250c20-4bef-5624-9ebb-449c100ca9e2",
+      "position": 788,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "9203c969-51ec-513e-8f32-ce2f0cfc4487"
+    },
+    "version": {
+      "id": "9203c969-51ec-513e-8f32-ce2f0cfc4487",
+      "body_hash": "f84d92458eceb213de2f86334070df65",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No human entered the bay.",
+      "base_version_id": null,
+      "paragraph_unit_id": "0f250c20-4bef-5624-9ebb-449c100ca9e2"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "41cd6725-c88b-5a4f-9129-fc5a663871ec",
+      "position": 789,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "fc5bb62a-5dbe-5437-bf8f-ecf9c6e7b32c"
+    },
+    "version": {
+      "id": "fc5bb62a-5dbe-5437-bf8f-ecf9c6e7b32c",
+      "body_hash": "abb6343f94035a59157ed47b6b6f848c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 9,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "At maximum control state, the primary load cell read:",
+      "base_version_id": null,
+      "paragraph_unit_id": "41cd6725-c88b-5a4f-9129-fc5a663871ec"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "7e0d3361-9780-5606-848b-cd8617d1b4ec",
+      "position": 790,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "53d8bb8f-21d3-5b2e-8fa0-a7f5a984f888"
+    },
+    "version": {
+      "id": "53d8bb8f-21d3-5b2e-8fa0-a7f5a984f888",
+      "body_hash": "c04731f8e478be263b0bbb2839c11c04",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "0.08 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "7e0d3361-9780-5606-848b-cd8617d1b4ec"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "4df60ee5-864a-5f63-8514-284675a19fd1",
+      "position": 791,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "344005cf-2b05-551c-9779-9f6e2dfd3029"
+    },
+    "version": {
+      "id": "344005cf-2b05-551c-9779-9f6e2dfd3029",
+      "body_hash": "c676bf4b1512abb868967871042e1513",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Sarah said:",
+      "base_version_id": null,
+      "paragraph_unit_id": "4df60ee5-864a-5f63-8514-284675a19fd1"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "f6aa1237-42c0-596d-9752-7b11387a6fc5",
+      "position": 792,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "dc87c647-648b-5d90-ae4e-21c1f7e219a7"
+    },
+    "version": {
+      "id": "dc87c647-648b-5d90-ae4e-21c1f7e219a7",
+      "body_hash": "f3dbe586586695726f6911bdbc65898c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Chain preload release.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "f6aa1237-42c0-596d-9752-7b11387a6fc5"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "4fca5add-cb62-536f-9e44-fae4df670c91",
+      "position": 793,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e42e8f7f-b9a2-5c64-9887-9b0efa1ac874"
+    },
+    "version": {
+      "id": "e42e8f7f-b9a2-5c64-9887-9b0efa1ac874",
+      "body_hash": "e6efb14dfe9430d7e4b8e6a409931b83",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The take-up mechanisms paid out slowly.",
+      "base_version_id": null,
+      "paragraph_unit_id": "4fca5add-cb62-536f-9e44-fae4df670c91"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "c386b218-7ed0-5b50-90f7-a5971fc06c67",
+      "position": 794,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "59de614d-6d52-5748-a246-5a763677871d"
+    },
+    "version": {
+      "id": "59de614d-6d52-5748-a246-5a763677871d",
+      "body_hash": "ca37cbd107f60f139b78ad4bc6c7de5c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Chain A tension fell.",
+      "base_version_id": null,
+      "paragraph_unit_id": "c386b218-7ed0-5b50-90f7-a5971fc06c67"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "a11f3f7a-02be-5173-b0d1-480aa6a69b4b",
+      "position": 795,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ee35d6eb-60a9-5aec-9152-9eae1c1443e3"
+    },
+    "version": {
+      "id": "ee35d6eb-60a9-5aec-9152-9eae1c1443e3",
+      "body_hash": "de6d00e1b00418bb9def692c199a01c4",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Twenty newtons.",
+      "base_version_id": null,
+      "paragraph_unit_id": "a11f3f7a-02be-5173-b0d1-480aa6a69b4b"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "870e359e-1041-5e9b-af83-2727e1949f10",
+      "position": 796,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "be31c78b-9f0b-531e-9450-d8096643c4c0"
+    },
+    "version": {
+      "id": "be31c78b-9f0b-531e-9450-d8096643c4c0",
+      "body_hash": "ec0e20a7e0252bd8af39c4218b90d36e",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Ten.",
+      "base_version_id": null,
+      "paragraph_unit_id": "870e359e-1041-5e9b-af83-2727e1949f10"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "aaa14740-4c5a-5c01-ade5-e28b8b5219ca",
+      "position": 797,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2b123d7a-8c2f-5577-b9ea-e8b5f68130e5"
+    },
+    "version": {
+      "id": "2b123d7a-8c2f-5577-b9ea-e8b5f68130e5",
+      "body_hash": "2f83b0a78ee0730dbf1d23938fd98bca",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Five.",
+      "base_version_id": null,
+      "paragraph_unit_id": "aaa14740-4c5a-5c01-ade5-e28b8b5219ca"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "a48edbdb-bcb5-5872-a0f5-ca6b23934303",
+      "position": 798,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a1ee9d58-f8b8-5950-ad8a-937b65f0648f"
+    },
+    "version": {
+      "id": "a1ee9d58-f8b8-5950-ad8a-937b65f0648f",
+      "body_hash": "82c3bf9ff6f6bbd0eebcaa69b6e05ac4",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Zero within sensor resolution.",
+      "base_version_id": null,
+      "paragraph_unit_id": "a48edbdb-bcb5-5872-a0f5-ca6b23934303"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "1af8c31f-ab36-58a4-9533-e27b16a5158c",
+      "position": 799,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "3adb122f-8b3f-58a9-a41d-9f6b2a4153ea"
+    },
+    "version": {
+      "id": "3adb122f-8b3f-58a9-a41d-9f6b2a4153ea",
+      "body_hash": "3a0451ea4d5341a02cd75da06dd8cbda",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Chain B followed.",
+      "base_version_id": null,
+      "paragraph_unit_id": "1af8c31f-ab36-58a4-9533-e27b16a5158c"
+    }
+  },
+  {
+    "map": {
+      "unit_id": "0a162dac-1f57-5397-b5fb-b4fed73ac7a7",
+      "position": 800,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "d23c5b01-0bc6-51c3-9ed0-1b2301c08375"
+    },
+    "version": {
+      "id": "d23c5b01-0bc6-51c3-9ed0-1b2301c08375",
+      "body_hash": "60c0a1d52225a470853437449fd5ee39",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Zero.",
+      "base_version_id": null,
+      "paragraph_unit_id": "0a162dac-1f57-5397-b5fb-b4fed73ac7a7"
+    }
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "status": "PARTIAL",
+  "checked_at": "2026-09-12T20:53:59+09:00",
+  "target_url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-ec639075",
+  "agent_browser_executable": "not found",
+  "localhost_http_check": "curl could not connect to localhost:3000",
+  "native_cua": {
+    "google_chrome_running": true,
+    "reader_window_resolved": true,
+    "refresh_result": "noWindowsAvailable",
+    "controlled_browser_surfaces": 0
+  },
+  "verified_in_this_supplement": [],
+  "still_unverified": [
+    "[v1] Scene 2: The Current-Sharing Boundary after refresh",
+    "approved first and last blocks",
+    "three formula renderings and raw $$ absence",
+    "SUPERVISORY REQUEST / LOCAL PHASE CONTROL / LOCAL PROTECTION ENVELOPE",
+    "GREEN / AMBER / RED and CURRENT-SHARING BOUNDARY display blocks",
+    "Test Fourteen and Test Forty-Two screen boundaries"
+  ],
+  "database_writes": 0,
+  "user_final_review": "pending"
+}

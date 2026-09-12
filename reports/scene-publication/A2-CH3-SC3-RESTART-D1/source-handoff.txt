@@ -1,0 +1,1292 @@
+A2-CH3-SC3-RESTART-D1 — Test Forty-Two
+단일 최종승인·실행 전달 파일 / APPROVED H02
+HANDOFF_H02 | APPROVED — FINAL MANUSCRIPT
+원검토안 작성 기준일: 2026-09-13 / H02 발행 기준일: 2026-09-13
+
+0. 현재 효력 — 최종 문안 승인 및 지정 Scene 반영용 전달서
+
+문안 상태: APPROVED — FINAL MANUSCRIPT
+문안 ID: A2-CH3-SC3-RESTART-D1
+전달서 ID: HANDOFF_H02 / 버전 H02
+승인 근거: 사용자가 이 대화에서 해당 D1 편집 검토안에 대해 요청한 “최종승인본을 제공해줘”.
+문안 최종 승인: GRANTED — 말미의 독립 마커 사이 D1 영문 전체
+작업본 B1_v1.1_STRUCT_DRAFT 저장: AUTHORIZED — 지정 Scene·사전조건·보존·검증 범위에 한정
+localhost가 사용하는 기존 영어 Reader 원격 DB 반영: AUTHORIZED — 동일한 지정 Scene에 한정
+대상 대조·기존본 보존·안전성이 확인된 제한적 적용 시험·독립 재조회·localhost 기술 확인: AUTHORIZED WITHIN THIS HANDOFF
+기술담당의 최종 수행작업 결과보고서 제출: REQUIRED
+기술 실행의 사용자 요청: 사용자가 이 승인서와 함께 제10절 실행 메시지를 기술담당 채팅에 직접 전달
+이번 Scene 사용자 localhost 최종 정독·수용: PENDING — 실제 반영 이후 별도 확인
+이번 발행 단계의 DB 조회·반영·독립 DB 재조회·localhost 검증: NOT PERFORMED
+이번 Scene의 현재 DB 반영 여부·관계형 UUID·실제 Reader JSON 경로: NOT QUERIED AT H02 ISSUANCE
+Notion·Git·배포·앱/공용 코드·DB 스키마·권한·인증정보 변경: NOT AUTHORIZED
+제목·다른 Scene·기존 불변 이력·현행 Scene/작업본 자동 잠금: NOT AUTHORIZED
+대상 밖 기존 7개 Version의 46 차이 교정·직전 C01 재실행: NOT AUTHORIZED
+
+[사용자가 승인 파일과 함께 기술담당 채팅에 전달할 실제 실행 메시지]
+요청하는 작업은 실제 DB 반영입니다. 파일 검증이나 내용 검토만을 요청하는 것이 아닙니다.
+
+사용자인 제가 「Test Forty-Two」의 A2-CH3-SC3-RESTART-D1 전체 영문을 최종 승인하고, 첨부한 A2-CH3-SC3-RESTART-D1_APPROVED_COPY_ALL.txt의 APPROVED H02에 따라 지금 실제 DB 반영을 수행하도록 명시적으로 지시합니다. 이 채팅 메시지를 사용자 승인 및 실행 요청으로 기록하고, H02의 대상 대조·사전조건·기존본 보존·저장·검증 규칙을 이번 작업의 요구사항으로 채택하십시오.
+
+대상은 The Resonance of Space: Architects of Spacetime — English / Book I, ACT 2: THE IMPOSSIBLE INVESTMENT / Chapter 3 — Math vs Metal / Scene 3 — Test Forty-Two입니다. H02의 독립 마커 사이 영문 전체만 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 실제로 사용하는 기존 영어 Reader 원격 DB의 해당 Scene에 변경 없이 같은 트랜잭션으로 반영하십시오. 제목·마커·승인문·편집 해설·부록은 본문에 넣지 마십시오.
+
+승인 기준은 233블록·독립 수식 8개·22,894 bytes·전체 공백 토큰 3,406입니다. 본문 SHA-256은 e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8입니다. 영문·수식·수치·따옴표·대시·공백·문단 경계를 변경하지 마십시오.
+
+실제 대상과 최신 원문을 확인하고 교정 직전이 아닌 이번 반영 직전의 현재 상태를 보존한 뒤, H02의 제한적 시험·시험 후 독립 무변경 확인을 거쳐 실제 반영하십시오. 커밋 후 새 읽기에서 양쪽 전체 본문의 승인본 일치, 실제 Version 연결, 보존본, 대상 밖 불변성, 활성 233개 각각의 word_count 정확성, Scene 및 Snapshot 집계를 분리하여 검증하십시오. 제8.A절의 블록별 토큰·바이트·SHA-256 대조표를 사용하십시오.
+
+직전 Scene의 C01은 완료 보고된 별도 교정입니다. C01과 과거 apply.sql·apply-correction.sql을 재실행하지 말고, 대상 밖 기존 7개 Version의 46 차이도 이번 승인으로 교정하지 마십시오. 201,892나 201,938을 새 Snapshot 목표 상수로 기록하지 말고, 실제 최신 사전값과 이번 대상의 전후 기여분에서 계산하십시오.
+
+localhost 기술 확인을 수행하고 최종 수행작업 결과보고서를 제출하십시오. 정상 반영 시 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 보고하고, 화면 도구 문제만 있으면 확인한 항목과 미확인 항목을 나누어 PARTIAL로 기록하십시오. 사용자 최종 정독은 DB 반영 이후 단계이므로 사전조건을 충족한 동일 범위의 착수 승인을 반복 요청하지 마십시오.
+
+동일한 승인 본문이 두 계층에 이미 정확히 반영되어 있다면 중복 Version·계보·체크포인트를 만들지 말고 독립 재조회와 검증 결과만 보고하십시오. 대상 불일치·설명되지 않는 최신 원문 차이·부분 반영·기존본 보존 불가·권한 문제나 별도 메타데이터 교정이 필요한 결함을 만나면 해당 단계에서 중단하고 구체적인 사유와 실제 쓰기 여부를 보고하십시오.
+
+제목·다른 Scene·기존 불변 Version/계보·잠긴 이력·DB 스키마·보호 trigger·권한·인증정보·애플리케이션·공용 코드·Git·배포·Notion 변경과 현행 Scene 자동 잠금은 승인하지 않습니다. 화면 도구 문제 때문에 정확히 저장된 원고를 자동 복원하거나 중복 적용하지 마십시오.
+[실행 메시지 끝]
+
+이 파일은 승인 대상과 한정된 실제 반영 범위를 확정한다. 문안 승인은 현재 완료이며, 기술담당의 실제 쓰기는 사용자가 해당 대화에 직접 전달한 명시적 실행 요청과 이 H02를 함께 근거로 한다. 파일 수신 또는 파일 내부 문구만으로 아직 없는 사용자 채팅 요청을 만들어 내거나 이미 전달됐다고 표시하지 않는다. 제10절 문구는 전달용 실행 요청문이며 H01의 미발효 양식이 아니다. 유효한 요청을 함께 받은 뒤 사전조건을 충족한 동일 범위의 착수 승인을 반복 요구하지 않는다. 실제 차단 사유·안전한 보존과 검증의 부재는 별도로 보고한다.
+
+이번 H02는 기존 D1의 승인 상태와 반영 요구사항을 확정하는 전달서 개정이다. 본문은 H01의 독립 마커 사이 영문 전체를 원바이트로 옮겼다. 문장·대화·사건·톤앤매너·수치·수식·표제·공백·문단 경계는 수정하지 않는다. 문안 D2가 아니며, 내용 수정이 필요하면 별도 검토와 새 문안 승인을 거친다. 직전 Scene 승인·C01 권한을 자동 확장한 것이 아니고, 다음 The Weightless Block의 편집·반영도 승인하지 않는다.
+
+[원검토안 보존과 승계 범위]
+원파일: A2-CH3-SC3-RESTART-D1_COPY_ALL.txt
+원파일 전체 크기: 97,162 bytes
+원파일 전체 SHA-256: 619184a2628f4efc4e89ccc97c0494036ac14c3cd57f23833ffbb686e268c6c6
+H01 제1–8절 보존 구간: 58,406 bytes — 제8.A절 233개 블록 대조표 포함
+보존 구간 SHA-256: e0c5829360198f35d1e374d32c5ffe5252f1ca7acfa936543715a2b5566dab7c
+D1 영문 본문: 22,894 bytes / 233블록 / 수식 8개 / 전체 공백 토큰 3,406
+본문 SHA-256: e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8
+
+이 H02의 제1–8절과 제8.A 부록은 H01의 해당 연속 구간을 바이트 단위로 그대로 보존한 원검토 기록이다. 그 안의 “제안”, “향후 승인”, H01, 과거 독해·외부 자료 확인·미조회·미실행 표기는 원검토 단계에 대한 설명이다. 현재 문안 승인 효력은 제0·10절, 기술담당의 실행 조건은 제9절, 이번 발행의 실제 확인 범위는 제11절, 본문 추출은 제12절에 따른다. 원 H01의 제0·9–11절과 당시 미발효 양식·검증 경과는 덮어쓰지 않은 원파일에 남긴다.
+
+이번 승인은 합산 기계적 지지력으로 정의한 19.606 kN와 그 안의 체인 기여 0.038 kN, 직렬 하중계의 비합산, 40% 단계의 34 N 표시 차이, supported-contact null 보존, -P의 사후 설명에 소급 예측 공로를 주지 않는 처리, 작은 잔류와 지지 접촉을 푼 후의 미분해 하중 구분, 월요일 중단과 금요일 개정 시험 구분, 30 cm 취급/20 cm 측정 위치, 정의된 보조 제어 범위의 단계 증가, 유한 관측 구간의 부양, 관성 미측정과 열린 원인 해석, 마지막 수평력 질문을 D1 문안 그대로 확정한다. 숨은 tare·채널값·교정 기록·검출력·불확실성·원인 증명을 새로 추가하지 않는다. 이는 H01의 실질 편집 선택을 승인하는 것이며 그 선택이 역사적 원문에 이미 있었다는 인증이 아니다.
+
+제6절의 후속 과제 F1–F14는 계속 남는다. 다음 The Weightless Block의 19.604 kN와 체인 기준, 정상 교정과 제어 상태 관성 측정, first fifty-newton과 10 N/100 ms 시작 순서 등은 이번 파일에서 해결·승인하지 않는다. 현재 장면의 성공을 외부 재현 완료·여섯 달 전체 gate 통과·정확한 중력질량 0·관성 측정 완료로 확대하지 않는다.
+
+[직전 기술 상태의 승계 — 사용자 수행보고 기준]
+The Current-Sharing Boundary D1/H02 본문은 불변이고, 사용자가 제공한 C01 수행보고상 142개 word_count 교정은 완료됐다. 당시 Snapshot 저장 합계 201,892와 전체 실제 토큰 201,938의 차이 46은 대상 밖 기존 7개 Version에서 발생한 별도 미해결 건이다. 이 수치는 당시 보고값이지 이번 조회값이나 다음 Snapshot 목표값이 아니다. C01의 완료 상태를 그보다 앞선 Pasted text.txt의 “수정 승인 대기 / 200,000”으로 되돌리지 않는다. 최신 실제 상태는 반영 담당자가 별도로 조회하며, 이후 유효한 승인에 따른 변경이 있으면 그 이력을 보존한다.
+
+C01과 직전 Scene의 localhost PARTIAL·사용자 정독 대기는 이번 발행으로 완료 처리하지 않는다. 기존 실제 사용자 수용 이력이 있다면 같은 본문 재확인만으로 대기로 되돌리지 않는다. 과거 apply.sql과 apply-correction.sql은 끝난 실행의 증적이며 재실행하지 않는다. C01의 교정 Version·연결·checkpoint를 이번 Scene 반영의 원본 상태로 복구하거나 변경하지 않는다.
+
+H01에 적힌 PDF 독해·31페이지와 다음 도입부 렌더·가이드/논문·외부 자료 확인·여덟 수식 컴파일를 이번 H02 발행에서 새로 수행했다고 주장하지 않는다. 이번에는 로컬 H01 전체·승인 본문·부록, 기존 H02의 전달 형식, 새 H02의 파일 동일성과 실제 토큰을 확인했다. 소설 속 Vance의 지시와 실험 절차는 허구적 사건이며 실제 장비·투자·서비스의 실행 권한이 아니다.
+
+1. 편집 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+Act: ACT 2: THE IMPOSSIBLE INVESTMENT
+Chapter: Chapter 3 — Math vs Metal
+Scene: Scene 3 — Test Forty-Two
+대상: Scene 표제 다음 첫 문장부터 Chapter 4 표제 직전 마지막 문장까지의 영문 전체.
+Act·Chapter·Scene 제목, 소속, 순서, 에피그래프 및 다른 Scene은 변경하지 않는다.
+
+역사적 및 D1 첫 두 문장:
+The tungsten cylinder weighed 19.61 kilonewtons.
+That was the first number they agreed not to trust.
+
+역사적 마지막 세 문장:
+Tomorrow they would give it a horizontal force.
+Gravity had become optional.
+They still did not know whether inertia had.
+
+D1 마지막 두 블록:
+Ian drew a horizontal arrow beside the cylinder and left the force value blank.
+Tomorrow they would give it a horizontal force.
+
+첫 두 문장과 수평력을 가할 다음 질문은 유지했다. “Gravity had become optional”의 원인 확정과 그에 종속된 관성 문장은 덜고, 기존 수평력 문장을 마지막에 놓았다. 화살표와 힘 값을 비워 두는 행동은 새로 썼다.
+
+직전: ACT 2 / Chapter 3 / Scene 2 — The Current-Sharing Boundary
+기준: A2-CH3-SC2-RESTART-D1_APPROVED_COPY_ALL.txt / H02
+기준 마지막 문장: First, they would measure what it took to hold the cylinder still.
+C01은 그 본문의 word_count 기술교정이며, 이번 Scene의 문학적 기준을 바꾸지 않는다. 은퇴한 Test Fourteen 권선을 복귀시키지 않는다. 4 m CICC 시료와 full-length Mark II를 혼동하지 않는다. nominal 2,000 kg 반입 → 4일의 특성화 → 이번 측정 질량 1999.6 kg을 구분한다.
+
+직후: ACT 2 / Chapter 4 — Inertial Resistance / Scene 1 — The Weightless Block
+역사적 첫 두 문장: The tungsten cylinder was still there the next morning. / Ian found that reassuring.
+역사적 시각: 다음 아침 06:51; 이후 도입부에 09:14 bay clear.
+이번 확인 범위는 인쇄 p644–650의 도입부다. 다음 Scene 전체, The Mass That Remained, Twelve Nodes를 새로 편집·승인·검증하지 않았다. 수평 힘·가속도 측정과 관성 결과를 이번 Scene에 선행 삽입하지 않는다.
+
+기술 대상 참조 — 사용자 보고에서 승계, 이번 실측 아님:
+Supabase: khanyong_projects / iklsghevdtqqkjuaympc
+content project: 707e3ae1-0817-467a-bb42-5401c646151e
+작업 Snapshot: B1_v1.1_STRUCT_DRAFT / 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+Act 참조: 97ada920-0018-5af7-8b60-c0228f0c7ff4
+Chapter 3 참조: 793afd2f-abf2-5f36-94b3-ccc52bff9edd
+영어 Reader 문서 후보: quantum-vibration-novel-en-act-5
+대상 Reader Scene 후보: 7b33b295 — 이전 Scene 수행보고의 직후 경계에서 승계.
+이번 관계형 Scene UUID, 실제 source_path, Reader JSON 경로, 현행 본문·매핑·Version·집계·사전 해시: NOT QUERIED.
+직전 ec639075 / f69327d2-29d5-5118-aa1a-32ceac117618은 이번 대상의 ID가 아니다.
+
+사용자용 ACT 번호나 Scene 순서로 내부 인덱스·경로를 추정하여 적용하지 않는다. 같은 Reader Scene ID가 기본 언어 문서에도 있을 수 있으므로 실제 언어·문서·부모·제목·ID·배열 위치·본문·앞뒤 경계를 함께 대조해야 한다. 기존 apply.sql과 apply-correction.sql은 재실행하지 않는다.
+
+2. 직접 사용한 원천과 독해 전사 기록
+
+2.1 역사적 주원문
+파일: The Resonance of Space20260828_1559.pdf
+로컬: /mnt/data/The Resonance of Space20260828_1559.pdf
+전체: 2,058,930 bytes / 1,487 pages
+PDF SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b
+대상: 인쇄 p614–644 / PDF viewer 1-based p615–645 / 0-based index 614–644.
+p614의 [Scene 3: Test Forty-Two] 뒤에서 시작하여 p644의 Chapter 4: Inertial Resistance 직전에 끝낸다. 같은 페이지의 직전 결말과 다음 도입을 대상에 포함하지 않는다.
+
+대상 전체 텍스트를 읽었다. 인쇄 p614–650을 렌더링하여 7개 contact sheet로 경계·조판을 확인했다. 대상은 31페이지, 다음 도입의 추가 페이지는 6페이지이며, 공통 p644를 포함하면 다음 도입부 자체는 7페이지다. 독립 수식은 p615 네 개, p616 한 개, p630 세 개로 총 여덟 개다. OCR은 사용하지 않았다. 그림이나 표를 텍스트 추출만으로 확인했다고 보고하지 않는다.
+
+943개는 PDF 텍스트 추출 블록 수이지 실제 DB Unit 수가 아니다. p616의 분수식은 추출에서 두 블록으로 나뉘지만 수학식 하나로 전사한다. 독해 비교본은 수식 8개를 제외한 산문·대화·표시·값의 공백 단어로 계산한다. 그 밖의 수치와 목록은 제외하지 않는다.
+
+처리 전 source_extracted_raw.txt: 30,650 bytes / SHA-256 31e0356da091ba68c7e8844b76ce95d16059e75b271722bde1ed3f3cc073c1d3
+독해 전사 source_reading.txt: 30,791 bytes / SHA-256 ad52c96b34dd52fbbbd9c6c4196667e4572dd5aee39e75dc2a3988a88a8e482b
+독해 비교값: 4,230단어 — 독립 수식 8개 전체 제외.
+전사 수식·구분자 포함 공백 토큰: 4,275.
+전사 독해 블록: 942 — 두 추출 블록이던 자기력 수식 하나를 결합한 결과.
+
+독해 전사 로그 — 기존 PDF나 승인파일의 정규화가 아님:
+- p614 rein-[줄바꿈]forced → reinforced
+- p618 environ-[줄바꿈]ment → environment
+- p620 low-[줄바꿈]height → low-height — 실제 합성어의 하이픈 유지
+- p638 mechan-[줄바꿈]ical → mechanical
+- p639 posi-[줄바꿈]tion → position
+- p640 re-[줄바꿈]turned → returned
+- p644 ef-[줄바꿈]fects → effects
+- p644 gravita-[줄바꿈]tional → gravitational
+분철 처리 8곳 중 7곳은 조판 하이픈을 제거하고 1곳은 유지했다. p625의 suﬀicient와 insuﬀicient의 합자 ﬀ 두 곳을 ff로 전사했다. 수식 8개는 렌더를 기준으로 아래첨자·분수·지수·부등호를 LaTeX로 전사했다. 일반 블록 내부 줄바꿈은 공백으로 연결하고 블록 사이는 빈 줄로 두었다. 독해본의 곡선 따옴표는 유지했다. 새 D1의 직선 따옴표는 저자 편집의 표기 선택이지 기술담당의 자동 정규화 지시가 아니다.
+
+2.2 직전 승인 본문·C01과 기타 국소 대조
+파일: A2-CH3-SC2-RESTART-D1_APPROVED_COPY_ALL.txt
+전체: 103,754 bytes / SHA-256 427bbdc62ab6aee6a13408957f9c29db955d6711269b48876d21a89793911d83
+파일: A2-CH3-SC2-RESTART-D1_WORDCOUNT_CORRECTION_C01_APPROVED.txt
+전체: 56,254 bytes / SHA-256 5681ffe2daec2d4c6edc391d34e33a247689ca3275e096a04fa13ebfd19ac55a
+
+직전 H02 영문 전체: 21,404 bytes / 230블록 / 전체 토큰 3,183 / 수식 제외 3,163단어.
+본문 SHA-256: 759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77
+직전 영문 전체를 읽고 requested/executed 상태, 이미 있는 abort 권한, Mark II의 시험 범위, 텅스텐 특성화와 결말을 대조했다. H01의 후속 F3–F7에 기록된 질량·하중 합계·간격 문제도 확인했다. C01은 승인 범위와 본문 불변·집계 정의 관련 절을 확인했다. C01의 모든 행별 부록이나 원격 UUID를 새로 검증한 것은 아니다.
+
+가이드 관련 검색 발췌에서 과학 → 인식론 → 연속성 → 인물 → 서사 → 문체 순서와 “The manuscript should never know more than the instruments prove” 원칙을 확인했다. 전 가이드 페이지·전역 Protected Asset DB·전권 최신 Canon의 전수 감사는 아니다.
+
+Spatial_Vibration_II_v09.3.pdf의 관련 검색 발췌에서 등가원리·국소 보존을 지키는 현상론적 기하 해석이라는 논문의 의도를 확인했다. 이 논문은 Denver 장치의 지지력 수치, gamma_eff 법칙, 2톤 실린더의 부양 또는 가변 관성의 실증 근거가 아니다. 이번 Scene에 입자별 중력질량 삭제나 등가원리 위반의 증명을 새로 넣지 않는다. 논문 전체의 타당성을 이번에 검증했다고 주장하지 않는다.
+
+2.3 다음 도입부와 비교 한계
+The Weightless Block 인쇄 p644–650을 텍스트와 렌더로 확인했다. 다음 아침 정지된 실린더·cradle·수평 actuator·힘-운동 계측·10/50/100/300 N 계획·09:14의 지원력 상태를 확인했다. 다음 전체 결과를 검증한 것은 아니다.
+작업용 next_opening_pages.txt: 7,669 bytes / SHA-256 be8b2ead355327c127ba312d77ab667df86d5bde8a7fadbd77d7c57010932f4c
+이 전사는 다음 Scene 도입에 페이지 경계 안내가 섞인 작업용 텍스트다. 승인원고나 현행 DB 원문으로 사용하지 않는다.
+
+과거 최종조합본-15.txt 등의 대체 전개는 원천으로 섞지 않았다. 본문·장면 범위가 확보되어 있어 요약에서 장면을 재구성하지 않았다. 제7절의 외부 자료는 일반 계측 구분에만 사용했으며 소설 속 누락 로그·정량 불확실성·현장 보정값을 대신하지 않는다.
+
+3. 먼저 식별한 충돌·미정의 지점과 D1의 선택
+
+C1 — 19.606 kN와 체인 0.038 kN의 지지력 합산.
+원문은 주 하중계 19.606 kN와 두 체인 합계 0.038 kN를 병렬 지지력으로 제시한다. 주어진 m×g는 19,608.0776 N인데 두 값을 단순 합치면 19,644 N로 35.9224 N 차이가 난다. 실제 tare·yoke 질량·체인 각도·보정 로그는 주어지지 않았다.
+D1은 주요 표시값의 수치를 유지하는 대신 “같은 수직·tare 기준의 합산 기계적 지지력”으로 측정량 정의를 바꾼다. 19.606 kN에 체인 기여 0.038 kN가 이미 포함되도록 한다. 이 정의는 새 편집 선택이며 원문의 숨은 실제 정의를 발견한 것이 아니다. 주 경로 raw값 19.568 kN나 35.9224 N tare를 실측값으로 발명하지 않는다. 이 선택을 채택하지 않으려면 raw-primary 계열을 유지하는 별도 전면 수치 대조가 필요하며, 기술담당이 임의로 선택하지 않는다.
+
+C2 — 시리즈 하중계와 병렬 하중경로.
+나중에 추가되는 redundant cell은 primary와 직렬이므로 또 하나의 지지력을 합산할 수 없다. D1은 센서 중복과 지지 경로 중복을 구분한다. 106 N는 redundant series cell 표시로 유지하고, 합산 display와 비교할 때 체인과 교정 범위를 포함한다고 명시한다. 106을 임의로 110이나 80으로 고치지 않는다. 각 센서의 공분산·tare 수치를 새로 만들지 않는다.
+
+C3 — cradle 간격 30 cm / 20 cm / “Not six”.
+원문 최초는 30 cm인데 나중에는 20 cm와 “Not six”가 나온다. D1은 처음 handling check의 30과 실제 measurement position의 20을 서로 다른 단계로 명시한다. 근거 없는 6 cm 중간 배치와 그 변경 이야기는 삭제했다. 기존 원문에 모두 있는 올림·내림 과정 안에서 배치 기준을 분리한 편집이며 실제 설치 기록 복원이 아니다.
+
+C4 — 40%에서 43 N 감소와 수치열.
+원문 19.582 → 19.548 kN의 차이는 34 N이지 43 N가 아니다. D1은 “43 N raw 감소 → 보정 후 34 N”를 삭제하고 34 N를 직전 단계 대비 원시 표시 차이로 특정한다. 34 N 전부가 해석 불가능한 힘이라는 뜻으로 쓰지 않는다. conventional allowance를 초과하는 후보가 발생하고 scrambled/restored 비교 후 중단하는 사건은 유지한다. 숨은 19.591 kN 기준점이나 누락된 보정량을 만들어 해결하지 않는다.
+
+C5 — 50%의 약 180 N.
+원문 19.42 kN는 유지한다. D1의 약 180 N는 19.597 kN bias plateau 대비 약 177 N를 둥글린 서술이며, 정밀한 보정 후 잔차라는 표현은 하지 않는다. 원문의 “beyond conventional predictions”라는 수치 귀속을 변경한 것이다. 최종 보고에서는 raw 변화·보정·미설명 잔차를 서로 다른 열로 보아야 한다.
+
+C6 — 11·12·13 N의 적용 범위.
+원문의 초기 planned-field upper bound <11 N와 후반 12/13 N는 동일 전 구간의 불변 상한으로 읽으면 충돌한다. D1은 초기 mapped states와 고진폭 상태의 재확인된 상한으로 범위를 분리한다. later range를 올리기 전에 업데이트된 field-map bound를 확인하는 문장은 새 연결 보완이다. 실제 새 map·계산·불확실성 수치를 생성한 것은 아니다. 상한·예측 평균·전체 표준불확실성은 같은 개념이 아니다.
+
+C7 — supported-contact null의 지위.
+Cradle 위 물체도 지지력 감소를 보일 수 있다. 원문의 “자유 load path가 없어서 현상이 숨는다”는 설명을 사실처럼 정당화하지 않는다. D1은 Forty-One의 비검출을 다른 경계조건의 결과로 보존하고, 다음 설명이 이 null도 설명해야 한다고 쓴다. contact null을 자동 성공, 효과 없음의 전면 증명 또는 아무 의미 없는 시험으로 바꾸지 않는다.
+
+C8 — Monday·next morning·next three days·Friday.
+원문의 첫 Monday 06:08과 다음 아침, three days mass comparison, Friday final을 유지하되 “the next three days”를 “parts of three days before Friday”로 정리한다. 이를 끝난 Tuesday 뒤에 완전한 사흘을 더한 것으로 강제하지 않는다. 각 소형 질량의 정확한 설치 날짜나 회차를 새로 만들지 않는다. 미래 H02에서 이 편집 선택도 승인 대상이다.
+
+C9 — 5% step 설명과 실제 92.5·97.5.
+원문은 sixty 뒤 five-percent steps라고 하면서 ninety 이후 2.5-point 단계도 실행한다. D1은 처음부터 10-point through60 / 5-point through90 / 2.5-point to100으로 명시한다. percent의 기준은 정의된 auxiliary-control range로 정하며 main bias나 남은 도체 여유가 아니다. 같은 숫자의 이전 광학 amplitude와 절대 물리값이 같다고 가정하지 않는다. 이 구간·분모 명시는 새 프로토콜 명료화다.
+
+C10 — protocol 개정과 같은 시험번호.
+Test Forty-Two라는 campaign 이름을 유지하면서 장비 추가와 프로토콜 개정은 별도 기록으로 남긴다. Monday의 중단 기준을 Friday의 더 큰 허용 범위로 소급 교체하지 않는다. 모든 run이 같은 protocol이었다는 원문 압축을 수정했다. 해당 서류가 실제로 제공되었다는 말이 아니다.
+
+C11 — mass scaling은 원인 확인이 아님.
+같은 재료의 질량을 늘리면 부피도 달라져 자기적 body force가 함께 scale할 수 있다. 하중계 gain 오류도 load와 함께 바뀔 수 있다. 원문의 mass scaling만으로 apparatus/electromagnetic artifact가 자연스럽게 배제된다는 설명을 완화했다. 500/1000/1500 kg의 결과는 보존한다. “approximately”와 structural/field-volume uncertainty는 유지하며, 새로운 slope·p-value·error bar는 넣지 않는다.
+
+C12 — 수직 작은 변위와 중력 측정.
+1 mm actuator perturbation의 따라갔다 돌아오는 사건은 유지한다. 응답을 support compliance와 줄어든 preload의 관점으로 서술하고 “gravity contributed almost nothing measurable”의 직접 중력 판정을 덜어냈다. 이 시험이 이미 수평 관성 측정을 대신했다는 표현도 하지 않는다.
+
+C13 — 80 N, 13 N, systematic floor.
+80 N 잔류와 13 N 자기력 상한만으로 0이 전체 불확실성 범위에 포함된다고 계산할 수 없다. 또한 70/80/120 N가 서로 다른 run의 잔류라는 사실이 곧 전체 불확실성 예산이라는 뜻은 아니다. D1은 이 값들을 유지하고 “small is zero”의 인증을 제거한다. 실제 불확실성·coverage factor가 미제공인 상태에서 새 ±80 N 또는 통계적 0을 만들어 넣지 않는다.
+
+C14 — slack 전후의 실험을 구분.
+기계적 경로가 연결되어 70–120 N를 보이는 단계와, 체인이 실제 slack이고 primary load-bearing contact에 gap이 생기며 센서가 0 주위에서 흔들리는 단계는 다른 구성이다. D1은 후자의 결과를 삭제하지 않는다. 관측 시간·분해능 내의 지지 경로 미분해라는 판정이며 영원한 부양·정확한 force0·gravitational mass0의 측정은 아니다. 이번 H01은 실제 장치가 안전하다는 인증을 하지 않는다.
+
+C15 — chain preload의 시간 이력.
+95% ramp에서 A2 N/B3 N과 이후 release run의 A20→10→5→미분해는 원문에 모두 있다. D1은 release run의 preload/take-up을 새로 기록한다고 명시하여 앞 ramp의 순간값을 고정 초기조건처럼 재사용하지 않는다. 새로운 starting value나 preload schedule을 발명하지 않았다. 같은 구성의 continuous trace라고 표시하지 않는다.
+
+C16 — 기계적 지지계 언로딩과 전체 반작용.
+Vance의 “machine isn't carrying two tons”를 measured mechanical support system으로 한정한다. strain 대조가 전체 apparatus·field source·환경의 운동량 수지를 닫는 측정은 아니다. 논문이 지향하는 국소 보존과 무관한 reactionless drive나 등가원리 위반을 선언하지 않는다. 원인 해석은 여전히 가설이다.
+
+C17 — 종료 후 값과 bias 상태.
+phase0의 19.598 kN는 main bias를 유지한 비교값이다. field-off라는 원문 약칭을 그대로 모든 장 꺼짐으로 읽지 않도록 고쳤다. 최종 저녁에는 no control field로 돌아간 원문 상태를 유지한다. 주 권선은 느리고 별도로 감쇠하며, auxiliary명령0이 곧 저장에너지0이라는 해석은 없다.
+
+C18 — 결말의 원인 선행.
+“Gravity had become optional”을 서술자의 결론으로 남기지 않는다. 기존 마지막 notebook의 세 No claim을 보존하고, 외부 질량증명서와 현 상태의 관성 측정을 구분한다. 물체가 공중에 남는 결과와 다음날 수평력 실험은 유지한다. Ian이 원칙을 이번에 처음 깨닫는다는 과거/현재 대비는 줄이고 성공 앞에서도 마지막 빈칸을 남기는 행동으로 바꾼다.
+
+4. 실질 변경·사건 보존·문학적 보완 기록
+
+4.1 사건의 큰 흐름 — 유지
+Monday 재검교정 → 텅스텐/자기력 특성화 → cradle의 Test Forty-One → suspended Test Forty-Two의 baseline/bias/초기 phase ramp → 40% 후보와 scramble 비교/중단 → 6시간 artifact 재검 → 다음날 추가 계측/부분 unloading → phase0 복귀와 -P 반전 기대 실패 → 소형 질량 비교와 gamma_eff → Friday 제한 ramp → 작은 잔류 → 수직 perturbation/복귀/추가 반복 → 체인 slack/primary gap/정지 관측 → 현 상태의 관성 미측정 확인 → 기계적 연결 복구 후 제어 철회 → notebook과 다음 수평력 실험.
+
+34 N 후보가 생기고, kN급 지지력이 줄며, 끝내 기계적 접촉이 풀린 상태에서 실린더가 남는 사건은 모두 일어난다. 오류만 수정하다 아무 결과 없는 회의로 바꾸지 않았다. 핵심 발견을 The Weightless Block으로 미루지도 않았다. 표현·의미 단위 모두를 무삭제 보존한 문안은 아니다.
+
+4.2 사람과 사물의 연결
+초기 검교정에서 Ian이 어제와 오늘 기록을 나란히 두는 행동을 추가했다. 익숙한 “Yesterday” 반론은 유지하지만 재검이 중요하다는 강의를 늘리지 않는다. Aris는 접촉 표면보다 하중 trace를 보고 한 번 더 내렸다 올리게 한다.
+
+Sarah는 primary·chain 채널을 합계 아래 남겨두고, 지지 경로 사이 재분배를 합계의 감소와 구분한다. 새 measured quantity 정의를 실행 가능한 화면 묘사로 연결한 저자 보완이다. 실제 UI 설계를 변경한 것은 아니다.
+
+Ian이 Forty-One의 null을 다음 계획 옆에 두는 행동, 새 solver 아이디어를 기존 prediction과 다른 파일에 적는 행동, “성공” 제목과 “원인 미정” 제목을 함께 옮겨 쓰는 동작은 새로 썼다. 관찰한 양성 결과에만 설명을 맞추지 않는 이전 성장의 연속이다.
+
+4.3 사전 예측과 -P
+원문의 +P/-P 결과는 유지한다. 광학에서는 부호가 뒤집혔지만 지지력은 더 작고 다른 감소로 돌아온다. Ian의 tensor 설명을 이미 알려진 원인으로 쓰지 않고 그 자리에서 떠올린 가설로 유지한다. “The theory did not get credit retroactively”를 보존했다. Test Fourteen의 실패한 frozen range나 이후 clipped optical request도 이번 성과로 소급 통과하지 않는다.
+
+4.4 하중 수치열 — 물리적 정의 변경과 수치 보존을 구분
+주요 display 수치는 source에서 보존했다. 다만 C1에 따라 D1의 일반 support display는 합산 net mechanical reaction이다. 예외인 개별 chain와 redundant/primary센서 값은 별도로 표시한다. 아래 값이 새 현장 측정값이라는 뜻은 아니다.
+- 초기 nominal/static: 19.61 kN, m1999.6kg, g9.806m/s².
+- baseline support19.606; 체인 vertical contribution0.038이 합계 안에 포함.
+- bias ramp19.602→19.599→19.597.
+- initial phase10%=19.594, 20%=19.590, 30%=19.582, 40%=19.548.
+- scrambled19.584 / restored19.549 / scrambled19.583.
+- Tuesday50%=19.42, 60%=18.96, 70%=17.81.
+- phase0 복귀18.1→18.9→19.4→약19.59.
+- Friday50%=19.40,60%=18.95,65%=18.42,70%=17.79,75%=16.73,80%=14.96,85%=12.31,90%=7.86,92.5%=6.14,95%=3.76.
+- 97.5%는1.91을 지나1.76에 정착.
+- maximum100%에서1.5kN→1kN→800N→500N→300N→200N→140N→0.11kN→0.09→0.08.
+- redundant series cell106N는 별도 채널이며 합계에 추가하지 않는다.
+- 95%의 chain A2N/B3N, release run의 A20→10→5→미분해와 B미분해.
+- phase0/bias유지19.598; 추가 maximum runs0.12/0.07; release전0.08; primarygap 이후0.01→0주위변동.
+- 종료 복구2→8→15→19.6kN.
+
+source의43N는 유지 목록에 넣지 않는다. C4의34N로 변경했다. 원문에서 일부 중간 숫자에 kN을 덧붙인 것은 동일 수치열의 단위 명료화다. 숫자만 같으니 모든 물리적 의미도 source 그대로라고 주장하지 않는다.
+
+4.5 진폭·상태·보호와 시간
+하드웨어 qualification이 새 2톤 load case를 자동으로 포함하지 않는다는 갈등을 유지한다. 도체 green과 “실험을 계속해도 되는 과학적/운전상 판단”을 구분한다. 요청과 실제 execution을 함께 남긴다는 직전 H02를 이어받는다. 중단·clip 권한을 새로 발명하거나 18/38 μs를 2톤 물체의 안전 정지시간으로 사용하지 않는다. 이 Scene에는 그 두 숫자를 다시 설명하는 대화를 넣지 않았다.
+
+3mm uncommanded displacement와 chain500N unexpected tension, 별도 load-rate threshold, permitted margin profile, abort-only는 source의 작중 조건이다. 실제 장치의 안전인증이나 모든 acceleration에서의 포획 보장이 아니다. 원문의 “Not because it was unsafe”를 보증으로 유지하지 않고, 회복시험을 먼저 요구한 Aris의 입장과 승인된 release stage로 연결했다. 보호우회나 즉석 최대값 증가는 없다.
+
+4.6 계측·반복·원인과 해석의 압축
+6시간 artifact검사와 다음날 redundant cell/strain추가를 보존했다. 같은 frame·질량·환경을 공유하는 독립 센서가 완전히 독립된 외부 실험이 되는 것은 아니다. raw와 correction을 구분하고 “known/tiny/no”의 반복을 관련 원인과 검사결과 문단으로 묶었다. 별도 수치 교정, 공분산, 유의확률, 실제 threshold, 실패기록 삭제를 발명하지 않았다.
+
+mass scaling의 성과는 유지하면서 원인 배제는 강화하지 않는다. 자기적 body force의 V와 같은 재료의 m이 함께 바뀔 수 있다는 것은 source수식에서 유도한 검토이며, 실제 실험의 susceptibility값을 새로 계산한 것이 아니다. gamma_eff는 정지 hold의 operational ratio이고, 원문의 세 관계식을 유지하되 마지막 resolution-limited상태까지0<gamma<1을 관측확정으로 늘리지 않는다.
+
+4.7 작은 잔류와 성공의 유혹
+Vance의 “What is holding it up?” / Ian의 “We don't know yet”는 보존한다. 그 뒤 Ian이80N를 error로 지우고 싶어 하지만 Monday에는 더 작은 수치 때문에 멈췄다는 내면을 새로 썼다. 실험적 신중함을 졸업한 인물이 아니라, 더 큰 성공 앞에서 다시 시험받는 사람으로 남긴다.
+
+Friday curve가 steepening되는 것을 coupling의 직접 관측으로 선언하지 않고, load display의 기울기와 정지 물체를 구분한다. 기계적 support가 거의0인 것이 전체 에너지/운동량 수지 폐쇄를 뜻하지 않는다. “No unaccounted energy release”는 기록/검사에 보이는 이상 없음으로 한정하고 완전한 energy audit라는 뜻은 제거했다.
+
+4.8 slack 성공과 다음 발견 보호
+두 체인의 곡률, 주 접촉부의 틈, 0.01 kN 이후 0 주위 변동, 20/30 μm 드리프트, 20 cm 아래의 cradle, bay 밖의 인원, 기계적 연결 복구 후 제어 철회를 원문에서 유지했다. 긴 대화를 마이크로초 사건 안에 끼워 넣지 않는다. 거의 정지한 상태의 관측은 유한 시간의 결과이며, 새로운 관측시간·분해능 수치는 만들지 않았다.
+
+Ian이 예상한 “상승” 대신 물체가 그대로 남는 불편함을 보존·압축했다. control키보드 옆 손을 notebook으로 옮기는 행동을 추가했다. 손을 놓는 것은 controller를 끄는 조작이 아니다. 더 높은 승인 state가 없으므로 다음 행동은 증폭이 아니라 관측을 말하는 일이다.
+
+Vance의 “Does it still have mass?”는 실제 inertial result가 미정임을 열어 주는 원문 질문이다. masscertificate를 live trace옆에 놓는 동작을 새로 썼다. 원인 가설이 내부 stress-energy를 남긴다는 것과 현 상태에서 inertial response를 측정했다는 것은 다르다. 다음 장면의 300 N 조건과 가속도 비교를 여기서 먼저 답하지 않는다.
+
+4.9 결말의 문체
+원문의 첫 두 문장·“The building…” 대화·retroactive credit 금지·ugly enough·three No-claim 문장·working interpretation과open alternative를 유지했다. 과거 “A few months earlier” 성장초기화와 전지적 “Gravity had become optional”은 제거했다.
+
+마지막은 successful observation과 열린 원인, 다음 실제 힘의 빈칸으로 끝난다. “Ian drew a horizontal arrow...”는 새 행동이고 마지막 “Tomorrow they would give it a horizontal force”는 원문 문장의 위치를 바꾼 것이다. 기존의 건조한 대화, 짧은 표시, 충분한 관찰을 번갈아 배치했다. 모든 문장을 낱말 블록으로 쪼개는 반복은 압축했다.
+
+5. 이번 D1에서 유지한 원문 핵심 문구
+
+아래는 이번 원문과 새 D1에서 직접 대조한 문구다. 전역 보호자산 DB의 전수목록이 아니며, 외부 따옴표·발화 attribution과 분절은 달라질 수 있다. 이 목록만으로 DB Version을 재사용하지 않는다.
+1. The tungsten cylinder weighed 19.61 kilonewtons.
+2. That was the first number they agreed not to trust.
+3. The load cell calibration passed
+4. Good. Then today's calibration will agree.
+5. Now we know the building still believes in gravity
+6. The building isn't measuring gravity.
+7. No. It's paying the bill.
+8. If your model is wrong in an interesting direction, it might fall.
+9. Abort only. No continue override.
+10. Test Forty-Two. Baseline acquisition.
+11. No changes during the test.
+12. That's new
+13. PHASE-STATE-CORRELATED SUPPORT-FORCE REDUCTION: REPRODUCIBLE AT LOW AMPLITUDE
+14. PHYSICAL INTERPRETATION OPEN
+15. You're curving
+16. Different observable
+17. Same habit.
+18. The building is unloading
+19. Then it is not evidence for that explanation yet.
+20. The result remained.
+21. The theory did not get credit retroactively.
+22. Support force required to hold the mass at fixed position.
+23. gamma_eff is an operational parameter inferred from support load, not yet a fundamental gravitational constant.
+24. Do you people put warnings on equations now?
+25. We should have started earlier.
+26. Forty-Two is funnier
+27. Maximum approved control state.
+28. What is holding it up?
+29. We don't know yet.
+30. That is ugly enough to be true
+31. Does it still have mass?
+32. We haven't measured inertia
+33. Then tomorrow we push it
+34. No direct measurement of gravitational field strength was performed.
+35. No direct measurement of inertial mass was performed.
+36. No claim of zero gravitational mass is justified from support-force data alone.
+37. Working interpretation: controlled suppression of coupling responsible for ordinary gravitational support load.
+38. Alternative physical interpretation remains open.
+39. Tomorrow they would give it a horizontal force.
+
+보존한 여덟 수식은 source-reading 전사와 D1에서 내용이 같다. 다만 support의 정의와 gamma의 해석 범위는 제3절처럼 실질적으로 명료화했다. source의 “forty-three”, “near-zero within present systematic floor”, “Gravity had become optional”은 보존 목록에서 제외한다. 과학적 주장 강도를 바꾼 부분을 단순 문체 변경으로 숨기지 않는다.
+
+6. 남은 과학적·연속성 과제 — 다른 Scene은 수정하지 않음
+
+F1. C1의 합산 지지력 정의는 이번 D1의 새 편집 선택이다. 실제 원천의 교정 로그를 복원한 것이 아니다. 향후 승인 시 이 정의를 다음 장면의 지지력 수치에도 일관되게 연결해야 한다. 숫자는 유지하면서 의미만 다시 단일 주 하중계 값으로 되돌리지 않는다.
+F2. The Weightless Block 도입부 p650의 primary support 19.604 kN와 안전 체인의 가벼운 예비 장력은 이번 합산 정의와 재대조해야 한다. 이번에는 19.604를 교정하거나 없는 체인 값을 만들지 않았다. 교정·tare·수직 성분·직렬 센서 중복을 같은 기준에서 검토한다.
+F3. 원문의 g ≈ 9.806 m/s²는 허구적 현장 조사값이다. 실제 Denver의 위치·고도·지형 중력을 이번에 조회하거나 검증하지 않았다. 1999.6×9.806의 산술만 확인했다. 이 값이 다음 힘-가속도 비교의 관측 결과를 대신하지는 않는다.
+F4. 20 cm 포획 간격과 3 mm 중단 조건은 모든 새로운 관성 상태에서의 안전 보증이 아니다. 실제 허용 에너지·하중 경로·제어 포화·상태 전환 지연은 제공되지 않았다. 다음 수평 시험의 힘과 속도를 현재의 도체 Green 상태만으로 허용하지 않는다.
+F5. 다음 p648의 “first fifty-newton calibration pulse”와 p649의 첫 실행 10 N/100 ms는 계획과 실제 순서를 대조해야 한다. 이번에는 그 대사를 50에서 10으로 바꾸지 않았다. p646의 300 N 최대값과 first-run 표현도 실제 10→50→100→300 순서와 구분한다.
+F6. 다음 장면의 정상 조건 힘-운동 교정과 제어 상태의 측정은 별개다. 이번 1 mm 수직 변위로 수평 관성질량을 이미 측정했다고 하지 않는다. 중력질량 0을 주장하지 않는 문장과 관성 미측정 상태를 후속 결과가 나올 때까지 유지한다.
+F7. 다음 도입부의 등가원리·결합·내부 응력에너지 설명은 원인 모델이다. 계측보다 앞서 확정하지 않는다. 논문 II의 등가원리·국소 보존 유지 의도를 직접 위반의 실증 결론으로 뒤집지 않는다.
+F8. 지지력과 gamma_eff는 선택한 관측량과 운전상의 비율이지 근본 상수가 아니다. γ=0의 확정, 행성 중력 소거, 에너지·운동량 수지의 완전한 검증, 무반작용 추진의 입증은 없다. 자기력 상한 11/12/13 N도 전체 불확실성 예산을 대신하지 않는다.
+F9. 낮은 진폭의 34 N는 D1에서 직전 단계 대비 원시 표시 차이다. 이후에 보정 후 34 N 전부가 미설명 잔차라는 옛 서술을 복원하지 않는다. 43 N와 맞추기 위해 보이지 않는 기준점을 만들지 않는다.
+F10. 연결된 지지 경로의 잔류 70–120 N와 접촉을 푼 뒤의 미분해 하중은 서로 다른 구성이다. 작은 잔류를 0으로 잘라 기록하거나 부양 성공을 모든 상태의 정확한 힘 0으로 일반화하지 않는다. 관측 시간·분해능·공분산·포괄확률은 수치로 제공되지 않았다.
+F11. 월요일의 중단과 금요일의 진폭 상승은 같은 시험 묶음 안의 별도 개정 절차다. 정확한 판정 문턱·각 경로의 보정·중단 검정량은 미제공이다. 소설에 언급된 절차가 있다는 것과 실제 사전등록 파일을 이번에 읽었다는 것은 다르다.
+F12. 질량 비례와 위상 교란 시험은 정보를 늘리지만 모든 대체 원인을 배제하지는 않는다. 같은 재료의 V/m, 공유 기계 경로, 교정 이득, 장이 차지하는 부피가 계속 검토 대상이다. 외부 복제 완료·여섯 달 전체 gate 통과·양산 준비 완료는 이번 성과가 아니다.
+F13. C01은 사용자 보고상 교정 완료이며 대상 밖 46 차이는 미해결로 유지한다. 새 Scene 반영의 예상 Snapshot 값은 실제 사전 조회에서 계산해야 한다. 201,892/201,938을 현재 실측값이나 다음 목표 상수로 사용하지 않는다. 다른 7개 Version의 교정 승인은 없다.
+F14. 직전 장면과 C01의 localhost PARTIAL·사용자 정독 대기를 이번 문안 발행으로 완료 처리하지 않는다. 성공한 apply.sql과 apply-correction.sql은 재실행하지 않는다. 이번 Scene의 최종 승인도 별도다.
+
+위 항목은 후속 점검 업무를 특정한 것이며, 필요한 실제 측정자료가 이미 확보됐다는 기록이 아니다.
+
+7. 제한적으로 확인한 외부 자료와 사용 한계
+
+확인 기준일: 2026-09-13. 아래 공식 원문을 웹에서 읽었다. 사용자 원문·가이드·논문이 작품의 기준이며, 외부 자료는 일반적인 힘 계측과 불확실성의 구분에만 사용했다. Denver 실험의 실재·성능·정확도·부양 안전성·물리이론을 입증한 자료가 아니다. 외부 인용과 URL을 영문 소설 본문에 삽입하지 않았다.
+
+R1. NIST, Calibration of Force Transducers.
+https://www.nist.gov/programs-projects/calibration-force-transducers
+사용 범위: 하중계와 판독 장치의 교정 관계, 질량·중력가속도·공기밀도 등 힘 실현의 입력 구분. NIST의 하중 범위나 불확실성 수치를 이번 실험에 이식하지 않았다. 교정 통과 대사만으로 새 장치·새 구성의 완전한 정확성을 선언하지 않기 위한 참고다.
+
+R2. NIST Technical Note 1297, Section 5, Combined Standard Uncertainty.
+https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty
+사용 범위: 보정과 그 불확실성의 차이, 관련 공분산을 포함하여 성분을 결합한다는 일반 원칙. 13 N 자기력 상한을 80 N 잔류의 전체 불확실성 범위로 읽지 않는다. 새 sigma·포괄계수·정량 오차 예산은 계산하지 않았다.
+
+R3. NIST Technical Note 1297, Appendix A, Law of Propagation of Uncertainty.
+https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty
+사용 범위: 측정 모델에 실제 입력·보정·유의한 변동 요인을 포함해야 한다는 일반 확인. 이번 합산 지지력 정의가 원문에 있었다고 증명하는 자료가 아니다. 병렬 기계 경로와 직렬 센서의 중복 계상을 구분하는 D1 설명은 원문 장치 배치에서 출발한 편집 판단이다.
+
+새로운 외부 중력제어 실험·상용 장비·규격·안전 인증을 조사해 소설에 추가하지 않았다. 원문의 자기력식에서 V와 m의 동반 변화를 추론한 부분은 차원·모델 분석이며, 실제 χ나 밀도를 웹에서 가져와 계산하지 않았다.
+
+8. D1 영문 본문 검증 기준
+
+문안 ID: A2-CH3-SC3-RESTART-D1
+전체 콘텐츠 블록: 233개
+산문·대화·표시 블록: 225개
+독립 수식: 8개
+수식 위치(1-based): 12·14·16·18·26·118·120·122
+수식 제외 공백 단어: 3,361
+수식·$$ 구분자 포함 전체 공백 토큰: 3,406
+독립 수식 블록의 전체 토큰 합: 45
+본문 크기: 22,894 bytes
+본문 SHA-256: e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8
+인코딩: UTF-8, BOM 없음 / LF / 블록 사이 LF LF / 본문 끝 LF 1개.
+
+원문 독해 비교값 4,230 → D1 3,361단어.
+감축 869단어 / 20.54%.
+이는 원문 독해 전사와 D1에 같은 수식 제외 규칙을 적용한 편집 통계다. 현행 DB의 전후 감소량·Version 생성 수·Chapter UI 카운터가 아니다. 233블록을 같은 수의 신규 Version 생성 지시로 해석하지 않는다.
+
+대문자 독립 표제:
+082 | PHASE-STATE-CORRELATED SUPPORT-FORCE REDUCTION: REPRODUCIBLE AT LOW AMPLITUDE
+083 | PHYSICAL INTERPRETATION OPEN
+220 | TEST FORTY-TWO
+221 | OBSERVATION
+
+수식의 dollar·backslash·아래첨자·분수·지수·부등호와 표시값·음수기호·단위도 본문이다. 독해 전사 처리를 반영 payload에 자동 적용하지 않는다. 본문과 전체 전달서의 해시는 서로 다르다. 전체 파일의 자기 해시를 내부에 자기참조 방식으로 넣지 않는다.
+
+8.A. 블록별 토큰·바이트·SHA-256 대조표
+
+각 블록의 원바이트에서 구분용 LF LF와 최종 LF를 제외한 범위를 해시한다. 수식 내부 LF는 포함한다. 토큰은 각 블록을 Unicode 공백으로 구분하여 실제 본문에서 계산한다. 수식 제외 단어 값은 편집 통계에만 쓴다. 저장 word_count가 전체 공백 토큰을 사용한다면 수식 블록도 포함해야 한다. 이 표는 새로운 DB UUID 목록이나 Version 재사용 계획이 아니다.
+
+position | kind | tokens | bytes | SHA-256
+001 | TEXT | 6 | 48 | d42b339fedb3d541c6f3647c973d0cd9a4b9e22e9e80aa05f14acfc90e2846df
+002 | TEXT | 10 | 51 | b4b439dcfa18e1674b82b73c85a49d9df75822f092dff9d33207f6d4b224d484
+003 | TEXT | 52 | 345 | 5a4d5f0eae97ef3396c5a53540dd393970a8bd80a234b973ef054d9664f4f23b
+004 | TEXT | 19 | 114 | bfc0b8df670dec246d10f4df4e5d3be2b3d687ebdb42e4e8d4fb18dee9c4dc14
+005 | TEXT | 7 | 45 | 788532bf36c9b8a120e3ae4bd132fbfad446c1853352f3b3d2056e9c12b9808f
+006 | TEXT | 1 | 12 | feaf6955f884f768182e164c4a19eeae01caf2076dfcf5953510f5054f781f27
+007 | TEXT | 3 | 28 | 09efdedef0824e7a7fc60d81159ecf670b9845a189e8b3f699d88b2b57816a5c
+008 | TEXT | 6 | 44 | f920d01ebd4573dc8f81a4f2deddb4bbb345a0d085c21515510404f8207a8714
+009 | TEXT | 32 | 198 | 01947b1bb116288318b547f767549870d9902d4304e3e3166aab0de700ab1afb
+010 | TEXT | 29 | 166 | 7dc0b37ff89d2e7ba4303f173391846e775f8b6e84599fe7d045da90803dc72e
+011 | TEXT | 5 | 34 | 92ebe30526f0daf473467994651a7b540df2ef549fbe6887f120a16728f0ef94
+012 | EQ | 5 | 37 | b126b5c402c9f7970353914e3680c3588028f97d72beb8cd51d418087fb1a1a3
+013 | TEXT | 4 | 27 | 62a3c7793bc66b810ce002a98e5ed1b911feae99537121cd94ebb022d2934ce6
+014 | EQ | 5 | 29 | 4892e7275e54a060b5cf49c2a5cc05ec73afdec2892f0b94231d6e56aae6ec1b
+015 | TEXT | 8 | 50 | d119e847668eb153b6b0970ef5ceebe976bb14b299bb448626c321ec62b25cce
+016 | EQ | 5 | 37 | 97e1e6d382a74e548e8549b045946b52aaa6f8d016f3eb1a84a2ff44588dade8
+017 | TEXT | 1 | 7 | 8f4266150419fb894e0f371781e2697352e3d888f543529acf8cd2dc2fafbbe9
+018 | EQ | 5 | 34 | a8f4820aa76f7d8538bfa4d5badb48ac57eecb72864d3a06b1b4c8ef8d6292f4
+019 | TEXT | 48 | 301 | 9793f888406d6177680b2bf4ba9794820b64fe87d07b8bbe59cdffe710fac3ba
+020 | TEXT | 41 | 259 | 4bfeb696b229070487dafafec5c04ec35107255ec251795954015f09dee5e598
+021 | TEXT | 11 | 64 | 1384f2dbaa516389079431001143b7da5591dd39ecd8146c01b92e175cfa8acf
+022 | TEXT | 5 | 39 | b29d29ad813ec10d74a0d01df16f6c83457a478f518c17e265f6951766db3bc5
+023 | TEXT | 5 | 27 | 5225c1dfc63b3637f98b4ccab931acafc4c5f3e87ef7d5b9601c8eb84c24487b
+024 | TEXT | 40 | 299 | 26993226e2bc2f64bec32c48bf4e0b870c3cb725573fa4689c36b19f3267133c
+025 | TEXT | 29 | 204 | 8f241e6709743baaa83fdefbc8d182c3ee52ad73810402fbf84c1ef2dd062e24
+026 | EQ | 8 | 61 | 30b991ed6cce50db6cc01ce867115ebc575af732c36423ac293d28e241bb9519
+027 | TEXT | 25 | 162 | 904fc85cde1727c2660a3ffd09bb8fa15fd8148057451cca036ff21447e4623f
+028 | TEXT | 6 | 44 | a02ef699ebdbe51120106935943a61dd64ed34732c8e150dceca21fd7b1d74d6
+029 | TEXT | 26 | 176 | e8dd88f9df177752b781decc8ee6f51b4f42f9196a22bdcedd956e7fca8272bb
+030 | TEXT | 11 | 64 | ea3444c87b1178184d20be5a1b046fc97a049aca73e517101cfd1d6670fc669a
+031 | TEXT | 2 | 9 | 188a97b3576a4290c278e655eb9d3e9930da22842e8bd5adc21c035989cd7aeb
+032 | TEXT | 1 | 7 | 3dee2d1c304565d21a973e3704323ba0e6af29472010108269c1e132182c5b5f
+033 | TEXT | 11 | 55 | 0f2ec41ad43088da9fc3688ba2ccbf70f0a7e5ca45ac7d2262fdcea8860e5c89
+034 | TEXT | 1 | 8 | 82cc31fe7dff4e43eccb8fa6d94c1bc1bc6c3b8df5ee843a5580689e4c3bda5d
+035 | TEXT | 19 | 119 | a31612f97aae1d5ca23ec0cc1185b3c3f3d66141fb6222063a7e1639dbfefb10
+036 | TEXT | 6 | 36 | 8ce0367dcdd90b38c99ee0bfbcf68058652f5991eee34cb15763d1bc9943c0e0
+037 | TEXT | 9 | 50 | 25e07f912b5aa44146b7a1f57c249a59cf7f7f0badc519d9ad4879332804c376
+038 | TEXT | 33 | 211 | 13cf16ecfc4cb4719aef5f6a2929d3ded2ebfe16c71e439428b5d1c9d3a72204
+039 | TEXT | 1 | 15 | a93d3f83d6e445af87bc15762f1925af7a1604843bcfe8f0d82fb15a40348641
+040 | TEXT | 61 | 412 | 746e77d27a98416a707ade3b9c211a7c0efc39f49368bd976833089f895b06bc
+041 | TEXT | 5 | 34 | f1d567bfad4c8b8741e337adacac942cc8c0c07c119beb3252d67a80b93c5bcf
+042 | TEXT | 7 | 57 | dea71f13130c45f5f93130bfa309f4e91eb291f9c27501cbee13f3386df12d4d
+043 | TEXT | 44 | 256 | b2bbdc5d11d427524998a6922329dfb8cae5cfc9f684125d71e20ddb743293f4
+044 | TEXT | 43 | 304 | 57776989ea67a6d6401a8d5ffb375452c2319f2deaba320b994ff7a36707ea43
+045 | TEXT | 10 | 58 | 33757b62f4318f8272e9fabf9311f67e5eaec841e22070216d3ef9ba3f1d8b97
+046 | TEXT | 12 | 68 | 248fac6508a15b5914b9ded77649cdea2d1b5441ce65cf7141b2028fd22d17a4
+047 | TEXT | 9 | 70 | 5c7be7bdc2a46abbff5260471a4f369c43110349867e5058fb23c26d82434fea
+048 | TEXT | 18 | 108 | 6fe2035b9d73422a8f726aa897f9932cf51c6936c11e83bcab6f8f8cc7eeda4f
+049 | TEXT | 45 | 298 | 060e06ad7b902e7b1f68e1ab89012a2204d222e120fbe481c52c219e31bb4470
+050 | TEXT | 8 | 49 | 5a48401fd996a098451abdab74b1f4886e1b5e86fe914f6875ff502c3c53d4cb
+051 | TEXT | 34 | 259 | 9172100a26c6cdd109b6cc1d22d0b86da7f7cd9931f0b6c6d5e30cb197130ded
+052 | TEXT | 2 | 17 | 0bb7c7a417cedddf413631115b2a399dfe591268bce2247b9816a0541e77db86
+053 | TEXT | 5 | 35 | a0bba0b1053de17a3d8b9785f72c88a52526fa0bc9096705f50085222b26d663
+054 | TEXT | 37 | 245 | 7cf420ea3648288fd3b787a5f8c181727e812555cf90087e15f14ab6a17a1543
+055 | TEXT | 4 | 39 | d65fa16ffc1239a171b5fa17986efa8eefc3494612d59e065af5bee8deae64ee
+056 | TEXT | 36 | 251 | 879cd3171d779927a622c546e13c625e5cbd92d95990bb8d6a4842ab41da812d
+057 | TEXT | 24 | 146 | 3cfa3f74711ed4efe0f471e26bd61753fe56126134d1b9d7968046a21f34578e
+058 | TEXT | 2 | 9 | 2f9ee104e4225b1f3da5eebe8e47e5b4ef0188d6232c27b13ad8a164cd7d22dc
+059 | TEXT | 11 | 78 | 06bc97d233004a345a07198d40cd1f3a3e62acaedea7338bd466374e04831f4e
+060 | TEXT | 27 | 179 | f605c829b45eb07385dacc3d5ca41db8150eee0af6803be75256c44e89402787
+061 | TEXT | 5 | 34 | 762b5bc1445e9253388f00f1e99324392761c3ba5cdb3b45c3ec91c85a9a3411
+062 | TEXT | 30 | 185 | 2ea9b7ec57e20359cc81bee022f23db41c54b0356cd541470b567cb133792d8b
+063 | TEXT | 5 | 29 | ef98365f102a9f0ca88faef9ac15bae672c21801dd0bc0a64abf4d6da6ac2dbd
+064 | TEXT | 4 | 22 | 738dc7f4a1cc4753fa607700b87f13401bb38d6daef61fd86ab580a2c9c0b0b3
+065 | TEXT | 5 | 29 | 65bf0fccc6650476dd44a90c90cde25887f44cd4a7ab5498876d0af176dec541
+066 | TEXT | 15 | 90 | 3170cee09d532de6541984967922c1dc0691f1c8104c24cf80c5b6754a1ee241
+067 | TEXT | 28 | 181 | 442ea6d845608c1abe51af1084f32e473d7485280150face408388690efd2e5c
+068 | TEXT | 5 | 33 | 645b369c22ba94ce7a69227a9c9b8a75d572b9f82e7b6c7cfd8d033bebdc2ff1
+069 | TEXT | 23 | 169 | 58d1806bcfb78f04ec790c00421cf54a11e5404a44892cb9d508d2471acfe2e7
+070 | TEXT | 27 | 190 | 2f8fab544f5198c205f7683a540f61d075a3bcc4d1f8934914877f7018fea701
+071 | TEXT | 3 | 18 | c22e519ac7788542b59581d33db910718fea5c417a1a2605effcf08da54166ef
+072 | TEXT | 31 | 221 | 2efed831b44840f09ec6b988f624bdd0f0e4b9d9f81bf3dfd9915a17702f9283
+073 | TEXT | 4 | 24 | 50e6a89ecc06fb6d51b730cb14f9d01d8a553836320b2283691bda85e5253eb6
+074 | TEXT | 6 | 46 | 9058a9a870bc182b4ff5a50a7c402a7d5c5d68d4ec6ed3f6a1d823a4cc4fdc94
+075 | TEXT | 8 | 41 | 2c272e6954472c2003426b81f7b67414d4a8ae3c8bbf1f7d3eedea4aaa128d07
+076 | TEXT | 1 | 6 | cf87b23d0f70cff8f9ce62b411ad616fd9be0b93edeba67c70f647e5a4b848e1
+077 | TEXT | 1 | 7 | 3dee2d1c304565d21a973e3704323ba0e6af29472010108269c1e132182c5b5f
+078 | TEXT | 46 | 251 | 4d0f3d277dc0a4d0354dd0dfd68c6f38df64c6eca96c513b587c82b4ab92dde4
+079 | TEXT | 60 | 434 | 920889de87c8289060ed37c62c7a9391e313941c3217397fcbc48afdb6063015
+080 | TEXT | 40 | 251 | 2d3d6d668828be5202b4b470729ce7666eb5de28ce7135bf80abceabfe576b6d
+081 | TEXT | 2 | 12 | 30f11b2a20c10800db3f4996b613671f108fd5bec563e69af407bee665b09c99
+082 | TEXT | 7 | 77 | f59e56c3e9073d7b00c009e977c6e8d54d01a552a0798bcf5d505811d05c2b86
+083 | TEXT | 3 | 28 | 2455898522d2d38e39002467341a9a50bcfb5370026664a2465d9522789c02bd
+084 | TEXT | 21 | 110 | 805ddb0e4c2415b5ed782897d326dfc97a21fd3d90c26de6d084dda624a93408
+085 | TEXT | 44 | 254 | 27278916f9111eccef0f0291d0b8b457643fd8ff622593a71a78fb4c169bd56f
+086 | TEXT | 8 | 56 | 15acc273747d70c118485a3222c3e1ec91987edcee2ab53fab2447ba153223b3
+087 | TEXT | 2 | 22 | 6ba47493bc5ebdc8059a9a8ae79eb26c7ff31733136bac3828cb5dfec7d6be39
+088 | TEXT | 2 | 17 | 51b1347cbae3e6a0d8dce0ae7b541e5fe9410e6414a3fd4e36d4c2cb2b77264d
+089 | TEXT | 9 | 61 | 528f14c0925493497e3c9176f8c9e078a95e117251a7aec35447fa7148da7ece
+090 | TEXT | 29 | 173 | fe59e7ef2eede04a707470e06353faedaf9949edf52a619110b0dc6146178d0e
+091 | TEXT | 28 | 182 | 9ac381b63a309a37c8e3077dc26451aaaf61e30669b6888da765047439eb515a
+092 | TEXT | 2 | 8 | b0398b37ce17e6733bb8b344fcba498938f0b8071f3523e86b9e090d2d27183b
+093 | TEXT | 4 | 28 | 739ac1d25b14edc6a5e9cb9e0ef212554bf68f00959cd40c57971dc217c437a8
+094 | TEXT | 11 | 75 | c3f0935827f63a6f36b19a6c4783c49edef6045e6c51829ff5bcc80d88581b66
+095 | TEXT | 2 | 13 | 35a0b378029892c000651445d3e4c7b9bdbcc880e3a7a3c335ea68ed2c6523be
+096 | TEXT | 37 | 222 | 4e5635bffa3e781a7fd2b44c9772e467905f5fcc26f3057c82e9666fe2cfd799
+097 | TEXT | 25 | 166 | 5f1429c101e096b9cb8369b63ea4dfead9a032c0948e91ca075ec9a307ebf9a3
+098 | TEXT | 6 | 38 | f9e3c2ae8befc1b192950e64c6551d288c5ff408c2cb85262b417f590ca40f72
+099 | TEXT | 6 | 41 | bce1a85ae7c365a81a165235d0bf0fcf173258a2dab8324c4fbc0c587114083a
+100 | TEXT | 30 | 183 | 080af922b9f2e9476f2cb2765e104e8a07ef5e28541670c09774458cfe3a329d
+101 | TEXT | 35 | 241 | e3efeb74faf0573decd3649660f3a656ae8bc883afdc0ad146f4f6ad28a1087c
+102 | TEXT | 26 | 163 | 47e71c8ac1e2e2e5bd3bed834ee0e9ed5ae4ba6f2f1d3fb91aeb8fc943bea419
+103 | TEXT | 3 | 21 | bacfa7bfaae352b307137d39adfc79c6d00408856b664fd5ce09ad4d998dffe7
+104 | TEXT | 9 | 56 | 1d69aa842ed7cd34b789c6ad99cb9556c3dc8ffca3558590e691b171b8dc33cd
+105 | TEXT | 3 | 26 | f0b07962f7e96b1978765f112945098cf7381590f9dc465d192b7f031760712b
+106 | TEXT | 4 | 24 | 76bbe2d83f6754727237ae9d82f9663b331fba8970f43a8874eea8bc7a408e24
+107 | TEXT | 1 | 5 | a06fcf42f6466d9178edfccb0cb3bc4bb0d40c78258d071f83567fb8f6952083
+108 | TEXT | 12 | 75 | 1c2f7dac1a15bf40659f710f5074055f506b1515f850d78b66bf4c72f08a0e10
+109 | TEXT | 9 | 51 | faf0587492e5ee2c6408f6f247004889e39443ae8c60be7f44015d17b97bed5b
+110 | TEXT | 3 | 20 | 9340332efb0da48e0a1317fea85130d5321dc08f249fe72d2b0209e008add4bb
+111 | TEXT | 7 | 44 | e0129e4c0fe2168ad214a6263ba4d2270abdf599d6da8812ba70ee70c44ea249
+112 | TEXT | 38 | 294 | fc89d27158ee23ca55c411c8cf2ec3cc6f643e4479ff56fa44059bf1f0031843
+113 | TEXT | 10 | 72 | e94ba8490e5ffd41b87b895d07b480c4e8171794abf65e58bffaac0ded6a32dd
+114 | TEXT | 5 | 40 | 18c192868d8dfe402241521eb804f03b5e59a9c6a0033be5f57488550a466163
+115 | TEXT | 28 | 148 | 3c4832e0459d04e55b8b255070f3185e7098a992a58d35885971c9ac2a785b28
+116 | TEXT | 24 | 130 | c12b73efffbdeae56640bf6fba83dcc0d6d4b6ec72e54dfff87af7f3b0c5b9e7
+117 | TEXT | 9 | 61 | 550f19acea8164a22b3bbc158442a827a33288ef7744108e54b73a2630633abe
+118 | EQ | 5 | 52 | 6346ac167662df6ff1526b72534fd267d8be6511165642d92d6e93a8b73785f3
+119 | TEXT | 26 | 210 | e9ed4f211012a1ca15fa3fa1d679771022b88e3316b738f2f5fb6360a84ddcfa
+120 | EQ | 5 | 37 | d71e429674fbd6fd3babcc0cbaf9c4ac707306aea30f370afd0cb4b1d95cc422
+121 | TEXT | 6 | 44 | 4699a0496499c6f4a8c647be9a794962b4bf7d6ed4c9e50ba5fa8d81b677e328
+122 | EQ | 7 | 35 | 45437f6471c2f08afbfdb81870427fa5a80f66124a7f0bf64062c5ce0fcc9b9e
+123 | TEXT | 6 | 35 | c9cf28fe2dca348823ad6991a104dd2f3143fd725f6e07b2ef739f975e9653a6
+124 | TEXT | 10 | 60 | d441b8b9b72708b06c3cc7336c3499cfb10e56d3252f44fe75922dcc2c9a70e8
+125 | TEXT | 2 | 9 | 917ab413bb39ae00c2540564dc35876465e70a048fca3c9434d121a8125087d7
+126 | TEXT | 15 | 111 | 27d6a004d20a3bb35c735f2a58669f6aece91e9071fe785ae2ac5202830d5665
+127 | TEXT | 10 | 58 | 058469718656bd0fe664d1520be7efe1757204408a276bf16d65355dced3258a
+128 | TEXT | 3 | 18 | 84119b55d37347541f818d74e2312a8bb87ae8380e479a6da85ca74b6cf9fcd0
+129 | TEXT | 5 | 33 | 6bfb29640957611148a42b7746159dfb53195639c7b6b0520eee10beb2b89bb5
+130 | TEXT | 30 | 182 | eb00364f94d21a68de8b4fd7e58e1c478a86ee56f95221238802219496157c23
+131 | TEXT | 5 | 34 | 762fd18fcbbc68f731c3137a49e803d26ce02898cf86a7125acf2ae416029de0
+132 | TEXT | 1 | 6 | 499f097cf704535e383997289bfd4269ae0a156e9ae43e7dd32cc95a113d5457
+133 | TEXT | 2 | 13 | 22af3e83753f2402344215f4b83e6544353238eb8337a82192d0942ecc5c95ac
+134 | TEXT | 50 | 351 | e7bdcced00ecec3e007ac6e20e12e6594fb987f540a74bd1cf43e274c88a1402
+135 | TEXT | 26 | 164 | ca12f9a83efb6c7a4733d597b85593d779f0d181d863f735aea67c61776a95c1
+136 | TEXT | 4 | 32 | 70cfceb08e70ef5e6ebc1fa66a092e918ec915866964172257b4efaabfbd3670
+137 | TEXT | 11 | 81 | a803e1fefe7d5cb00f7b3262abc13cddf15a68c28528d320bd1630a30656110a
+138 | TEXT | 22 | 151 | b15dec5b117a8393dfdc50807f28eeef748c94863e87b0677c2ffd5fc0b527fd
+139 | TEXT | 4 | 24 | a1cb8995462e1cf574e369f765718801ce8f8072756b62ae21abbf06c7dc54e0
+140 | TEXT | 3 | 16 | 7d7dab2dc614f091cdb9eff08a7e26398556c65245866ce735a775e096f4a5c4
+141 | TEXT | 3 | 21 | f94b1c50aa18e80254deadf5fc66c62cbcd8a1631092af904d6c3de29ffda8a8
+142 | TEXT | 3 | 18 | f63c742cc5681f019cf537b96e2d2df60ea824bc0222b2910e71e6358a445f1d
+143 | TEXT | 3 | 23 | 0a42a0f000d822ab6e459bd2a0a01e99b4d95d4af75aebce9792ddbbc04f2233
+144 | TEXT | 26 | 147 | 0ffa0b142e83a277dc337d2883ee37c782545998c1d0d872f97e1495b7c36d80
+145 | TEXT | 3 | 17 | 596d0a2786125029a48628257c5a6512342cd538f0b912a39d8416ff2409db01
+146 | TEXT | 21 | 142 | 591d6a879813798ec4460192f6b56462e04b46e76e683074e8bbfaccb910bb68
+147 | TEXT | 3 | 27 | cb058f4045c789e48b0f308e328af42ce38eca24537271b20f3aaa545069db60
+148 | TEXT | 3 | 22 | 638e5098f73b1a6548a9e7e17f678e6f93342e1a33475f3a0c63082f3b7868c5
+149 | TEXT | 25 | 175 | c1a3e5a28fa7e21e29d2390fbee573bf00f8a5e5c50e3c57d8402dbf04539ca6
+150 | TEXT | 3 | 16 | c7fa92c61fead199f033ce76a611b30411a3bf48f4c52507593333f627b3eea3
+151 | TEXT | 4 | 28 | 32d4d7e3a9635fea7be061b680a913b92338acfa7d7a5733864d19784dd3bf79
+152 | TEXT | 13 | 88 | 44d84dd297f28b724674827141d2c2755a10d9c0a782b5108395e083d1d24546
+153 | TEXT | 1 | 7 | 8ffdad565ef79b193dad024ecd9d21fe9c93c8288b5c59ab26041d4553f7e739
+154 | TEXT | 4 | 31 | 8d1463392755c1db044cec4d88366e209a53362edb454b76fb7e793b6d9d330b
+155 | TEXT | 3 | 24 | dda354e116b1487a7962d4b74e4171d94d389c611cf3a485595e86013fea4a8f
+156 | TEXT | 2 | 8 | 99d699469ef58fc3f53b07c2a5825422e97018d7bfa71061424cf4e90d6a7fba
+157 | TEXT | 1 | 14 | fcd70a8ea6630e05e1a2a1eb6cf3ba97cf67ec6346d2a50ec8376719923fe3c6
+158 | TEXT | 2 | 8 | 2c6acb0f38a64b97fdfa22772369c90b31bf96434082fae436602eb127d6a994
+159 | TEXT | 7 | 37 | 511b01d3efea5f28f24033c2e3c5a03943b10e6ca8f3a62a407eb5bf0ba039a9
+160 | TEXT | 21 | 110 | c208f9cdb70f6eb7237ad015614a14f8ce5209c0bc76611026f739c8c1aadb9b
+161 | TEXT | 41 | 263 | 974d51f5af4286f083096350db8b91b0dadc06db36ab46fd17908c539cf23c90
+162 | TEXT | 4 | 33 | a9237638fd2fd58c93dcb767e3717ea543821a53e6e4127c2a83a47a051e7c2b
+163 | TEXT | 3 | 20 | 24236b4812a52574702e17f9c9c8ae0394938d9d0fd58e0706b4bdea79cfcf40
+164 | TEXT | 21 | 139 | 99c5a4087659437f92592a8057ca657d10682e754e3ae8c4d22e6ffea7e1f252
+165 | TEXT | 2 | 8 | acc8a44b5e21bc550527310d12a72c700b0411b4aa8c28b6424f9e5f7eb6ee73
+166 | TEXT | 26 | 175 | 86e8de129ccb7f17f5e474ec52f652735deafa18c3025962bf1740afa8be9af4
+167 | TEXT | 7 | 42 | e00e8c5cb939b671c38e96d399863e501826bcc7b2d1a59e9c430a4a3062ee35
+168 | TEXT | 2 | 7 | 5a1abcc8bba88327cadb8956371ed0892e0e1eb95c20841a5dde7a9972de2f84
+169 | TEXT | 25 | 157 | b021e09bcd9fa4dc63e3c92a2bbbb81661335955cee33f30d33d7103f4e0de1e
+170 | TEXT | 13 | 87 | 306663b99117351bbcc6d68d6894b3ef89a124658015aa1e096548d9acac6550
+171 | TEXT | 18 | 131 | 5db1c5978e3b8a75b8f3ed71d444b6e0a0b57b67b753824bf39925309dca5c36
+172 | TEXT | 6 | 35 | 5bd72284c837f5ae8830beb09ce3dd49969260a3d143f1828479abd35e47cc54
+173 | TEXT | 5 | 24 | 82b826dcf21a53150b89ad1087d1f6bba412d762ff1c4df87d0f9a04a2ae0355
+174 | TEXT | 4 | 20 | ea8d99f653948314505cafbe8108f86ff1876c13ee91c0b62cb38c995b9776be
+175 | TEXT | 2 | 18 | 92f3f318d831503cbc59939b1406fe3e15640545b653a5a87e2d0ad30246301f
+176 | TEXT | 11 | 71 | a63511ab6d61060af4495e669a056a848f1a0df893ca2680f2e00026bfdec49f
+177 | TEXT | 2 | 16 | bbda0f0c8f7c431ca99c2c0632bb151407c1286b4dc90be14f31a1d3a70ba976
+178 | TEXT | 14 | 82 | 9d5e5f535e99cda882504143d9e5f17972c992a53502bdd4f5a93ba6a16f5a43
+179 | TEXT | 7 | 41 | e26124eb1d8723de9a8906d9940a905f33af4af5288e6b7e4717e1c2b0ee2a36
+180 | TEXT | 17 | 121 | 77bcd1525b3fc8c2384c2b5db04da42c11b1149ed77c5aa2ca39cca416709f57
+181 | TEXT | 34 | 186 | 8bd11678e9bbbb69bc3afff7b7beeefe9e5a9225d437765e479b226cd5d1c3be
+182 | TEXT | 45 | 328 | 24fbd4ca5d67679fa96393612433b75a2c72a6b211e3987587784089b8f591e6
+183 | TEXT | 3 | 17 | a81f11dd3553f23f995537cb41434ecefd5d93cd8560a5cd73bc74c5d15eb158
+184 | TEXT | 2 | 21 | 43b36b965f5172fa88a376035dde3eb5c73c2eab65db7ebfe24a467539deb9ec
+185 | TEXT | 43 | 301 | 1650974a3e7b6f1b21a8a43c8f0ebfb8c37299885b265e634307fa8262001418
+186 | TEXT | 2 | 9 | 19d0ac58d176a507bce7a4fad0f9983b96992076efe62643c8db76b5974d0853
+187 | TEXT | 5 | 37 | 267be8a8750fcc7cbf737fb9c2bdd32dc5eb7b1174df8b2511a840ba38c6aa7d
+188 | TEXT | 3 | 21 | 3f9d47dba943837761ca3d8ceaed372cf361e3142f21bbbec910d3e9e16b2979
+189 | TEXT | 42 | 300 | fc5a31c1f0c170f31bb9a6a9ea65256b62791a0dee8f2f0beae715a555972494
+190 | TEXT | 41 | 275 | f03e41be1e3755815c34dfa534ceced6fb386c02bdec5273355de3dafc95d199
+191 | TEXT | 29 | 195 | 95d2f54292c17dce0e908991e44c762ff82a50455135a6ee83a6abd5e1251b3f
+192 | TEXT | 54 | 361 | 33391a9d797a4fc7c246dc6bf30e0878e656ab65e5ecafa80bdd92fd8ed6eb23
+193 | TEXT | 24 | 147 | 2521022ef8fc2c9211b9dd703a8ab9e56f311b4423d31a695a655a44d81bd221
+194 | TEXT | 3 | 24 | 92cf0f5989fa65d5d52249836da110d21ed54eaf9a04a195f8f238a5706c8bb7
+195 | TEXT | 23 | 137 | 035d530e799e9ff3881f725a7db64ff90a5dade576d7597115ca79ca4f0ef164
+196 | TEXT | 2 | 19 | 39a5a74f8648eca1219da4e0ce88fc9bc2097b33e4bb5cfd40528a726ba96c2d
+197 | TEXT | 19 | 130 | eb29d1586befbcb4e83807361366fc9e6c5cfbd138c77000f5c01bc946e2c9be
+198 | TEXT | 7 | 40 | edd8d0ba252ac221cda13f62a0f03b37ad95e6c74c3cfe9a23110dc33a3fc8b9
+199 | TEXT | 28 | 171 | c660cd3510285b1510cab9fe206e7bf92ef810093ebaf21ff1902cb115814c16
+200 | TEXT | 2 | 17 | 0ab0b9f483ac3551dbae67679a80243f8accb737e071816d3afce884a2c7805b
+201 | TEXT | 22 | 151 | dc8b8f2aaddb3855ce576d4971312fa77fb7c4b42111d0c64d2323b72b32242f
+202 | TEXT | 36 | 208 | c51da688fe0e3c2d798f3c19767c5edaeb7370f69c7a64fd18c278a7ffe59cb3
+203 | TEXT | 29 | 162 | 03fd31e2bb80204ab7983edd2c8379199f8cb9fccf897a493fe21ac54d9e8a69
+204 | TEXT | 3 | 26 | 49d4a1a5cffb23cb260704214e36112e85b41d2249610a1f141995bcf2ee2782
+205 | TEXT | 29 | 193 | 8bdf35ffa94eac40b6f1727617fc07cd66a7bed283f6d544d1ce68e7967e3ac7
+206 | TEXT | 9 | 44 | df7a9a068a9e46c060e50b3fa98df6de44e5d92e76b98748acf4d93522cbb270
+207 | TEXT | 7 | 39 | 9261fddfb80e7b35962cf2ba08638a41fd9251637a6bc63e1edd2c0d354b8244
+208 | TEXT | 1 | 6 | cf87b23d0f70cff8f9ce62b411ad616fd9be0b93edeba67c70f647e5a4b848e1
+209 | TEXT | 6 | 29 | 562e0d3f4305129fd9449fbd32f10f38b80db654dcde3fc5445a583bd45af42c
+210 | TEXT | 36 | 241 | 261f88d97a5627f5076c0950f971cb360ccd3e39a7b66cb551cfba16c13c7205
+211 | TEXT | 6 | 42 | d1ba7af330bcc509245b76299c305c702c0c7c83d73d95fb8f0f09c5840f434d
+212 | TEXT | 7 | 38 | 6e94f59f072713a76c94cb9a2c6efaafb65bfaf307330c1e6cb44789b3207030
+213 | TEXT | 37 | 251 | 265ac8729b509ab4939d2dcdbc6f5b0c59b01b87c47ee3018ea63e4688d694b0
+214 | TEXT | 30 | 221 | 1bf75da3774ffc99cfc0f121bce83ac48040c32a6af123a891fb1bc10c130093
+215 | TEXT | 4 | 24 | a33d848f0055eed9ed2c3f47a674b21de25aec57e5b5e64181c06c02d24e8d31
+216 | TEXT | 2 | 14 | 799f4a8e66ac8ce3ce73b0d79468f5d1887f7bbb730430a31af3915f66ed1050
+217 | TEXT | 8 | 38 | 7119b7871123084727b57b5103fc8dc1e5cafadebdbf9bcf6466925602a24726
+218 | TEXT | 1 | 11 | 918f980fec962c8af4a88a9316394dfa035228a23f493bc51926c5b72fc3cee3
+219 | TEXT | 24 | 149 | 2cfd7ead1c4778ff157ec607b18c56c2055ebec6a672697fdc7e1a528156185f
+220 | TEXT | 2 | 14 | d5c776456e8459fb8c59f2838c1657ae4d9ddc85c7eb76d1f22d418a02e5bf0f
+221 | TEXT | 1 | 11 | 4f89ca8b4090c7befb1fc3f0f965289f3347058482a4e34be84b8d2a266b3c19
+222 | TEXT | 30 | 233 | b91ed2e7c3029991c04b0b1fa401c771a8e078f8b40b4dc65c8d62883983d8bc
+223 | TEXT | 34 | 274 | f027f4d73ea840037c039312030be2fdd06567d156ba5464eb87538bd16c8007
+224 | TEXT | 34 | 249 | 14740a2259eb10d03f79e9f5e37bdc0ff71a71be1edf42afe44a2ede62f9ffd3
+225 | TEXT | 9 | 68 | c38f93cf9dbeb30b28d3c766e146ef18a43a655e8b4ff027346008572c2db8a3
+226 | TEXT | 8 | 53 | 45e1cf2b53ac23cf188763df37b7afa1c0382466f7dfb3f118082892d4e16325
+227 | TEXT | 12 | 79 | 66a9173695573502a1028a59de5802d1be0ca746a8f2ee558ff3c68171fbcb80
+228 | TEXT | 17 | 92 | b3cd737f978a083572041ac09c620b86ebd580c9e528a15544ba1f89be613224
+229 | TEXT | 12 | 111 | 18675e6165f9daf2c7215e0cc6d253d8791580a36d2e2f1dc8246bb2bde71a11
+230 | TEXT | 5 | 49 | 7d67c41dec30f049113200a5d8616185e0e18bda90db0da0ad6188c447e26076
+231 | TEXT | 37 | 252 | cce98497c115653ede7764ed43ad4b4864023007ca91931bb51071f9a27cd961
+232 | TEXT | 14 | 79 | 61477437fb67d625483cebecd97189ad94177794fdd115ea94a4505cd76c3c6a
+233 | TEXT | 8 | 47 | 3b3edbe2892340e68361c7ef5aa71e2a6be6dbb528348750cfe09ec2b059a088
+
+9. 승인된 저장·버전관리·실행 규칙 — H02의 한정 반영 조건
+
+H01 제9절의 대상 식별·보존·정확 저장·개별 토큰 검증·독립 재조회 원칙을 승계한다. 문안 승인은 완료됐다. 사용자가 H02와 함께 기술담당 채팅에 명시적 실행 요청을 전달하면 아래 범위에서 실제 반영한다. 파일을 수신한 사실만으로 사용자 실행 요청을 만들어 내지 않으며, 문학적 편집 권한을 기술담당에게 넘기지 않는다.
+
+9.1 사용자 요청·실제 대상·최신 상태 확인
+- 사용자 채팅의 실제 DB 반영 요청, H02 전체 파일 및 마커 구간 해시를 확인하고 실행 증적에 남긴다. 유효 요청과 사전조건이 충족되면 검토나 계획 작성만으로 끝내지 않는다.
+- 실제 Supabase project khanyong_projects / iklsghevdtqqkjuaympc, content project 707e3ae1-0817-467a-bb42-5401c646151e, Snapshot B1_v1.1_STRUCT_DRAFT / 66cda81f-6a3a-4c8b-a226-c7169ffd2710를 읽기 전용으로 확인한다. 제1절 값은 이전 보고에서 승계한 참조이며 이번 편집자의 원격 실측이 아니다.
+- English / Book I / ACT 2: THE IMPOSSIBLE INVESTMENT / Chapter 3 — Math vs Metal / Scene 3 — Test Forty-Two의 실제 언어·부모·제목·Chapter/Scene UUID·source_path·현행 전체 원문·앞뒤 경계를 함께 대조한다. 관계형 Scene UUID와 실제 source_path는 이번 발행에서 조회하지 않았다.
+- 영어 Reader 문서 후보 quantum-vibration-novel-en-act-5와 Scene 후보 7b33b295는 이전 수행보고의 인접 장면 정보다. 실제 영어 Reader 코드/경로가 읽는 문서·Scene·JSON 배열 위치를 확인하여 사전조건에 넣는다. Chapter 3/Scene 3에서 인덱스를 추정하지 않는다. 기본 언어 문서에 같은 Scene ID가 있어도 그 문서는 변경 대상이 아니다.
+- 직전 ec639075 / f69327d2-29d5-5118-aa1a-32ceac117618의 본문·C01 연결을 이번 대상으로 사용하지 않는다. 검증 SQL의 publicationHistory 및 계산상 preimage 복원 경로도 Test Forty-Two의 실제 경로인지 확인한다. 과거 Scene 실행시각·ID·체크포인트를 복사하지 않는다.
+- 양쪽 현행 본문을 각각 현재 저장 구조에서 원바이트로 재구성한다. 전후 hash·bytes·블록·토큰·실제 Version/Unit·매핑·재구성 방법을 취득한다. PDF 943개 추출 블록·독해 4,230단어·PDF 또는 전사 해시를 실제 DB 사전값으로 대체하지 않는다.
+- 설명되지 않는 최신 문안 차이, 부분 반영, 대상 불일치, 보존 불가, 권한 오류를 만나면 쓰기 전에 중단하고 사실과 실제 쓰기 여부를 보고한다. 제목 오류·display bug·Canon 문제를 승인 payload의 자동 치환으로 해결하지 않는다. 기존 승인보다 최신인 별도 개정을 덮어쓰지 않는다.
+- 동일 D1이 양쪽에 이미 정확히 있으면 중복 원고 적용·Version·lineage·checkpoint·publication 없이 독립 재조회와 화면 확인을 수행한다. 본문은 같아도 메타데이터 오류가 발견되면 별도 교정 범위를 보고한다. 이 문안 승인이 새 C01 권한은 아니다.
+- C01 및 대상 밖 기존 46 차이의 실제 최신 상태를 참고하되 그 교정을 이번에 재실행하지 않는다. 과거 보고값을 현재 값으로 단정하지 않고, 기존 별도 승인에 따른 변화를 발견하면 그 이력과 이번 영향 범위를 구분한다.
+
+9.2 반영 직전 기존본 보존과 문맥 계보
+- 반영 직전 작업본의 매핑·집계와 영어 Reader Scene 전체 JSON을 각 실제 상태 그대로 보존한다. 현행 audit checkpoint와 Reader 이전본 보존 경로를 사용할 수 있으나 실제 보존 범위와 ID를 기록한다. 매핑 checkpoint를 전체 DB·시스템·scene_matrices 백업이라고 부르지 않는다.
+- 기존 불변 Version·lineage·잠긴 baseline/Snapshot·publicationHistory 항목을 UPDATE/DELETE하거나 잠금을 풀지 않는다. 새 audit 보존본만 기존 절차에 따라 잠글 수 있으며 현행 Scene·작업 Snapshot은 자동 잠그지 않는다.
+- 233개 블록의 순서를 그대로 유지한다. 각 독립 수식 display의 내부 LF와 $$를 포함한 전체가 하나의 블록이다. 승인 본문을 저장 편의 때문에 재분절·병합하거나 수식을 줄별 paragraph로 나누지 않는다.
+- 정확히 일치하는 기존 Version도 문맥과 위치를 검토한다. Yes/No/Good/Again/Hold, 짧은 숫자·단위, 반복 표제의 문자열만 보고 다른 대화나 시험 단계의 Unit을 가져오지 않는다. 실제 예측·scramble·release·복귀 순서와 같은 위치인지 확인한다.
+- 변경 블록에 필요한 새 Version만 생성한다. 233개는 승인 블록 수이지 신규 Version 생성 지시가 아니다. 모든 Unit·부모·계보는 대상 Scene 안에 한정하고 기술적 위치 대체와 문학적 직접 유래를 구분하여 기록한다. 초안 매핑 산출기와 검토 완료한 확정 계획을 구분한다.
+- 제외 매핑은 기존 Version과 나머지 이력을 보존한다. 실제 스키마에서 허용된 관계 유형과 정상 보존 경로를 사용한다. 예상하지 못한 새 Unit·구조 예외가 필요하면 이유와 영향을 먼저 보고하며 스키마나 trigger 변경으로 우회하지 않는다.
+- 현재 Snapshot의 draft·canonical/current-release/primary-working 지정을 유지한다. 새 보존본에는 현재 release/주 작업본 지위를 부여하지 않는다. 대상 밖 C01 교정 Version과 연결, 기존 두 종류의 preimage 보존본은 변경하지 않는다.
+
+9.3 본문 추출·payload·제한적 시험·원자적 반영
+- 독립된 BEGIN MANUSCRIPT 행의 LF 다음부터 독립된 END MANUSCRIPT 행 직전까지를 바이트로 추출한다. 마커·제목·승인문·편집 해설·부록을 제외하고 본문 끝 LF 1개를 보존한다. 설명 속 마커 문자열을 실제 경계로 선택하지 않는다.
+- .strip()/trim, Unicode 정규화, quote/dash 교체, 줄바꿈 변환, 문자형 backslash-n 문단 구분자 삽입, 수식 재작성은 하지 않는다. 경계 해석과 토큰 계산이 원문을 변경하는 경로가 되지 않게 한다.
+- 승인 text → 추출 파일 → 확정 계획 → 실제 전송 payload → 저장 블록을 전체 바이트로 대조한다. 여덟 수식의 $, 백슬래시, brace, underscore, 연산자와 숫자·음수기호·단위가 문자열 치환이나 SQL escape에서 바뀌지 않는지 검사한다.
+- 현재 trigger·함수·제약·권한과 외부 부수효과를 확인한다. ROLLBACK이 외부 호출·메시지까지 취소한다고 가정하지 않는다. 범위 밖 부수효과나 안전한 시험·보존 경로의 부재는 차단 사유로 보고한다. RLS/role/credential/보호 trigger 변경으로 우회하지 않는다.
+- 실제 ID·전체 preimage·최신 매핑·양쪽 문서·기존 적용 부재 등을 사전조건으로 두고, 짧고 제한된 잠금·timeout·원자적 저장·보존·사후 검증을 준비한다. 이 H02에는 실행 SQL이 없다. 현재 범위의 새 로컬 실행물·검증기·증적 작성만 허용하며 공용 코드 변경은 포함하지 않는다.
+- 제한적 ROLLBACK 시험에서 본문·연결·보존·각 활성 Version 토큰·Scene와 Snapshot 합계까지 확인한다. 시험 후 새 읽기에서 preimage와 범위가 유지되고 시험으로 생긴 Version/lineage/checkpoint/publication이 남지 않았는지 확인한다. 임시 ID를 실제 보존 ID로 기록하지 않는다.
+- 시험 후 사전조건이 달라졌으면 그대로 COMMIT하지 않는다. 유효한 사전조건과 검증된 동일 payload로 작업본과 localhost가 실제 사용하는 기존 영어 Reader를 같은 트랜잭션에서 반영한다. 한쪽 반영이나 로컬 파일 복사만으로 사이트 반영 완료라고 하지 않는다.
+- 응답·전송 한도로 실행물이 잘리면 본문을 줄이거나 개정하지 않는다. 전체 전송 바이트와 payload를 다시 대조하고 실제 쓰기 여부를 확인한다. 실행물 준비 오류·읽기 오류·시험 실패·COMMIT 오류·화면 실패를 구분한다.
+- 정상 target publication, 실제 Version 연결, 승인된 preimage 보존, 현행 정의에 따른 Snapshot word_count/manifest 갱신만 부수 범위로 허용한다. 이미 실행된 다른 Scene의 apply.sql과 C01 apply-correction.sql은 재실행하지 않는다.
+
+9.4 C01 이후 필수 개별 word_count 및 집계 검증
+- 이번 승인 본문은 전체 공백 토큰 3,406이며, 수식 블록 합은 45, 수식 제외 편집 단어는 3,361이다. 현행 저장 정의가 전체 공백 토큰이면 $$·수식도 포함한다. 편집용 3,361을 저장 전체값으로 사용하지 않는다.
+- 제8.A절의 233행은 각 승인 블록의 종류·전체 토큰·원바이트 길이·SHA-256 기준표다. 새 DB UUID 목록, 재사용 계획 또는 233개 신규 Version 생성 지시가 아니다. 실제 포함된 위치별 Version 본문과 Reader 블록에 대조한다.
+- 신규와 재사용 Version 모두 개별 저장 word_count가 승인 블록에서 독립 계산한 토큰과 일치해야 한다. SQL 문자열을 거친 패턴이 실제 공백을 인식하는지 확인한다. 과거 E'\s+'가 의도한 패턴 대신 문자 s+로 전달된 오류를 복사하지 않는다. C01에서 사용한 [[:space:]]+ 같은 escape 모호성이 없는 표현도 실제 결과로 검증한다.
+- 생성 단계와 DB 재조회 단계의 독립 계산을 사용한다. 실제 233개 블록 외에 공백·탭·LF·문자 s·수식 구분자 등 시험 입력을 대조한다. 두 환경의 정의가 다르면 원인을 보고하며 본문 정규화로 계산값을 맞추지 않는다.
+- 재사용 후보의 기존 word_count가 틀렸다면 불변 Version을 UPDATE하지 않고 범위와 필요한 별도 교정을 보고한다. 기존 승인 본문의 메타데이터만 고치는 교정 Version을 이 문안 승인으로 임의 추가하지 않는다. 이번 시험 중 새로 생성할 payload의 잘못된 계산은 COMMIT 전에 바로잡고 재시험하며 원고는 유지한다.
+- 다음 세 검증을 별도 항목으로 보고한다: (A) 활성 233개 각각의 저장 토큰 정확성, (B) 대상 Scene Version 합과 재구성 본문의 3,406 일치, (C) Snapshot 저장값과 현행 포함 Version 합의 일치. (C)만 PASS라고 (A)와 (B)를 PASS로 표시하지 않는다.
+- 사전·사후 Snapshot 저장값, 독립 Version 합, 대상 Scene 기여분, 대상 밖 기여분, 전체 본문 실제 토큰을 구분하여 제시한다. JOIN 행 수·고유 매핑/Version 수·누락·중복·null-Version·null word_count 처리와 포함/제외 범위를 기록한다. 원격 원문 토큰과 PDF 독해 통계를 섞지 않는다.
+- 교정 후 마지막 보고의 201,892/201,938은 이번 새 Scene 반영의 상수가 아니다. 실제 최신 사전 조회와 이번 대상의 변경분에서 새 집계를 계산한다. 대상 밖 이전 7개 Version의 46 차이는 별도 미해결로 표시하며 신규 본문에 재분배하거나 임의 교정하지 않는다. 새롭게 다른 차이가 드러나면 원인과 범위를 보고한다.
+- manifest의 기존 구성·정렬·null 처리 정의를 확인하여 유지한다. body_hash 기반 manifest 일치는 실제 Version ID 연결이나 저장 토큰 정확성을 대신하지 않는다. 숫자를 맞추려고 본문·기존 이력·대상 밖 매핑을 수정하지 않는다.
+
+9.5 커밋 후 독립 재조회·보존·대상 밖 검증
+- 커밋과 별개인 새 읽기 전용 조회로 작업본과 영어 Reader의 포함 블록을 실제 순서대로 읽고 LF LF로 연결하여 끝 LF 1개를 붙인다. 양쪽 모두 H02 마커 사이 전체 22,894 bytes, SHA-256과 정확히 같아야 한다. 첫·끝 문장이나 수식 표본은 전체 검사를 대신하지 않는다.
+- 실제 233개 Version/Reader 연결, base_version_id, 순서 있는 부모, relation_type, 포함/제외 매핑을 확정 계획과 대조한다. 기존 Version·lineage·preimage 보존본과 target 밖 본문·작업 매핑·Reader 문서·metadata의 불변성을 실제 확인한 범위에서 검증한다.
+- 같은 Reader 문서에서 대상 Scene을 이전 JSON으로 계산상 대체하여 문서 해시를 확인하는 것은 검증 계산이다. 실제 복원 쓰기를 수행하지 않는다. 계산 경로와 history가 직전 Scene을 가리키지 않는지 점검한다. 최초 쿼리 오류와 수정 후 유효 조회 결과·시각·쓰기 여부를 기록한다.
+- 확인하지 않은 모든 잠긴 Snapshot·전역 lineage의 전수 의미 감사를 PASS로 확대하지 않는다. 기존 C01 Version 연결은 이번 target 밖 검사 범위에 해당하며, 본문만 같다는 이유로 교정 전 연결로 되돌리지 않는다.
+- 사전·시험·실제 COMMIT·유효 독립 재조회의 시각과 시간대를 구분한다. 트랜잭션 시작이나 now()를 정확한 COMMIT 완료 시각으로 표시하지 않는다. 실제 생성·확인한 증적만 완료로 보고한다.
+
+전체 비교 기준:
+233블록 / 일반 225블록 / 독립 수식 8개 / 수식 제외 3,361단어 / 전체 3,406토큰
+본문 22,894 bytes / UTF-8, BOM·CR 없음 / 블록 LF LF / 끝 LF 1개
+본문 SHA-256: e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8
+수식 위치: 12·14·16·18·26·118·120·122
+독립 표제 위치: 82·83·220·221
+각 블록의 실제 원문·바이트·토큰·해시는 제8.A절과 본문을 따른다.
+
+9.6 localhost 기술 확인과 사용자 최종 정독
+- 순서는 실제 반영 → 커밋 후 독립 재조회 → 기존 로그인 영어 Reader의 기술 확인 → 사용자 최종 정독이다. 사용자 정독 대기를 이유로 사전조건이 충족된 동일 범위의 실행 승인을 반복 요구하지 않는다.
+- 기존 로그인·Chrome·localhost의 현재 상태를 확인한다. 과거 연결/제어 오류가 지금도 지속된다고 추정하지 않으며, 쿠키·인증정보 복사·새 토큰·권한 우회·앱/서버 설정 변경을 해결책으로 자동 실행하지 않는다.
+- 새로고침한 실제 대상 제목 ACT 2 / Chapter 3 — Math vs Metal / Scene 3 — Test Forty-Two와 앞뒤 경계, 첫 두 문장 및 06:08 Monday 도입을 확인한다. 직전 마지막 문장은 First, they would measure what it took to hold the cylinder still.이고, 다음은 Chapter 4 — Inertial Resistance / The Weightless Block이다. 차이를 발견해도 이번 승인으로 이웃 Scene을 고치지 않는다.
+- 독립 수식 8개의 렌더링·아래첨자·분수·지수·부등호·단위, 원시 $$ 미노출과 내부 LF를 확인한다. 로컬 LaTeX 성공이나 DB 바이트 일치를 실제 Reader 렌더링 완료로 대신하지 않는다. 수식 위치는 12·14·16·18·26·118·120·122다.
+- 표제 82·83의 PHASE-STATE-CORRELATED SUPPORT-FORCE REDUCTION: REPRODUCIBLE AT LOW AMPLITUDE / PHYSICAL INTERPRETATION OPEN과 220·221의 TEST FORTY-TWO / OBSERVATION을 확인한다.
+- 19.606 kN 합계 안에 0.038 kN 체인 기여가 포함되는 설명, 직렬 redundant cell의 비합산, 30→40% 표시 차이 34 N, Test Forty-One null, scramble 및 -P 기록, gamma_eff 경고와 관련 블록 경계를 확인한다.
+- Friday의 10/5/2.5-percentage-point 단계, 0.08 kN와 0.12/0.07 잔류, 별도 release run의 preload와 chain slack, primary gap, 0.01 kN 이후 관측, 지지 연결 복구 후 제어 철회 순서를 확인한다. 본문에 기록된 새 측정량 정의를 기술 편의나 옛 원문과의 단어 차이를 이유로 되돌리지 않는다.
+- 마지막 노트의 No direct measurement 두 문장과 No claim of zero gravitational mass, 열린 working interpretation, 수평 화살표와 Tomorrow they would give it a horizontal force.를 확인한다. 다음 첫 문장 The tungsten cylinder was still there the next morning.과 화면 경계를 별도 대조한다.
+- 마커·승인문·해설·부록·문자형 문단 구분자가 본문에 노출되지 않는지 확인한다. 전체 Reader의 대규모 자동 캡처를 무조건 실행하거나 진행 중인 사용자 캡처를 임의 중단하지 않는다.
+- DB 검증이 성공했으나 화면 도구·로그인·연결만 제한되면 실제 확인·미확인 항목과 구체적 이유를 PARTIAL로 기록한다. 정확히 저장된 본문을 자동 복원하거나 중복 적용하지 않는다. [v1] 또는 Chapter 카운터는 사용자 수용이나 본문 해시를 대신하지 않는다.
+- 정상 기술 결과는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”다. 실제 사용자 최종 정독 이력이 있을 때만 수용 상태를 바꾸고, 직전 Scene과 C01의 미완료 화면 검수를 이번 확인으로 완료 처리하지 않는다. 공유 원격 Reader 갱신을 localhost 전용 저장이라고 하지 않으며 외부 로그인/비로그인·API·캐시를 확인하지 않았다면 미확인으로 남긴다.
+
+9.7 최종 수행작업 결과보고서 — 필수 산출물
+A. 실제 신규 반영 / 기존 동일 본문 재확인 / 부분 상태 / 차단을 구분하고, 작업본·영어 Reader·독립 재조회·localhost·사용자 정독을 별도 표시한다. 승인 ID A2-CH3-SC3-RESTART-D1 / HANDOFF_H02와 Test Forty-Two를 정확히 쓴다.
+B. 사용자 실행 요청, 실제 사용한 H02 전체 해시와 본문 해시, project/Snapshot/Act/Chapter/Scene 및 영어 Reader document/Scene/JSON 경로, 언어·부모·앞뒤 대조를 기록한다. 보고에서 승계한 후보값을 이번 실측으로 표시하지 않는다.
+C. 양쪽 preimage·보존본의 실제 hash·bytes·블록·토큰·ID·범위, 시험 및 시험 후 독립 미반영 확인·실제 커밋·유효 독립 재조회·화면 확인 시각을 기록한다. 원본·중간 생성물·실제 SQL/payload·readback의 바이트 대조 결과를 남긴다.
+D. 재사용/신규 Version·계보·Unit·포함/제외 매핑·checkpoint·Reader 이력의 실제 개수, 문맥 재사용 판단 및 직접 유래와 위치 대체의 구분을 기록한다. 233개 전체 Version/Reader 연결과 원문 동일성, 여덟 수식, 네 표제, 보존본 및 대상 밖 검사 범위를 보고한다.
+E. 활성 233개 각각의 저장 토큰 정확성, Scene 3,406 합계, Snapshot의 실제 전후 집계, 대상 밖 기여, 전체 실제 토큰, JOIN/null/누락/중복 및 manifest 정의를 별도 보고한다. 기존 46과 새 원인 미상의 차이를 섞거나 집계 합 일치만으로 토큰 정확성 PASS라고 하지 않는다.
+F. 전송·읽기·시험·커밋·화면 오류와 수정·재시험 경과 및 실제 쓰기 여부를 구분한다. 차단 사유·현재 양쪽 상태·보존 여부·미수행 범위를 명시한다. 로컬 검증을 원격 독립 감사나 실험 검증으로 부르지 않는다.
+G. 실제 생성한 승인 사본·추출 본문·사전 조회·확정 계획·문맥 검토·시험·COMMIT·독립 재조회·개별 토큰 검증·화면 확인 증적을 제시한다. 상대경로만 있는 증적은 다른 대화에서 접근 확인된 파일과 다르다. 성공한 실행 SQL은 다시 실행하지 않는다.
+
+9.8 명시적 제외
+원고 재편집, 제목·소속·순서·다른 Scene 변경, 기존 불변 Version/lineage와 잠긴 이력 변경, 현행 Scene/작업본 자동 잠금, release/canonical/primary-working 변경, 다른 7개 Version의 46 교정, C01 재실행, 과거 성공 SQL 재실행, 전역 복구·Exact Import·Gateway·P0·Recovery·migration/repair·스키마·보호 trigger·ACL/RLS/role·credential·앱/공용 코드·Git commit/push/merge·배포·외부 공개 권한 확대·Notion·n8n·다른 서비스 변경은 승인하지 않는다. 대상의 정상 publication·Version 연결·preimage 보존·현행 집계 갱신과 이번 범위의 로컬 실행물·검증기·보고 증적 작성만 위 조건에 따라 허용한다.
+
+10. 최종 승인 및 사용자 전달용 실행 문구
+
+[최종 승인문 — 현재 문안 승인 완료]
+「Test Forty-Two」의 A2-CH3-SC3-RESTART-D1 전체 영문을 내용 변경 없이 최종 승인한다. 이 H02의 대상 대조·사전조건·기존본 보존·정확 저장·개별 토큰/연결/집계 검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 영어 Reader의 ACT 2 / Chapter 3 — Math vs Metal / Scene 3 — Test Forty-Two에 실제 반영하는 한정 범위를 승인한다. 문안 승인, 사용자의 실행 요청 전달, 실제 DB 반영, 독립 재조회, localhost 기술 확인, 사용자 최종 수용은 각각 별도 상태로 관리한다.
+
+[사용자가 H02와 함께 기술담당 채팅에 직접 전달할 실행 메시지]
+요청하는 작업은 실제 DB 반영입니다. 파일 검증이나 내용 검토만을 요청하는 것이 아닙니다.
+
+사용자인 제가 「Test Forty-Two」의 A2-CH3-SC3-RESTART-D1 전체 영문을 최종 승인하고, 첨부한 A2-CH3-SC3-RESTART-D1_APPROVED_COPY_ALL.txt의 APPROVED H02에 따라 지금 실제 DB 반영을 수행하도록 명시적으로 지시합니다. 이 채팅 메시지를 사용자 승인 및 실행 요청으로 기록하고, H02의 대상 대조·사전조건·기존본 보존·저장·검증 규칙을 이번 작업의 요구사항으로 채택하십시오.
+
+대상은 The Resonance of Space: Architects of Spacetime — English / Book I, ACT 2: THE IMPOSSIBLE INVESTMENT / Chapter 3 — Math vs Metal / Scene 3 — Test Forty-Two입니다. H02의 독립 마커 사이 영문 전체만 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 실제로 사용하는 기존 영어 Reader 원격 DB의 해당 Scene에 변경 없이 같은 트랜잭션으로 반영하십시오. 제목·마커·승인문·편집 해설·부록은 본문에 넣지 마십시오.
+
+승인 기준은 233블록·독립 수식 8개·22,894 bytes·전체 공백 토큰 3,406입니다. 본문 SHA-256은 e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8입니다. 영문·수식·수치·따옴표·대시·공백·문단 경계를 변경하지 마십시오.
+
+실제 대상과 최신 원문을 확인하고 교정 직전이 아닌 이번 반영 직전의 현재 상태를 보존한 뒤, H02의 제한적 시험·시험 후 독립 무변경 확인을 거쳐 실제 반영하십시오. 커밋 후 새 읽기에서 양쪽 전체 본문의 승인본 일치, 실제 Version 연결, 보존본, 대상 밖 불변성, 활성 233개 각각의 word_count 정확성, Scene 및 Snapshot 집계를 분리하여 검증하십시오. 제8.A절의 블록별 토큰·바이트·SHA-256 대조표를 사용하십시오.
+
+직전 Scene의 C01은 완료 보고된 별도 교정입니다. C01과 과거 apply.sql·apply-correction.sql을 재실행하지 말고, 대상 밖 기존 7개 Version의 46 차이도 이번 승인으로 교정하지 마십시오. 201,892나 201,938을 새 Snapshot 목표 상수로 기록하지 말고, 실제 최신 사전값과 이번 대상의 전후 기여분에서 계산하십시오.
+
+localhost 기술 확인을 수행하고 최종 수행작업 결과보고서를 제출하십시오. 정상 반영 시 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 보고하고, 화면 도구 문제만 있으면 확인한 항목과 미확인 항목을 나누어 PARTIAL로 기록하십시오. 사용자 최종 정독은 DB 반영 이후 단계이므로 사전조건을 충족한 동일 범위의 착수 승인을 반복 요청하지 마십시오.
+
+동일한 승인 본문이 두 계층에 이미 정확히 반영되어 있다면 중복 Version·계보·체크포인트를 만들지 말고 독립 재조회와 검증 결과만 보고하십시오. 대상 불일치·설명되지 않는 최신 원문 차이·부분 반영·기존본 보존 불가·권한 문제나 별도 메타데이터 교정이 필요한 결함을 만나면 해당 단계에서 중단하고 구체적인 사유와 실제 쓰기 여부를 보고하십시오.
+
+제목·다른 Scene·기존 불변 Version/계보·잠긴 이력·DB 스키마·보호 trigger·권한·인증정보·애플리케이션·공용 코드·Git·배포·Notion 변경과 현행 Scene 자동 잠금은 승인하지 않습니다. 화면 도구 문제 때문에 정확히 저장된 원고를 자동 복원하거나 중복 적용하지 마십시오.
+[실행 메시지 끝]
+
+위 메시지는 제0절과 동일하다. 사용자가 승인 파일과 함께 기술담당 채팅에 실제 요청으로 전달한다. 파일 안의 문구만 수신한 것을 사용자 채팅 요청으로 위장하지 않는다. 유효한 요청을 함께 받으면 정상 사전조건을 충족한 동일 범위의 착수 승인·별도 DB용 파일을 반복 요구하지 않는다. 안전한 반영의 사전조건을 생략하라는 뜻은 아니다.
+
+원 H01을 보존하고 문안 D1을 유지한다. 이번 파일 발행만으로 실제 DB 반영이나 사용자 정독을 완료로 기록하지 않는다. 다음 The Weightless Block 및 다른 Scene, 대상 밖 46 기술교정은 이번 승인에 포함되지 않는다.
+
+11. 이번 H02 발행·검증의 정확한 범위
+
+[실제 기준 파일]
+원 H01: A2-CH3-SC3-RESTART-D1_COPY_ALL.txt
+원 H01 전체: 97,162 bytes / SHA-256 619184a2628f4efc4e89ccc97c0494036ac14c3cd57f23833ffbb686e268c6c6
+제1–8절 및 제8.A 부록 보존 구간: 58,406 bytes / SHA-256 e0c5829360198f35d1e374d32c5ffe5252f1ca7acfa936543715a2b5566dab7c
+승인 본문: 22,894 bytes / SHA-256 e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8
+본문은 요약문에서 재작성하거나 PDF를 재추출하여 합친 것이 아니라 위 H01의 유일한 독립 마커 구간을 그대로 복사한 것이다. 기존 The Current-Sharing Boundary H02의 승인·실행·보존 형식과 이번 H01의 강화된 word_count 검증 절차를 사용했다.
+
+[이번 로컬 검증 결과]
+H01 전체 및 마커 사이 영문 독해·대상과 경계 확인: COMPLETE
+H01 기재 본문 크기·해시와 실제 원바이트 일치: PASS
+D1 본문 → 저장한 H02 재추출 전체 바이트 동일성: PASS
+제1–8절 및 제8.A 233행 대조표의 H01/H02 바이트 동일성: PASS
+233개 블록의 위치·종류·공백 토큰·바이트·SHA-256을 부록과 각각 대조: PASS
+Python과 별도 Node.js 읽기 전용 검증의 본문 추출·233개 토큰/해시 대조: PASS
+전체 233블록·22,894 bytes·3,406토큰: PASS
+독립 수식 8개·내부 LF·원문 위치 12/14/16/18/26/118/120/122 유지: PASS
+수식 전체 45토큰·수식 제외 225블록/3,361단어: PASS
+대문자 독립 표제 네 개와 위치 82/83/220/221의 정확한 문구 유지: PASS
+제5절 원문 핵심 문구 39개가 H01/D1에서 H02로 유지됨: PASS — 역사적 PDF 재검증 아님
+첫 두 문장·마지막 두 블록·전체 숫자/단위/대화/문단 순서 보존: PASS
+UTF-8, BOM·CR 없음, 블록 LF LF, 본문 끝 LF 1개, 독립 마커 각 1회: PASS
+원 H01·기존 승인본·C01·로컬 PDF·기존 감사 파일 불변: PASS — 발행 전후 14개 입력 파일의 전체 해시 대조
+영문 재편집·새 수치·새 수식·새 서사 삽입: NONE
+
+[검증 준비 중 오류와 처리]
+H02 생성 전 초기 로컬 구간 검사에서 넓은 '^9. ' 패턴이 제5절 핵심 문구 목록의 9번과 겹쳐 보존 구간을 일찍 끝냈고, 부록 행 수 assertion이 실패했다. H01의 실제 제9절 전체 제목을 정확히 지정하여 구간 파서를 고쳤다. 재검사에서 233행이 모두 통과했다. 이 과정은 읽기 전용이었고 원고·부록·기존 파일이나 DB를 수정하지 않았다. 최종 별도 검증기는 전체 절 제목과 독립 마커로 경계를 확인한다. H01 제11절에 있는 이전 EQ/EQUATION 파서 오류 경과도 원 H01에 그대로 남는다.
+
+[이번에 수행하지 않은 작업]
+H01에 기록된 역사적 PDF 독해·대상/후속 페이지 렌더·가이드·논문·외부 출처 확인 재수행: NOT PERFORMED AT H02 ISSUANCE
+여덟 수식의 새 LaTeX 컴파일·시각 렌더·Reader 수식 화면 확인: NOT PERFORMED — 이번에는 기존 수식 원바이트 보존 확인
+실제 힘·중력·관성·불확실성·검정력·안전·장비 성능/납기·외부 복제 실험: NOT PERFORMED
+실제 Scene UUID·Reader JSON 위치·현재 DB 원문/Version/매핑/집계·C01 상태의 원격 재조회: NOT PERFORMED
+Supabase·Reader 조회/쓰기·ROLLBACK/COMMIT 시험·독립 DB 재조회: NOT PERFORMED
+localhost 기술 확인·사용자 최종 정독·외부 화면/캐시/API 확인: NOT PERFORMED
+기존 H01/H02·C01·PDF·감사 원자료 변경: NONE
+Notion·Git·배포·스키마·권한·인증정보·앱/공용 코드 변경: NOT PERFORMED
+
+위 미수행 항목은 이번 발행 단계의 범위다. 현재 문안 승인이나 사용자의 실행 요청을 함께 받은 기술담당의 한정된 반영 권한을 취소하는 문구가 아니다. 별도 로컬 검증 프로세스는 다른 사람이 원격 DB를 독립 감사한 결과와 다르다. 전체 H02 해시는 자기참조하지 않고 파일 밖 검증 결과에 기록한다.
+
+12. 마커 추출·최종 본문 저장 기준
+
+아래 한 줄 전체가 BEGIN MANUSCRIPT인 행의 LF 직후 바이트부터, 한 줄 전체가 END MANUSCRIPT인 행 직전까지가 저장할 영문 전체다. 독립된 각 마커는 한 번씩만 존재한다. 설명 속 문자열을 경계로 오인하지 않으며 마커·표제·해설·승인문·부록은 소설 본문에 넣지 않는다.
+
+UTF-8 / BOM·CR 없음 / LF
+블록 경계: LF LF / 본문 끝: LF 1개
+전체 233블록 / 일반 225블록 / 독립 수식 8개
+수식 제외 3,361단어 / 수식 포함 전체 3,406토큰 / 수식 전체 토큰 45
+본문 크기: 22,894 bytes
+본문 SHA-256: e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8
+수식 위치: 12·14·16·18·26·118·120·122
+표제 위치: 82·83·220·221
+
+233개 실제 저장 포함 블록을 같은 순서의 LF LF로 연결하고 마지막 LF 1개를 붙인 결과가 아래 구간과 바이트 단위로 같아야 한다. 부록의 각 블록 해시는 구분자 LF LF와 마지막 LF를 제외하지만 수식 내부 LF를 포함한다. 해시·단어 집계·UI 카운터에 맞추려고 원문을 trim/정규화하거나 문단을 합치지 않는다.
+
+본문과 그 승인서 전체는 서로 다른 해시 범위다. H01 원파일·보존 구간·본문·H02 전체의 해시를 구분한다. 단일 TXT가 승인 본문을 완전히 포함하며 다른 Scene 또는 과거 DRAFT에서 문장을 가져와 채울 필요가 없다. 기술담당은 아래 영문 전체만 저장하고 제9절 기준으로 검증·보고한다.
+
+BEGIN MANUSCRIPT
+The tungsten cylinder weighed 19.61 kilonewtons.
+
+That was the first number they agreed not to trust.
+
+At 06:08 on Monday morning, the nominal two-ton mass hung thirty centimeters above a reinforced cradle in Denver's high bay. A six-axis load cell carried the primary suspension through a low-magnetic yoke. Two instrumented safety chains led to separate beams. Lightly preloaded, neither was meant to carry a significant share during measurement.
+
+Aris would not place two thousand kilograms inside an experimental field with only one mechanical way to catch it.
+
+"The load cell calibration passed," Ian said.
+
+"Yesterday."
+
+"Nothing changed overnight."
+
+"Good. Then today's calibration will agree."
+
+They lowered the cylinder into the cradle. Ian watched the metal meet the supports. Aris watched the trace and asked for another transfer: up five centimeters, down, primary cell unloaded, up again.
+
+Ian kept yesterday's calibration open beside the new one. The second transfer cost time; it also gave them a baseline that belonged to the apparatus in front of them.
+
+For an ordinary static comparison:
+
+$$
+F_{\mathrm{support}} \approx mg
+$$
+
+The characterized mass was:
+
+$$
+m = 1999.6\,\mathrm{kg}
+$$
+
+The site-survey value used in the calculation was:
+
+$$
+g \approx 9.806\,\mathrm{m/s^2}
+$$
+
+giving:
+
+$$
+F \approx 19.61\,\mathrm{kN}
+$$
+
+Their support display read 19.606 kN. It represented the net upward mechanical reaction on the cylinder, combining the primary path and both chains on the same vertical, tare-corrected basis. The chains contributed 0.038 kN to that total. Their share was not another thirty-eight newtons to add to it.
+
+Sarah kept the individual channels visible below the sum. A load transferred between them could fool a single trace without changing what held the cylinder up. The cradle channel was unloaded; the frame strain and floor channels matched their baseline states.
+
+"Now we know the building still believes in gravity," Aris said.
+
+"The building isn't measuring gravity."
+
+"No. It's paying the bill."
+
+Characterizing the tungsten had taken four days: mass, center of mass, bulk density, temperature, residual magnetization, susceptibility, conductivity, surface geometry, and an ultrasonic survey of the interior. High purity reduced the unknown constituents. It did not make the cylinder nonmagnetic.
+
+Four Hall probes surrounded it, two fluxgates watched the background, and a gradiometer measured spatial variation. The magnetic estimate used the measured susceptibility and field map. Its shorthand was:
+
+$$
+F_{\mathrm{mag}} \approx \frac{\chi V}{\mu_0} B\nabla B
+$$
+
+The calculation integrated over the test volume; the shorthand did not assume the field was uniform there. Its assumptions and uncertainty stayed with the result.
+
+"Maximum upward magnetic force?" Aris asked.
+
+"For these initial mapped states, under eleven newtons with the conservative allowance," Sarah said. "Not a bound we can carry into every later configuration without checking."
+
+"The signal we want is nineteen thousand six hundred," Ian said.
+
+"I know."
+
+"Good."
+
+She looked at him. He recognized her word in his mouth.
+
+"Don't."
+
+She smiled and opened the sequence. Twenty-seven steps. The first energized test would keep the tungsten on the cradle.
+
+"We've qualified Mark II," Ian said.
+
+"Not with two tons of conductive metal inside it."
+
+He looked from the cylinder to the measured field map. Eddy currents, expansion, gradients, coupling. The added mass was not merely something the apparatus would act on; it could change the apparatus's response.
+
+"Twenty-seven."
+
+Test Forty-One established the bias slowly with the cylinder supported. Without auxiliary modulation, the corrected cradle-load change remained below six newtons. With +P, the load shifted by nine; the conventional estimate was six to ten. With -P, the reading differed by three newtons from +P, still within that configuration's estimate. Reversing the phase pattern had not reversed the ordinary magnetic load.
+
+"No geometric response," Ian said.
+
+"No resolved unexplained response in this configuration."
+
+A supported cylinder could still unload its cradle. Contact was a changed boundary condition, not a reason to discard a null result. Ian kept the cradle run beside the suspended-test plan. Any account of the next result would also have to explain this one.
+
+They raised the cylinder to the measurement position, twenty centimeters above the cradle rather than the thirty used during the initial handling check. Three laser channels agreed within tens of micrometers. The summed support returned to 19.606 kN, including the thirty-eight-newton chain contribution.
+
+"If support force decreases, it rises or stays," Ian said.
+
+"If your model is wrong in an interesting direction, it might fall."
+
+"Twenty centimeters doesn't save anything if it accelerates normally."
+
+"No." Aris pointed to the crush structure and hydraulic damping. "That's why the cradle isn't just a plate."
+
+The capture assembly had been sized for the stated low-height drop case. It was not protection against every motion an unknown effect might produce. Sarah cleared the bay. Cameras, microphones, lasers, thermal and magnetic channels, load and strain now reached them through the acquisition systems.
+
+From the gallery, Vance asked for abort criteria.
+
+"Uncommanded vertical displacement above three millimeters," Sarah said. "Load rate has its own threshold. Unexpected tension above five hundred newtons in either chain. Margin outside the permitted profile. The qualified conductor protections remain active."
+
+"Human override?"
+
+"Abort only. No continue override."
+
+She checked the loaded-article conditions, not merely Mark II's earlier status. Ian left both requested and executed states on his screen. A protected, altered execution would not become the requested one because the load trace looked promising.
+
+"Test Forty-Two. Baseline acquisition."
+
+For sixty seconds the cylinder hung. One laser drifted twelve micrometers; the thermal correction and uncorrected trace were retained. Background field varied by less than a microtesla. Distant equipment moved the floor within its characterized range.
+
+The main bias rose over minutes. The CICC winding was not a microsecond actuator. The support display passed 19.602 and 19.599 kN before reaching:
+
+19.597 kN
+
+Nine newtons below the no-bias baseline. The conventional estimate covered it.
+
+At ten percent of the scheduled auxiliary-control range, the fiber monitor registered a small phase response. Support read 19.594 kN: three newtons lower, against a predicted 2.6.
+
+"No unexplained change," Ian said.
+
+Twenty percent gave 19.590 kN. Thirty gave 19.582. The combined magnetic and structural account still covered the change. His model had suggested an effect by now. He opened the solver.
+
+"No changes during the test."
+
+"I'm not changing it."
+
+"Keep the new idea separate."
+
+He opened a second file. The first prediction remained where the data could contradict it.
+
+At forty percent the display settled at 19.548 kN. Thirty-four newtons below the preceding level, before attribution. Sarah checked the modeled change for that step and sat forward.
+
+"It exceeds the allowance. Hold."
+
+Position, temperature, field, and conductor channels remained within the permitted states. No one increased amplitude. Drift stayed below one newton over thirty seconds.
+
+Sarah ran the programmed artifact check. The phase relation scrambled while the RMS electromagnetic loading stayed nearly matched. The optical signature collapsed. Support rose to 19.584 kN.
+
+"Again," Ian said.
+
+She followed the stored sequence. Restored phase geometry: 19.549. Scrambled: 19.583. The small differences in electromagnetic loading remained in the comparison; scrambling was not an exact copy of every other condition.
+
+"That's new," Aris said.
+
+They stopped under the unexplained-force rule.
+
+"For a few tens of newtons?" Vance asked.
+
+"Yes."
+
+"Good."
+
+He left. Ian kept watching a cylinder that looked exactly as it had before. The change was less than two-tenths of a percent of its ordinary load. He had wanted to remove almost all of it. They were stopping because they could not explain this little.
+
+For six hours they tried. Remapping found no sufficient gradient. The load shift persisted after the electrical transients decayed. Suspension expansion had the wrong sign and too little magnitude. Mechanical strain channels followed the unloading, while vibration and pressure changes did not account for it. Grounding changes, measured yoke magnetization, and rerouted sensor cables failed to remove the phase-correlated difference.
+
+Aris added a steel calibration structure outside the intended control volume, sharing parts of the frame. Its load channel did not follow the phase geometry. It checked some common apparatus responses, not an identical tungsten body in the same field.
+
+Sarah wrote:
+
+PHASE-STATE-CORRELATED SUPPORT-FORCE REDUCTION: REPRODUCIBLE AT LOW AMPLITUDE
+
+PHYSICAL INTERPRETATION OPEN
+
+Ian copied both headings. The second did not make the first less useful. It made the next page harder to fill.
+
+On Tuesday they resumed at thirty percent, below the candidate onset. Two more upper-frame strain channels and a redundant load cell had been installed overnight. The new cell was in series with the primary, not a fourth support path to add to the total.
+
+"It changes the mechanical transfer function," Ian said.
+
+"Characterized again."
+
+"Adds resonance."
+
+"Outside the slow ramp band. Transients still need checking."
+
+He put the revised mechanical response beside the old one. Two readings of a shared load path could expose a sensor problem; they did not create two independent experiments.
+
+The cells agreed within their calibration limits. Forty percent reproduced the change. At fifty, total support reached 19.42 kN, roughly 180 newtons below the bias plateau. At sixty:
+
+18.96 kN
+
+"You're curving," Aris said.
+
+"Different observable," Ian said as Sarah looked toward the optical record.
+
+"Same habit."
+
+He opened the frozen envelope. His MSV extension allowed a nonlinear branch, but its macroscopic-mass parameters were uncalibrated. A bend in this plot could not validate an unfixed curve. He did not fit it during the run.
+
+At seventy percent the display reached 17.81 kN. Cylinder position held. Chain tension changed with the relaxing suspension geometry; the sum continued to include it.
+
+"The building is unloading," Ian said.
+
+Aris followed the strain channels. "Yes."
+
+The agreement put the change beyond one transducer. It did not identify what carried the missing reaction. Ian stopped watching the number alone and brought the frame trace beside it.
+
+They stopped again, leaving bias stable while phase control returned to zero. Support climbed through 18.1, 18.9, 19.4, and approximately 19.59 kN. Position recovered without a permanent shift; the modest hysteresis remained with the record.
+
+After ten minutes Sarah applied -P. Ian expected the load change to reverse as the optical sign had. Instead the support reduction returned, smaller and different.
+
+"Problem," Aris said.
+
+"A tensor response rather than a signed scalar might—"
+
+"Prediction?" Sarah asked.
+
+"After seeing the data?"
+
+"No."
+
+He closed the new expression without attaching it to the prediction record.
+
+"Then it is not evidence for that explanation yet."
+
+The result remained.
+
+The theory did not get credit retroactively.
+
+Mass comparisons occupied parts of three days before Friday's final sequence. Calibrated tungsten bodies of five hundred, one thousand, and fifteen hundred kilograms entered the same nominal control geometry. Each comparison retained its field-volume, structural, and calibration uncertainties.
+
+At fixed control settings, the reduction scaled approximately with mass.
+
+"Effective coupling factor," Sarah said.
+
+"A slope, not a cause," Ian said. "More tungsten also means more volume. A magnetic body force can scale with it. A gain error can scale with load."
+
+The measured artifact bounds still had to do their work. He kept them on the mass plot rather than letting the slope replace them.
+
+For stationary holds he defined an operational ratio through:
+
+$$
+F_{\mathrm{support}} = \gamma_{\mathrm{eff}}mg
+$$
+
+Here support meant the combined mechanical reaction, not direct gravitational force. Ordinary contributions remained separately estimated before any change was attributed to geometry. Under ordinary conditions:
+
+$$
+\gamma_{\mathrm{eff}} \approx 1
+$$
+
+For the resolved, partially unloaded states:
+
+$$
+0 < \gamma_{\mathrm{eff}} < 1
+$$
+
+"What did we measure?" Sarah asked.
+
+"Support force required to hold the mass at fixed position."
+
+He added:
+
+gamma_eff is an operational parameter inferred from support load, not yet a fundamental gravitational constant.
+
+"Do you people put warnings on equations now?" Aris asked.
+
+"Yes," Sarah said.
+
+"We should have started earlier."
+
+They kept the campaign name Test Forty-Two. The hardware additions and revised protocols retained their own records; the number did not make a later criterion the one used on Monday.
+
+"Forty-Two is funnier," Aris said.
+
+"Why?"
+
+"Never mind."
+
+Friday's signed ramp used ten-percentage-point steps through sixty, five through ninety, then two-and-a-half to the approved maximum. Each level held for review. Percentages referred to the defined auxiliary-control range, not to an increase in main-bias field or a fraction of remaining conductor margin. No operator could raise the maximum manually.
+
+All personnel left the bay. The cylinder hung above the twenty-centimeter gap. The combined baseline was again 19.606 kN. Vance joined the gallery without a tablet.
+
+"Test Forty-Two final sequence."
+
+Bias established. Conductor and metrology qualified for the run. Baseline stable.
+
+Ten. Twenty. Thirty. At forty, the familiar deviation. Sarah released each next state only after checking the recorded execution and artifact channels.
+
+Fifty percent: 19.40 kN.
+
+Sixty: 18.95 kN.
+
+Sixty-five: 18.42 kN.
+
+Seventy: 17.79 kN.
+
+Seventy-five: 16.73 kN.
+
+The slope steepened. The cylinder did not accelerate. Ian kept that distinction on the screen, even as the curve drew his eye away from the camera.
+
+Eighty: 14.96 kN.
+
+"Magnetic ceiling twelve newtons for this state," Sarah said. The updated field-map bounds had been checked for the higher range. "Structure?"
+
+"Nominal. Conductor green."
+
+Eighty-five: 12.31 kN.
+
+Height remained within thirty micrometers. They held for sixty seconds. No return toward baseline or measured thermal or transient contribution accounted for the lost support.
+
+Ninety: 7.86 kN.
+
+"Strain follows," Aris said.
+
+Almost sixty percent less mechanical support. Ian checked the model without changing it.
+
+"Next."
+
+Sarah checked before answering.
+
+"Ninety-two point five."
+
+6.14 kN.
+
+"Ninety-five."
+
+3.76 kN.
+
+"Chain A two newtons. Chain B three."
+
+Both remained in the sum. The cylinder gave them nothing to look at except the same surface in the same place.
+
+At ninety-seven-and-a-half, support passed 1.91 kN and settled at 1.76. Ian noticed how little air he was taking in. Sarah glanced at him while Aris reported stable coolant and conductor state. The conservative magnetic ceiling at this level was thirteen newtons.
+
+"Maximum approved control state."
+
+One hundred percent.
+
+The display fell through 1.5 kilonewtons, one, eight hundred newtons, five hundred. Then three hundred, two hundred, one hundred and forty.
+
+0.11 kN.
+
+The redundant series cell read 106 newtons; its comparison included the separately monitored chain contributions and calibration limits. They did not sum the two series cells.
+
+The support display reached 0.09 kN, then:
+
+0.08 kN
+
+Eighty newtons against approximately nineteen thousand six hundred. Less than half a percent remained on the mechanical paths. That was not the same as zero.
+
+"The magnetic bound doesn't define the uncertainty of the whole measurement," Ian said.
+
+"Nor explain eighty newtons by itself," Sarah said. "We still separate the residual load, offsets, and conventional contributions."
+
+Vance leaned over the gallery rail.
+
+"What is holding it up?"
+
+"We don't know yet."
+
+"Sensor artifact?"
+
+"The redundant cell and frame strain follow the unloading," Sarah said.
+
+"Magnetic lift?"
+
+"Far too small for the removed load," Aris said. "Still relevant to the residual."
+
+"So the machine isn't carrying two tons."
+
+"The measured mechanical support system isn't," Ian said. "We haven't measured every possible reaction on the apparatus."
+
+Vance stayed at the rail. His next question did not come. Ian looked back at the eighty newtons. He wanted to cross them out as error, though he had stopped Monday's experiment for less.
+
+Sarah kept the chains engaged. First the vertical perturbation: a calibrated one-millimeter displacement at the upper suspension. The cylinder followed and returned with the actuator. The response tracked the support compliance under the reduced preload. It did not independently measure gravity or establish horizontal inertia.
+
+"Now?" Ian asked.
+
+"Field-off recovery."
+
+They reduced phase control in stages while retaining the mechanical connections. Around ninety percent, support was roughly eight kilonewtons; at eighty, fifteen; at seventy, nearly eighteen. The modest hysteresis was recorded rather than smoothed away. At zero phase control, with bias still present:
+
+19.598 kN
+
+"Building believes again," Aris said.
+
+"Repeat," Sarah said.
+
+The second full ramp took another hour. Near maximum it left 0.12 kN; the third left 0.07. Each returned to its bias-on baseline. The large unloading reproduced. The seventy-to-one-hundred-and-twenty-newton residuals remained measurements, not a newly declared zero or a numerical uncertainty budget.
+
+Nothing in the inspections indicated physical loss of tungsten, a corresponding temperature change, or an unexplained release of energy. Those checks were not a complete energy balance, and a mass certificate could not certify the object's inertial response inside the field.
+
+One stage remained. Aris had wanted the recovery runs first. Now the signed release sequence could test whether the remaining mechanical contacts were concealing what the load readings suggested.
+
+The chains would become slack, not be removed. Their take-up mechanisms retained the catch connections above the energy-absorbing cradle. The primary assembly would remain attached while its compliant load-bearing contact opened. No one entered the bay, and the displacement limits remained active. The plan was not permission to assume the mass would stay put.
+
+In the release run, support read 0.08 kN. Chain preloads and take-up positions were recorded afresh rather than carried over from the earlier ramp.
+
+"Chain preload release."
+
+The take-up paid out. Chain A passed twenty newtons, ten, five, then no resolved tension. Chain B followed. On camera both chains curved.
+
+"Primary coupling."
+
+Sarah lowered the upper contact by one millimeter. Under ordinary loading the cylinder would have followed until tension returned.
+
+The contact moved. The cylinder did not.
+
+A gap opened in the linkage. The primary cell passed 0.01 kN and fluctuated around zero. Both chains were slack. The cradle remained twenty centimeters below the tungsten.
+
+"Vertical drift."
+
+Twenty micrometers, then thirty. No falling trajectory over the observed interval. Small lateral motion remained in the record without a settled cause.
+
+Ian had imagined a rise, a clean displacement that would make the explanation visible. Instead the cylinder stayed beside its fiducial marks. The evidence was in the gap above it and the curves of the chains.
+
+His hand rested beside the control keyboard. There was no higher approved state to request. The next action was not more field. He moved his hand to the notebook.
+
+"Observation," Sarah said.
+
+"At this control state, the test mass remains approximately fixed in height while the designed mechanical support paths carry no resolved load. Within the channel limits and observed interval."
+
+"That is ugly enough to be true," Aris said.
+
+Vance asked, "Does it still have mass?"
+
+"Yes."
+
+"How do you know? Right now."
+
+Ian looked at the certificate beside the live position trace. It described the object outside this state. His model retained internal stress-energy while changing a proposed coupling; that was not a measurement of resistance to acceleration.
+
+"We haven't measured inertia," Sarah said.
+
+"Then tomorrow we push it," Aris said.
+
+Ian left the certificate beside the trace. Neither could answer the other question. A smaller inertial response would make even a modest force dangerous; an ordinary response would leave him explaining why support and acceleration behaved differently.
+
+They restored the catch and primary support connections before withdrawing phase control. Load returned through two, eight, fifteen, and nineteen-point-six kilonewtons. The frame strained under it again. No one applauded.
+
+"Same mass?" Aris asked.
+
+"Same weight."
+
+Ian heard the limit of his own answer.
+
+"Tomorrow."
+
+That evening the cylinder rested in the cradle. No control field, no suspension load, no visible difference in the tungsten. Ian opened his notebook.
+
+TEST FORTY-TWO
+
+OBSERVATION
+
+Ordinary combined mechanical support: approximately 19.61 kN. At maximum tested control, attached-support runs left approximately 0.07–0.12 kN. These residuals do not by themselves establish zero support or zero gravitational mass.
+
+Redundant load sensing and frame strain confirmed unloading of the measured mechanical paths. Tested magnetic, thermal, vibrational, buoyant, electrostatic, and instrumentation effects did not account for the full phase-correlated reduction within the comparisons performed.
+
+After the chains became slack and the primary load-bearing contact opened, the specimen characterized as 1999.6 kg remained approximately stationary over the observed interval. Designed mechanical support loads were unresolved at the channel limits.
+
+No direct measurement of gravitational field strength was performed.
+
+No direct measurement of inertial mass was performed.
+
+No claim of zero gravitational mass is justified from support-force data alone.
+
+He left the last sentence with the successful result. It did not belong on a different page.
+
+Working interpretation: controlled suppression of coupling responsible for ordinary gravitational support load.
+
+Alternative physical interpretation remains open.
+
+The optical result had survived scrutiny without fixing its cause. The conductor had failed and been replaced. Now the cylinder had remained above the cradle with its mechanical supports unloaded. None of those results supplied tomorrow's acceleration.
+
+Ian drew a horizontal arrow beside the cylinder and left the force value blank.
+
+Tomorrow they would give it a horizontal force.
+END MANUSCRIPT

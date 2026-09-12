@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "preflight": "PASS",
+  "post_commit": "PASS",
+  "blocks": 136,
+  "words": 2715,
+  "bytes": 18168,
+  "sha256": "0d4ff84977f54e56ccc1eda7f86ae24ea886b3ea67ee1d3a86bbdfa876e888f3",
+  "math_positions": [
+    19,
+    80,
+    116,
+    118
+  ],
+  "reuse": 42,
+  "new_versions": 94,
+  "lineages": 443
+}

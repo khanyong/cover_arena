@@ -1,0 +1,21 @@
+{
+  "queried_at": "2026-09-06T10:23:06.08595+00:00",
+  "next_section": {
+    "scene_id": "836ceb36",
+    "act_title": "ACT 0: THE BROKEN VARIABLE",
+    "document_id": "quantum-vibration-novel-en-act-3",
+    "scene_title": "[Scene 1: The Silver Compass]",
+    "chapter_title": "Chapter 1: The Architectural Flaw"
+  },
+  "previous_scene": {
+    "id": "2212e1af",
+    "title": "[Scene 1: The Official Record]",
+    "publication": {
+      "applied_at": "2026-09-06T08:41:10.508944+00:00",
+      "approved_sha256": "b23988a375f6ea3e7d77a76895ddea4fa82c2b823fd1ba8ec48e92f95a37754c",
+      "editorial_version": "PRO-CH3-SC1-RESTART-D1",
+      "revision_scene_id": "7f4ea026-c161-5929-884e-aa03c9a2fa53",
+      "working_snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710"
+    }
+  }
+}

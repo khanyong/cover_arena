@@ -1,0 +1,209 @@
+{
+  "differences": [
+    {
+      "position": 1,
+      "reader": "At 16:09, the government stopped calling Kim Ji-man a material witness.",
+      "working": "At 16:09, the government stopped calling Yoo Ji-man a material witness.",
+      "version_id": "51410521-a2c1-470e-9180-9fbaa5c1bf3d",
+      "base_version_id": "214cb516-e43f-538c-a368-eaa186c6ed11"
+    },
+    {
+      "position": 79,
+      "reader": "\"Mr. Kim Ji-man, forty-eight, a structural engineering consultant associated with the Helios review consortium, was interviewed yesterday as part of a pre-existing national-security inquiry concerning unauthorized access to sensitive infrastructure data.\"",
+      "working": "\"Mr. Yoo Ji-man, forty-eight, a structural engineering consultant associated with the Helios review consortium, was interviewed yesterday as part of a pre-existing national-security inquiry concerning unauthorized access to sensitive infrastructure data.\"",
+      "version_id": "9a3d1c3a-d810-44aa-93ed-e8edbe478f17",
+      "base_version_id": "a4dc1b2a-e689-5490-85ee-c3220d38e2f1"
+    },
+    {
+      "position": 85,
+      "reader": "\"Mr. Kim was not under arrest at the time of initial contact.\"",
+      "working": "\"Mr. Yoo was not under arrest at the time of initial contact.\"",
+      "version_id": "8c2fa995-a478-4d93-a8eb-2a5ecc79b7d8",
+      "base_version_id": "607db227-4380-5ffc-b961-eee4ead560a1"
+    },
+    {
+      "position": 88,
+      "reader": "\"Following the Helios incident and the recovery of additional evidence, Mr. Kim's status was elevated to person of investigative interest.\"",
+      "working": "\"Following the Helios incident and the recovery of additional evidence, Mr. Yoo's status was elevated to person of investigative interest.\"",
+      "version_id": "23e4eb65-e453-4331-b717-c8b8c31de910",
+      "base_version_id": "d319087b-8e12-573c-b4d1-00ad9631993b"
+    },
+    {
+      "position": 91,
+      "reader": "\"Investigators recovered encrypted files associated with Mr. Kim's professional accounts containing structural models of the Helios transfer system that differed from approved project documentation.\"",
+      "working": "\"Investigators recovered encrypted files associated with Mr. Yoo's professional accounts containing structural models of the Helios transfer system that differed from approved project documentation.\"",
+      "version_id": "13f43bf3-9ed0-4f23-adb7-32b75e65b621",
+      "base_version_id": "af7040e9-cd32-5835-bcee-6760c1d90936"
+    },
+    {
+      "position": 105,
+      "reader": "\"Are you saying Kim Ji-man was involved in the bombing?\"",
+      "working": "\"Are you saying Yoo Ji-man was involved in the bombing?\"",
+      "version_id": "a759cc50-25e4-4ede-b6d9-639db52dd02b",
+      "base_version_id": "3eb163a2-4dcf-5b0e-97dd-8d6cf1797e87"
+    },
+    {
+      "position": 109,
+      "reader": "\"Was Mr. Kim working with a foreign intelligence service?\"",
+      "working": "\"Was Mr. Yoo working with a foreign intelligence service?\"",
+      "version_id": "e61a0648-2611-4d0f-8263-352c5f3b8121",
+      "base_version_id": "fe126543-3a6d-514e-8e98-ffe591f298ed"
+    },
+    {
+      "position": 120,
+      "reader": "\"Was Kim Ji-man suspected of planning sabotage before 14:17 yesterday?\"",
+      "working": "\"Was Yoo Ji-man suspected of planning sabotage before 14:17 yesterday?\"",
+      "version_id": "c76b0039-ac57-4eed-a98e-4238b1554a9d",
+      "base_version_id": "2dcd490b-9c4d-5cf2-8d45-326bd89ea596"
+    },
+    {
+      "position": 139,
+      "reader": "\"There has been a development concerning Mr. Kim.\"",
+      "working": "\"There has been a development concerning Mr. Yoo.\"",
+      "version_id": "22caafaa-f0bb-4da2-88fc-5b86d2570b76",
+      "base_version_id": "eca45643-749a-50b7-b3ce-0332641dc110"
+    },
+    {
+      "position": 144,
+      "reader": "\"At approximately 15:22 this afternoon, Mr. Kim was found unresponsive at a secure medical evaluation facility in central Seoul, where he had been transferred following his interview.\"",
+      "working": "\"At approximately 15:22 this afternoon, Mr. Yoo was found unresponsive at a secure medical evaluation facility in central Seoul, where he had been transferred following his interview.\"",
+      "version_id": "15929df0-3e6f-4b14-8a58-66d1f9a90a2b",
+      "base_version_id": "ba536ced-6a46-5568-b149-8e83441aaee2"
+    },
+    {
+      "position": 149,
+      "reader": "\"Mr. Kim was pronounced deceased at 15:47.\"",
+      "working": "\"Mr. Yoo was pronounced deceased at 15:47.\"",
+      "version_id": "8568097b-fc0b-4b14-a337-704771356bd0",
+      "base_version_id": "90ac3322-6086-53af-b984-7866029d329c"
+    },
+    {
+      "position": 246,
+      "reader": "\"The circumstances of Mr. Kim's death are being investigated separately by the Seoul Metropolitan Police and National Forensic Service.\"",
+      "working": "\"The circumstances of Mr. Yoo's death are being investigated separately by the Seoul Metropolitan Police and National Forensic Service.\"",
+      "version_id": "7297682d-e475-4d50-9d71-1bceeb9d98b7",
+      "base_version_id": "2fe0c8ee-fecc-520f-82f9-6d13e6a23414"
+    },
+    {
+      "position": 251,
+      "reader": "\"Mr. Kim was under controlled movement restrictions.\"",
+      "working": "\"Mr. Yoo was under controlled movement restrictions.\"",
+      "version_id": "4de272ed-77c1-4bdb-ac01-44b16d1aa96f",
+      "base_version_id": "8958d9de-03a3-564a-add0-bde2dc7d1fe9"
+    },
+    {
+      "position": 261,
+      "reader": "\"A written document was recovered among Mr. Kim's personal effects.\"",
+      "working": "\"A written document was recovered among Mr. Yoo's personal effects.\"",
+      "version_id": "ff0bfb16-f48a-441e-8ad6-f056a484af36",
+      "base_version_id": "2c82c6b7-0da8-5e4e-a203-f13b82ef98d6"
+    },
+    {
+      "position": 483,
+      "reader": "POLICE AUTHENTICATE DOCUMENT RECOVERED FROM KIM JI-MAN",
+      "working": "POLICE AUTHENTICATE DOCUMENT RECOVERED FROM YOO JI-MAN",
+      "version_id": "b17c7822-052b-4e15-b0cd-eb5d34ede17a",
+      "base_version_id": "49680e26-93d6-5a37-a786-097d2dcabb9a"
+    },
+    {
+      "position": 517,
+      "reader": "KIM JI-MAN LEFT NOTE ADMITTING \"IRREPARABLE MISTAKE\" BEFORE SUICIDE",
+      "working": "YOO JI-MAN LEFT NOTE ADMITTING \"IRREPARABLE MISTAKE\" BEFORE SUICIDE",
+      "version_id": "eefb5c7b-75c0-4756-b3ff-737ee1cc8c15",
+      "base_version_id": "a102ecfa-a4ec-5fc4-a706-6f3fbc0f1cc5"
+    },
+    {
+      "position": 749,
+      "reader": "\"Based on currently available evidence, investigators have found no indication of third-party involvement in Mr. Kim's death. The working hypothesis is voluntary self-harm, subject to final forensic and prosecutorial review.\"",
+      "working": "\"Based on currently available evidence, investigators have found no indication of third-party involvement in Mr. Yoo's death. The working hypothesis is voluntary self-harm, subject to final forensic and prosecutorial review.\"",
+      "version_id": "0d6edd1c-684e-4165-a7a4-6b7ad975a593",
+      "base_version_id": "f7b1a914-448c-5061-a016-8e7a0e189985"
+    }
+  ],
+  "canonBaseVersions": [
+    {
+      "id": "214cb516-e43f-538c-a368-eaa186c6ed11",
+      "body_markdown": "At 16:09, the government stopped calling Kim Ji-man a material witness."
+    },
+    {
+      "id": "2c82c6b7-0da8-5e4e-a203-f13b82ef98d6",
+      "body_markdown": "\"A written document was recovered among Mr. Kim's personal effects.\""
+    },
+    {
+      "id": "2dcd490b-9c4d-5cf2-8d45-326bd89ea596",
+      "body_markdown": "\"Was Kim Ji-man suspected of planning sabotage before 14:17 yesterday?\""
+    },
+    {
+      "id": "2fe0c8ee-fecc-520f-82f9-6d13e6a23414",
+      "body_markdown": "\"The circumstances of Mr. Kim's death are being investigated separately by the Seoul Metropolitan Police and National Forensic Service.\""
+    },
+    {
+      "id": "3eb163a2-4dcf-5b0e-97dd-8d6cf1797e87",
+      "body_markdown": "\"Are you saying Kim Ji-man was involved in the bombing?\""
+    },
+    {
+      "id": "49680e26-93d6-5a37-a786-097d2dcabb9a",
+      "body_markdown": "POLICE AUTHENTICATE DOCUMENT RECOVERED FROM KIM JI-MAN"
+    },
+    {
+      "id": "607db227-4380-5ffc-b961-eee4ead560a1",
+      "body_markdown": "\"Mr. Kim was not under arrest at the time of initial contact.\""
+    },
+    {
+      "id": "8958d9de-03a3-564a-add0-bde2dc7d1fe9",
+      "body_markdown": "\"Mr. Kim was under controlled movement restrictions.\""
+    },
+    {
+      "id": "90ac3322-6086-53af-b984-7866029d329c",
+      "body_markdown": "\"Mr. Kim was pronounced deceased at 15:47.\""
+    },
+    {
+      "id": "a102ecfa-a4ec-5fc4-a706-6f3fbc0f1cc5",
+      "body_markdown": "KIM JI-MAN LEFT NOTE ADMITTING \"IRREPARABLE MISTAKE\" BEFORE SUICIDE"
+    },
+    {
+      "id": "a4dc1b2a-e689-5490-85ee-c3220d38e2f1",
+      "body_markdown": "\"Mr. Kim Ji-man, forty-eight, a structural engineering consultant associated with the Helios review consortium, was interviewed yesterday as part of a pre-existing national-security inquiry concerning unauthorized access to sensitive infrastructure data.\""
+    },
+    {
+      "id": "af7040e9-cd32-5835-bcee-6760c1d90936",
+      "body_markdown": "\"Investigators recovered encrypted files associated with Mr. Kim's professional accounts containing structural models of the Helios transfer system that differed from approved project documentation.\""
+    },
+    {
+      "id": "ba536ced-6a46-5568-b149-8e83441aaee2",
+      "body_markdown": "\"At approximately 15:22 this afternoon, Mr. Kim was found unresponsive at a secure medical evaluation facility in central Seoul, where he had been transferred following his interview.\""
+    },
+    {
+      "id": "d319087b-8e12-573c-b4d1-00ad9631993b",
+      "body_markdown": "\"Following the Helios incident and the recovery of additional evidence, Mr. Kim's status was elevated to person of investigative interest.\""
+    },
+    {
+      "id": "eca45643-749a-50b7-b3ce-0332641dc110",
+      "body_markdown": "\"There has been a development concerning Mr. Kim.\""
+    },
+    {
+      "id": "f7b1a914-448c-5061-a016-8e7a0e189985",
+      "body_markdown": "\"Based on currently available evidence, investigators have found no indication of third-party involvement in Mr. Kim's death. The working hypothesis is voluntary self-harm, subject to final forensic and prosecutorial review.\""
+    },
+    {
+      "id": "fe126543-3a6d-514e-8e98-ffe591f298ed",
+      "body_markdown": "\"Was Mr. Kim working with a foreign intelligence service?\""
+    }
+  ],
+  "unexplainedDifferences": 0,
+  "readerChapterTitlePreserved": "Chapter 1: The Architectural Flaw",
+  "review": {
+    "method": "Sequence alignment proposed; main agent reviewed source positions and exact approved body. Low similarity mappings are contextual replacements, not direct textual derivation claims.",
+    "overrides": [
+      21,
+      22,
+      354,
+      355,
+      356,
+      357,
+      358
+    ],
+    "medicalReplacementRanges": "Old 281–347 and 463–478 contain rewritten/expanded clinical and record-access passages. Positional base IDs retain storage continuity, not assertions that new dialogue was present previously.",
+    "userFinalReview": "PENDING"
+  }
+}

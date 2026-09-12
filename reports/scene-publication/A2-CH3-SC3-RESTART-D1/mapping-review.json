@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "scope": "All 233 approved blocks against all 942 current target blocks; this is contextual storage-lineage review, not a claim of literary direct derivation.",
+  "initial_plan_adjustments": 0,
+  "approved_blocks": 233,
+  "current_blocks": 942,
+  "reused_versions": 64,
+  "new_versions": 169,
+  "lineage_edges": 587,
+  "excluded_preserved_maps": 709,
+  "unreferenced_existing_units": 291,
+  "word_count_checks": {
+    "all_942_current_versions_individually_correct": true,
+    "all_64_reused_versions_individually_correct": true,
+    "reused_token_sum": 276,
+    "new_version_token_sum": 3130,
+    "approved_scene_token_sum": 3406
+  },
+  "reviewed_anchors": [
+    {"approved_positions": "1-23", "current_positions": "1-55", "topic": "Monday 06:08 calibration, combined support definition, chain contribution and building dialogue"},
+    {"approved_positions": "24-54", "current_positions": "56-209", "topic": "tungsten and magnetic characterization, Test Forty-One null, 30 cm handling versus 20 cm measurement, abort authority"},
+    {"approved_positions": "55-84", "current_positions": "214-375", "topic": "baseline, low-amplitude ramp, 34 N display difference, scramble/restored sequence, paired interpretation headings"},
+    {"approved_positions": "85-111", "current_positions": "379-473", "topic": "Tuesday instrumentation, series sensor non-addition, nonlinear curve, phase-zero return, -P and no retroactive prediction credit"},
+    {"approved_positions": "112-133", "current_positions": "474-520", "topic": "mass comparisons, operational gamma_eff equations and warning, campaign-name continuity"},
+    {"approved_positions": "134-171", "current_positions": "521-676", "topic": "Friday step schedule, higher-range bounds, 0.08 kN residual and series-cell comparison"},
+    {"approved_positions": "172-190", "current_positions": "684-772", "topic": "Vance support questions, one-millimeter perturbation, recovery ramps and retained residuals"},
+    {"approved_positions": "191-218", "current_positions": "773-907", "topic": "release run, fresh chain preload, slack/gap observation, inertia left unmeasured, restoration order"},
+    {"approved_positions": "219-233", "current_positions": "908-940", "topic": "notebook observations, three no-claim statements, open interpretation, final horizontal-force boundary"}
+  ],
+  "duplicate_exact_text_decisions": [
+    {"approved_position": 31, "body": "\"I know.\"", "selected_current_position": 89, "reason": "Immediate reply to the nineteen-thousand-six-hundred signal statement; other identical replies belong to different exchanges."},
+    {"approved_position": 32, "body": "\"Good.\"", "selected_current_position": 93, "reason": "Ian echoing Sarah's word during the initial magnetic-bound exchange."},
+    {"approved_position": 76, "body": "\"Yes.\"", "selected_current_position": 334, "reason": "Reply to Vance questioning the low-amplitude stop."},
+    {"approved_position": 77, "body": "\"Good.\"", "selected_current_position": 336, "reason": "Vance's response immediately before leaving."},
+    {"approved_position": 107, "body": "\"No.\"", "selected_current_position": 468, "reason": "Answer to whether the explanation was a pre-data prediction."},
+    {"approved_position": 125, "body": "He added:", "selected_current_position": 506, "reason": "Introduces the gamma_eff warning rather than the final notebook interpretation."},
+    {"approved_position": 128, "body": "\"Yes,\" Sarah said.", "selected_current_position": 510, "reason": "Reply to warnings on equations."},
+    {"approved_position": 132, "body": "\"Why?\"", "selected_current_position": 518, "reason": "Question about why Forty-Two is funnier."},
+    {"approved_position": 168, "body": "0.08 kN", "selected_current_position": 669, "reason": "Attached-support maximum result; the later release-run occurrence is incorporated into approved position 193."},
+    {"approved_position": 208, "body": "\"Yes.\"", "selected_current_position": 858, "reason": "Ian's initial answer to whether the cylinder still has mass."}
+  ],
+  "formula_review": {
+    "approved_positions": [12, 14, 16, 18, 26, 118, 120, 122],
+    "all_require_new_versions": true,
+    "reason": "Approved display blocks preserve exact multiline dollar delimiters and content; current storage used different block bytes or formatting even when lexical formula content matched."
+  },
+  "notes": [
+    "Repeated short speech was not reused solely by string equality; sequence and speaker context controlled the selection.",
+    "Low-similarity replacements are positional/contextual storage history and do not assert direct literary derivation.",
+    "All selected Units and all parent Versions are confined to the target Scene.",
+    "No content Unit creation, cross-Scene reuse, or title mapping change is planned."
+  ]
+}

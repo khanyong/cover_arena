@@ -1,0 +1,5439 @@
+{
+  "version": "A0-CH1-SC2-RESTART-D1",
+  "status": "TECHNICAL_PLAN_ROOT_REVIEW_REQUIRED",
+  "method": "Exact ordered longest-common-subsequence anchors (167), then manually reviewed within-Scene source associations for the approved 127 changed/consolidated blocks. No manuscript normalization or editorial regeneration. Explicit passage moves and one acoustic replacement-slot association are recorded in mapping_note.",
+  "plan_summary": {
+    "old_blocks": 615,
+    "approved_blocks": 294,
+    "exact_reuse": 167,
+    "new_versions": 127,
+    "rewrites": 40,
+    "merges": 87,
+    "new_lineage_edges": 309,
+    "excluded_maps": 321,
+    "lineage_unreferenced_old_units": 139,
+    "new_content_units": 0,
+    "approved_sha256": "acd6b7f1bafa638fc2086f21c0a5d7935f8ab649125b7ca8ce78d2c21b691a66",
+    "working_source_sha256": "21dc17fb65e63ca0d89c0d37bafe6c94dc7c971d30abe10ccff6e51c1c68ce59",
+    "source_order_inversions": [
+      {
+        "previous_approved_position": 131,
+        "approved_position": 132,
+        "previous_primary_old_position": 320,
+        "primary_old_position": 317
+      },
+      {
+        "previous_approved_position": 181,
+        "approved_position": 182,
+        "previous_primary_old_position": 415,
+        "primary_old_position": 287
+      }
+    ]
+  },
+  "name_canon_evidence": {
+    "decision": "CANON_DECISION_FAMILY_NAMES_001",
+    "working_source_position": 330,
+    "current_version_id": "cecaaa14-0648-40d4-b502-4a9dc59095ef",
+    "historical_reader_body": "\"Mrs. Yoo Seo-yeon?\"",
+    "working_body": "\"Mrs. Jeon Seo-yeon?\"",
+    "approved_position": 139,
+    "approved_body": "\"Ms. Jeon Seo-yeon?\"",
+    "historical_reader_sha256": "ad7bc0e3183d53b715af256cf4f274ac86653c86ac8811c3d0262c72df950dae",
+    "working_sha256": "21dc17fb65e63ca0d89c0d37bafe6c94dc7c971d30abe10ccff6e51c1c68ce59",
+    "evidence": [
+      "reports/pass-2a-canon-normalization-audit.json",
+      "reports/pass2a-baseline-vs-checkpoint-authorized-diff.json",
+      "reports/scene-publication/A0-CH1-SC2-RESTART-D1/preflight.json",
+      "reports/scene-publication/A0-CH1-SC2-RESTART-D1/source-handoff.txt"
+    ]
+  },
+  "review_notes": [
+    {
+      "positions": [
+        131,
+        132,
+        182
+      ],
+      "type": "approved_source_order_changes",
+      "detail": "Reassurance follows concern in the approved scene and the midnight casualty update moves from the sunset summary to its chronological position. Preserve approved output order while recording existing source unit ancestry; these create the two explicitly reported primary source-order inversions."
+    },
+    {
+      "positions": [
+        52,
+        56,
+        59,
+        68,
+        110,
+        128,
+        130,
+        154,
+        162,
+        169,
+        232,
+        280
+      ],
+      "type": "approved_consolidation_order",
+      "detail": "Approved paragraphs combine interleaved or earlier speech/action material. Primary units remain unique; source parents can cross neighboring reused blocks. mapping_note records these technical associations without changing approved paragraphs."
+    },
+    {
+      "positions": [
+        258
+      ],
+      "type": "replacement_slot_requires_review",
+      "detail": "Replacement-slot association requiring explicit root review: the approved line-crackle transition has no exact local source sentence. It replaces the source555 return-of-voice acoustic transition in the same call, between the consolidated who-has-you question and the Seo-yeon instruction. The exact string occurs later at source578, but that later source is the ancestor of approved273 in its corresponding compass-call position; this plan does not mislabel the earlier transition as unchanged just because the short phrase recurs elsewhere. This is technical version ancestry for approved new wording, not a claim of text equality or a developer rewrite."
+    },
+    {
+      "positions": [
+        139
+      ],
+      "type": "existing_name_canon_and_approved_honorific",
+      "detail": "Current working source330 is already family-Canon normalized: Mrs. Jeon Seo-yeon, base cecaaa14-0648-40d4-b502-4a9dc59095ef. Historical Reader Mrs. Yoo is preserved separately. Mrs. to Ms. is explicitly present in this approved manuscript, not automatic developer normalization."
+    },
+    {
+      "positions": [],
+      "type": "outside_scene_boundary",
+      "detail": "The Raid is logically Chapter 2 in docs/novel_v2/act0.md and pass-1 Act0 inventory, while baseline export/manifest has a duplicate Chapter1 title. No adjacent Scene, Chapter title, epigraph or mapping is part of this plan."
+    },
+    {
+      "positions": [],
+      "type": "review_outcome",
+      "detail": "All selected output units and all version parents belong to this target Scene. No new content unit is required. Existing versions, omitted units and prior lineage must be preserved. Root review, especially approved moves and replacement-slot258, is required before generating or executing SQL."
+    }
+  ],
+  "plan": [
+    {
+      "position": 1,
+      "unit_id": "53d55322-1c8c-585d-b84e-3f17e3d4e4c6",
+      "body": "The first warning was a vibration nobody on the street understood.",
+      "reuse": true,
+      "previous_version_id": "aee8710f-e790-5530-b871-0b7c8346d3fe",
+      "parent_version_ids": [
+        "aee8710f-e790-5530-b871-0b7c8346d3fe"
+      ],
+      "old_positions": [
+        1
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 2,
+      "unit_id": "7ef856ad-6486-57f5-8b0f-f7ee0ca0086e",
+      "body": "At 14:17 on a Wednesday afternoon, three security cameras along the western edge of the Helios complex recorded a shiver in the central tower's lower facade. It lasted less than two seconds. Pedestrians kept walking. Traffic crossed the intersection.",
+      "reuse": false,
+      "previous_version_id": "1e73467f-102e-5821-bc6d-e91389e007dd",
+      "parent_version_ids": [
+        "1e73467f-102e-5821-bc6d-e91389e007dd",
+        "c068c701-d785-5b0f-8324-a4a6adc60f61",
+        "caf1150f-a163-5bcc-a81d-f6791218df42",
+        "fe4265cc-aadb-5399-9526-7668b009f660"
+      ],
+      "old_positions": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 3,
+      "unit_id": "881c65b3-0d4a-5be5-b600-e0aab24726d6",
+      "body": "Inside the retail concourse, suspended signs stirred on their cables. A barista steadied a stack of paper cups and looked up.",
+      "reuse": false,
+      "previous_version_id": "6e53d75a-0d30-5d73-a114-d920d333e165",
+      "parent_version_ids": [
+        "6e53d75a-0d30-5d73-a114-d920d333e165"
+      ],
+      "old_positions": [
+        6
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 4,
+      "unit_id": "31647f86-e6bf-59bc-bb3e-762f4c3a17b9",
+      "body": "The vibration stopped.",
+      "reuse": true,
+      "previous_version_id": "d4d76ca2-ebc3-5614-b130-ca58fc257ff3",
+      "parent_version_ids": [
+        "d4d76ca2-ebc3-5614-b130-ca58fc257ff3"
+      ],
+      "old_positions": [
+        7
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 5,
+      "unit_id": "a3ebe739-24fb-598b-b523-0d2ff2f1d0f7",
+      "body": "Thirty-one seconds later, one of the tower's lower transfer levels failed. A deep metallic report traveled through the structure, followed by shorter impacts descending through it.",
+      "reuse": false,
+      "previous_version_id": "cc145528-1e35-5e24-b56e-d34c30782253",
+      "parent_version_ids": [
+        "cc145528-1e35-5e24-b56e-d34c30782253",
+        "076bd8ed-9158-566f-a46b-79908ec088eb"
+      ],
+      "old_positions": [
+        8,
+        11
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 6,
+      "unit_id": "115e428b-ca95-5d98-853b-1576ec93cfb7",
+      "body": "The tower moved.",
+      "reuse": true,
+      "previous_version_id": "1eb60d14-62df-595a-a3dc-cc2a05f9331d",
+      "parent_version_ids": [
+        "1eb60d14-62df-595a-a3dc-cc2a05f9331d"
+      ],
+      "old_positions": [
+        12
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 7,
+      "unit_id": "8e6e5bda-6b4c-58a0-b2d0-245c57eda731",
+      "body": "Then the city began to run.",
+      "reuse": true,
+      "previous_version_id": "4edcf0bf-9113-51c1-9b9f-9f47daffd984",
+      "parent_version_ids": [
+        "4edcf0bf-9113-51c1-9b9f-9f47daffd984"
+      ],
+      "old_positions": [
+        13
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 8,
+      "unit_id": "2441cad9-ca1f-52e2-bd7a-c36197884305",
+      "body": "Ian was in physics class when thirty identical emergency alarms cut across the teacher's voice.",
+      "reuse": false,
+      "previous_version_id": "27450ddf-5f1c-5f68-ac11-2323fe667189",
+      "parent_version_ids": [
+        "27450ddf-5f1c-5f68-ac11-2323fe667189",
+        "45169cf3-1373-5aca-b6eb-c1359b9a3fac"
+      ],
+      "old_positions": [
+        14,
+        15
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 9,
+      "unit_id": "df9b6182-339c-58b2-9060-ef0016df5853",
+      "body": "\"Phones down.\"",
+      "reuse": true,
+      "previous_version_id": "5358aa7d-452c-5b07-9d7e-2906f0717b96",
+      "parent_version_ids": [
+        "5358aa7d-452c-5b07-9d7e-2906f0717b96"
+      ],
+      "old_positions": [
+        18
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 10,
+      "unit_id": "1e08c47c-ad3b-5e04-8659-235efe110a4f",
+      "body": "Nobody listened.",
+      "reuse": true,
+      "previous_version_id": "ec1613a4-a7fd-521e-9954-112465d6f1ff",
+      "parent_version_ids": [
+        "ec1613a4-a7fd-521e-9954-112465d6f1ff"
+      ],
+      "old_positions": [
+        19
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 11,
+      "unit_id": "d04982f6-23b6-5584-a336-bc24544ae9f1",
+      "body": "EMERGENCY SAFETY ALERT",
+      "reuse": true,
+      "previous_version_id": "5eb38446-0026-595e-ade5-675d4a6d81f0",
+      "parent_version_ids": [
+        "5eb38446-0026-595e-ade5-675d4a6d81f0"
+      ],
+      "old_positions": [
+        21
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 12,
+      "unit_id": "eebda46e-01f6-5ab8-91c4-3a260a41d697",
+      "body": "STRUCTURAL INCIDENT — GANGNAM DISTRICT",
+      "reuse": true,
+      "previous_version_id": "6bd30c12-caae-5116-959c-283142f233a0",
+      "parent_version_ids": [
+        "6bd30c12-caae-5116-959c-283142f233a0"
+      ],
+      "old_positions": [
+        22
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 13,
+      "unit_id": "3248bba8-d82b-5f5b-b175-cfee05ac5975",
+      "body": "AVOID HELIOS REDEVELOPMENT AREA",
+      "reuse": true,
+      "previous_version_id": "09ce2715-35e0-5d96-9506-2e51cfa330ca",
+      "parent_version_ids": [
+        "09ce2715-35e0-5d96-9506-2e51cfa330ca"
+      ],
+      "old_positions": [
+        23
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 14,
+      "unit_id": "c7a9fa02-70c2-5ddd-9495-014f922f63f3",
+      "body": "For a second, the name meant nothing. Then Ian stood so quickly his chair struck the desk behind him.",
+      "reuse": false,
+      "previous_version_id": "d3b39ae1-57d0-536d-8b5a-3c25d936728b",
+      "parent_version_ids": [
+        "d3b39ae1-57d0-536d-8b5a-3c25d936728b",
+        "562504f8-af85-5893-951d-7d6b84282ebd",
+        "fe02e1d8-7ad5-5fb2-bd4f-709d5e9dc569"
+      ],
+      "old_positions": [
+        24,
+        25,
+        26
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 15,
+      "unit_id": "d971d302-634d-54f7-833b-ce98414b0e87",
+      "body": "\"Ian.\"",
+      "reuse": true,
+      "previous_version_id": "b3c33ef0-40fd-5d97-a30d-988b246375bb",
+      "parent_version_ids": [
+        "b3c33ef0-40fd-5d97-a30d-988b246375bb"
+      ],
+      "old_positions": [
+        28
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 16,
+      "unit_id": "4233a50c-d374-5f65-a242-902564a21bee",
+      "body": "He was already calling his father. Three rings. No answer. He tried again before calling his mother.",
+      "reuse": false,
+      "previous_version_id": "29bd730d-6edf-596d-b461-3d225ed7b031",
+      "parent_version_ids": [
+        "29bd730d-6edf-596d-b461-3d225ed7b031",
+        "5e77c3ce-a326-593e-b35b-fe98202d4e77",
+        "54a65807-f5ee-5cbe-b24d-0bea1b11446c",
+        "3cc2eacc-2d17-5675-89ba-a9ff854a8622",
+        "94a79218-4b83-563d-ae1e-ebe5c5e8e574",
+        "9b271ddb-8915-5086-81fd-f1e12d98ccb1",
+        "08718951-b570-5416-8718-5794fd9b8db8",
+        "6a55abb5-6f07-5cab-bad1-de0195e1f474",
+        "eb387f11-05dc-541a-bbac-a6ba6bbfa8c5"
+      ],
+      "old_positions": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 17,
+      "unit_id": "23d7a346-2e02-5622-8614-0a30aef33989",
+      "body": "Seo-yeon answered on the second ring.",
+      "reuse": true,
+      "previous_version_id": "7d125b73-bcbf-510d-8b9e-2243c7c5b49d",
+      "parent_version_ids": [
+        "7d125b73-bcbf-510d-8b9e-2243c7c5b49d"
+      ],
+      "old_positions": [
+        38
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 18,
+      "unit_id": "3b2361f8-1832-5687-8131-f5250093856f",
+      "body": "\"Where's Appa?\"",
+      "reuse": true,
+      "previous_version_id": "9c9039d3-1ff6-5a64-b27c-64a55015f022",
+      "parent_version_ids": [
+        "9c9039d3-1ff6-5a64-b27c-64a55015f022"
+      ],
+      "old_positions": [
+        40
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 19,
+      "unit_id": "207ae954-461a-5b1a-9445-cf10eeafd750",
+      "body": "The pause lasted too long.",
+      "reuse": false,
+      "previous_version_id": "f970db51-450d-5114-8d36-d4c7dd8bfd7f",
+      "parent_version_ids": [
+        "f970db51-450d-5114-8d36-d4c7dd8bfd7f",
+        "3b14f0c4-3723-5388-96ff-b875116359ab"
+      ],
+      "old_positions": [
+        41,
+        42
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 20,
+      "unit_id": "6f3ef021-69dc-515b-a5b0-772fe4547078",
+      "body": "\"I'm calling him.\"",
+      "reuse": true,
+      "previous_version_id": "e279e77d-7a3c-5e12-829d-f854857772a7",
+      "parent_version_ids": [
+        "e279e77d-7a3c-5e12-829d-f854857772a7"
+      ],
+      "old_positions": [
+        43
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 21,
+      "unit_id": "f0c4d6e3-cd90-5bed-8a96-74b665b92a65",
+      "body": "\"He isn't answering.\"",
+      "reuse": true,
+      "previous_version_id": "e4e12035-fb38-5e26-a72f-cada0363da31",
+      "parent_version_ids": [
+        "e4e12035-fb38-5e26-a72f-cada0363da31"
+      ],
+      "old_positions": [
+        44
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 22,
+      "unit_id": "b3e67ed5-9948-5c3d-83c3-36e39b6d8c55",
+      "body": "\"I know.\"",
+      "reuse": true,
+      "previous_version_id": "0c4c6171-8400-5aa6-9d0c-1044b40c0080",
+      "parent_version_ids": [
+        "0c4c6171-8400-5aa6-9d0c-1044b40c0080"
+      ],
+      "old_positions": [
+        45
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 23,
+      "unit_id": "cde6910c-136b-5d82-8b05-c421b9e76508",
+      "body": "Ian knew that voice. She used it when shipments vanished between ports and everyone else started guessing.",
+      "reuse": false,
+      "previous_version_id": "bcd94d1e-ec96-5da2-b690-1f948bbdce0b",
+      "parent_version_ids": [
+        "bcd94d1e-ec96-5da2-b690-1f948bbdce0b"
+      ],
+      "old_positions": [
+        49
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 24,
+      "unit_id": "ad8f400b-364b-5897-830a-bb5eec8c9df9",
+      "body": "\"Are you at school?\"",
+      "reuse": true,
+      "previous_version_id": "0e075d45-59ea-502e-a459-964245f5f7f9",
+      "parent_version_ids": [
+        "0e075d45-59ea-502e-a459-964245f5f7f9"
+      ],
+      "old_positions": [
+        50
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 25,
+      "unit_id": "466ba229-8407-5c9d-9219-3b63dedec1ff",
+      "body": "\"Yes.\"",
+      "reuse": true,
+      "previous_version_id": "4b68fa9a-1527-50f5-a5c7-4dbf590f9433",
+      "parent_version_ids": [
+        "4b68fa9a-1527-50f5-a5c7-4dbf590f9433"
+      ],
+      "old_positions": [
+        51
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 26,
+      "unit_id": "50486b91-d1d3-5169-b4b8-bd227b179f24",
+      "body": "\"Stay there.\"",
+      "reuse": true,
+      "previous_version_id": "12b3a2d4-0e4d-5bea-b0dc-efafdc500be4",
+      "parent_version_ids": [
+        "12b3a2d4-0e4d-5bea-b0dc-efafdc500be4"
+      ],
+      "old_positions": [
+        52
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 27,
+      "unit_id": "4521b2dc-d018-52df-aba9-927d75f106b8",
+      "body": "\"Umma—\"",
+      "reuse": true,
+      "previous_version_id": "d63297dd-3b81-5877-988b-2b28b933c62c",
+      "parent_version_ids": [
+        "d63297dd-3b81-5877-988b-2b28b933c62c"
+      ],
+      "old_positions": [
+        53
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 28,
+      "unit_id": "ca862044-bb70-5747-ad2c-582771037568",
+      "body": "\"Stay there.\"",
+      "reuse": true,
+      "previous_version_id": "ce66165f-26f7-51c4-bb40-a885352c5a6c",
+      "parent_version_ids": [
+        "ce66165f-26f7-51c4-bb40-a885352c5a6c"
+      ],
+      "old_positions": [
+        54
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 29,
+      "unit_id": "3f5f391b-2850-55dc-9589-035a31e8c61f",
+      "body": "Around him, students were watching live video. On one screen, Helios rose behind buses and emergency vehicles. Gray dust rolled across the avenue. People ran toward the shaking camera until the tower disappeared.",
+      "reuse": false,
+      "previous_version_id": "0fba2dc6-f831-5289-b33b-c22c0f30f9ba",
+      "parent_version_ids": [
+        "0fba2dc6-f831-5289-b33b-c22c0f30f9ba",
+        "78ae171e-cd36-5c53-869f-0aae79194f6c",
+        "470bee27-f57c-5500-8849-073ec66a9f8e",
+        "efd2f424-24a4-540f-b0c5-75f7ecb59f99",
+        "29e6ed92-0618-5356-b8d2-6fa7862ade1f",
+        "3e911305-950c-55e2-a05d-e986c466be02"
+      ],
+      "old_positions": [
+        57,
+        59,
+        62,
+        63,
+        64,
+        65
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 30,
+      "unit_id": "07b6e614-6ecd-5718-b5db-2b6bba0983bf",
+      "body": "Ian moved closer. Someone asked what had happened. Another student refreshed a news feed.",
+      "reuse": false,
+      "previous_version_id": "bf58bd14-9bc5-5bed-a807-5a8a7204ac6c",
+      "parent_version_ids": [
+        "bf58bd14-9bc5-5bed-a807-5a8a7204ac6c",
+        "21bcb70a-74bf-515b-abdb-b978a47eb753",
+        "8646890d-c0a8-5400-89ce-98383cdff77d"
+      ],
+      "old_positions": [
+        66,
+        67,
+        69
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 31,
+      "unit_id": "dc11eb3d-bace-54e2-8709-7f63c4d8fe43",
+      "body": "PARTIAL COLLAPSE AT HELIOS COMPLEX — CASUALTIES FEARED",
+      "reuse": true,
+      "previous_version_id": "fd0c2aaa-99cb-5437-b51f-a31d4a6c31f7",
+      "parent_version_ids": [
+        "fd0c2aaa-99cb-5437-b51f-a31d4a6c31f7"
+      ],
+      "old_positions": [
+        71
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 32,
+      "unit_id": "e54217e6-a6c5-5fa2-b6d8-8209d45a2646",
+      "body": "Ian called his father again. The ringing continued against the voices from the other phones. No answer.",
+      "reuse": false,
+      "previous_version_id": "d244bfdd-901e-55e4-85ac-9859e2bf737d",
+      "parent_version_ids": [
+        "d244bfdd-901e-55e4-85ac-9859e2bf737d",
+        "912232df-a212-5f98-9d36-425f493fc8c4"
+      ],
+      "old_positions": [
+        72,
+        73
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 33,
+      "unit_id": "da76dfd9-6ebb-53a8-a9f0-33ab55a30f75",
+      "body": "The teacher stepped toward him.",
+      "reuse": true,
+      "previous_version_id": "655bfa62-240e-5972-a2fd-ffc454b2837d",
+      "parent_version_ids": [
+        "655bfa62-240e-5972-a2fd-ffc454b2837d"
+      ],
+      "old_positions": [
+        74
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 34,
+      "unit_id": "100758d5-d6cd-5218-89a0-31f7b651ec03",
+      "body": "\"You need to sit down.\"",
+      "reuse": true,
+      "previous_version_id": "09f016b9-85dd-5274-b24c-48ee880efbb5",
+      "parent_version_ids": [
+        "09f016b9-85dd-5274-b24c-48ee880efbb5"
+      ],
+      "old_positions": [
+        75
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 35,
+      "unit_id": "a2af24c2-a9db-565d-97dc-5a6f22e42158",
+      "body": "The tower emerged from the dust. Still standing. But several floors above the podium no longer aligned with the vertical grid. The lower western facade had folded inward. One corner appeared to have dropped farther than the others.",
+      "reuse": false,
+      "previous_version_id": "edd4dad8-dfe0-574c-a866-7556bc61ef45",
+      "parent_version_ids": [
+        "edd4dad8-dfe0-574c-a866-7556bc61ef45",
+        "31c08f87-bbd8-5df8-9dc4-5f16b2a29a78",
+        "0124dd89-e61b-5670-8ad6-447305c9f2aa"
+      ],
+      "old_positions": [
+        77,
+        78,
+        80
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 36,
+      "unit_id": "6dceb217-d58d-5a5f-883c-3051d93e521f",
+      "body": "Ian had seen that load path on the dining table.",
+      "reuse": false,
+      "previous_version_id": "2af14af8-0add-5050-8419-23678741239d",
+      "parent_version_ids": [
+        "2af14af8-0add-5050-8419-23678741239d"
+      ],
+      "old_positions": [
+        82
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 37,
+      "unit_id": "eef6d87c-3324-5227-94cb-59966259a7e7",
+      "body": "He knew the drawing.",
+      "reuse": true,
+      "previous_version_id": "e65c259d-bc32-5eaf-82ec-d369cc83d448",
+      "parent_version_ids": [
+        "e65c259d-bc32-5eaf-82ec-d369cc83d448"
+      ],
+      "old_positions": [
+        83
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 38,
+      "unit_id": "2d639bf1-5dd8-5cdf-906c-3e7bd3632614",
+      "body": "Not the building.",
+      "reuse": true,
+      "previous_version_id": "ab018663-c74e-5cc3-9a78-aa45e6c6a952",
+      "parent_version_ids": [
+        "ab018663-c74e-5cc3-9a78-aa45e6c6a952"
+      ],
+      "old_positions": [
+        84
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 39,
+      "unit_id": "72eb53f7-edb7-5fd9-8270-8c4bfb519df9",
+      "body": "The drawing.",
+      "reuse": true,
+      "previous_version_id": "26fd01c7-7640-56ae-8914-95b6e7d85ff8",
+      "parent_version_ids": [
+        "26fd01c7-7640-56ae-8914-95b6e7d85ff8"
+      ],
+      "old_positions": [
+        85
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 40,
+      "unit_id": "8091e714-d3fc-57c5-949d-fa262e76520b",
+      "body": "His father had traced the columns with one finger.",
+      "reuse": false,
+      "previous_version_id": "d242b6f0-22b3-5cbc-9f66-894c5dfeaff6",
+      "parent_version_ids": [
+        "d242b6f0-22b3-5cbc-9f66-894c5dfeaff6"
+      ],
+      "old_positions": [
+        86
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 41,
+      "unit_id": "848a13f9-a6f2-566d-975b-abffb14e0957",
+      "body": "The line disappears because the load changes path.",
+      "reuse": true,
+      "previous_version_id": "e1372410-33ca-55e8-bd3e-676e02fcb2e1",
+      "parent_version_ids": [
+        "e1372410-33ca-55e8-bd3e-676e02fcb2e1"
+      ],
+      "old_positions": [
+        87
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 42,
+      "unit_id": "30512f4f-a366-5985-9515-a70f73a7c701",
+      "body": "Ian enlarged the image. The visible damage did not seem to be where he remembered the weakest part of the argument.",
+      "reuse": false,
+      "previous_version_id": "f1c89665-ac98-5324-8b9f-8b0dbcc342ac",
+      "parent_version_ids": [
+        "f1c89665-ac98-5324-8b9f-8b0dbcc342ac",
+        "52da96a9-fd1e-5c22-adc2-7e47c62070b7"
+      ],
+      "old_positions": [
+        88,
+        89
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 43,
+      "unit_id": "d1ff9f56-d522-5d8f-9571-d65236ba2a96",
+      "body": "At least, he did not think it was.",
+      "reuse": true,
+      "previous_version_id": "eaebfded-b40f-5ad6-9442-97032cbd4077",
+      "parent_version_ids": [
+        "eaebfded-b40f-5ad6-9442-97032cbd4077"
+      ],
+      "old_positions": [
+        90
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 44,
+      "unit_id": "ef53c88b-708b-54f9-acf1-ff4bafc9d700",
+      "body": "Seo-yeon arrived nineteen minutes later. She stopped half across the curb, and Ian climbed in before she could tell him to hurry.",
+      "reuse": false,
+      "previous_version_id": "1d2df292-39e2-5fde-8213-fb33f63aa632",
+      "parent_version_ids": [
+        "1d2df292-39e2-5fde-8213-fb33f63aa632",
+        "31c2def1-683a-56cb-b3b9-d29811ffda63",
+        "265a79e1-ce22-5f0d-8fbd-74bb16c195d4"
+      ],
+      "old_positions": [
+        93,
+        95,
+        96
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 45,
+      "unit_id": "2fa44f4e-d415-554e-9313-187fda8c437e",
+      "body": "\"Hospital?\"",
+      "reuse": true,
+      "previous_version_id": "54c724d1-ec90-5d5d-880d-54d46d428641",
+      "parent_version_ids": [
+        "54c724d1-ec90-5d5d-880d-54d46d428641"
+      ],
+      "old_positions": [
+        97
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 46,
+      "unit_id": "5bcac3fb-5a52-577d-9969-9338aae83abb",
+      "body": "\"No.\"",
+      "reuse": true,
+      "previous_version_id": "47198198-64d7-5efd-82a4-17754f736fc2",
+      "parent_version_ids": [
+        "47198198-64d7-5efd-82a4-17754f736fc2"
+      ],
+      "old_positions": [
+        98
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 47,
+      "unit_id": "cc69686b-5983-52bb-abac-58ef84835187",
+      "body": "\"Helios?\"",
+      "reuse": true,
+      "previous_version_id": "3704b2fd-9eab-51eb-86bd-e2c6e1285dfa",
+      "parent_version_ids": [
+        "3704b2fd-9eab-51eb-86bd-e2c6e1285dfa"
+      ],
+      "old_positions": [
+        99
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 48,
+      "unit_id": "a4b9c6c0-fa69-538b-a166-5c8ec5a29096",
+      "body": "\"Home. I need his files.\"",
+      "reuse": false,
+      "previous_version_id": "19d0f214-93d5-542b-ab5d-f45f3008d627",
+      "parent_version_ids": [
+        "19d0f214-93d5-542b-ab5d-f45f3008d627",
+        "9930d3eb-aed8-5146-8093-fc0e503f314b"
+      ],
+      "old_positions": [
+        102,
+        105
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 49,
+      "unit_id": "371b76cf-9fd9-53da-b5d6-04dff56b4123",
+      "body": "\"The building collapsed.\"",
+      "reuse": true,
+      "previous_version_id": "9309edc9-adfc-507a-a9dc-e458e5948ccb",
+      "parent_version_ids": [
+        "9309edc9-adfc-507a-a9dc-e458e5948ccb"
+      ],
+      "old_positions": [
+        107
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 50,
+      "unit_id": "6eca9869-51b2-5495-bb42-0ecf09746791",
+      "body": "\"I know.\"",
+      "reuse": true,
+      "previous_version_id": "23f9c98d-aab3-5ec4-80e6-6c3caa4dcff9",
+      "parent_version_ids": [
+        "23f9c98d-aab3-5ec4-80e6-6c3caa4dcff9"
+      ],
+      "old_positions": [
+        108
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 51,
+      "unit_id": "f3882af0-6e60-545e-b290-73ab72212697",
+      "body": "\"Then why aren't we going there?\"",
+      "reuse": false,
+      "previous_version_id": "ee8c3216-2064-52a4-9013-40fdef1aacbe",
+      "parent_version_ids": [
+        "ee8c3216-2064-52a4-9013-40fdef1aacbe"
+      ],
+      "old_positions": [
+        109
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 52,
+      "unit_id": "c280f31d-f795-5122-921b-9c107e716081",
+      "body": "\"He was supposed to go this morning.\"",
+      "reuse": false,
+      "previous_version_id": "7d52af87-82fb-5941-832e-901a3b75c11a",
+      "parent_version_ids": [
+        "7d52af87-82fb-5941-832e-901a3b75c11a",
+        "7db62f15-09c8-5b65-82ad-d8f9470ddc21"
+      ],
+      "old_positions": [
+        110,
+        114
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved dialogue recasts the prior definitive-response slot (source110) using the scheduled-visit qualification from source114; source114 moves before the intervening Ian reaction. This records version ancestry, not an additional text change."
+    },
+    {
+      "position": 53,
+      "unit_id": "b43e9db7-2308-5c08-8b87-3b957240367d",
+      "body": "Ian turned toward her.",
+      "reuse": false,
+      "previous_version_id": "824111f1-bb48-5d00-89b6-b1b47b56ad5d",
+      "parent_version_ids": [
+        "824111f1-bb48-5d00-89b6-b1b47b56ad5d"
+      ],
+      "old_positions": [
+        111
+      ],
+      "change_type": "rewrite",
+      "mapping_note": "The approved physical reaction replaces the existing Ian reaction at source111; retain that source unit after the consolidated response."
+    },
+    {
+      "position": 54,
+      "unit_id": "a3409cbb-8e2d-5707-a219-39a07e344be0",
+      "body": "\"Supposed to?\"",
+      "reuse": true,
+      "previous_version_id": "584a78d8-c109-5b30-8e2c-3679b490e814",
+      "parent_version_ids": [
+        "584a78d8-c109-5b30-8e2c-3679b490e814"
+      ],
+      "old_positions": [
+        115
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 55,
+      "unit_id": "18df0a25-e596-5301-90a1-9900edae2239",
+      "body": "\"That's what he told me. But his office called. They said two government investigators took him before lunch.\"",
+      "reuse": false,
+      "previous_version_id": "75a19eb3-999c-576f-8110-999d7d7dc501",
+      "parent_version_ids": [
+        "75a19eb3-999c-576f-8110-999d7d7dc501",
+        "5e7bea94-9f01-5b08-ae32-3ca739ee5881",
+        "bdd9ff09-7418-581c-b97d-c95e2d15d42b"
+      ],
+      "old_positions": [
+        118,
+        123,
+        125
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 56,
+      "unit_id": "d2bf731e-8b2e-51b5-956a-e890910c0668",
+      "body": "For a moment the image of his father inside the tower loosened its hold. Ian waited for her to tell him where to put it instead. She kept her eyes on the road.",
+      "reuse": false,
+      "previous_version_id": "ed668ce7-de42-5a39-9804-2e9f05b887e2",
+      "parent_version_ids": [
+        "16dae63c-40dc-557d-b901-4c593d78f2f6",
+        "ed668ce7-de42-5a39-9804-2e9f05b887e2"
+      ],
+      "old_positions": [
+        113,
+        124
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved paragraph combines the waiting reaction at source124 with the driving action at source113. Use source124 as the primary version slot; parent order records the earlier source action."
+    },
+    {
+      "position": 57,
+      "unit_id": "239c5657-b9f3-5401-b64c-67b0a3646b75",
+      "body": "Traffic lights changed. A delivery scooter passed between lanes. Beneath a bus shelter, a woman held a red umbrella. Ian would remember how much of the city had continued normally.",
+      "reuse": false,
+      "previous_version_id": "79750502-1d52-5c90-b2cd-c2f883dabddc",
+      "parent_version_ids": [
+        "79750502-1d52-5c90-b2cd-c2f883dabddc",
+        "33667365-b133-532d-aa13-4291d9cbe196",
+        "53ebbfc8-3630-537f-ac6e-ac4ffc1bf90d",
+        "c00a7a15-59b1-52f3-a4e9-edc3afa93f0d",
+        "2731d6f8-ad8b-543f-b1d2-b5dc991590f5"
+      ],
+      "old_positions": [
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 58,
+      "unit_id": "266b1e73-3ec9-5e96-b509-c875276e3d77",
+      "body": "\"What investigators? Police?\"",
+      "reuse": false,
+      "previous_version_id": "2141c843-07fd-574d-8ea7-515139e5f518",
+      "parent_version_ids": [
+        "2141c843-07fd-574d-8ea7-515139e5f518",
+        "a346a27f-896b-5bee-b8f6-45ca176b2fa8"
+      ],
+      "old_positions": [
+        132,
+        134
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 59,
+      "unit_id": "43c9bb9f-c227-56e5-b557-934323520e1c",
+      "body": "\"They said government. They didn't know which.\"",
+      "reuse": false,
+      "previous_version_id": "dc6cb928-88fa-5a93-876a-f421757387d8",
+      "parent_version_ids": [
+        "72c7fd42-6f86-5d09-8bad-ae9f73180b62",
+        "dc6cb928-88fa-5a93-876a-f421757387d8"
+      ],
+      "old_positions": [
+        133,
+        135
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved answer merges source135 government reply with the source133 uncertainty answer; source135 is primary after the consolidated question at source132/134."
+    },
+    {
+      "position": 60,
+      "unit_id": "ad861554-b78e-5e1e-a2ee-10070f9efd3a",
+      "body": "\"Why would they take him?\"",
+      "reuse": true,
+      "previous_version_id": "0f7c2cab-5b0b-52da-a2d6-b9934b79b1a4",
+      "parent_version_ids": [
+        "0f7c2cab-5b0b-52da-a2d6-b9934b79b1a4"
+      ],
+      "old_positions": [
+        138
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 61,
+      "unit_id": "5224c6c4-9dc8-53f0-868c-59fc4694517d",
+      "body": "\"I don't know.\"",
+      "reuse": true,
+      "previous_version_id": "31c17071-131c-5d8f-835f-759d4677b10a",
+      "parent_version_ids": [
+        "31c17071-131c-5d8f-835f-759d4677b10a"
+      ],
+      "old_positions": [
+        139
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 62,
+      "unit_id": "20a94f4c-e57b-5555-b533-37fb36e47959",
+      "body": "The answer came sharply. She glanced at him.",
+      "reuse": false,
+      "previous_version_id": "7044423d-8c85-5347-b7c8-be8bdd225720",
+      "parent_version_ids": [
+        "7044423d-8c85-5347-b7c8-be8bdd225720",
+        "bade2ae7-88fd-5d4d-b3ea-87077d2d2087"
+      ],
+      "old_positions": [
+        140,
+        141
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 63,
+      "unit_id": "1ddea920-0eb9-5b0e-8016-b29b7ee878c6",
+      "body": "\"I know what I know. I don't know the rest.\"",
+      "reuse": true,
+      "previous_version_id": "eb7bb574-6c62-5b32-8694-8b95eb0f848f",
+      "parent_version_ids": [
+        "eb7bb574-6c62-5b32-8694-8b95eb0f848f"
+      ],
+      "old_positions": [
+        142
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 64,
+      "unit_id": "39d2984e-71e7-51b5-b9ea-716bfc148798",
+      "body": "\"When?\"",
+      "reuse": false,
+      "previous_version_id": "f513445e-136b-5ab5-b978-6779e6d01228",
+      "parent_version_ids": [
+        "f513445e-136b-5ab5-b978-6779e6d01228"
+      ],
+      "old_positions": [
+        145
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 65,
+      "unit_id": "7bc26563-ca95-54be-b87a-a04eaa93970e",
+      "body": "\"His office thinks around ten.\"",
+      "reuse": true,
+      "previous_version_id": "cbb608fa-1a20-5898-8c8c-f5cd6dd5d72e",
+      "parent_version_ids": [
+        "cbb608fa-1a20-5898-8c8c-f5cd6dd5d72e"
+      ],
+      "old_positions": [
+        146
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 66,
+      "unit_id": "36200abf-9609-5f04-83fb-d5ef389bacff",
+      "body": "The dashboard clock read 14:44.",
+      "reuse": false,
+      "previous_version_id": "7ca47c6b-e508-5d0f-84ba-64eabb40b297",
+      "parent_version_ids": [
+        "7ca47c6b-e508-5d0f-84ba-64eabb40b297",
+        "fa76a347-3553-5c71-b9b5-36c3c7f39ca9"
+      ],
+      "old_positions": [
+        147,
+        148
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 67,
+      "unit_id": "8e427bc1-3094-5438-9ca7-7c995f8683b8",
+      "body": "\"Four hours before the collapse.\"",
+      "reuse": false,
+      "previous_version_id": "80503606-4068-5536-8505-cafcef4b4608",
+      "parent_version_ids": [
+        "80503606-4068-5536-8505-cafcef4b4608"
+      ],
+      "old_positions": [
+        150
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 68,
+      "unit_id": "899a5916-c884-57f7-a045-1697ee7c3402",
+      "body": "Seo-yeon gripped the steering wheel.",
+      "reuse": false,
+      "previous_version_id": "3a6a6bd6-bcaf-5e04-a284-d7c5c5ab8e13",
+      "parent_version_ids": [
+        "a84385a6-ab4e-5c68-a4fd-2218bb2579f9",
+        "3a6a6bd6-bcaf-5e04-a284-d7c5c5ab8e13"
+      ],
+      "old_positions": [
+        122,
+        151
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved steering-wheel action reuses source122 gesture material in the later response slot source151. This cross-position consolidation is version ancestry, not another editorial change."
+    },
+    {
+      "position": 69,
+      "unit_id": "020efe1f-6369-5ffa-bb70-fb975ef8713f",
+      "body": "\"I heard you.\"",
+      "reuse": true,
+      "previous_version_id": "71b8d371-52e1-5b35-ae11-ee33adf12f4a",
+      "parent_version_ids": [
+        "71b8d371-52e1-5b35-ae11-ee33adf12f4a"
+      ],
+      "old_positions": [
+        154
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 70,
+      "unit_id": "6e5d577d-d201-568c-bee0-0f91c22b7eba",
+      "body": "\"Then why—\"",
+      "reuse": true,
+      "previous_version_id": "7462ddab-18a8-5d06-bf3b-75b1a858d7be",
+      "parent_version_ids": [
+        "7462ddab-18a8-5d06-bf3b-75b1a858d7be"
+      ],
+      "old_positions": [
+        157
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 71,
+      "unit_id": "760f2709-33ce-57d7-800a-d06eb2c8e72e",
+      "body": "\"I don't know.\"",
+      "reuse": true,
+      "previous_version_id": "565143df-5290-5352-b144-59a8881c65a4",
+      "parent_version_ids": [
+        "565143df-5290-5352-b144-59a8881c65a4"
+      ],
+      "old_positions": [
+        158
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 72,
+      "unit_id": "a7b585eb-2493-5799-8d86-58ec86d3f22f",
+      "body": "His father's unanswered calls filled the phone screen.",
+      "reuse": false,
+      "previous_version_id": "1a4e804c-241e-5a05-99c4-7810055b8e7a",
+      "parent_version_ids": [
+        "1a4e804c-241e-5a05-99c4-7810055b8e7a"
+      ],
+      "old_positions": [
+        162
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 73,
+      "unit_id": "8b93e4d7-dfed-54b5-9d47-a75409020a89",
+      "body": "At home, the dining table was empty. No tracing paper. No structural plans. No laptop.",
+      "reuse": false,
+      "previous_version_id": "ad7a4527-d76f-5520-8f57-54f62edb08f1",
+      "parent_version_ids": [
+        "ad7a4527-d76f-5520-8f57-54f62edb08f1",
+        "0b7e9b94-1e06-5f02-be03-3e157d192ee9",
+        "0d17527e-2545-5877-99e7-47ad6bf68019",
+        "5dc37ef1-f44e-53b1-8030-fae456f7629b"
+      ],
+      "old_positions": [
+        163,
+        164,
+        165,
+        166
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 74,
+      "unit_id": "375030bc-9237-54f9-9b04-c6d0691a9547",
+      "body": "Seo-yeon walked past it without putting down her bag. Ian followed her into the study.",
+      "reuse": false,
+      "previous_version_id": "a2622a4b-4cfb-5a6f-84c2-16f0cd5d857c",
+      "parent_version_ids": [
+        "a2622a4b-4cfb-5a6f-84c2-16f0cd5d857c",
+        "b8e43bba-68ee-5e1c-ac70-32a976a3054e"
+      ],
+      "old_positions": [
+        167,
+        168
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 75,
+      "unit_id": "4a00d185-9149-596c-ba60-ed561109d1dd",
+      "body": "The room looked wrong before he understood why. A shelf stood open, a drawer not quite closed. The notebooks had not been thrown aside. They had been moved just far enough for him to notice. His father aligned things. Another person might have found nothing unusual.",
+      "reuse": false,
+      "previous_version_id": "e0e8d099-4d12-5ed4-a285-f8b2d5824fa2",
+      "parent_version_ids": [
+        "e0e8d099-4d12-5ed4-a285-f8b2d5824fa2",
+        "a1784774-3b05-5502-84db-62f6d33a34b8",
+        "7f1f198b-e782-547b-802e-2214630056ae",
+        "5f0112d2-0f01-548e-a135-05206dd22d9c",
+        "d236aef7-a0ce-5049-9c15-bdcec684b489",
+        "6b5b0a97-00c1-596a-ad4d-92db2ca5d98c",
+        "f5e4ac49-5d57-5c19-9378-47c45efdad8e",
+        "ca8657a0-6bfe-5320-9484-404c106181e8",
+        "155b180b-8588-56f6-b067-ad7d49155394"
+      ],
+      "old_positions": [
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 76,
+      "unit_id": "ad2a92c3-f8ef-52cb-9545-ccd7b67531f5",
+      "body": "It looked like a search.",
+      "reuse": false,
+      "previous_version_id": "bd43347a-8372-5789-b3c6-c13e0134aa52",
+      "parent_version_ids": [
+        "bd43347a-8372-5789-b3c6-c13e0134aa52"
+      ],
+      "old_positions": [
+        178
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 77,
+      "unit_id": "6cab8c78-0842-5cf5-8c5a-1f27b5481b01",
+      "body": "\"His work laptop is gone.\"",
+      "reuse": true,
+      "previous_version_id": "91330737-ee8b-5219-8b9a-f26df2aa76f4",
+      "parent_version_ids": [
+        "91330737-ee8b-5219-8b9a-f26df2aa76f4"
+      ],
+      "old_positions": [
+        180
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 78,
+      "unit_id": "3b230b84-8c3e-57fd-8865-133cee7bfe06",
+      "body": "\"The Helios drawings?\"",
+      "reuse": true,
+      "previous_version_id": "6d222b24-2cd9-5e21-adbd-d9b70974e945",
+      "parent_version_ids": [
+        "6d222b24-2cd9-5e21-adbd-d9b70974e945"
+      ],
+      "old_positions": [
+        182
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 79,
+      "unit_id": "7879a108-82f2-5e40-987b-9923bcb51e6d",
+      "body": "\"Gone.\"",
+      "reuse": true,
+      "previous_version_id": "054a996a-6dd7-564d-800b-20adb0428fa3",
+      "parent_version_ids": [
+        "054a996a-6dd7-564d-800b-20adb0428fa3"
+      ],
+      "old_positions": [
+        183
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 80,
+      "unit_id": "d37beece-5605-5f12-973f-d9a9498c97c6",
+      "body": "\"They were here.\"",
+      "reuse": true,
+      "previous_version_id": "efeb108a-10c5-5300-947a-a057b1214108",
+      "parent_version_ids": [
+        "efeb108a-10c5-5300-947a-a057b1214108"
+      ],
+      "old_positions": [
+        184
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 81,
+      "unit_id": "76905fde-c6de-5079-ae74-b355b917b72f",
+      "body": "\"I know.\"",
+      "reuse": true,
+      "previous_version_id": "2477d3e6-f6c4-5961-800d-29c7efd52cab",
+      "parent_version_ids": [
+        "2477d3e6-f6c4-5961-800d-29c7efd52cab"
+      ],
+      "old_positions": [
+        185
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 82,
+      "unit_id": "25ce8978-614a-5eea-8dc5-1ee017e343b7",
+      "body": "She checked the fireproof cabinet beneath the desk. Unlocked. Empty.",
+      "reuse": false,
+      "previous_version_id": "b7a7d5c7-67cc-5219-867d-75be14170c18",
+      "parent_version_ids": [
+        "b7a7d5c7-67cc-5219-867d-75be14170c18",
+        "969908aa-d3aa-5e69-8e82-4091a59a41d7",
+        "99f82328-048e-5215-8011-5ffea820111d"
+      ],
+      "old_positions": [
+        186,
+        187,
+        188
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 83,
+      "unit_id": "61ce2eac-c8d2-543f-9abc-c42c2dfc39bb",
+      "body": "\"Did they come here too?\"",
+      "reuse": true,
+      "previous_version_id": "52ff24fe-5c09-5f5d-90b4-844d4e5c8e24",
+      "parent_version_ids": [
+        "52ff24fe-5c09-5f5d-90b4-844d4e5c8e24"
+      ],
+      "old_positions": [
+        190
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 84,
+      "unit_id": "28e570a6-bcf1-59ed-9d8c-8470228ccca7",
+      "body": "Seo-yeon examined the apartment door.",
+      "reuse": false,
+      "previous_version_id": "7260ea24-3536-58b7-a001-72ee2b815a84",
+      "parent_version_ids": [
+        "7260ea24-3536-58b7-a001-72ee2b815a84",
+        "996c713f-dcf5-5204-8ced-85f1d514f216"
+      ],
+      "old_positions": [
+        191,
+        192
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 85,
+      "unit_id": "d860d3cc-2633-507a-898a-6b0915a2fdac",
+      "body": "\"No damage.\"",
+      "reuse": true,
+      "previous_version_id": "2d48f468-011a-5b96-ab1e-4f9d4ac6572e",
+      "parent_version_ids": [
+        "2d48f468-011a-5b96-ab1e-4f9d4ac6572e"
+      ],
+      "old_positions": [
+        193
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 86,
+      "unit_id": "2643b62c-e3f5-53b7-ada8-2cae39e86dab",
+      "body": "\"They had a key?\"",
+      "reuse": true,
+      "previous_version_id": "1079a5eb-23c3-5125-a5f4-4342250550c1",
+      "parent_version_ids": [
+        "1079a5eb-23c3-5125-a5f4-4342250550c1"
+      ],
+      "old_positions": [
+        194
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 87,
+      "unit_id": "3502a1d8-6ee3-5a85-8d53-79c5a7d31a83",
+      "body": "\"Or I left it unlocked.\"",
+      "reuse": true,
+      "previous_version_id": "83c48da5-b13d-5162-a68c-369a8b6d8e5a",
+      "parent_version_ids": [
+        "83c48da5-b13d-5162-a68c-369a8b6d8e5a"
+      ],
+      "old_positions": [
+        195
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 88,
+      "unit_id": "d6263d99-f288-52bb-890b-a0673a8ad04d",
+      "body": "\"You never leave it unlocked.\"",
+      "reuse": true,
+      "previous_version_id": "8d6248ed-4d4d-552f-9489-3c03f4996135",
+      "parent_version_ids": [
+        "8d6248ed-4d4d-552f-9489-3c03f4996135"
+      ],
+      "old_positions": [
+        196
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 89,
+      "unit_id": "2aada91a-d7bb-5895-b825-cf609f1b4c92",
+      "body": "\"I know.\"",
+      "reuse": true,
+      "previous_version_id": "8d8c6b89-9242-51ae-9be9-bab665d4f4e3",
+      "parent_version_ids": [
+        "8d8c6b89-9242-51ae-9be9-bab665d4f4e3"
+      ],
+      "old_positions": [
+        197
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 90,
+      "unit_id": "86a5c37a-b58c-5599-aada-3eee0417ec40",
+      "body": "Nothing was broken. Ian found that worse than a room torn apart. Whoever had moved the files had left the rest of the room almost as it was.",
+      "reuse": false,
+      "previous_version_id": "c4775de8-ae23-5104-9500-443da6326131",
+      "parent_version_ids": [
+        "c4775de8-ae23-5104-9500-443da6326131",
+        "38f8a0b0-77c1-5c46-9a94-6e763316d41d",
+        "811d20da-9e16-585c-84f1-489bca415492"
+      ],
+      "old_positions": [
+        199,
+        200,
+        201
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 91,
+      "unit_id": "105d8b05-f45c-513d-8760-f2747896f9f9",
+      "body": "Seo-yeon called Ji-man's office again. Ian woke the desktop computer and entered the password he thought he knew.",
+      "reuse": false,
+      "previous_version_id": "a230cca2-fdc2-5051-a927-a6f0e96999ae",
+      "parent_version_ids": [
+        "a230cca2-fdc2-5051-a927-a6f0e96999ae",
+        "1b0e105a-2ca8-5f59-9599-5aa80191cac0",
+        "e9fc3df5-4512-5f89-a409-1dae611ac798",
+        "17309810-7f01-5437-b230-e78b91f4919f",
+        "737e1ed9-d3a2-5464-a957-b98eabff5a8c",
+        "f25d80ad-1456-5baf-8ef0-6f1a372d6017",
+        "8cfdc4ac-c7cd-5c1f-9a53-d6cc29068580"
+      ],
+      "old_positions": [
+        202,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 92,
+      "unit_id": "29a42010-77f4-52f8-a55d-0e4d6155c762",
+      "body": "It failed. So did the second attempt.",
+      "reuse": false,
+      "previous_version_id": "b32fa9e6-02c8-5ec6-8917-a7dcf106a6e7",
+      "parent_version_ids": [
+        "b32fa9e6-02c8-5ec6-8917-a7dcf106a6e7",
+        "0a3beb46-d46c-54fd-aa6f-3376926b6b62",
+        "ffa6d35a-57a2-5d41-a00f-9d34ec67cf10"
+      ],
+      "old_positions": [
+        210,
+        211,
+        212
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 93,
+      "unit_id": "93abb9ea-7303-5d40-97b2-486556125530",
+      "body": "\"Appa changed it.\"",
+      "reuse": true,
+      "previous_version_id": "6214d15c-61ae-573d-956a-4768612234bf",
+      "parent_version_ids": [
+        "6214d15c-61ae-573d-956a-4768612234bf"
+      ],
+      "old_positions": [
+        213
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 94,
+      "unit_id": "cd334b55-785e-5e0d-9ba4-39d0c1fd9585",
+      "body": "\"When?\"",
+      "reuse": true,
+      "previous_version_id": "e3c8ce83-7ca2-55f2-b98b-45d8027b68b4",
+      "parent_version_ids": [
+        "e3c8ce83-7ca2-55f2-b98b-45d8027b68b4"
+      ],
+      "old_positions": [
+        215
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 95,
+      "unit_id": "d3adf46a-a704-5ecb-9dfd-87f1bad11b0a",
+      "body": "\"I don't know.\"",
+      "reuse": true,
+      "previous_version_id": "b4fbbd09-4857-5960-a8f6-e188657d1723",
+      "parent_version_ids": [
+        "b4fbbd09-4857-5960-a8f6-e188657d1723"
+      ],
+      "old_positions": [
+        216
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 96,
+      "unit_id": "c6a8da4c-ba57-595f-966c-2476a6f4c7ca",
+      "body": "\"Try his old work phrase.\"",
+      "reuse": true,
+      "previous_version_id": "6081d4e3-b97b-5437-adb9-21c5f509eaca",
+      "parent_version_ids": [
+        "6081d4e3-b97b-5437-adb9-21c5f509eaca"
+      ],
+      "old_positions": [
+        217
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 97,
+      "unit_id": "78d40bf7-d8b3-5a65-9e1f-266de2f0bc7f",
+      "body": "That failed too. The computer locked for thirty seconds.",
+      "reuse": false,
+      "previous_version_id": "a7edc6b0-a50a-51e3-ac4d-a3f41395e496",
+      "parent_version_ids": [
+        "a7edc6b0-a50a-51e3-ac4d-a3f41395e496",
+        "17556056-bd1e-5cd9-98a8-68d05bfd8da1"
+      ],
+      "old_positions": [
+        219,
+        220
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 98,
+      "unit_id": "3320d1a5-bc9b-5a75-87b1-5144dea78bea",
+      "body": "\"Stop,\" Seo-yeon said.",
+      "reuse": false,
+      "previous_version_id": "5c58a4e9-2f05-54fe-8b06-b3707adc2718",
+      "parent_version_ids": [
+        "49cea4d3-b2be-54d4-a5a4-2cd722c6ab2f",
+        "5c58a4e9-2f05-54fe-8b06-b3707adc2718"
+      ],
+      "old_positions": [
+        222,
+        223
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 99,
+      "unit_id": "8fbcbb13-a900-55db-9128-93658c6f8214",
+      "body": "\"Why?\"",
+      "reuse": true,
+      "previous_version_id": "a3b29513-4365-5eea-9918-b0a9fa1b2703",
+      "parent_version_ids": [
+        "a3b29513-4365-5eea-9918-b0a9fa1b2703"
+      ],
+      "old_positions": [
+        224
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 100,
+      "unit_id": "f1f550ec-192b-5507-a738-8c5080ac40e1",
+      "body": "\"Because if somebody changed it remotely, I don't want you generating an access log.\"",
+      "reuse": true,
+      "previous_version_id": "b8f90515-5b81-5553-88a4-d1148a734fe3",
+      "parent_version_ids": [
+        "b8f90515-5b81-5553-88a4-d1148a734fe3"
+      ],
+      "old_positions": [
+        225
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 101,
+      "unit_id": "b1d9c916-e73e-5256-8559-fcfb181175f6",
+      "body": "She was no longer looking for a way into the machine. She was considering who might see them trying.",
+      "reuse": false,
+      "previous_version_id": "6c49529e-1c7e-5a10-9270-c8389de43a45",
+      "parent_version_ids": [
+        "6c49529e-1c7e-5a10-9270-c8389de43a45",
+        "92ed004b-9b94-5743-9aa0-19e9767b123b",
+        "61c0b8c3-c045-5a9e-a055-0d3f53eb5f7a"
+      ],
+      "old_positions": [
+        227,
+        228,
+        229
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 102,
+      "unit_id": "ebbc51ca-00bb-54c7-91de-3972c270239c",
+      "body": "An alert appeared on her phone. She turned it toward him.",
+      "reuse": false,
+      "previous_version_id": "21c7a27f-4e90-553d-aeae-495045130ca4",
+      "parent_version_ids": [
+        "21c7a27f-4e90-553d-aeae-495045130ca4",
+        "5adb53e4-40bc-55d1-93e6-8f906f9f5dcf"
+      ],
+      "old_positions": [
+        230,
+        234
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 103,
+      "unit_id": "db8ee058-8a93-5d64-8d18-cee8f648d3c1",
+      "body": "AUTHORITIES INVESTIGATING POSSIBLE EXPLOSIVE RESIDUE AT HELIOS SITE",
+      "reuse": true,
+      "previous_version_id": "9bbb45f1-a4e0-5456-b56d-c469a57524e8",
+      "parent_version_ids": [
+        "9bbb45f1-a4e0-5456-b56d-c469a57524e8"
+      ],
+      "old_positions": [
+        235
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 104,
+      "unit_id": "ca29b8ff-7111-5e3c-8e7c-bf50fbbee56a",
+      "body": "\"Explosive?\"",
+      "reuse": true,
+      "previous_version_id": "447cc1b2-f3ee-5f2b-bd1f-8cdbdf76a87a",
+      "parent_version_ids": [
+        "447cc1b2-f3ee-5f2b-bd1f-8cdbdf76a87a"
+      ],
+      "old_positions": [
+        237
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 105,
+      "unit_id": "593aa5a0-8fda-5bb4-a049-a2d3d8ed3785",
+      "body": "\"It says possible residue.\"",
+      "reuse": true,
+      "previous_version_id": "71d97eef-a3f8-5925-b82a-a8d2d9e2c713",
+      "parent_version_ids": [
+        "71d97eef-a3f8-5925-b82a-a8d2d9e2c713"
+      ],
+      "old_positions": [
+        238
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 106,
+      "unit_id": "98a8cba2-7593-5524-9f8e-cf66ee716fb2",
+      "body": "\"From what?\"",
+      "reuse": true,
+      "previous_version_id": "de0c9cc9-fc49-581e-ac0f-49bc951479e8",
+      "parent_version_ids": [
+        "de0c9cc9-fc49-581e-ac0f-49bc951479e8"
+      ],
+      "old_positions": [
+        239
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 107,
+      "unit_id": "20ca3bf1-4749-580e-9244-487766d1829a",
+      "body": "\"It doesn't say.\"",
+      "reuse": true,
+      "previous_version_id": "f6bb82f4-4a57-5d90-be86-21191d37165b",
+      "parent_version_ids": [
+        "f6bb82f4-4a57-5d90-be86-21191d37165b"
+      ],
+      "old_positions": [
+        240
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 108,
+      "unit_id": "bdeb8eba-9f39-5e93-9e23-cd8fe05a07bb",
+      "body": "More alerts followed. On television, the same phrases moved between networks: possible explosive residue, security investigation, structural sabotage not ruled out.",
+      "reuse": false,
+      "previous_version_id": "b585c3c7-d786-576b-b939-a61db55226fb",
+      "parent_version_ids": [
+        "b585c3c7-d786-576b-b939-a61db55226fb",
+        "1003bc30-78f4-5393-ba4e-6015fffc564b",
+        "160938f9-09c2-5975-9557-7386d249df8b",
+        "ef04962f-9fe7-569f-91c8-2f9056414ac8",
+        "5f9b9945-3001-5f1d-bfb2-efe97e2ade8e",
+        "5db5ac8c-910b-5053-8f78-d5582fa8ae1d"
+      ],
+      "old_positions": [
+        241,
+        242,
+        243,
+        244,
+        245,
+        246
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 109,
+      "unit_id": "3435c145-8c01-5b4d-948b-ff50749f8ed4",
+      "body": "Ian looked toward the study.",
+      "reuse": false,
+      "previous_version_id": "ce930075-d92e-52eb-89b1-8c0613ed56fd",
+      "parent_version_ids": [
+        "ce930075-d92e-52eb-89b1-8c0613ed56fd"
+      ],
+      "old_positions": [
+        247
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 110,
+      "unit_id": "b2c35973-ca79-5455-bba2-0babe50aea58",
+      "body": "\"They took him before the collapse. He reviewed the structure. His files are gone. And now they're saying explosives.\"",
+      "reuse": false,
+      "previous_version_id": "12303cde-f037-533d-9529-33474440a9ad",
+      "parent_version_ids": [
+        "12303cde-f037-533d-9529-33474440a9ad",
+        "e5cb8e8a-6c1a-56ab-b05e-ce789f8d0d87",
+        "c088d8d0-468a-5b88-b289-7ef3241f6b52",
+        "84539eee-e2e9-58fa-b0fb-1deab1f95493",
+        "ace5b9f6-38bf-5adc-b71e-052ce437e74e"
+      ],
+      "old_positions": [
+        248,
+        250,
+        252,
+        254,
+        256
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved dialogue consolidates the source248/250 statements and source252/254/256 follow-up lines across the preserved Ian interjection at source251. The interjection remains its own approved block."
+    },
+    {
+      "position": 111,
+      "unit_id": "7575057f-563c-5723-a2dd-f10059b3a8c9",
+      "body": "\"Ian.\"",
+      "reuse": true,
+      "previous_version_id": "487e8638-9703-5a23-852d-4dd3df475ac6",
+      "parent_version_ids": [
+        "487e8638-9703-5a23-852d-4dd3df475ac6"
+      ],
+      "old_positions": [
+        251
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 112,
+      "unit_id": "474ef8f2-87c2-50c1-82c3-d6facad95835",
+      "body": "\"They already knew.\"",
+      "reuse": false,
+      "previous_version_id": "06fc6005-9522-5077-98d4-d85740dba243",
+      "parent_version_ids": [
+        "06fc6005-9522-5077-98d4-d85740dba243"
+      ],
+      "old_positions": [
+        258
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 113,
+      "unit_id": "d1e25878-0703-527e-8016-a4ec5a1c39b4",
+      "body": "\"No. You do not know that.\"",
+      "reuse": false,
+      "previous_version_id": "c2f9f51a-85b4-5266-902f-46b8eb66841d",
+      "parent_version_ids": [
+        "c2f9f51a-85b4-5266-902f-46b8eb66841d",
+        "c23e6c79-c460-585a-966b-9408982fced2"
+      ],
+      "old_positions": [
+        260,
+        262
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 114,
+      "unit_id": "a54aad4f-dab8-5909-8fb1-1d3a464fcaaf",
+      "body": "\"They took him four hours before—\"",
+      "reuse": true,
+      "previous_version_id": "c0e889dd-d146-5b33-b955-a5878085e4e9",
+      "parent_version_ids": [
+        "c0e889dd-d146-5b33-b955-a5878085e4e9"
+      ],
+      "old_positions": [
+        263
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 115,
+      "unit_id": "c51326b2-42a1-5084-9708-67265a1d9bbf",
+      "body": "\"That tells us when they took him. Not why.\"",
+      "reuse": false,
+      "previous_version_id": "7205cb72-091c-5818-ba68-42881346e1fe",
+      "parent_version_ids": [
+        "7205cb72-091c-5818-ba68-42881346e1fe"
+      ],
+      "old_positions": [
+        264
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 116,
+      "unit_id": "02a5d3b6-4499-512e-9bac-afaa4fd45ed0",
+      "body": "\"There has to be a reason.\"",
+      "reuse": true,
+      "previous_version_id": "1b78e040-36fc-562b-8b39-48bb3f57a2b2",
+      "parent_version_ids": [
+        "1b78e040-36fc-562b-8b39-48bb3f57a2b2"
+      ],
+      "old_positions": [
+        267
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 117,
+      "unit_id": "83b5e6a4-0c9c-56e2-a0ed-76c362625cbf",
+      "body": "\"There is. That does not mean you know which one.\"",
+      "reuse": false,
+      "previous_version_id": "1c7ed6a8-651d-50b0-8136-8c3a43ce5ba5",
+      "parent_version_ids": [
+        "1c7ed6a8-651d-50b0-8136-8c3a43ce5ba5",
+        "60d1bc1d-eb2c-51e1-9d0e-47283b21c90c"
+      ],
+      "old_positions": [
+        268,
+        270
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 118,
+      "unit_id": "e63f6e11-2563-55dc-8433-822a52df8b3b",
+      "body": "She stepped closer and lowered her voice.",
+      "reuse": false,
+      "previous_version_id": "47cd9d68-a082-5a91-9e51-e9b3f9428d3e",
+      "parent_version_ids": [
+        "47cd9d68-a082-5a91-9e51-e9b3f9428d3e",
+        "c981a972-b1d6-5da1-bdbb-ce4e31e3b29d"
+      ],
+      "old_positions": [
+        272,
+        274
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 119,
+      "unit_id": "b67c0af0-6056-550d-b272-9420613c8865",
+      "body": "\"Something is wrong. Maybe several things. But you do not fill the empty spaces because the pattern frightens you.\"",
+      "reuse": true,
+      "previous_version_id": "784b90b8-051e-591c-8105-73a3ab820e65",
+      "parent_version_ids": [
+        "784b90b8-051e-591c-8105-73a3ab820e65"
+      ],
+      "old_positions": [
+        277
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 120,
+      "unit_id": "820b7f55-0f7d-53ef-a3b6-e269cc25fe37",
+      "body": "On the screen, the lower tower folded inward again. Dust covered the same buses. The same people ran toward the camera. Ian watched as though another replay might show him what he had missed.",
+      "reuse": false,
+      "previous_version_id": "a98d4424-254f-5d22-82ec-fbce50266608",
+      "parent_version_ids": [
+        "a98d4424-254f-5d22-82ec-fbce50266608",
+        "21417cef-5683-5694-9b45-686cf427968f",
+        "a3b830bc-9848-52ba-8d76-475c6a3745c2",
+        "4e8491f2-d318-5f73-8f25-28e70a876cb0"
+      ],
+      "old_positions": [
+        278,
+        279,
+        280,
+        282
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 121,
+      "unit_id": "4b295b33-29f3-5546-a841-7f5de0f7b78f",
+      "body": "\"Then what do we do?\"",
+      "reuse": true,
+      "previous_version_id": "fd8ba231-8b2d-5a75-8846-8801b54e5055",
+      "parent_version_ids": [
+        "fd8ba231-8b2d-5a75-8846-8801b54e5055"
+      ],
+      "old_positions": [
+        283
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 122,
+      "unit_id": "ca78f26d-223a-54e3-b2f0-f6b985839dad",
+      "body": "\"We separate what happened from what people say happened.\"",
+      "reuse": true,
+      "previous_version_id": "a2913bc6-64c3-5ed1-b7df-51250666dfc9",
+      "parent_version_ids": [
+        "a2913bc6-64c3-5ed1-b7df-51250666dfc9"
+      ],
+      "old_positions": [
+        285
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 123,
+      "unit_id": "8667f859-c7da-5d37-80dd-556a2f7119bb",
+      "body": "By sunset, the official casualty estimate had passed three hundred. Much of the lower complex had pancaked through occupied levels, though the tower remained partially standing. Rescue crews worked under floodlights. Drones circled above them.",
+      "reuse": false,
+      "previous_version_id": "baab9fd7-408b-583a-b1a1-801a6861fab1",
+      "parent_version_ids": [
+        "baab9fd7-408b-583a-b1a1-801a6861fab1",
+        "13258e1e-dad6-5b4e-a32e-eb489acc6ecf"
+      ],
+      "old_positions": [
+        286,
+        288
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 124,
+      "unit_id": "193e137a-ee9f-595e-8694-4763b0d223a4",
+      "body": "Helicopter footage showed one portion of the podium sharply lower than the rest, the tower above it slightly rotated and settled asymmetrically.",
+      "reuse": false,
+      "previous_version_id": "e60784f1-2b83-5b38-a8ae-eac956254a37",
+      "parent_version_ids": [
+        "e60784f1-2b83-5b38-a8ae-eac956254a37",
+        "58c1738f-030d-5516-b812-dd72d7302253",
+        "da65b6bf-1fc8-5077-b12d-56dcdb18a95a"
+      ],
+      "old_positions": [
+        289,
+        291,
+        292
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 125,
+      "unit_id": "3e1cbac1-3e49-5b0f-b1f0-8eaa1e9522e2",
+      "body": "Ian sat close to the television, still in his school uniform. Seo-yeon was making calls in the kitchen. He barely heard her.",
+      "reuse": false,
+      "previous_version_id": "e4704176-ce65-5d3a-89de-e55f143a4311",
+      "parent_version_ids": [
+        "e4704176-ce65-5d3a-89de-e55f143a4311",
+        "f3519d48-eeeb-50db-ac4c-c274cecdf88c",
+        "c7009d3c-8152-59b7-8e91-96772d685c85",
+        "8efb833f-dd2c-5f72-87c8-2f258a09d32b"
+      ],
+      "old_positions": [
+        293,
+        294,
+        295,
+        296
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 126,
+      "unit_id": "140a34ab-21a3-5a23-8d50-cc92c453f888",
+      "body": "A university structural engineer stood beside a simplified graphic.",
+      "reuse": false,
+      "previous_version_id": "f60b51f4-015b-534b-8416-47876348d9cc",
+      "parent_version_ids": [
+        "f60b51f4-015b-534b-8416-47876348d9cc"
+      ],
+      "old_positions": [
+        297
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 127,
+      "unit_id": "78e41c79-a578-520d-adf3-6a484b91c78a",
+      "body": "\"At this stage, it would be irresponsible to speculate about a precise initiating mechanism. What we can say is that the collapse appears to involve progressive loss of load-transfer capacity in the lower structure.\"",
+      "reuse": false,
+      "previous_version_id": "14c7bcd6-b401-5383-bcaa-c550d3e1e1bb",
+      "parent_version_ids": [
+        "14c7bcd6-b401-5383-bcaa-c550d3e1e1bb"
+      ],
+      "old_positions": [
+        298
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 128,
+      "unit_id": "550b80b2-1c3b-5393-91bd-af23b7616356",
+      "body": "Ian opened a notebook. Construction sequence. Boundary stiffness. Load redistribution. He tried to place his father's words on a sketch of the tower's lower floors.",
+      "reuse": false,
+      "previous_version_id": "0974cb09-d6d5-5ed2-b5c6-f6e43a79817a",
+      "parent_version_ids": [
+        "bd4afad7-38c1-5c72-9843-baebd392dee1",
+        "0974cb09-d6d5-5ed2-b5c6-f6e43a79817a",
+        "f5eaa771-f742-5750-a6f6-95106bf10509",
+        "edf9befe-b81d-5a98-8f63-9c7cd764f410",
+        "86087d75-731d-57bb-b748-a7c23f7e6307"
+      ],
+      "old_positions": [
+        304,
+        306,
+        307,
+        308,
+        309
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved notebook paragraph combines source304 remembered words and source306-309 list/action material. Source306 is the primary slot; no approved block is split to reproduce former source ordering."
+    },
+    {
+      "position": 129,
+      "unit_id": "cc0a3700-5ec1-507e-8ade-1c943d5c7bf6",
+      "body": "He drew from memory and marked where the helicopter footage seemed to show the failure beginning. The mark did not match the area his father had kept checking.",
+      "reuse": false,
+      "previous_version_id": "fce82534-232c-5c74-ac4f-bc433e403b06",
+      "parent_version_ids": [
+        "fce82534-232c-5c74-ac4f-bc433e403b06",
+        "7e52b8c5-3992-5850-9646-8aa34b47e959",
+        "c7b12bdb-10aa-5f44-92d1-3fc7493bce97",
+        "1d4460aa-b8fa-50b1-86cb-90e3370fa896"
+      ],
+      "old_positions": [
+        310,
+        313,
+        314,
+        315
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 130,
+      "unit_id": "17a1b6f5-f39f-5984-a846-6f8fb8deb169",
+      "body": "His sketch could be wrong. So could his reading of the footage. But his father's concern no longer fitted the simple explanation Ian had been assembling.",
+      "reuse": false,
+      "previous_version_id": "9754c9cb-040d-5495-966f-c6707dd867f3",
+      "parent_version_ids": [
+        "9754c9cb-040d-5495-966f-c6707dd867f3",
+        "78a14a79-f2b1-5907-8b03-92a9b4455fae"
+      ],
+      "old_positions": [
+        311,
+        319
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved uncertainty paragraph combines the source311 sketch-accuracy qualification with source319 loss of the simple explanation. Source311 is primary; ancestry crosses source314/315 material consolidated in the preceding approved block."
+    },
+    {
+      "position": 131,
+      "unit_id": "5e3dd044-2689-538e-98a1-6d3d0c704b5d",
+      "body": "Perhaps Ji-man had been worried about something other than what failed.",
+      "reuse": false,
+      "previous_version_id": "93d85721-062d-5818-8e21-9e121ae06cc1",
+      "parent_version_ids": [
+        "93d85721-062d-5818-8e21-9e121ae06cc1",
+        "2ba5798a-3cae-5434-85e0-5eebe2ae3e23"
+      ],
+      "old_positions": [
+        320,
+        321
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved concern paragraph consolidates source320-321 before the reassurance paragraph based on source316-318. This is an approved passage reorder; output follows approved positions, not historical source order."
+    },
+    {
+      "position": 132,
+      "unit_id": "52b6b25a-4736-59d5-8517-d1ca4971bbd2",
+      "body": "That should have reassured Ian. Instead, he looked between the mark on his page and the television. He could not make them agree without moving one of them.",
+      "reuse": false,
+      "previous_version_id": "72cd3a45-f922-54ac-9d7b-3c96b2ac60b3",
+      "parent_version_ids": [
+        "d2cd280c-4217-5ce7-b315-d48018a7d6f6",
+        "72cd3a45-f922-54ac-9d7b-3c96b2ac60b3",
+        "1b4f9ef0-bdc0-5ab1-a391-42b53ff88e21"
+      ],
+      "old_positions": [
+        316,
+        317,
+        318
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved reassurance paragraph based on source316-318 now follows the source320-321 concern paragraph. Source317 is primary. Record the source-order inversion without moving or rewriting approved text."
+    },
+    {
+      "position": 133,
+      "unit_id": "49d49d82-85b0-5693-a15c-739e35d32254",
+      "body": "The front door opened.",
+      "reuse": true,
+      "previous_version_id": "b52f5271-55ba-5023-b033-a84407d59667",
+      "parent_version_ids": [
+        "b52f5271-55ba-5023-b033-a84407d59667"
+      ],
+      "old_positions": [
+        322
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 134,
+      "unit_id": "ee2cd759-c72a-501e-939d-6bbcd5e611b6",
+      "body": "Ian stood.",
+      "reuse": true,
+      "previous_version_id": "b3d2bf15-6930-55ea-9ae6-0f858ade33ad",
+      "parent_version_ids": [
+        "b3d2bf15-6930-55ea-9ae6-0f858ade33ad"
+      ],
+      "old_positions": [
+        323
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 135,
+      "unit_id": "bcf0133d-d164-5307-8236-d503da3bd05b",
+      "body": "Not his father.",
+      "reuse": true,
+      "previous_version_id": "346f1ef5-9a0e-5dc0-b3db-988427d5aa7c",
+      "parent_version_ids": [
+        "346f1ef5-9a0e-5dc0-b3db-988427d5aa7c"
+      ],
+      "old_positions": [
+        324
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 136,
+      "unit_id": "79670eed-c171-5929-b6bf-51040e583c86",
+      "body": "Two police officers entered, followed by three men in dark civilian coats. Seo-yeon came out of the kitchen.",
+      "reuse": false,
+      "previous_version_id": "f2d530a4-bde2-5eb7-bd8e-0c58a17d2773",
+      "parent_version_ids": [
+        "f2d530a4-bde2-5eb7-bd8e-0c58a17d2773",
+        "2b33afb4-1899-5d3d-ad88-1f5d41f82a4b",
+        "30d474b2-71a9-56c9-9639-93280f02a4df"
+      ],
+      "old_positions": [
+        325,
+        326,
+        327
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 137,
+      "unit_id": "7171f952-5d90-5a75-b1b2-7fa1c18644d0",
+      "body": "\"Who are you?\"",
+      "reuse": true,
+      "previous_version_id": "1804a3db-9e6f-50b4-bd4b-ea6a1ec847ce",
+      "parent_version_ids": [
+        "1804a3db-9e6f-50b4-bd4b-ea6a1ec847ce"
+      ],
+      "old_positions": [
+        328
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 138,
+      "unit_id": "7ddc6f93-f42d-5326-bf91-5ac874881f7a",
+      "body": "An officer showed identification.",
+      "reuse": false,
+      "previous_version_id": "6e18cb55-a03a-58a1-a9a8-592e8e8efce1",
+      "parent_version_ids": [
+        "6e18cb55-a03a-58a1-a9a8-592e8e8efce1"
+      ],
+      "old_positions": [
+        329
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 139,
+      "unit_id": "9e5e03c4-d300-5589-a3be-ecafd9e5cf53",
+      "body": "\"Ms. Jeon Seo-yeon?\"",
+      "reuse": false,
+      "previous_version_id": "cecaaa14-0648-40d4-b502-4a9dc59095ef",
+      "parent_version_ids": [
+        "cecaaa14-0648-40d4-b502-4a9dc59095ef"
+      ],
+      "old_positions": [
+        330
+      ],
+      "change_type": "rewrite",
+      "mapping_note": "Current working source330 is already family-Canon normalized: Mrs. Jeon Seo-yeon, base cecaaa14-0648-40d4-b502-4a9dc59095ef. Historical Reader Mrs. Yoo is preserved separately. Mrs. to Ms. is explicitly present in this approved manuscript, not automatic developer normalization."
+    },
+    {
+      "position": 140,
+      "unit_id": "878a4679-e4e9-5161-a10e-0f245567db2c",
+      "body": "\"Yes.\"",
+      "reuse": true,
+      "previous_version_id": "bf52c788-9b80-5c13-b5c1-010a7e27a80c",
+      "parent_version_ids": [
+        "bf52c788-9b80-5c13-b5c1-010a7e27a80c"
+      ],
+      "old_positions": [
+        331
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 141,
+      "unit_id": "60291b2b-792d-5903-ae9d-ab91d1c04372",
+      "body": "\"We have a warrant to conduct an additional search related to the Helios investigation.\"",
+      "reuse": true,
+      "previous_version_id": "adc058ac-3dc4-5bdc-be96-0dcee4e4483f",
+      "parent_version_ids": [
+        "adc058ac-3dc4-5bdc-be96-0dcee4e4483f"
+      ],
+      "old_positions": [
+        332
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 142,
+      "unit_id": "61e20bdf-63f8-52f0-9362-1782cd181e73",
+      "body": "\"Additional?\"",
+      "reuse": true,
+      "previous_version_id": "9411bfde-fa5c-5260-ae9a-2ee4a81e8e63",
+      "parent_version_ids": [
+        "9411bfde-fa5c-5260-ae9a-2ee4a81e8e63"
+      ],
+      "old_positions": [
+        333
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 143,
+      "unit_id": "1ac46cbb-53e9-568d-9f99-3f202e891c64",
+      "body": "One of the civilian men looked at the study.",
+      "reuse": true,
+      "previous_version_id": "c8c1db52-7e81-52df-9407-598ef207c00c",
+      "parent_version_ids": [
+        "c8c1db52-7e81-52df-9407-598ef207c00c"
+      ],
+      "old_positions": [
+        334
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 144,
+      "unit_id": "a2c7d0bc-402a-533d-b823-70f67222a4c7",
+      "body": "\"You were already here,\" Seo-yeon said. \"Before the collapse?\"",
+      "reuse": false,
+      "previous_version_id": "2db72c1c-b21b-56e0-8044-43ff485a9da3",
+      "parent_version_ids": [
+        "2db72c1c-b21b-56e0-8044-43ff485a9da3",
+        "0aadf7a3-201d-5c28-8c44-3026badda9ed"
+      ],
+      "old_positions": [
+        336,
+        338
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 145,
+      "unit_id": "c3f2a7c4-2bbc-519b-b2f1-584b5a8f5d96",
+      "body": "The senior officer kept his voice neutral.",
+      "reuse": true,
+      "previous_version_id": "217ef5db-dca1-54c4-a96d-17009bbcd655",
+      "parent_version_ids": [
+        "217ef5db-dca1-54c4-a96d-17009bbcd655"
+      ],
+      "old_positions": [
+        339
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 146,
+      "unit_id": "f7c2321d-53a7-5489-ab3b-43c17d5e1442",
+      "body": "\"Ma'am, I need you to step aside.\"",
+      "reuse": true,
+      "previous_version_id": "2a94f2a5-23a3-5631-a603-a241fde6c2ce",
+      "parent_version_ids": [
+        "2a94f2a5-23a3-5631-a603-a241fde6c2ce"
+      ],
+      "old_positions": [
+        340
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 147,
+      "unit_id": "ff7d897d-5719-507e-94a3-96718ec1c7bb",
+      "body": "\"You entered my home before this?\"",
+      "reuse": true,
+      "previous_version_id": "c8c50db6-a8cf-57f6-b8cf-fe64871b8775",
+      "parent_version_ids": [
+        "c8c50db6-a8cf-57f6-b8cf-fe64871b8775"
+      ],
+      "old_positions": [
+        341
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 148,
+      "unit_id": "6a8f7426-fb5e-5772-842e-fbd5cbf1a196",
+      "body": "\"We are executing a lawful search.\"",
+      "reuse": true,
+      "previous_version_id": "905c48be-95f8-535d-9f94-13c44650c474",
+      "parent_version_ids": [
+        "905c48be-95f8-535d-9f94-13c44650c474"
+      ],
+      "old_positions": [
+        342
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 149,
+      "unit_id": "6543a2c7-af7f-5b13-9280-aec8d6115a93",
+      "body": "\"Where is my husband?\"",
+      "reuse": false,
+      "previous_version_id": "67cd5017-4f41-54fb-be75-0f060c806448",
+      "parent_version_ids": [
+        "67cd5017-4f41-54fb-be75-0f060c806448"
+      ],
+      "old_positions": [
+        343
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 150,
+      "unit_id": "e6663365-7656-57cb-aeb5-21e96f5d98e6",
+      "body": "\"I don't have information I can provide.\"",
+      "reuse": true,
+      "previous_version_id": "812f1c1e-eab0-56b6-9db7-951a09ca1ecc",
+      "parent_version_ids": [
+        "812f1c1e-eab0-56b6-9db7-951a09ca1ecc"
+      ],
+      "old_positions": [
+        344
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 151,
+      "unit_id": "8fe209da-d358-5b44-8a99-fda423f9d9f3",
+      "body": "\"Who does?\"",
+      "reuse": true,
+      "previous_version_id": "d63bd510-28f1-5716-b0f1-c27e36b9bcfa",
+      "parent_version_ids": [
+        "d63bd510-28f1-5716-b0f1-c27e36b9bcfa"
+      ],
+      "old_positions": [
+        347
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 152,
+      "unit_id": "304ccffa-dec6-5968-9d7e-f5d5a7c447d6",
+      "body": "He did not answer. One of the civilian investigators entered the study.",
+      "reuse": false,
+      "previous_version_id": "dfeab069-a8e5-577e-b3f3-ddeb0b987b92",
+      "parent_version_ids": [
+        "dfeab069-a8e5-577e-b3f3-ddeb0b987b92",
+        "cb5e2619-123e-5f42-838f-098f3ba2ac43"
+      ],
+      "old_positions": [
+        348,
+        349
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 153,
+      "unit_id": "c041e7b5-a851-5038-911b-3ee59c42053c",
+      "body": "\"Don't touch that.\"",
+      "reuse": true,
+      "previous_version_id": "62bb2430-d991-5e3c-94a9-22c29b2505f7",
+      "parent_version_ids": [
+        "62bb2430-d991-5e3c-94a9-22c29b2505f7"
+      ],
+      "old_positions": [
+        351
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 154,
+      "unit_id": "4ab2c8bc-5483-5e0b-85ac-875829a27f23",
+      "body": "Ian moved toward him. Seo-yeon caught his arm.",
+      "reuse": false,
+      "previous_version_id": "c684a68f-b58f-5ca3-948a-150f64f85099",
+      "parent_version_ids": [
+        "5d1cb086-0692-53fe-a7aa-150b30656af1",
+        "c684a68f-b58f-5ca3-948a-150f64f85099"
+      ],
+      "old_positions": [
+        350,
+        353
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved Ian approach and maternal restraint combine sources350 and353 after the unchanged source351 dialogue; source353 is the primary existing unit."
+    },
+    {
+      "position": 155,
+      "unit_id": "fdfcdd80-2c4e-539a-bd09-93c4a8c96c85",
+      "body": "\"That's my father's computer.\"",
+      "reuse": true,
+      "previous_version_id": "96ee5a19-7241-50c3-a191-bcfbe1f07847",
+      "parent_version_ids": [
+        "96ee5a19-7241-50c3-a191-bcfbe1f07847"
+      ],
+      "old_positions": [
+        355
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 156,
+      "unit_id": "44191bef-8841-5a98-8957-129179a42a3d",
+      "body": "\"I know.\"",
+      "reuse": true,
+      "previous_version_id": "f8b3e379-9616-56d5-966c-a3c3a982d269",
+      "parent_version_ids": [
+        "f8b3e379-9616-56d5-966c-a3c3a982d269"
+      ],
+      "old_positions": [
+        356
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 157,
+      "unit_id": "4d57fc81-883b-5d6e-81d6-c32df5df6e0e",
+      "body": "The man unplugged it. Ian tried to move again, and his mother's grip tightened.",
+      "reuse": false,
+      "previous_version_id": "ab31e3e9-995a-5908-856d-60410061df57",
+      "parent_version_ids": [
+        "ab31e3e9-995a-5908-856d-60410061df57",
+        "9c9d27e8-8c24-5496-8ff7-e5a8712ded93",
+        "b2048f71-1838-5f3b-9bca-3a95c32d1344"
+      ],
+      "old_positions": [
+        357,
+        358,
+        359
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 158,
+      "unit_id": "9765dc48-8722-57f6-be5c-ce76ac0d1f67",
+      "body": "\"Don't.\"",
+      "reuse": true,
+      "previous_version_id": "cbed433c-7a47-538e-8dc5-72b36fc9e5b0",
+      "parent_version_ids": [
+        "cbed433c-7a47-538e-8dc5-72b36fc9e5b0"
+      ],
+      "old_positions": [
+        360
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 159,
+      "unit_id": "fc95e02e-f12d-5bc6-8759-a77fa3a4adfd",
+      "body": "He stopped. Her eyes were on him, not the investigator.",
+      "reuse": false,
+      "previous_version_id": "5c01aa11-21da-5591-af08-92c3c6dd5994",
+      "parent_version_ids": [
+        "5c01aa11-21da-5591-af08-92c3c6dd5994",
+        "2815c66d-dbe3-5642-a4ac-d95bc99e48b1",
+        "ca102ba5-b9c2-5488-b6c7-cc04a191672d"
+      ],
+      "old_positions": [
+        361,
+        362,
+        363
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 160,
+      "unit_id": "17910843-7cae-5388-b4a8-0c5b6698dfc3",
+      "body": "They collected the desktop computer, two external drives, a box of handwritten notebooks, project folders, a tablet, and the printer's internal storage module.",
+      "reuse": false,
+      "previous_version_id": "99facc70-ff7e-5af8-b1db-0235fb403d1d",
+      "parent_version_ids": [
+        "99facc70-ff7e-5af8-b1db-0235fb403d1d",
+        "12708686-e013-56ae-97b3-a3a322e32c05",
+        "16fafdf9-60e9-5324-875b-7bc8049269f7",
+        "d10176fd-9b38-55a2-8dac-299a3f0ce0bb",
+        "de230cfa-f83e-59b5-af45-6c75c7683708",
+        "2c2d6beb-6465-58d6-b484-838dff943c2f"
+      ],
+      "old_positions": [
+        364,
+        365,
+        366,
+        367,
+        368,
+        369
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 161,
+      "unit_id": "a3225bdd-73e2-5c6c-97ce-accc37703206",
+      "body": "This search had a list.",
+      "reuse": true,
+      "previous_version_id": "ad0e96dc-87a7-5010-bd65-8c0550ba2401",
+      "parent_version_ids": [
+        "ad0e96dc-87a7-5010-bd65-8c0550ba2401"
+      ],
+      "old_positions": [
+        374
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 162,
+      "unit_id": "9cbd5007-da09-51b1-96e3-94ff68794949",
+      "body": "Nothing was hurried. Ian watched each item leave the place where his father had kept it. The investigators photographed every shelf and bagged the loose papers.",
+      "reuse": false,
+      "previous_version_id": "89449211-fff6-50f4-b444-8c12f89bf6e2",
+      "parent_version_ids": [
+        "d60baee6-2706-56ce-8757-8b5027518330",
+        "326ef01b-f377-5e96-b5e0-0ebb2bb13990",
+        "0514f9a1-4b8d-57c6-96b9-80e247b83123",
+        "89449211-fff6-50f4-b444-8c12f89bf6e2"
+      ],
+      "old_positions": [
+        370,
+        371,
+        372,
+        375
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved search description moves sources370-372 actions after the unchanged source374 This search had a list and combines source375 watching action. Source375 is primary."
+    },
+    {
+      "position": 163,
+      "unit_id": "f76aca9c-b13d-50b8-96ef-c63f45cd59cb",
+      "body": "At the dining table, another investigator picked up the silver drafting compass beside Ian's unfinished homework.",
+      "reuse": false,
+      "previous_version_id": "8c388ed0-eaef-5306-b979-a58a563fbe47",
+      "parent_version_ids": [
+        "8c388ed0-eaef-5306-b979-a58a563fbe47",
+        "c7b72fab-aa0a-590c-93f7-d1883a56024e",
+        "b99a14e8-0e9b-559f-b48e-6fe7dfc7351e"
+      ],
+      "old_positions": [
+        376,
+        377,
+        378
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 164,
+      "unit_id": "6f2f2890-ce1f-5785-a737-3370991176eb",
+      "body": "\"That's mine.\"",
+      "reuse": true,
+      "previous_version_id": "59210a90-96da-5abd-b18b-e97c12b53599",
+      "parent_version_ids": [
+        "59210a90-96da-5abd-b18b-e97c12b53599"
+      ],
+      "old_positions": [
+        380
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 165,
+      "unit_id": "06ba9589-0056-5e2a-9a6a-62bb17c88640",
+      "body": "\"It's a drafting compass.\"",
+      "reuse": true,
+      "previous_version_id": "771106d5-1994-5c68-833a-99acb2d7e2c6",
+      "parent_version_ids": [
+        "771106d5-1994-5c68-833a-99acb2d7e2c6"
+      ],
+      "old_positions": [
+        382
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 166,
+      "unit_id": "68413af3-5d14-5dd1-a54a-a6b5554f027b",
+      "body": "\"It isn't work material.\"",
+      "reuse": true,
+      "previous_version_id": "883ba31a-8cf5-5ecd-a1fb-f22ed610358d",
+      "parent_version_ids": [
+        "883ba31a-8cf5-5ecd-a1fb-f22ed610358d"
+      ],
+      "old_positions": [
+        383
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 167,
+      "unit_id": "69bf1350-208b-5cdd-9ff4-bed08c416b4c",
+      "body": "\"Was it used by your father?\"",
+      "reuse": true,
+      "previous_version_id": "165e5309-3d4d-5942-b62c-f4ac4aff39cb",
+      "parent_version_ids": [
+        "165e5309-3d4d-5942-b62c-f4ac4aff39cb"
+      ],
+      "old_positions": [
+        384
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 168,
+      "unit_id": "7377decc-2871-5d5f-906a-e7ceb9d473d5",
+      "body": "\"Yes.\"",
+      "reuse": true,
+      "previous_version_id": "bd257d65-3b2a-5355-be98-d588d2d91094",
+      "parent_version_ids": [
+        "bd257d65-3b2a-5355-be98-d588d2d91094"
+      ],
+      "old_positions": [
+        385
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 169,
+      "unit_id": "700e64c8-b65e-5126-91fd-d6c9582fcfa5",
+      "body": "The man put it into a clear evidence bag. Ian stepped forward, but this time Seo-yeon released his arm and held out her own hand.",
+      "reuse": false,
+      "previous_version_id": "d8594238-c2ee-5c1b-96eb-7c2f7de322c7",
+      "parent_version_ids": [
+        "d8594238-c2ee-5c1b-96eb-7c2f7de322c7",
+        "4af9f670-f778-5147-9f8c-e12ee1df77e8",
+        "7323970a-bb4f-54b9-bd22-f174c01bc9d7",
+        "ad309138-9971-55b1-85c5-ee2e9e412efc"
+      ],
+      "old_positions": [
+        386,
+        387,
+        388,
+        394
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved evidence-bag paragraph combines sources386-388 with the hand gesture at source394, which moves before the warrant dialogue. Source394 is not separately retained in the approved output."
+    },
+    {
+      "position": 170,
+      "unit_id": "3c00fbc0-8f38-52b1-9bec-dcb987ad6ec4",
+      "body": "\"This is not relevant to your warrant.\"",
+      "reuse": false,
+      "previous_version_id": "20e3cc35-c918-5f93-b259-08f0b7122918",
+      "parent_version_ids": [
+        "20e3cc35-c918-5f93-b259-08f0b7122918"
+      ],
+      "old_positions": [
+        389
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 171,
+      "unit_id": "15d562cf-fede-5259-8534-bbd952a81ebf",
+      "body": "\"It was in the residence and belonged to the subject.\"",
+      "reuse": true,
+      "previous_version_id": "4fa9fb11-4376-5e3a-9571-f371610334cc",
+      "parent_version_ids": [
+        "4fa9fb11-4376-5e3a-9571-f371610334cc"
+      ],
+      "old_positions": [
+        391
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 172,
+      "unit_id": "d8c57c6e-5955-524e-87c5-59e947d53987",
+      "body": "\"My husband is not a subject.\"",
+      "reuse": true,
+      "previous_version_id": "461102c5-77c9-5a5a-8358-236693da9d35",
+      "parent_version_ids": [
+        "461102c5-77c9-5a5a-8358-236693da9d35"
+      ],
+      "old_positions": [
+        392
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 173,
+      "unit_id": "14fab146-7941-5806-b651-81d11fd325fc",
+      "body": "The investigator waited.",
+      "reuse": false,
+      "previous_version_id": "8a04ffd7-8d53-5bbf-a0fd-2129f1100ba1",
+      "parent_version_ids": [
+        "8a04ffd7-8d53-5bbf-a0fd-2129f1100ba1"
+      ],
+      "old_positions": [
+        393
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 174,
+      "unit_id": "f0afb462-d9c7-5071-9476-e37186b97738",
+      "body": "\"Show me the section authorizing seizure of personal family property unrelated to Helios.\"",
+      "reuse": true,
+      "previous_version_id": "3769d91c-62e0-5fd3-a5ec-fc0d2cc51354",
+      "parent_version_ids": [
+        "3769d91c-62e0-5fd3-a5ec-fc0d2cc51354"
+      ],
+      "old_positions": [
+        395
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 175,
+      "unit_id": "5b1f571b-ed97-5c0e-8f50-cfeed6499613",
+      "body": "The senior police officer came over, read the warrant, and looked at the bag.",
+      "reuse": false,
+      "previous_version_id": "ee68fd6e-af07-5d18-a6b3-a67e91d2af35",
+      "parent_version_ids": [
+        "ee68fd6e-af07-5d18-a6b3-a67e91d2af35",
+        "ee5b4487-1001-53f4-9f60-b786e7b22f5c",
+        "4f378c04-a00f-5d64-aca6-f97d5bdd8003"
+      ],
+      "old_positions": [
+        397,
+        398,
+        399
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 176,
+      "unit_id": "def59486-e29c-5c5b-ab2d-da9ecc0473f6",
+      "body": "\"Leave it.\"",
+      "reuse": true,
+      "previous_version_id": "6e74b72b-0a8e-5be5-9592-8c69a3c6033d",
+      "parent_version_ids": [
+        "6e74b72b-0a8e-5be5-9592-8c69a3c6033d"
+      ],
+      "old_positions": [
+        400
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 177,
+      "unit_id": "10ffe8db-c823-5a48-a48b-82b8c5dccf14",
+      "body": "\"Officer—\"",
+      "reuse": true,
+      "previous_version_id": "2f1b8f22-b89a-5782-ad3f-ca8c44dfaed9",
+      "parent_version_ids": [
+        "2f1b8f22-b89a-5782-ad3f-ca8c44dfaed9"
+      ],
+      "old_positions": [
+        402
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 178,
+      "unit_id": "6f7b9618-e491-544d-a2c7-79b54ec7b1e1",
+      "body": "\"Leave it.\"",
+      "reuse": true,
+      "previous_version_id": "054d8730-cccf-57e9-be54-2ff5386e833a",
+      "parent_version_ids": [
+        "054d8730-cccf-57e9-be54-2ff5386e833a"
+      ],
+      "old_positions": [
+        403
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 179,
+      "unit_id": "1905cae5-1bfe-533e-9e9c-5c4bfe1b3db9",
+      "body": "The compass returned to the table. The bag remained empty.",
+      "reuse": false,
+      "previous_version_id": "53daddc1-07ba-5fd6-a99c-a53ba826b1dc",
+      "parent_version_ids": [
+        "53daddc1-07ba-5fd6-a99c-a53ba826b1dc",
+        "6674f9fa-b42b-5d80-8a3e-f907e41e869f"
+      ],
+      "old_positions": [
+        404,
+        405
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 180,
+      "unit_id": "b2d6067e-9c57-5e25-8220-7bf790838a3b",
+      "body": "After the team left, Seo-yeon locked the door, fastened the chain, and checked the lock twice. Ian picked up the compass.",
+      "reuse": false,
+      "previous_version_id": "2e164df0-2a0b-5a1f-8d59-52b5c99fd269",
+      "parent_version_ids": [
+        "2e164df0-2a0b-5a1f-8d59-52b5c99fd269",
+        "e3e7f404-498f-551f-b5dd-7a23e7612a07",
+        "2e85e9b2-eecd-523c-b04f-bdf2ca6decb1",
+        "2f2f8d85-932c-5531-9753-4a4d30684b4b",
+        "312db1f1-67a6-5fae-aef9-af5a97218fd6",
+        "2891774c-9cfc-561d-8853-5a52d7396c44",
+        "0d8154c1-ccbb-5701-b884-1f8d7d47c52c"
+      ],
+      "old_positions": [
+        407,
+        408,
+        410,
+        411,
+        412,
+        413,
+        414
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 181,
+      "unit_id": "a40706b9-c28e-5b0d-9106-6ede21845247",
+      "body": "The metal was still warm from another man's hand.",
+      "reuse": true,
+      "previous_version_id": "737d2967-e2a8-5231-a5a3-93e7dfbb5901",
+      "parent_version_ids": [
+        "737d2967-e2a8-5231-a5a3-93e7dfbb5901"
+      ],
+      "old_positions": [
+        415
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 182,
+      "unit_id": "f05de70e-50de-59ec-bbba-93a16cc46464",
+      "body": "By midnight, the casualty estimate exceeded five hundred.",
+      "reuse": false,
+      "previous_version_id": "a23d094a-515c-57ec-8c6a-1ada5f4dfe86",
+      "parent_version_ids": [
+        "a23d094a-515c-57ec-8c6a-1ada5f4dfe86"
+      ],
+      "old_positions": [
+        287
+      ],
+      "change_type": "rewrite",
+      "mapping_note": "Approved midnight casualty sentence rewrites and moves source287 from the sunset summary to the later chronological position before the 02:13 animation. Preserve the original source287 unit/version as ancestry; source order intentionally differs here."
+    },
+    {
+      "position": 183,
+      "unit_id": "ede55cfa-9bd7-51b9-9c26-f58ca9b93370",
+      "body": "At 02:13, a national network aired a structural animation: an explosion near the lower transfer structure, followed by cascading column failure. The presenter called it preliminary.",
+      "reuse": false,
+      "previous_version_id": "46216ece-78d9-5e99-b7b1-11be63d549db",
+      "parent_version_ids": [
+        "46216ece-78d9-5e99-b7b1-11be63d549db",
+        "40ae1fd2-5b60-5f1b-b24c-d8091bda55d3",
+        "cbbcc6b1-1dc8-5bf4-8860-7fde141af152"
+      ],
+      "old_positions": [
+        416,
+        417,
+        418
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 184,
+      "unit_id": "bdae0ad2-1abb-5da6-9941-612b27a197ca",
+      "body": "Ian watched it three times. On the fourth, he paused it.",
+      "reuse": false,
+      "previous_version_id": "a06ed8da-04c7-539c-be3b-9acc39062fa7",
+      "parent_version_ids": [
+        "a06ed8da-04c7-539c-be3b-9acc39062fa7",
+        "60788e74-6fc6-5589-a5d1-4b3f40b1d2e0"
+      ],
+      "old_positions": [
+        419,
+        420
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 185,
+      "unit_id": "413ec9c6-7e08-56ec-a406-3c4dce99a83e",
+      "body": "His father had explained how load could leave one support and pass to neighboring members, how deflection grew and connections failed in sequence. Not this building. Not this event. The logic of a progressive failure.",
+      "reuse": false,
+      "previous_version_id": "c45b4c1b-66c4-55bc-af08-0d13735e8d68",
+      "parent_version_ids": [
+        "c45b4c1b-66c4-55bc-af08-0d13735e8d68",
+        "ee91d8d9-390d-5d82-98fe-1b69b0b4dc1e",
+        "2556b829-1f1c-5ea5-8b18-f657e9366bab",
+        "c5ea69b3-7ae0-5124-bd41-89a1d4b7c5d0",
+        "62a2ae9d-691e-5aaa-855e-f97424775782",
+        "53fb3e64-d06f-5a5b-aaa4-e12973aaf6db",
+        "3883c378-b1cd-53d6-b0a1-dba6a5ef54ad",
+        "363a2f63-d877-5171-9a1e-71694ebd56a4"
+      ],
+      "old_positions": [
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 186,
+      "unit_id": "a865c5e7-c934-590b-8132-93150a2795db",
+      "body": "The animation looked cleaner.",
+      "reuse": false,
+      "previous_version_id": "5b878b7a-2b92-5bec-a5ac-5b8ba83ea210",
+      "parent_version_ids": [
+        "5b878b7a-2b92-5bec-a5ac-5b8ba83ea210"
+      ],
+      "old_positions": [
+        430
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 187,
+      "unit_id": "eb6a43bb-8d49-515b-8908-57000a64d746",
+      "body": "Too clean, Ian thought. Then he caught himself. He had video and a graphic, not the measurements needed to reconstruct the collapse.",
+      "reuse": false,
+      "previous_version_id": "75e69621-ccc8-581b-8e42-f5d233662cbe",
+      "parent_version_ids": [
+        "75e69621-ccc8-581b-8e42-f5d233662cbe",
+        "53480e7f-474c-5b7e-9bcd-3e9141dc853f",
+        "904fe18c-8c36-56de-9f8e-b9b7dd24d889",
+        "268dddec-b918-5c68-8073-f7f48a6c7093"
+      ],
+      "old_positions": [
+        431,
+        432,
+        433,
+        434
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 188,
+      "unit_id": "acf994fa-432d-5490-bda9-17b7d15930b1",
+      "body": "On a fresh page, he wrote:",
+      "reuse": false,
+      "previous_version_id": "aa888a21-2a15-55d6-a7cd-553d8a0ab86c",
+      "parent_version_ids": [
+        "aa888a21-2a15-55d6-a7cd-553d8a0ab86c"
+      ],
+      "old_positions": [
+        436
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 189,
+      "unit_id": "832a1960-df21-5835-8acf-8d141afef39b",
+      "body": "WHAT I KNOW",
+      "reuse": true,
+      "previous_version_id": "88087b69-9e1a-5240-b6d3-02263bcd6ef8",
+      "parent_version_ids": [
+        "88087b69-9e1a-5240-b6d3-02263bcd6ef8"
+      ],
+      "old_positions": [
+        437
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 190,
+      "unit_id": "0a97bf14-443a-552c-b356-daf1b598d05f",
+      "body": "His office says government investigators took Appa before noon, around ten.",
+      "reuse": false,
+      "previous_version_id": "1deebcbe-b17e-50ba-936b-46683c33d884",
+      "parent_version_ids": [
+        "1deebcbe-b17e-50ba-936b-46683c33d884",
+        "d96b3be7-1e26-5053-aa95-be25a457fde9"
+      ],
+      "old_positions": [
+        438,
+        439
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 191,
+      "unit_id": "f2d48fd5-6f00-5216-8b2a-9344d61c34c5",
+      "body": "Helios began to fail at 14:17.",
+      "reuse": false,
+      "previous_version_id": "5021b689-9761-50d3-90f2-821147d06993",
+      "parent_version_ids": [
+        "5021b689-9761-50d3-90f2-821147d06993"
+      ],
+      "old_positions": [
+        440
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 192,
+      "unit_id": "47bf0077-d200-5276-94e4-35386a5b3c12",
+      "body": "Work files were missing and the study had been disturbed before we returned.",
+      "reuse": false,
+      "previous_version_id": "1faf3943-2326-5fe8-8da2-c2164b876643",
+      "parent_version_ids": [
+        "1faf3943-2326-5fe8-8da2-c2164b876643"
+      ],
+      "old_positions": [
+        441
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 193,
+      "unit_id": "07d764ea-6676-5982-9b70-d107e8242251",
+      "body": "News reports say officials are investigating possible explosive residue.",
+      "reuse": false,
+      "previous_version_id": "0c89c1f4-d430-59d5-8462-6acb1036ad4a",
+      "parent_version_ids": [
+        "0c89c1f4-d430-59d5-8462-6acb1036ad4a"
+      ],
+      "old_positions": [
+        442
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 194,
+      "unit_id": "e9b4aeb2-3122-50a2-a6eb-d413610cf302",
+      "body": "The evening search team seized Appa's Helios records.",
+      "reuse": false,
+      "previous_version_id": "2c8f14ed-d581-5405-9922-a952fe5a4e0e",
+      "parent_version_ids": [
+        "2c8f14ed-d581-5405-9922-a952fe5a4e0e"
+      ],
+      "old_positions": [
+        443
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 195,
+      "unit_id": "2126f30e-04c9-5165-8dd4-33ad1501b61e",
+      "body": "Below it:",
+      "reuse": false,
+      "previous_version_id": "add04fdd-5795-5e53-bf9a-3db1fe006326",
+      "parent_version_ids": [
+        "add04fdd-5795-5e53-bf9a-3db1fe006326"
+      ],
+      "old_positions": [
+        445
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 196,
+      "unit_id": "d26421a9-b4d8-5d5d-b097-dc21663486eb",
+      "body": "WHAT I THINK",
+      "reuse": true,
+      "previous_version_id": "c215ffb1-04eb-5804-ab06-02cae0908be0",
+      "parent_version_ids": [
+        "c215ffb1-04eb-5804-ab06-02cae0908be0"
+      ],
+      "old_positions": [
+        446
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 197,
+      "unit_id": "ff7b5f32-a5e1-5c67-904d-d49d7894babc",
+      "body": "The timing is connected.",
+      "reuse": true,
+      "previous_version_id": "71fe4d12-0276-5b32-b2f3-d55011448b4f",
+      "parent_version_ids": [
+        "71fe4d12-0276-5b32-b2f3-d55011448b4f"
+      ],
+      "old_positions": [
+        447
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 198,
+      "unit_id": "74186808-19e4-5cbb-89a3-7aab4c2c61c9",
+      "body": "Appa knew something.",
+      "reuse": true,
+      "previous_version_id": "4196a03e-cd96-5b38-ac69-d46c7dc24520",
+      "parent_version_ids": [
+        "4196a03e-cd96-5b38-ac69-d46c7dc24520"
+      ],
+      "old_positions": [
+        448
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 199,
+      "unit_id": "8aeeb900-916e-56d2-a84e-af1859a59c41",
+      "body": "The collapse did not look like the failure he described.",
+      "reuse": true,
+      "previous_version_id": "0b8eb850-6e8f-5939-bf71-7b3b665a4f7b",
+      "parent_version_ids": [
+        "0b8eb850-6e8f-5939-bf71-7b3b665a4f7b"
+      ],
+      "old_positions": [
+        449
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 200,
+      "unit_id": "419e094f-21a3-5ca4-b26c-028fe96cb6b0",
+      "body": "Seo-yeon came in wearing a sweater. She had not slept. She read over his shoulder.",
+      "reuse": false,
+      "previous_version_id": "9b3f0c25-6f65-5e84-ae9f-c7619c1e5a13",
+      "parent_version_ids": [
+        "9b3f0c25-6f65-5e84-ae9f-c7619c1e5a13",
+        "948e1d09-6cec-5cce-ac43-e985bf949c60",
+        "ac7784bc-6584-5ea5-8699-ca78feaae16a"
+      ],
+      "old_positions": [
+        453,
+        454,
+        455
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 201,
+      "unit_id": "43492f28-4c70-51cd-b49f-6ed22ae6f12b",
+      "body": "\"Good.\"",
+      "reuse": true,
+      "previous_version_id": "8ee88285-61d5-597b-9cc0-68fd023d60db",
+      "parent_version_ids": [
+        "8ee88285-61d5-597b-9cc0-68fd023d60db"
+      ],
+      "old_positions": [
+        456
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 202,
+      "unit_id": "64db32f1-3c37-5e4f-9813-698ae31c28ed",
+      "body": "\"What?\"",
+      "reuse": true,
+      "previous_version_id": "2b329217-fb9c-57bc-b70a-69d0a1251130",
+      "parent_version_ids": [
+        "2b329217-fb9c-57bc-b70a-69d0a1251130"
+      ],
+      "old_positions": [
+        458
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 203,
+      "unit_id": "0d2c4ed6-be6f-5a0d-923f-57678bf8a2f9",
+      "body": "\"The separation. Keep doing that.\"",
+      "reuse": false,
+      "previous_version_id": "c1cc2afc-ae2c-5517-a406-4f763299a41c",
+      "parent_version_ids": [
+        "c1cc2afc-ae2c-5517-a406-4f763299a41c",
+        "40026d44-7929-57d4-bfda-441adb0a399e"
+      ],
+      "old_positions": [
+        459,
+        461
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 204,
+      "unit_id": "f68b31ca-c793-5908-91b4-de2da0ac0d2d",
+      "body": "\"What if the second list is right?\"",
+      "reuse": true,
+      "previous_version_id": "a41a7549-c751-52f4-864b-3fef661e9a44",
+      "parent_version_ids": [
+        "a41a7549-c751-52f4-864b-3fef661e9a44"
+      ],
+      "old_positions": [
+        463
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 205,
+      "unit_id": "c45a57f2-7c08-5c56-ad0e-e0b61f224f60",
+      "body": "\"Then evidence will move things from the second list to the first.\"",
+      "reuse": true,
+      "previous_version_id": "b93eab87-1d9e-5c8e-bd47-614e03f8abb0",
+      "parent_version_ids": [
+        "b93eab87-1d9e-5c8e-bd47-614e03f8abb0"
+      ],
+      "old_positions": [
+        464
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 206,
+      "unit_id": "39c9efbd-9455-5268-be8a-31a96dd77b0f",
+      "body": "\"And if there's no evidence?\"",
+      "reuse": true,
+      "previous_version_id": "0b2f360b-4927-5e6e-aaeb-0e45ce3740a1",
+      "parent_version_ids": [
+        "0b2f360b-4927-5e6e-aaeb-0e45ce3740a1"
+      ],
+      "old_positions": [
+        465
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 207,
+      "unit_id": "98f32b59-09d3-5479-acc5-7dd3779c4bbf",
+      "body": "\"Then you don't get to move them.\"",
+      "reuse": true,
+      "previous_version_id": "f3e10b1b-01ab-51a1-8fd6-61b135d0da9a",
+      "parent_version_ids": [
+        "f3e10b1b-01ab-51a1-8fd6-61b135d0da9a"
+      ],
+      "old_positions": [
+        466
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 208,
+      "unit_id": "d23c1f9c-072d-5610-87c6-9553dca353e3",
+      "body": "\"Even if it's obvious?\"",
+      "reuse": true,
+      "previous_version_id": "2b1b7e71-dbfd-5fd3-b1d1-4dbfea786f02",
+      "parent_version_ids": [
+        "2b1b7e71-dbfd-5fd3-b1d1-4dbfea786f02"
+      ],
+      "old_positions": [
+        468
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 209,
+      "unit_id": "f1bcdfcd-b1cb-57d5-99b8-5bf4aa5a31a5",
+      "body": "\"Especially if it's obvious.\"",
+      "reuse": true,
+      "previous_version_id": "67e9cc4c-ca9c-5bb3-b671-09cd893cd7aa",
+      "parent_version_ids": [
+        "67e9cc4c-ca9c-5bb3-b671-09cd893cd7aa"
+      ],
+      "old_positions": [
+        469
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 210,
+      "unit_id": "7e215f37-2821-5984-aa78-af6286a555e9",
+      "body": "She sat beside him. For a long time neither spoke. Rescue lights moved across the broken lower floors of Helios. His notebook stayed open between them.",
+      "reuse": false,
+      "previous_version_id": "1fb377b3-01ce-5cad-85d5-3bc94db0db61",
+      "parent_version_ids": [
+        "1fb377b3-01ce-5cad-85d5-3bc94db0db61",
+        "673d5055-45a5-5a5d-abcb-0d91c8b564be",
+        "3f6b3389-74f2-5b67-b1a8-e9f4952dfa4c"
+      ],
+      "old_positions": [
+        470,
+        471,
+        472
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 211,
+      "unit_id": "f00c19fc-89e6-5bbd-a467-cb5e3d35cb24",
+      "body": "\"Umma. Do you think Appa did something?\"",
+      "reuse": false,
+      "previous_version_id": "5e2b3a72-f59f-568d-8574-8de2601e07ef",
+      "parent_version_ids": [
+        "5e2b3a72-f59f-568d-8574-8de2601e07ef",
+        "77601267-da82-5a9c-9a85-0f58acd14779"
+      ],
+      "old_positions": [
+        473,
+        475
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 212,
+      "unit_id": "b307d430-310c-5ca2-908b-07ca62407461",
+      "body": "\"No.\"",
+      "reuse": true,
+      "previous_version_id": "184c9281-0186-5359-9729-0230bc0e775b",
+      "parent_version_ids": [
+        "184c9281-0186-5359-9729-0230bc0e775b"
+      ],
+      "old_positions": [
+        477
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 213,
+      "unit_id": "a4fa2f81-77d6-5056-b913-4e29498df50f",
+      "body": "\"You answered fast.\"",
+      "reuse": true,
+      "previous_version_id": "01f15936-db59-5abd-9b38-f254ab36b6ac",
+      "parent_version_ids": [
+        "01f15936-db59-5abd-9b38-f254ab36b6ac"
+      ],
+      "old_positions": [
+        479
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 214,
+      "unit_id": "60e665e8-c026-5e4b-85f8-5b5148de116a",
+      "body": "\"I know your father.\"",
+      "reuse": true,
+      "previous_version_id": "6ede5ea0-8e26-5ef8-a2a6-69f32d0e5786",
+      "parent_version_ids": [
+        "6ede5ea0-8e26-5ef8-a2a6-69f32d0e5786"
+      ],
+      "old_positions": [
+        480
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 215,
+      "unit_id": "59bbf423-28c5-5b1d-aa48-f31c8458de44",
+      "body": "\"That's not evidence.\"",
+      "reuse": true,
+      "previous_version_id": "9f6caa5d-c1c5-54f7-962e-23dbd2e2e67e",
+      "parent_version_ids": [
+        "9f6caa5d-c1c5-54f7-962e-23dbd2e2e67e"
+      ],
+      "old_positions": [
+        481
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 216,
+      "unit_id": "fa280926-86fb-5493-8ba6-643ff7341b71",
+      "body": "Something painful crossed her face.",
+      "reuse": false,
+      "previous_version_id": "2768db1a-fc57-544a-843e-7b83713c1cbf",
+      "parent_version_ids": [
+        "2768db1a-fc57-544a-843e-7b83713c1cbf"
+      ],
+      "old_positions": [
+        482
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 217,
+      "unit_id": "141e5643-fea1-5764-a0cb-a2e1aadc5b57",
+      "body": "\"No.\"",
+      "reuse": true,
+      "previous_version_id": "7b14dd8e-9597-54bb-bf0f-74f41604e38f",
+      "parent_version_ids": [
+        "7b14dd8e-9597-54bb-bf0f-74f41604e38f"
+      ],
+      "old_positions": [
+        483
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 218,
+      "unit_id": "cb9cdea3-3921-5145-a6d4-f975b560a2a2",
+      "body": "She turned back to the screen.",
+      "reuse": false,
+      "previous_version_id": "92d5ee1b-ffff-506a-9516-b42f49d950c2",
+      "parent_version_ids": [
+        "92d5ee1b-ffff-506a-9516-b42f49d950c2"
+      ],
+      "old_positions": [
+        485
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 219,
+      "unit_id": "bbeac682-3255-5e12-89d3-d1fafd401c3b",
+      "body": "\"But it is enough for me to keep looking.\"",
+      "reuse": true,
+      "previous_version_id": "5ac58a0f-6286-5869-813f-7a0deb1dff28",
+      "parent_version_ids": [
+        "5ac58a0f-6286-5869-813f-7a0deb1dff28"
+      ],
+      "old_positions": [
+        486
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 220,
+      "unit_id": "1cdc0635-7836-51b1-a627-a0269184d74e",
+      "body": "At 03:41, Ian's phone rang. Unknown number.",
+      "reuse": false,
+      "previous_version_id": "da32b072-7ded-5c15-87fb-d86236956feb",
+      "parent_version_ids": [
+        "da32b072-7ded-5c15-87fb-d86236956feb",
+        "ec313a1b-fb47-5a32-84f7-9c0bfb4aa279"
+      ],
+      "old_positions": [
+        487,
+        488
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 221,
+      "unit_id": "e603ae5f-a3f5-50f9-be5a-0fb4f6ff8868",
+      "body": "\"Hello?\"",
+      "reuse": true,
+      "previous_version_id": "9049aa89-b1c7-51c9-8b13-66305f939736",
+      "parent_version_ids": [
+        "9049aa89-b1c7-51c9-8b13-66305f939736"
+      ],
+      "old_positions": [
+        490
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 222,
+      "unit_id": "9e1c60c3-928a-590d-9bde-3a03c84ef8d8",
+      "body": "Silence. Breathing.",
+      "reuse": false,
+      "previous_version_id": "216de7a4-da5c-5d2f-8018-b1fb0134ad23",
+      "parent_version_ids": [
+        "216de7a4-da5c-5d2f-8018-b1fb0134ad23",
+        "0f2630bb-aa83-57b2-816b-a44916bebd39"
+      ],
+      "old_positions": [
+        491,
+        492
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 223,
+      "unit_id": "6f136b0c-20e8-53ef-af37-00dd4a8b06b3",
+      "body": "\"Ian?\"",
+      "reuse": true,
+      "previous_version_id": "272a660d-eb59-5401-92ec-229d84ee91d3",
+      "parent_version_ids": [
+        "272a660d-eb59-5401-92ec-229d84ee91d3"
+      ],
+      "old_positions": [
+        493
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 224,
+      "unit_id": "90889bba-549c-558c-83cb-d60defb962da",
+      "body": "He stood so quickly his chair fell backward.",
+      "reuse": false,
+      "previous_version_id": "93740287-2359-5651-a88f-13922ba73b80",
+      "parent_version_ids": [
+        "93740287-2359-5651-a88f-13922ba73b80"
+      ],
+      "old_positions": [
+        495
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 225,
+      "unit_id": "291d3c13-d616-5290-b5b0-b6192bfa4b82",
+      "body": "\"Appa?\"",
+      "reuse": true,
+      "previous_version_id": "790a069c-d574-5b8d-ad7c-2715682861b7",
+      "parent_version_ids": [
+        "790a069c-d574-5b8d-ad7c-2715682861b7"
+      ],
+      "old_positions": [
+        496
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 226,
+      "unit_id": "5770123e-0cfe-5932-ba3c-298ac4e06f3e",
+      "body": "Seo-yeon was beside him as he switched to speaker.",
+      "reuse": false,
+      "previous_version_id": "20fa9108-b812-579b-b748-5ae65e4a719d",
+      "parent_version_ids": [
+        "20fa9108-b812-579b-b748-5ae65e4a719d",
+        "5ffed429-b0fd-58af-a63b-53dfc760597e"
+      ],
+      "old_positions": [
+        497,
+        498
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 227,
+      "unit_id": "ff528b27-0980-59d2-90bc-a51ba6715ca6",
+      "body": "\"Where are you?\"",
+      "reuse": true,
+      "previous_version_id": "5ae77d0d-371b-50b5-b32c-364f77099e11",
+      "parent_version_ids": [
+        "5ae77d0d-371b-50b5-b32c-364f77099e11"
+      ],
+      "old_positions": [
+        499
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 228,
+      "unit_id": "2c11307f-7845-5ca2-90d3-5df4b0fc0f43",
+      "body": "\"I can't talk long.\"",
+      "reuse": true,
+      "previous_version_id": "56f49546-576e-5d28-b497-a43c471a8d4c",
+      "parent_version_ids": [
+        "56f49546-576e-5d28-b497-a43c471a8d4c"
+      ],
+      "old_positions": [
+        502
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 229,
+      "unit_id": "20c35bfb-c9c3-5922-b7ad-64236add2022",
+      "body": "\"Ji-man. Where are you?\"",
+      "reuse": true,
+      "previous_version_id": "4b552d60-d287-5841-bf6a-2026e0f9710d",
+      "parent_version_ids": [
+        "4b552d60-d287-5841-bf6a-2026e0f9710d"
+      ],
+      "old_positions": [
+        504
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 230,
+      "unit_id": "27bf239f-30bd-5028-96a0-9cff461c9aca",
+      "body": "\"They're moving me.\"",
+      "reuse": true,
+      "previous_version_id": "258af5ec-1ec4-5cb1-8146-ea1326dec231",
+      "parent_version_ids": [
+        "258af5ec-1ec4-5cb1-8146-ea1326dec231"
+      ],
+      "old_positions": [
+        506
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 231,
+      "unit_id": "23741184-affa-543f-8cc1-e9a11406d999",
+      "body": "\"Who?\"",
+      "reuse": true,
+      "previous_version_id": "9572b2a6-1963-5648-a4ca-55e123145d43",
+      "parent_version_ids": [
+        "9572b2a6-1963-5648-a4ca-55e123145d43"
+      ],
+      "old_positions": [
+        507
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 232,
+      "unit_id": "46770be1-db95-579b-99ef-3a1d6e1cbf08",
+      "body": "Static. His breathing was uneven, held under control. Ian knew that sound too: his father calculating while everyone else spoke.",
+      "reuse": false,
+      "previous_version_id": "89b4d701-07fb-5b1c-95b2-dfcc203e1a7e",
+      "parent_version_ids": [
+        "01c7d305-5303-5c37-8a18-a023576e440f",
+        "89b4d701-07fb-5b1c-95b2-dfcc203e1a7e",
+        "acf1fa54-0b90-5136-9922-3bc489e234af",
+        "a4d84b67-fe1b-5df8-9218-aafc12a1fcf8",
+        "0db2e433-5efc-52df-bda9-89e74bccd783",
+        "cb314f34-851a-52ea-9b50-3f5d6ff3b9f3"
+      ],
+      "old_positions": [
+        501,
+        510,
+        511,
+        512,
+        513,
+        514
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved static/breathing paragraph combines the source501 static cue with sources510-514 breathing recognition. Source510 is primary; earlier static is ancestry only and no duplicate output unit is created."
+    },
+    {
+      "position": 233,
+      "unit_id": "66b5c25b-1db8-5dad-899a-0985e002eab1",
+      "body": "\"Listen to me. The tower didn't fail the way they think it did.\"",
+      "reuse": false,
+      "previous_version_id": "29da6e54-67de-5ceb-9403-9223fe892cda",
+      "parent_version_ids": [
+        "29da6e54-67de-5ceb-9403-9223fe892cda",
+        "86802cdd-443c-542d-91e8-f872e924acf6"
+      ],
+      "old_positions": [
+        515,
+        517
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 234,
+      "unit_id": "e76c23ed-8b0a-59b8-9773-dc51f0258f53",
+      "body": "\"What do you mean?\"",
+      "reuse": false,
+      "previous_version_id": "8167f814-3de1-5c9e-bf11-6c6c96c28929",
+      "parent_version_ids": [
+        "8167f814-3de1-5c9e-bf11-6c6c96c28929"
+      ],
+      "old_positions": [
+        520
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 235,
+      "unit_id": "18a03a22-741c-5fcc-904c-b80845829a2b",
+      "body": "\"I don't know yet.\"",
+      "reuse": true,
+      "previous_version_id": "9503dd69-fb3e-57db-9bf9-8c772030d632",
+      "parent_version_ids": [
+        "9503dd69-fb3e-57db-9bf9-8c772030d632"
+      ],
+      "old_positions": [
+        521
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 236,
+      "unit_id": "4586a990-35b5-5e6a-93cb-b749ac2c60e3",
+      "body": "\"Was it explosives?\"",
+      "reuse": true,
+      "previous_version_id": "ecb80171-45a5-52d7-a4fe-8b5386467370",
+      "parent_version_ids": [
+        "ecb80171-45a5-52d7-a4fe-8b5386467370"
+      ],
+      "old_positions": [
+        522
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 237,
+      "unit_id": "b897fb5d-e526-5961-8d89-e0878eccc4a3",
+      "body": "\"Ian.\"",
+      "reuse": true,
+      "previous_version_id": "8dd809d4-d398-5af6-8f2a-669e24d208aa",
+      "parent_version_ids": [
+        "8dd809d4-d398-5af6-8f2a-669e24d208aa"
+      ],
+      "old_positions": [
+        523
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 238,
+      "unit_id": "6d47bf58-14b3-5a3a-bbb0-dc84c78daa3a",
+      "body": "\"Was it?\"",
+      "reuse": true,
+      "previous_version_id": "f58d9a10-7ede-5cbc-99d6-e302801b1091",
+      "parent_version_ids": [
+        "f58d9a10-7ede-5cbc-99d6-e302801b1091"
+      ],
+      "old_positions": [
+        524
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 239,
+      "unit_id": "1752140c-ca89-5153-b157-3e853c8bfe09",
+      "body": "\"I don't know.\"",
+      "reuse": true,
+      "previous_version_id": "3efc40c0-fa30-5578-81dd-60707a97982e",
+      "parent_version_ids": [
+        "3efc40c0-fa30-5578-81dd-60707a97982e"
+      ],
+      "old_positions": [
+        525
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 240,
+      "unit_id": "9f0075af-b77e-5bdd-815b-edc05cd6a5bd",
+      "body": "\"Then what happened?\"",
+      "reuse": true,
+      "previous_version_id": "6e495f4f-f0ea-54a1-8b4f-b5519af41ca3",
+      "parent_version_ids": [
+        "6e495f4f-f0ea-54a1-8b4f-b5519af41ca3"
+      ],
+      "old_positions": [
+        526
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 241,
+      "unit_id": "0f99612a-caae-5c9e-bd18-bdddc98c0b1d",
+      "body": "\"I don't know. But the transfer response isn't consistent with the sequence they showed me.\"",
+      "reuse": false,
+      "previous_version_id": "5fcdb7e4-422f-597f-9f52-6730415eeed2",
+      "parent_version_ids": [
+        "5fcdb7e4-422f-597f-9f52-6730415eeed2",
+        "de94341d-3e22-5336-a2ca-9d1ae707e01a"
+      ],
+      "old_positions": [
+        527,
+        529
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 242,
+      "unit_id": "4ecb9a8a-9893-5187-8ef6-f6c2986541c8",
+      "body": "\"Who showed you?\"",
+      "reuse": true,
+      "previous_version_id": "c1c94b51-7332-5861-ab05-7def058d2b76",
+      "parent_version_ids": [
+        "c1c94b51-7332-5861-ab05-7def058d2b76"
+      ],
+      "old_positions": [
+        530
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 243,
+      "unit_id": "c4093428-9202-5018-afc7-d20c5948f9d5",
+      "body": "No answer.",
+      "reuse": true,
+      "previous_version_id": "e86c57bb-fb45-543c-9ef1-0caf85166664",
+      "parent_version_ids": [
+        "e86c57bb-fb45-543c-9ef1-0caf85166664"
+      ],
+      "old_positions": [
+        531
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 244,
+      "unit_id": "a1792a28-9662-53d6-96fc-5515efb599c4",
+      "body": "\"The lower structure should have redistributed asymmetrically before global loss. That's not what the preliminary sensor sequence indicates.\"",
+      "reuse": true,
+      "previous_version_id": "d3c25e3b-8230-58dd-8828-b052229a7b15",
+      "parent_version_ids": [
+        "d3c25e3b-8230-58dd-8828-b052229a7b15"
+      ],
+      "old_positions": [
+        535
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 245,
+      "unit_id": "fbb7e2b2-a589-53f2-a291-75d0cc254c8f",
+      "body": "Ian reached for the notebook.",
+      "reuse": false,
+      "previous_version_id": "f2bc1d4c-62b0-5d4f-bc11-8cfb8d697a5d",
+      "parent_version_ids": [
+        "f2bc1d4c-62b0-5d4f-bc11-8cfb8d697a5d"
+      ],
+      "old_positions": [
+        536
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 246,
+      "unit_id": "88f2e66a-9509-582a-9a9e-7d13be11fba7",
+      "body": "\"What does it indicate?\"",
+      "reuse": true,
+      "previous_version_id": "b7da7063-9e7d-528b-bef2-c6d547a7cd90",
+      "parent_version_ids": [
+        "b7da7063-9e7d-528b-bef2-c6d547a7cd90"
+      ],
+      "old_positions": [
+        537
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 247,
+      "unit_id": "63d80b92-2ffc-575e-b1e7-4c895fbd8067",
+      "body": "\"I don't have enough.\"",
+      "reuse": true,
+      "previous_version_id": "b310fb78-fcd8-517d-b43f-3d65df28338d",
+      "parent_version_ids": [
+        "b310fb78-fcd8-517d-b43f-3d65df28338d"
+      ],
+      "old_positions": [
+        538
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 248,
+      "unit_id": "9d239b71-598f-5b57-aa83-2e5193991430",
+      "body": "\"Tell me anyway.\"",
+      "reuse": true,
+      "previous_version_id": "1c38095a-e5cf-5359-b9c3-ba99c3410ec4",
+      "parent_version_ids": [
+        "1c38095a-e5cf-5359-b9c3-ba99c3410ec4"
+      ],
+      "old_positions": [
+        539
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 249,
+      "unit_id": "4687b2b7-c120-548b-8500-0bc428970b35",
+      "body": "\"No.\"",
+      "reuse": true,
+      "previous_version_id": "0bed182f-09b7-5bd2-8ff5-27893475db37",
+      "parent_version_ids": [
+        "0bed182f-09b7-5bd2-8ff5-27893475db37"
+      ],
+      "old_positions": [
+        540
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 250,
+      "unit_id": "9c93e862-c252-5ab0-9401-411191872e9d",
+      "body": "\"Why?\"",
+      "reuse": true,
+      "previous_version_id": "9fa163db-b7e8-5241-9416-ac02bea28db9",
+      "parent_version_ids": [
+        "9fa163db-b7e8-5241-9416-ac02bea28db9"
+      ],
+      "old_positions": [
+        541
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 251,
+      "unit_id": "85c9e03a-59f0-5ff4-8c76-bb33b0b39bcb",
+      "body": "\"Because you will mistake an incomplete pattern for an answer.\"",
+      "reuse": true,
+      "previous_version_id": "528efa56-7040-5eb3-924a-e9af1cb72334",
+      "parent_version_ids": [
+        "528efa56-7040-5eb3-924a-e9af1cb72334"
+      ],
+      "old_positions": [
+        542
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 252,
+      "unit_id": "d859bba2-076f-590b-badb-a3c10f007fdb",
+      "body": "Ian stopped with the pen above the page.",
+      "reuse": false,
+      "previous_version_id": "af4a200e-3cfc-503b-8cc4-c49ef82e0480",
+      "parent_version_ids": [
+        "af4a200e-3cfc-503b-8cc4-c49ef82e0480"
+      ],
+      "old_positions": [
+        543
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 253,
+      "unit_id": "1310709e-b6e2-5da5-b73a-c61c5f15a321",
+      "body": "\"Don't do that.\"",
+      "reuse": true,
+      "previous_version_id": "6de298ec-ac51-5ca6-a2de-70bce9628834",
+      "parent_version_ids": [
+        "6de298ec-ac51-5ca6-a2de-70bce9628834"
+      ],
+      "old_positions": [
+        545
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 254,
+      "unit_id": "4846f54a-fe13-582f-b763-25d896466dec",
+      "body": "Seo-yeon leaned closer.",
+      "reuse": true,
+      "previous_version_id": "e0a1ff70-25ac-559b-abee-fa8d83a79eea",
+      "parent_version_ids": [
+        "e0a1ff70-25ac-559b-abee-fa8d83a79eea"
+      ],
+      "old_positions": [
+        546
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 255,
+      "unit_id": "8dd3b0ff-4773-55bb-ad83-9d4eaa6005f9",
+      "body": "\"Ji-man, are you under arrest?\"",
+      "reuse": true,
+      "previous_version_id": "20bc892f-a151-5f77-ae4d-b633512486c6",
+      "parent_version_ids": [
+        "20bc892f-a151-5f77-ae4d-b633512486c6"
+      ],
+      "old_positions": [
+        547
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 256,
+      "unit_id": "5a4035f2-8c89-5d62-b015-29e97e90534b",
+      "body": "\"I haven't been formally charged.\"",
+      "reuse": true,
+      "previous_version_id": "b4e36286-d66e-5e48-84d9-6e388e5dcec1",
+      "parent_version_ids": [
+        "b4e36286-d66e-5e48-84d9-6e388e5dcec1"
+      ],
+      "old_positions": [
+        549
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 257,
+      "unit_id": "728e9cef-28cb-5b09-8f4c-c13927374880",
+      "body": "\"Then why can't you come home? Who has you?\"",
+      "reuse": false,
+      "previous_version_id": "243953be-b6fc-5dd2-ae37-0be9f6efd476",
+      "parent_version_ids": [
+        "243953be-b6fc-5dd2-ae37-0be9f6efd476",
+        "15812ddd-5f73-53d0-9cc5-4b027a9f380a"
+      ],
+      "old_positions": [
+        550,
+        552
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 258,
+      "unit_id": "3451f09a-cfa3-58f9-a376-338354ed7fdc",
+      "body": "The line crackled.",
+      "reuse": false,
+      "previous_version_id": "d7146681-96d1-5630-b8c2-429149ba8312",
+      "parent_version_ids": [
+        "d7146681-96d1-5630-b8c2-429149ba8312"
+      ],
+      "old_positions": [
+        555
+      ],
+      "change_type": "rewrite",
+      "mapping_note": "Replacement-slot association requiring explicit root review: the approved line-crackle transition has no exact local source sentence. It replaces the source555 return-of-voice acoustic transition in the same call, between the consolidated who-has-you question and the Seo-yeon instruction. The exact string occurs later at source578, but that later source is the ancestor of approved273 in its corresponding compass-call position; this plan does not mislabel the earlier transition as unchanged just because the short phrase recurs elsewhere. This is technical version ancestry for approved new wording, not a claim of text equality or a developer rewrite."
+    },
+    {
+      "position": 259,
+      "unit_id": "dd31356f-ae21-525c-bcc2-9030d2ec0f87",
+      "body": "\"Seo-yeon. Take Ian somewhere else tonight.\"",
+      "reuse": false,
+      "previous_version_id": "d62ba0dc-a3b2-5a99-9df5-23464254c884",
+      "parent_version_ids": [
+        "d62ba0dc-a3b2-5a99-9df5-23464254c884",
+        "c79e614c-9fcd-556b-b5c3-46e03df8a78e"
+      ],
+      "old_positions": [
+        556,
+        558
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 260,
+      "unit_id": "bc1df60e-0959-5d01-a4a4-1b0893b4a15a",
+      "body": "\"Why?\"",
+      "reuse": true,
+      "previous_version_id": "a5eae72e-ab56-50ab-a5f1-d36aeeebdd82",
+      "parent_version_ids": [
+        "a5eae72e-ab56-50ab-a5f1-d36aeeebdd82"
+      ],
+      "old_positions": [
+        560
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 261,
+      "unit_id": "18d78d5d-4d33-5e00-a323-dc8e5be74b3e",
+      "body": "\"I don't know.\"",
+      "reuse": true,
+      "previous_version_id": "19cdac06-8625-5d17-8548-c7fcb90316f2",
+      "parent_version_ids": [
+        "19cdac06-8625-5d17-8548-c7fcb90316f2"
+      ],
+      "old_positions": [
+        561
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 262,
+      "unit_id": "8cea120e-684a-5175-975e-99273b899fd8",
+      "body": "\"Stop saying that.\"",
+      "reuse": true,
+      "previous_version_id": "e01d546f-517f-5161-a520-1fcc47a0b18c",
+      "parent_version_ids": [
+        "e01d546f-517f-5161-a520-1fcc47a0b18c"
+      ],
+      "old_positions": [
+        562
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 263,
+      "unit_id": "b7050780-8f2f-5716-a446-f6dd0dc8f7eb",
+      "body": "\"I mean it. Something is wrong with the timeline.\"",
+      "reuse": false,
+      "previous_version_id": "ec398074-1cea-5d93-a7e1-94fc00fa77c2",
+      "parent_version_ids": [
+        "ec398074-1cea-5d93-a7e1-94fc00fa77c2",
+        "6c56a7ed-c7db-5ddc-900e-e626f3018757"
+      ],
+      "old_positions": [
+        563,
+        565
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 264,
+      "unit_id": "e68f1782-8661-58e5-aac3-6bd4a56f1147",
+      "body": "Ian looked down at the notebook. He had been trying to find a place on the drawing. His father was speaking about an order of events.",
+      "reuse": false,
+      "previous_version_id": "812d9be4-99ab-5cff-bc1f-21e772f4e3e8",
+      "parent_version_ids": [
+        "812d9be4-99ab-5cff-bc1f-21e772f4e3e8",
+        "ddd4a102-dc4f-5dc7-a418-66021f9a86c1"
+      ],
+      "old_positions": [
+        566,
+        567
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 265,
+      "unit_id": "e4ab731d-54f6-57e5-a4bd-190314d3abb3",
+      "body": "Not the structure.",
+      "reuse": true,
+      "previous_version_id": "ce1998fd-954a-584e-884c-0a38526d0cfb",
+      "parent_version_ids": [
+        "ce1998fd-954a-584e-884c-0a38526d0cfb"
+      ],
+      "old_positions": [
+        568
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 266,
+      "unit_id": "3cda4d8a-2c2e-59b5-b91d-b41662842a1d",
+      "body": "The timeline.",
+      "reuse": true,
+      "previous_version_id": "6ae4d936-03cf-57b6-af6e-ebf4d784fb99",
+      "parent_version_ids": [
+        "6ae4d936-03cf-57b6-af6e-ebf4d784fb99"
+      ],
+      "old_positions": [
+        569
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 267,
+      "unit_id": "bae7cd80-d860-5a82-9e44-4b6a07038610",
+      "body": "\"What timeline?\"",
+      "reuse": false,
+      "previous_version_id": "53c9bf09-6020-57c2-92cb-fef4385f280c",
+      "parent_version_ids": [
+        "53c9bf09-6020-57c2-92cb-fef4385f280c"
+      ],
+      "old_positions": [
+        570
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 268,
+      "unit_id": "b1aa13db-ba62-58a2-b833-b204b73ba321",
+      "body": "The connection degraded.",
+      "reuse": true,
+      "previous_version_id": "beebb5d5-ca86-5fbb-a65b-dfb84947c1fe",
+      "parent_version_ids": [
+        "beebb5d5-ca86-5fbb-a65b-dfb84947c1fe"
+      ],
+      "old_positions": [
+        571
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 269,
+      "unit_id": "ac4c99fc-9038-5dd8-9848-58923fe22c34",
+      "body": "\"Ian. Remember the compass?\"",
+      "reuse": false,
+      "previous_version_id": "e1748e4b-61ff-595d-bded-1014dcfdbf0d",
+      "parent_version_ids": [
+        "e1748e4b-61ff-595d-bded-1014dcfdbf0d",
+        "a699141b-22c5-5aed-b35b-0f0a8bef287e"
+      ],
+      "old_positions": [
+        572,
+        574
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 270,
+      "unit_id": "6b1d8b34-1eb3-5024-937d-b95aeb88d1f1",
+      "body": "He looked at it on the table.",
+      "reuse": false,
+      "previous_version_id": "2e076436-1ebd-5225-9655-d6dbbdab0f7d",
+      "parent_version_ids": [
+        "2e076436-1ebd-5225-9655-d6dbbdab0f7d"
+      ],
+      "old_positions": [
+        575
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 271,
+      "unit_id": "2227c458-2a69-520a-88ae-385ca76687f1",
+      "body": "\"Yes.\"",
+      "reuse": true,
+      "previous_version_id": "45d8eb78-9b3e-5810-8afd-676e38f7522f",
+      "parent_version_ids": [
+        "45d8eb78-9b3e-5810-8afd-676e38f7522f"
+      ],
+      "old_positions": [
+        576
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 272,
+      "unit_id": "5464753b-7d9d-5a20-b5e2-f13ee653e750",
+      "body": "\"Keep the center fixed.\"",
+      "reuse": true,
+      "previous_version_id": "b8683933-59d2-53d4-9ffd-18d67c1a868a",
+      "parent_version_ids": [
+        "b8683933-59d2-53d4-9ffd-18d67c1a868a"
+      ],
+      "old_positions": [
+        577
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 273,
+      "unit_id": "3ea6c355-d998-5ba5-8165-d7f6e3e45318",
+      "body": "Static broke the sentence away from what followed.",
+      "reuse": false,
+      "previous_version_id": "d569a6da-cb71-572f-a965-c96b315917c2",
+      "parent_version_ids": [
+        "d569a6da-cb71-572f-a965-c96b315917c2"
+      ],
+      "old_positions": [
+        578
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 274,
+      "unit_id": "3b28fed7-82f2-5e4d-96d6-a084164c2882",
+      "body": "\"But don't confuse the center with the answer.\"",
+      "reuse": true,
+      "previous_version_id": "ddd0c2a4-0cc9-556e-b950-4bf7baed6906",
+      "parent_version_ids": [
+        "ddd0c2a4-0cc9-556e-b950-4bf7baed6906"
+      ],
+      "old_positions": [
+        579
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 275,
+      "unit_id": "abf65a09-625c-52ab-b511-443d23a9edc5",
+      "body": "\"What does that mean? Appa?\"",
+      "reuse": false,
+      "previous_version_id": "0b55b64f-1501-5585-96d0-cf613f738df7",
+      "parent_version_ids": [
+        "0b55b64f-1501-5585-96d0-cf613f738df7",
+        "394e6584-1d45-5832-a939-35f75a0f6d52"
+      ],
+      "old_positions": [
+        581,
+        583
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 276,
+      "unit_id": "20842ac2-8ac7-5822-991b-851ab59c3b01",
+      "body": "His father's voice was barely audible.",
+      "reuse": false,
+      "previous_version_id": "11ac2f59-1847-537c-9284-7da2399007f9",
+      "parent_version_ids": [
+        "11ac2f59-1847-537c-9284-7da2399007f9"
+      ],
+      "old_positions": [
+        585
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 277,
+      "unit_id": "2d40c215-5333-5cef-b280-654dccf2627d",
+      "body": "\"Check what actually happened.\"",
+      "reuse": true,
+      "previous_version_id": "a092fdaa-8ac0-5ab4-845e-36d4eca614dc",
+      "parent_version_ids": [
+        "a092fdaa-8ac0-5ab4-845e-36d4eca614dc"
+      ],
+      "old_positions": [
+        586
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 278,
+      "unit_id": "063c6f6e-f0dd-5559-852e-f6c735dec67e",
+      "body": "The call ended.",
+      "reuse": true,
+      "previous_version_id": "22e54738-52f9-5518-8f04-2a1e325fd405",
+      "parent_version_ids": [
+        "22e54738-52f9-5518-8f04-2a1e325fd405"
+      ],
+      "old_positions": [
+        587
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 279,
+      "unit_id": "dd47eb76-5fc2-54eb-8ee7-6cf84664e380",
+      "body": "01:47",
+      "reuse": true,
+      "previous_version_id": "c9ac37ab-9136-5d7a-8acb-e6a7865afcda",
+      "parent_version_ids": [
+        "c9ac37ab-9136-5d7a-8acb-e6a7865afcda"
+      ],
+      "old_positions": [
+        590
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 280,
+      "unit_id": "f023c0ab-6b62-54b0-b822-ab06f10255bf",
+      "body": "Ian stared at the duration. No location. No caller identification. Nothing that told him where to go.",
+      "reuse": false,
+      "previous_version_id": "3c8dcfba-3b0b-572e-b5c1-236911385a62",
+      "parent_version_ids": [
+        "973536f5-6962-5d6d-9050-7770ebd428f4",
+        "a14bd9f5-aca3-5df2-a710-8aa1b7de7be3",
+        "3c8dcfba-3b0b-572e-b5c1-236911385a62",
+        "4c69333c-d212-59ac-88af-e2f237d9785b",
+        "0db55b7a-5190-554e-9b30-4143db260643"
+      ],
+      "old_positions": [
+        588,
+        589,
+        591,
+        592,
+        593
+      ],
+      "change_type": "merge",
+      "mapping_note": "Approved call-duration paragraph consolidates source588-589 phone/duration action with source591-593 missing-location facts after the unchanged source590 01:47 block. Source591 is primary and the approved independent time block remains unchanged."
+    },
+    {
+      "position": 281,
+      "unit_id": "2a2b899c-eecc-51f2-8d66-974dfb314a93",
+      "body": "Seo-yeon took two travel bags from the closet.",
+      "reuse": false,
+      "previous_version_id": "0031cf1c-65e6-5387-af0b-600545973ff9",
+      "parent_version_ids": [
+        "4a659a0d-2257-5a88-b6c6-cabf61dbd6e4",
+        "0031cf1c-65e6-5387-af0b-600545973ff9"
+      ],
+      "old_positions": [
+        594,
+        595
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 282,
+      "unit_id": "86ca3043-fb22-5569-bd4f-134d3d6543fe",
+      "body": "\"Where are we going?\"",
+      "reuse": true,
+      "previous_version_id": "0c4921f5-1d4e-571e-a7d5-a639f17c7311",
+      "parent_version_ids": [
+        "0c4921f5-1d4e-571e-a7d5-a639f17c7311"
+      ],
+      "old_positions": [
+        597
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 283,
+      "unit_id": "3aa2f784-05b4-5c22-9923-4a27fb976cd9",
+      "body": "\"I don't know yet.\"",
+      "reuse": true,
+      "previous_version_id": "77a519ad-3807-5f76-8a22-f8e3704bbbfe",
+      "parent_version_ids": [
+        "77a519ad-3807-5f76-8a22-f8e3704bbbfe"
+      ],
+      "old_positions": [
+        598
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 284,
+      "unit_id": "bd14189b-5dc8-554f-8c92-1cd6c2316650",
+      "body": "\"Appa said—\"",
+      "reuse": true,
+      "previous_version_id": "45e9edb8-9d5a-5954-9011-e8a54e674dd0",
+      "parent_version_ids": [
+        "45e9edb8-9d5a-5954-9011-e8a54e674dd0"
+      ],
+      "old_positions": [
+        599
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 285,
+      "unit_id": "03a9ac57-20cc-54d1-b7f0-68e0123f79c9",
+      "body": "\"I heard him. Pack clothes. Two days.\"",
+      "reuse": false,
+      "previous_version_id": "bd9632cb-d1e1-5b9a-a193-462b335476f1",
+      "parent_version_ids": [
+        "bd9632cb-d1e1-5b9a-a193-462b335476f1",
+        "41df61cd-12e5-5415-ac4a-4bae789b8814"
+      ],
+      "old_positions": [
+        600,
+        602
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 286,
+      "unit_id": "565bd711-c045-5750-9759-f80edb2733ea",
+      "body": "Ian did not move.",
+      "reuse": false,
+      "previous_version_id": "92f432b3-41b7-5a0a-8f25-cbee7d310e9b",
+      "parent_version_ids": [
+        "92f432b3-41b7-5a0a-8f25-cbee7d310e9b"
+      ],
+      "old_positions": [
+        603
+      ],
+      "change_type": "rewrite"
+    },
+    {
+      "position": 287,
+      "unit_id": "cda1e51b-be90-5892-8270-76ca13047753",
+      "body": "\"Now.\"",
+      "reuse": true,
+      "previous_version_id": "74622679-a711-507f-a596-c93a35fdb342",
+      "parent_version_ids": [
+        "74622679-a711-507f-a596-c93a35fdb342"
+      ],
+      "old_positions": [
+        604
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 288,
+      "unit_id": "284ad0b4-6388-5ad4-b4be-fc7c36a73c18",
+      "body": "On the television, Helios stood broken under floodlights. The animation was paused beside it.",
+      "reuse": false,
+      "previous_version_id": "50ac9ce5-a09b-5658-b3f4-5c1f0f62c7e1",
+      "parent_version_ids": [
+        "50ac9ce5-a09b-5658-b3f4-5c1f0f62c7e1",
+        "ecdaafa4-fa40-5513-9b07-55b48f516087",
+        "cdfd080b-bf8a-5e6b-b34e-ad6bf59da6e0",
+        "a03e4b6e-7329-5958-ae18-c6265ada01e4"
+      ],
+      "old_positions": [
+        605,
+        606,
+        607,
+        608
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 289,
+      "unit_id": "a425490b-37d9-5b20-9e7b-ef7747655c27",
+      "body": "One structure.",
+      "reuse": true,
+      "previous_version_id": "f30386a0-83e5-519c-8e06-6735a7544567",
+      "parent_version_ids": [
+        "f30386a0-83e5-519c-8e06-6735a7544567"
+      ],
+      "old_positions": [
+        609
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 290,
+      "unit_id": "fdb0e676-d7d8-52d4-a7de-d61aa8ed5243",
+      "body": "Two explanations.",
+      "reuse": true,
+      "previous_version_id": "4fbc73c1-89b3-5331-a017-da170ba39c02",
+      "parent_version_ids": [
+        "4fbc73c1-89b3-5331-a017-da170ba39c02"
+      ],
+      "old_positions": [
+        610
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 291,
+      "unit_id": "b6642e4f-bb24-5448-8f2a-031818cddf75",
+      "body": "Neither complete.",
+      "reuse": true,
+      "previous_version_id": "a9c5ac74-c246-54fa-a316-35e0dcb3f8ec",
+      "parent_version_ids": [
+        "a9c5ac74-c246-54fa-a316-35e0dcb3f8ec"
+      ],
+      "old_positions": [
+        611
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 292,
+      "unit_id": "28cf94ce-9838-5ccb-8977-df7b12ee54fc",
+      "body": "Ian closed the compass and put it in his pocket.",
+      "reuse": false,
+      "previous_version_id": "8d003d39-eb3f-5e52-842b-f3bb6f75f642",
+      "parent_version_ids": [
+        "8d003d39-eb3f-5e52-842b-f3bb6f75f642",
+        "717029bb-6fbf-51db-a1d7-0e82cc6d5424"
+      ],
+      "old_positions": [
+        612,
+        613
+      ],
+      "change_type": "merge"
+    },
+    {
+      "position": 293,
+      "unit_id": "5ea300f9-b449-5194-80f1-7e05411819dd",
+      "body": "At seventeen, he still believed the problem was simply finding the correct center.",
+      "reuse": true,
+      "previous_version_id": "fdc17bca-f79a-5532-b33c-b57c57d8c6a2",
+      "parent_version_ids": [
+        "fdc17bca-f79a-5532-b33c-b57c57d8c6a2"
+      ],
+      "old_positions": [
+        614
+      ],
+      "change_type": "reuse"
+    },
+    {
+      "position": 294,
+      "unit_id": "c9f75867-341e-51ce-811e-6c6e7d0c05b6",
+      "body": "He had not yet learned what people would do to make a center disappear.",
+      "reuse": true,
+      "previous_version_id": "1347d0ee-3e0c-5857-a16f-9d8942583f3c",
+      "parent_version_ids": [
+        "1347d0ee-3e0c-5857-a16f-9d8942583f3c"
+      ],
+      "old_positions": [
+        615
+      ],
+      "change_type": "reuse"
+    }
+  ],
+  "omitted": [
+    {
+      "unit_id": "9036b41f-14b0-50a3-803b-2b0cd4af94a8",
+      "old_position": 9,
+      "version_id": "f7888af5-236b-5c02-8515-744c3aedc9dd",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "53c9f3fd-c5c1-5bee-b3de-6d9592410a68",
+      "old_position": 10,
+      "version_id": "5ccc9af6-aac7-568e-940c-b475e137e7c2",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "13e6faf6-8424-5369-a912-6118cc35758a",
+      "old_position": 16,
+      "version_id": "5aaab558-cd07-5d58-9d09-0306b42f2dda",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "d06c3035-f476-5f2e-b3f9-93737a3c6f40",
+      "old_position": 17,
+      "version_id": "ca280c8d-8760-5ad6-80df-c71d294f3a75",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "a2240169-9da0-50c0-a22e-e9b871f63ba4",
+      "old_position": 20,
+      "version_id": "12662680-17ec-503d-8731-af1eb494e945",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "259a1a6a-7095-5f56-9ea2-aa5f0a096ca0",
+      "old_position": 27,
+      "version_id": "589df7fe-bcc1-565a-90fd-f73a28e8d9af",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "864e70fd-7135-5189-abe1-0829f6568c49",
+      "old_position": 39,
+      "version_id": "83b7994d-31c7-5c30-9390-2d9d06aaf117",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "173a6daa-86f3-5f25-b38a-cca2b9bdc211",
+      "old_position": 46,
+      "version_id": "e0950eb7-5d79-52ca-b6f1-312980de5c9a",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "5f7265ab-b716-5706-a480-982f9a74d2ec",
+      "old_position": 47,
+      "version_id": "7a8743eb-e586-5f7c-a4ef-7dd2ea34f5b9",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "6be8aab5-227f-5c47-a09f-e0aaecdbc578",
+      "old_position": 48,
+      "version_id": "367f30c1-3699-5c4f-b813-e65772d2f722",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "04fd0ed5-c2f5-5c72-9954-53b105cc4c8f",
+      "old_position": 55,
+      "version_id": "1f31f25b-0ba1-53f9-94fe-e70b01515dcf",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "73d88f09-f1be-5271-99b0-c2d28eb4de83",
+      "old_position": 56,
+      "version_id": "42fd7fbf-2b2b-58ef-bef5-d84c48ebaca7",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "7bf2aba7-d798-5d49-a660-5e77389b376d",
+      "old_position": 58,
+      "version_id": "36b387b8-5ccc-56f1-b74f-eb45791ec100",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "f8798604-a45f-577a-9c7b-c8fd8e2c78cb",
+      "old_position": 60,
+      "version_id": "10f98382-0e58-521a-8d14-dafecfbb4424",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "b88168e6-ef14-58ef-bc7e-60c417ebee11",
+      "old_position": 61,
+      "version_id": "cb1053a6-3615-5aae-9f9b-04958bbe02f5",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "2755bd52-a058-5d5e-b17f-d6cf5c222144",
+      "old_position": 68,
+      "version_id": "3b7fc764-979b-5a10-b3d8-1a00816236f0",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "28657f51-3603-511a-a061-394c1fa76b85",
+      "old_position": 70,
+      "version_id": "f4f865d9-aeeb-56dd-9ebe-7433c4f8aaef",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "82550456-7279-50ac-969e-dc5fb4ad1aac",
+      "old_position": 76,
+      "version_id": "ffcdddec-793b-5cc0-a2e7-6697ef1b8169",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "b7a049bb-1a01-5689-a158-daa842779ae8",
+      "old_position": 79,
+      "version_id": "81680b65-f036-5969-8d5c-5c240ea3fb0a",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "130a1b0e-fdfa-5e97-874f-930ad2c1c5fc",
+      "old_position": 81,
+      "version_id": "34f2de37-dc5b-54c6-a752-fcea67749290",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "d8a6a815-8a04-5741-a0b2-958bf4d346a9",
+      "old_position": 91,
+      "version_id": "9e567aad-e79c-5225-9854-9515d9cdcf13",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "b080b930-161b-5fee-85ab-26f34ca52e4d",
+      "old_position": 92,
+      "version_id": "410f2843-0387-5699-a4eb-ea74beca1bf8",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "24aa3ed6-df6e-57fb-be9b-e2f745da7195",
+      "old_position": 94,
+      "version_id": "57dc4d1c-6ceb-5b61-afe1-8f0618df9917",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "ccf673ba-ad54-5ec9-ae45-0e99773e7e41",
+      "old_position": 100,
+      "version_id": "ae8479ea-04a5-5531-becb-7149cc8231cd",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "06321292-409f-56c2-9181-16238997366b",
+      "old_position": 101,
+      "version_id": "46767e46-722f-510f-bf1b-303f1683e782",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "ca48cea0-4e8a-56e0-a7fb-1f40bac87ce1",
+      "old_position": 103,
+      "version_id": "34ab971a-0462-5a45-b59f-8a194f2bc256",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "09316c73-5a30-5eaa-bf7f-afedd087f8de",
+      "old_position": 104,
+      "version_id": "bc2fb14c-32a8-53ff-bf7e-885954a7ccd7",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "deadebc5-f1c5-5455-9108-b9861f3eca74",
+      "old_position": 106,
+      "version_id": "a316b654-8ad2-533c-9189-b88cd2b34897",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "524e2d82-6c7f-5545-ab72-061c9c2cc6ac",
+      "old_position": 112,
+      "version_id": "67ec9307-053e-5435-9c97-319a14b57acd",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "a6ac06b1-3e7e-588f-b780-af758925ebd2",
+      "old_position": 116,
+      "version_id": "99cfefc5-dbb2-5996-9f69-37bc0f1f20dc",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "6459af5b-c136-5203-8e46-0aea5f3dafae",
+      "old_position": 117,
+      "version_id": "d19fdc45-6716-5645-92c0-060025b94efb",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "f44324ec-5c5b-5578-a0b3-e56b8c89be85",
+      "old_position": 119,
+      "version_id": "23d53157-08db-5092-b835-387b02b31804",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "fe4a31c9-ffff-5de6-bd3e-6b70e52471d2",
+      "old_position": 120,
+      "version_id": "d4724087-e80e-52a5-91e1-6867f95131ed",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "1b47df53-7c32-5554-880a-e3f77ee70dfa",
+      "old_position": 121,
+      "version_id": "4e494d11-db6e-5941-9226-e02a29b215ea",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "c18c53ed-2af5-556e-af69-a5b5d84bc47c",
+      "old_position": 131,
+      "version_id": "6de140eb-6e38-51c0-9b2b-5dd240a7f53d",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "f92cc946-d385-5ca5-ae1f-fa03ee8ff848",
+      "old_position": 136,
+      "version_id": "9e2d6164-95f3-5ae4-9c59-c5d743548fa7",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "56d4eefe-ea96-50cf-b740-125393a1ff50",
+      "old_position": 137,
+      "version_id": "d4f3e164-0315-52a2-a21a-ae0c4aa9394f",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "4919afaf-1822-5757-860f-6a63d6d887b8",
+      "old_position": 143,
+      "version_id": "c320dc1b-b80d-5819-a9a3-b619beccd399",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "852e6d2a-11c2-53d8-854b-4af2b6eabd0c",
+      "old_position": 144,
+      "version_id": "347baed5-5bea-527b-95b9-63b4b716b46a",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "9ac19ba4-bebc-54df-8b4d-dd5227c51d67",
+      "old_position": 149,
+      "version_id": "7f9922a2-0c42-55a7-a14b-0c2e026be21f",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "b23a69bb-c370-59a1-98d8-999e52f84490",
+      "old_position": 152,
+      "version_id": "1d379c79-e9cd-5d41-96dd-662824228328",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "aade4d9e-fac9-5a20-ba1a-118c47072e86",
+      "old_position": 153,
+      "version_id": "24c8e8d4-4723-50c1-8817-593a9fbe5243",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "9126071f-2c7c-5f4d-982a-511fffeadfb8",
+      "old_position": 155,
+      "version_id": "97d6edbf-a8ee-5f33-91d3-60ef4693db8b",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "e073a05d-3859-56b0-8001-b98f44dc988a",
+      "old_position": 156,
+      "version_id": "1b625464-a628-5cd1-a8db-0e15cab080b2",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "b376250a-62b5-5592-a0b7-565f036a3d53",
+      "old_position": 159,
+      "version_id": "de6255b8-754a-56a0-8a56-e5d5d164153c",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "e96a9515-616d-5a92-b4a3-29cfe3caa910",
+      "old_position": 160,
+      "version_id": "123ada83-515e-5c07-b196-4dc984bbb9f8",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "d291e256-7821-5a5b-ac98-449231b7b6e0",
+      "old_position": 161,
+      "version_id": "99958207-5988-524c-8342-37e888ff0efb",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "2adaa5d7-fc80-5137-9213-76762f1ab6b5",
+      "old_position": 179,
+      "version_id": "c561b195-3dcb-5ec2-b4aa-29a7782a474e",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "10ec63fe-9d67-5d94-9eac-1c7ee7aed287",
+      "old_position": 181,
+      "version_id": "b6c28822-6e1f-58f5-8d78-641a6020a304",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "e3fd28c7-f960-5b20-9f5c-d3f2e621cb08",
+      "old_position": 189,
+      "version_id": "c11b9064-9bf0-517b-ae03-ad318a588f82",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "2f5059ec-f34a-5841-bad9-aa631859832f",
+      "old_position": 198,
+      "version_id": "ee9927e8-e8db-51a7-907c-9e45a619698d",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "d3f1722e-97f7-5f6a-bcd7-5324f903b2f6",
+      "old_position": 203,
+      "version_id": "a015e011-c448-57dd-b84e-0245fc545f1e",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "ddf555ad-9e93-5968-8fef-e20a08d99589",
+      "old_position": 214,
+      "version_id": "0cff0bce-537a-543c-959b-e664d2c81035",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "4e1ce15a-40a8-56d1-bb77-e8570d838cdc",
+      "old_position": 218,
+      "version_id": "d31ca96f-3aa9-50a7-aa10-cd96bc9c1944",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "24481509-9c19-5c78-a40f-d84c4e42cc35",
+      "old_position": 221,
+      "version_id": "9eda6e9b-8738-5d22-9ef8-066ebb11d44d",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "04ffae67-640c-5584-bbff-15a001be9a4f",
+      "old_position": 226,
+      "version_id": "84ec59ce-0528-5ed3-9832-8e33bc2d5869",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "3aae7c76-6731-5200-85f1-48880e5d7855",
+      "old_position": 231,
+      "version_id": "b930c382-566f-5e29-8ec3-2b8f45a8eee4",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "3041600d-2e71-5245-bf7f-8eef44757f3f",
+      "old_position": 232,
+      "version_id": "58433893-ae23-54eb-812a-eb59f9d6e01a",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "3f0c5945-0464-5aed-a4cb-070dd5345fe3",
+      "old_position": 233,
+      "version_id": "69af0162-88fb-5541-a918-e575657b8d46",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "ad8f0f5f-8e27-55b1-af0a-5f841e836db7",
+      "old_position": 236,
+      "version_id": "8d0a8392-bff3-5cb4-95ff-75c91a09fd97",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "ff7f2f33-7bf1-55a2-aeb1-52bebb5323f0",
+      "old_position": 249,
+      "version_id": "23bd61d4-6275-5c9e-afaa-dc4dba30a048",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "3335966e-bd4a-5877-a6e3-8630c4270136",
+      "old_position": 253,
+      "version_id": "f2e4883e-882f-5677-91b1-8bd3a1ac6406",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "7577aa6e-6e7c-5632-8751-a203113e5846",
+      "old_position": 255,
+      "version_id": "2d7a01ec-7b83-5499-8610-cc30a2d9cf67",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "73c63fc2-7196-53b2-934f-633ba68872fa",
+      "old_position": 257,
+      "version_id": "f3be24d7-37b9-566b-9f51-693eb019e2d3",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "0be85ef8-fbd1-5a53-9bee-55fe89b2cb31",
+      "old_position": 259,
+      "version_id": "5e23219a-7e86-594f-9dfc-a77af6c97da9",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "b19be686-788c-5b9e-ad03-75003ce563fc",
+      "old_position": 261,
+      "version_id": "fe4b0d1c-d938-53c3-9ef9-3bc15e4043b9",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "fa417642-e912-5c7f-abbd-758fa2b233d1",
+      "old_position": 265,
+      "version_id": "86254a60-68c1-5fb7-915c-f9487ecfe5f6",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "b06fda97-3db8-5977-9430-91926e9b8008",
+      "old_position": 266,
+      "version_id": "892d4ec2-375c-5e31-bbee-aa321faa2fb3",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "ea5bc4a4-7764-5a75-8f3c-999c8b10b773",
+      "old_position": 269,
+      "version_id": "c7dda72c-dd51-54af-a127-a2972c81b70e",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "0cb1492a-a909-540c-a655-bdc31cfbee71",
+      "old_position": 271,
+      "version_id": "7c7f3777-f91f-529a-8347-e7bfa68f49b0",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "3019bcea-c6cf-552f-b1c2-a8261e22a4c1",
+      "old_position": 273,
+      "version_id": "c7bb291a-3f35-572c-8292-d83915ce6573",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "123204a3-9211-5289-805b-dec0a73295da",
+      "old_position": 275,
+      "version_id": "31c640ec-266b-510d-8e47-c304506450ec",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "5a3986eb-ce6f-5abc-a99e-3d71ddd95082",
+      "old_position": 276,
+      "version_id": "e6ee7f9d-4fb0-5044-a3a5-5aa2f9573fe2",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "11994741-de61-5fe4-b139-2ac093b6b143",
+      "old_position": 281,
+      "version_id": "17adf4cc-20fc-567b-b8f7-54d3eb3f9687",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "b17afe20-1224-551e-a7ec-340a14e6ee59",
+      "old_position": 284,
+      "version_id": "7011f18f-91d1-5a9e-ada9-3992f52efe6d",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "af0a22ed-3636-58cd-9b17-f42f20763ab0",
+      "old_position": 290,
+      "version_id": "4050f444-3292-52ed-8c4b-9255160d355f",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "a18eb1c4-ba40-5cc1-812b-a37d1b91642e",
+      "old_position": 299,
+      "version_id": "d641d966-1868-5129-b45a-1c1b3bc8a0bd",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "49f9296b-b134-50fd-9245-cc79610984dd",
+      "old_position": 300,
+      "version_id": "1831f24c-f7d3-5104-bd40-579490b41373",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "5d5ffeda-28d2-5e20-a9ca-fdedaabb8695",
+      "old_position": 301,
+      "version_id": "6190b7eb-2d82-53f7-a3a2-bc0666fe85db",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "22143564-fcc9-5e53-a3fd-d7ac81a10381",
+      "old_position": 302,
+      "version_id": "0418919d-4d73-53e5-bcfb-807cc7066299",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "98db5536-0401-5cf3-b00b-4d3f068fc262",
+      "old_position": 303,
+      "version_id": "72022b5c-21e4-56b7-824a-c139b5352d40",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "5d0c6f41-7d46-5646-8ccb-d1907d0444d7",
+      "old_position": 305,
+      "version_id": "11dc3707-02df-5d1a-95db-5831ca92a9cc",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "e65b8e01-931a-59d2-a437-2f1d06b16bcf",
+      "old_position": 312,
+      "version_id": "373a775a-212e-543f-a8b7-3711efa270e7",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "ab2cdf16-5253-5397-90bb-b35157e41566",
+      "old_position": 335,
+      "version_id": "17819f5a-be35-548b-9416-60550541e9ba",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "b5dd457a-455e-5a57-abcc-6f6c1de3478a",
+      "old_position": 337,
+      "version_id": "c55db680-b09a-5088-9f91-46ea15bc8106",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "387b46a9-9530-5137-9465-a6269b579fd4",
+      "old_position": 345,
+      "version_id": "b204de29-55d5-51b0-b325-9ad3afec388f",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "aa57ced0-d04f-5c1d-8ce6-952a049d8901",
+      "old_position": 346,
+      "version_id": "7034a85e-708f-5103-81e2-403b3de167f1",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "d022dcd9-b04a-592c-82b3-1e47793008f0",
+      "old_position": 352,
+      "version_id": "f9370fcf-e391-5af1-b8fd-205dd66a67b9",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "aebd9e37-0225-5b61-8067-2536ef969d94",
+      "old_position": 354,
+      "version_id": "c6f722b4-7fe9-570a-ae0d-fb96422f8f28",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "a7f72886-ed5c-5d08-8030-acc039df5684",
+      "old_position": 373,
+      "version_id": "753f4a99-aae1-5f5f-8e42-da2ca3dd6a75",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "71e3f088-800b-553d-96df-fa2bb4007517",
+      "old_position": 379,
+      "version_id": "449877b2-18a3-58a4-afb2-0ab22b4ced53",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "a2b08ec4-acd8-537a-84a2-70346e7ef50b",
+      "old_position": 381,
+      "version_id": "3f5df938-70bf-51f3-9c4a-e0b45897402b",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "012f64be-0d54-5481-9769-5ef2cbc256e6",
+      "old_position": 390,
+      "version_id": "8d55604c-c948-5f98-bfaf-56a9360aa5f8",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "d16ac586-31a6-5b7e-be3d-737a0566f1c2",
+      "old_position": 396,
+      "version_id": "5917fd20-e7b9-5c72-a2f8-abd58506e988",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "6e3836d5-fe18-5499-985b-01e8ff472ba8",
+      "old_position": 401,
+      "version_id": "4106e63c-c280-5553-9b57-47de653f75e9",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "1e451269-f190-5de1-8d88-30659fbd31d8",
+      "old_position": 406,
+      "version_id": "e59f6216-b73d-5b7c-bee8-b47369e1e0b0",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "c5a85022-4640-56ab-90bc-c01c568e1891",
+      "old_position": 409,
+      "version_id": "b0b5a5cd-7dc3-57d0-840b-8b7b16eced4c",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "a1df8905-e6e7-598a-b504-b2fee782e79f",
+      "old_position": 429,
+      "version_id": "68dcb321-2270-5641-8b0d-4973018b4b2f",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "14e9b16a-90b4-5d6a-b782-f8a42151c33c",
+      "old_position": 435,
+      "version_id": "58860c9d-57e1-5c42-b56c-2711e739d69e",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "3925fd64-10eb-5136-b77a-4d7ce1e65a30",
+      "old_position": 444,
+      "version_id": "9b05d6d8-6d77-5b06-918d-dcbd55831777",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "23923940-db3d-5776-9d46-47ec3bde4324",
+      "old_position": 450,
+      "version_id": "030b0a46-c515-5d44-9cc6-225d1ab7ade8",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "2f269bf3-29d3-5d6a-9038-6d0b5da8950c",
+      "old_position": 451,
+      "version_id": "f659367d-60be-50a6-8997-7c366c43ba44",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "d8589d34-d0f9-504d-8b5d-d0d4b1ff31c3",
+      "old_position": 452,
+      "version_id": "4c0a148e-c702-5590-a349-1b727876f1dd",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "790edc4c-5101-502c-a103-e4e493af0909",
+      "old_position": 457,
+      "version_id": "b75da456-87ce-590f-92d0-de84de6ce8db",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "5ed74b66-c34e-5dd0-bfcf-eb1a90ccdfbd",
+      "old_position": 460,
+      "version_id": "3e2bdea7-7167-53b2-8448-924289a9d24c",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "2b408ab6-3ddd-56b1-b711-b0259907e3a4",
+      "old_position": 462,
+      "version_id": "1a08ad67-6293-53f0-b0cc-5560e31293f1",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "6f9ece12-9235-5d89-8ff6-ed074b55b772",
+      "old_position": 467,
+      "version_id": "24e63471-4e36-503c-b384-75c265e0990b",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "61197f2e-6ddd-5db0-a6b2-67d70e77c526",
+      "old_position": 474,
+      "version_id": "3f2cdf99-3b72-5dfe-8c00-4ee8d16f7f99",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "922fd986-9442-5199-adbb-f6f469641e45",
+      "old_position": 476,
+      "version_id": "95f38418-5fee-5f84-b03c-9f15976e7717",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "176da0a6-98c9-599b-bfdb-e50100fe3339",
+      "old_position": 478,
+      "version_id": "33793287-fa1d-599f-aa58-e0c67da35a0c",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "42916fd4-4dfb-5272-a63c-823cee974385",
+      "old_position": 484,
+      "version_id": "e4494be0-dd73-58eb-9bfa-0609e63f90ce",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "081cf1be-3385-5c60-ab7b-4dcf8234963f",
+      "old_position": 489,
+      "version_id": "4facbe99-515b-5b2f-b2e7-c66488503d72",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "74c436ac-e013-5db0-8f11-bee884b20c3f",
+      "old_position": 494,
+      "version_id": "f38d6fd2-8ab0-538a-8076-e438e20546b4",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "4af05ee3-8cb7-5374-a2a4-f4ab83d7dd16",
+      "old_position": 500,
+      "version_id": "95e29de5-7312-503a-a194-411513836b7d",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "665b4940-1e9b-5eac-9b5e-b88d177caef3",
+      "old_position": 503,
+      "version_id": "36575a14-1ae3-51d6-8e4a-4b5f470f68a9",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "05bfc00b-2634-5194-9338-d5ca93875eb0",
+      "old_position": 505,
+      "version_id": "b86428a6-0e74-5579-ab3c-8cbaae9631e4",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "32b21abd-b44f-5ac0-9208-9ba497062b48",
+      "old_position": 508,
+      "version_id": "d0d4c712-8765-533a-9260-b85e1829eef0",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "3e37afbd-866f-5350-bfbc-140075ab8ec3",
+      "old_position": 509,
+      "version_id": "553cd02d-d975-571c-8dc6-dde35b070f0d",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "83986d67-1fdb-5569-ad59-9b9c9f9636cd",
+      "old_position": 516,
+      "version_id": "590ce5e2-f70f-5232-8368-fdc4d18774c5",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "567c625b-763e-5816-a1a1-f64f7ac7e5fc",
+      "old_position": 518,
+      "version_id": "72bca2f6-b525-56d6-93b3-a8e5571cc705",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "c816d1b8-f435-5ab4-a7b6-4ef7f4ce9a1c",
+      "old_position": 519,
+      "version_id": "6836419f-d285-5cfa-9769-17fa453803db",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "000cdc0e-3f40-5094-87c9-a9b53bb04f22",
+      "old_position": 528,
+      "version_id": "822a3ac1-cd80-5e57-9f3b-e475bf15acab",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "83a1c2ea-b0d5-52e0-b528-bfd08a228318",
+      "old_position": 532,
+      "version_id": "7368b0c9-93bb-5d30-a189-f38b14bc97be",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "14c7a04e-5e1b-5daa-b184-70911c3854c8",
+      "old_position": 533,
+      "version_id": "225387d4-0013-5f9e-a7d2-1e7f0c23b09c",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "362fa7f7-5036-5929-a13c-b92883fd5343",
+      "old_position": 534,
+      "version_id": "a9b70d2c-c43b-5332-9929-2c4283a23eb1",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "54f270f3-bb51-512b-80b9-79fec3323734",
+      "old_position": 544,
+      "version_id": "8b8ae98c-99fe-5a3a-b785-c9916b341e52",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "73f488af-eea1-557d-afb9-a8560d477517",
+      "old_position": 548,
+      "version_id": "8aebc005-ea3f-542a-9031-50799f159f0e",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "726ddbae-5944-5f67-b078-b78ccd63abc5",
+      "old_position": 551,
+      "version_id": "03bad0ec-7720-5d99-8db6-80c99de2857a",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "38ca812d-b733-5416-9443-3a8998420841",
+      "old_position": 553,
+      "version_id": "1bf90b08-c6b4-5ca0-a368-997cead43286",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "65c3cb53-91c1-54e8-99ca-979757655425",
+      "old_position": 554,
+      "version_id": "aa14c25b-fc14-5030-b162-72a99b848211",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "d915feb3-a8b1-556f-b02e-d0d748a1e8de",
+      "old_position": 557,
+      "version_id": "bed9a599-1b81-5721-88c9-9cc54587c1f8",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "e97b6e86-005d-5370-9ff2-44617385cf2b",
+      "old_position": 559,
+      "version_id": "5f282444-5490-5fe5-a142-f047b09a2ad0",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "e388b883-ee64-5e86-9a15-177e0686b1d9",
+      "old_position": 564,
+      "version_id": "802fd088-3019-5561-8dd0-0a52f3ccb268",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "7b2a8525-8ecd-5940-9916-fe7af422da7f",
+      "old_position": 573,
+      "version_id": "fed0fa0b-adfb-5bd8-9279-4d261a059a57",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "e489ed01-2740-5f91-a24d-7b35dcdf6ffe",
+      "old_position": 580,
+      "version_id": "7e4cf116-a0b3-5145-b4d0-f8d98b4350c4",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "4b91efa1-14c0-51a9-b28d-3907cbfc82b4",
+      "old_position": 582,
+      "version_id": "dbd58ecf-d12f-560e-9d39-779ce298c7bd",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "7da060b3-10c8-570d-97ff-426df9321b69",
+      "old_position": 584,
+      "version_id": "da3ea750-cae1-53a8-b806-f69de940484a",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "ad0cb585-f721-5b93-9831-82504c72240b",
+      "old_position": 596,
+      "version_id": "1333e4db-3742-5de2-9a5a-f8cca431f676",
+      "reason": "omitted_by_approved_scene"
+    },
+    {
+      "unit_id": "e28313fe-4d51-5e21-a150-bd9d45973fa7",
+      "old_position": 601,
+      "version_id": "2072e8a9-f854-5e47-a5f8-510d79586e8f",
+      "reason": "omitted_by_approved_scene"
+    }
+  ]
+}

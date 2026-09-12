@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "mode": "preflight",
+  "blocks": 230,
+  "words_excluding_formula_blocks": 3163,
+  "raw_tokens": 3183,
+  "bytes": 21404,
+  "math_positions": [22, 86, 137],
+  "sha256": "759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77",
+  "reused": 83,
+  "new": 147,
+  "lineages": 514,
+  "checks": {
+    "payloadEqualsApproved": true,
+    "oldLayersEqual": true,
+    "adjacentBoundaryVerified": true
+  }
+}

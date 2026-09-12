@@ -1,0 +1,771 @@
+『The Resonance of Space』영문 Scene 최종승인본 — 단일 실행 전달서 및 영문 본문 전체
+
+문안 버전: A0-CH3-SC2-RESTART-D1
+편집안 작성일: 2026-09-08
+최종 승인일: 2026-09-08
+현재 상태: APPROVED — FINAL MANUSCRIPT / DB APPLICATION AUTHORIZED
+승인 근거: 사용자의 “최종승인본으로 제공해줘”라는 명시적 요청과 이 대화에서 확정한 단일 승인 전달서·실제 DB 반영 절차.
+요청란 — 실제 실행 지시: 기술 담당자는 이 최종승인본을 전달받으면 사전조건을 확인한 뒤 지정 Scene의 Supabase 작업본과 localhost가 읽는 기존 Reader 원격 DB에 실제 반영을 진행한다. 문서 검토나 계획 작성만으로 종료하지 않는다.
+현재 효력: A0-CH3-SC2-RESTART-D1의 영문 본문 전체를 변경 없이 최종 승인한다. 아래 6·7절의 작업본 저장·기존 Reader DB 실제 반영 승인과 실행 지시는 현재 발효한다. 사용자 localhost 최종 검수는 DB 반영 이후 단계이며, 아직 화면 검수가 끝나지 않았다는 이유로 승인된 반영을 보류하지 않는다.
+실행 승인 범위: 지정 Scene의 대상·원문 사전 대조, 변경 전 작업본과 Reader 각각의 보존, 필요한 Version·매핑·계보 처리, Supabase 작업본과 기존 Reader Scene 반영, 독립 재조회 및 localhost 기술 확인. 다른 원고·제목·보안·스키마·권한·Git·배포·Notion 변경은 제외한다.
+이번 파일 제공 시 실제 수행: 최종승인본 TXT 생성 및 원본 D1과의 본문 바이트 대조만 완료했다. Supabase·Reader 실제 반영과 localhost 기술 확인은 아직 실행하지 않았다. 승인 완료와 실행 완료를 구분한다.
+전달·착수 원칙: 이 파일 하나에 최종 승인문, 적용 위치, 검증 기준, 실제 반영 지시와 영문 본문 전체가 포함되어 있다. 별도의 DB 승인 파일, 추가 요청란 또는 같은 착수 확인을 다시 요구하지 않는다. 설명되지 않는 원문 차이·대상 식별 실패·보존 불가·인증/권한 오류 등 실제 장애가 있을 때만 해당 단계에서 중단하고 구체적으로 보고한다. 본문 변경이 필요하면 기술 담당자가 수정하지 않고 새 문안 검토·승인으로 돌린다.
+
+1. 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+구간: ACT 0: THE BROKEN VARIABLE
+Chapter: Chapter 3 — The Contradictions of the Ledger
+Scene: Scene 2 — The Inverted Logistics
+반영 승인 작업 Snapshot: B1_v1.1_STRUCT_DRAFT
+작업 Snapshot ID(기존 기록 승계): 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+대상 프로젝트(기존 기록 승계): khanyong_projects / iklsghevdtqqkjuaympc
+Reader 문서(기존 기록 승계): quantum-vibration-novel-en-act-3
+논리적 관계형 경로(기존 구조 기준, 실행 전 대조): act-3/ch-3/sc-2
+실제 대상 Scene UUID, Reader Scene ID, JSON 배열 경로, 현재 DB 본문·매핑 해시: 이번 편집에서 조회하지 않았다. 제목·계층·앞뒤 경계·현행 원문을 대조해 기술 담당자가 식별하며 추정 ID로 실행하지 않는다.
+
+직전 Scene: ACT 0 / Chapter 3 / Scene 1 — The Thermal Timeline
+직전 최종 승인 문안: A0-CH3-SC1-RESTART-D1
+직전 본문 SHA-256(기존 D1 작성 당시 첨부 파일 재계산 기록; 이번 승인 전환에서 재조회하지 않음): 049eb40ff20319a1cb96abe3eeb39f5bc30d82cda5ca1da31ce2fbe79b53119b
+직전 마지막 문장: Find another clock.
+직후 Scene: ACT 0 / Chapter 4 — Escape Velocity / Scene 1 — Departure Horizon
+직후 역사적 원문 첫 문장: The decision to leave Korea was not made in panic.
+최종 승인 본문 첫 문장: The second clock was not a clock.
+최종 승인 본문 마지막 문장: He had learned how to distrust a timeline without inventing a replacement.
+가족 Canon: Yoo Ji-man / Jeon Seo-yeon / Ian Yoo.
+이번 최종 승인 범위는 한 Scene의 본문 전체다. Chapter 제목, Scene 제목, 에피그래프와 이웃 Scene은 수정 대상이 아니다.
+
+2. 편집 원천과 확인 범위 — 기존 D1 작성 기록
+
+아래 PDF·앞선 승인 원고·작가 메모의 조사 내역은 기존 D1 작성 시의 기록을 보존한 것이다. 이번 최종 승인 전환에서는 첨부 D1 TXT를 직접 읽고 본문 및 파일 검증값을 계산했으며, PDF·운영 DB·Notion·localhost를 새로 조회하지 않았다. 과거 원천 조사 기록을 이번에 새로 수행한 검증으로 표시하지 않는다.
+
+가. 역사적 원문
+업로드된 The Resonance of Space20260828_1559.pdf의 현지 사본 The Resonance of Space20260828_1559(2).pdf에서 The Inverted Logistics 전체를 읽었다. PDF 물리 페이지 164–195 / 인쇄 페이지 163–194. 해당 Scene 제목 직후부터 Chapter 4: Escape Velocity 직전까지다.
+PDF 전체 크기: 2,058,930 bytes.
+PDF 전체 SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b.
+
+편집용 독해본은 페이지 번호와 Scene 표제를 제거하고 PDF 추출 블록 내부의 조판 행을 연결했다. 합자를 풀고 여섯 종류의 조판 분철(some-thing, load-ing, MOVE-MENT, for-mat, intel-ligence, environ-ment)을 해당 단어로 복원했다. 역사적 PDF는 수정하지 않았다.
+편집용 독해본: 34,022 bytes / 4,709단어 / 954개 PDF 추출 블록.
+독해본 SHA-256: 9ee73595db8724c2b6a2e071843b2175442f9a230cbfb91a708fb4c29bb1e88a.
+이 수치는 편집 자료의 추출 결과다. 원격 DB의 문단 수나 바이트 기준값으로 사용하지 않는다. 특히 PDF의 954개 추출 블록은 실제 DB Unit 수가 검증된 값이 아니다.
+
+나. 앞선 승인 원고와 연속성
+첨부된 A0-CH3-SC1-RESTART-D1_APPROVED_COPY_ALL.txt를 읽고 마커 사이 본문 SHA-256을 다시 계산했다. 직전 Scene의 마지막 질문, 서연의 사망 경과 조사, 미해결 원인, 기록별 증거 수준과 연결했다.
+The Silver Compass의 승인 TXT에서 아버지의 중심 관련 문장을 확인했다. 기억 속 인용문을 새로 만들어 과거 승인 문장으로 제시하지 않았다.
+이 대화의 최신 작가 결정 및 B2_OPERATION_CRIMSON_WEDGE_DEVELOPMENT_NOTE_001.txt의 시간 구조를 참고하되, 과거 Book II 스케치의 인물 지식·기술·차량 추적 내용을 본 장면의 확정 사실로 가져오지 않았다.
+영문 원고 통합 검증 가이드라인과 Act 0 감사의 인식론·물류 조사·보호 문장 기준을 참고했다. 오래된 성씨, 대체 시신 해법, 원고 수정 전 기술 상태 보고는 현행 Canon으로 사용하지 않았다.
+
+다. 자료의 범위
+외부 웹·법률·군사·보험 규정 자료를 새로 조사하지 않았다. 이 장면의 업체 처리 방식, 담당자의 답변, 보험 문구는 원고 속 허구적 거래와 기록의 편집이며 현실의 모든 사업자에게 적용되는 법규·업계 표준으로 주장하지 않는다.
+편집 및 이번 승인 전환에서는 운영 DB를 조회하지 않았다. 현재 저장본과의 정확한 사전 비교는 이 전달서로 승인된 기술 적용 준비 단계에서 수행한다.
+
+3. 보존한 사건과 확정된 편집 판단
+
+아래는 기존 D1 검토안에서 제시되어 이번 사용자 승인으로 확정된 편집 판단이다. 승인 전환을 위해 영문 본문을 새로 수정하지 않았다.
+
+보존한 흐름:
+회사 기록의 이른 capacity notice → 항만·철도 담당자 문의 → 3주 전 예약과 전날 밤 추가 요청 분리 → AIS·위성영상·도로 제한 대조 → 보험 변경과 broker 문구 → 수송 지도·연료 자료 → 동료의 readiness summary 진술 → 20:05 시간표 → 다음 날 36시간 전 inquiry 공개자료 → 목적지 패턴 검토 → 추가 며칠의 요청과 조사 → 다섯째 날 여덟 자료 항목 정리 → 모자의 식사·인식의 갈등 → 01:12 컴퍼스 도식과 자가 수정.
+
+핵심 보호 문장:
+Never turn thousands of people and dozens of institutions into one person.
+
+원문과 달라진 주요 판단:
+(1) 원문 도입의 'the morning before Helios collapsed'와 '08:11 — day of Helios collapse'는 같은 이메일의 날짜 귀속으로 충돌한다. 이 편집안은 명시된 08:11을 붕괴 당일 아침으로 채택하고, 전날 밤 항만 통지·취소·추가 요청과 구분했다. 이번에 승인된 날짜 정정이며, 원문이 처음부터 일치했다고 보고하지 않는다.
+(2) 원문 20:05 요약의 T-15h·T-14h 등의 상대시각은 앞선 21:46·22:14·23:31 등의 구체적 시각과 맞지 않는다. 원문에 이미 나온 시각과 날짜·기록 유형을 나열하는 시간표로 대체했다. 보고된 시각 자체를 사건에 맞춰 변경하거나 새 실제 출발 시각을 만들지 않았다.
+(3) 회사 이메일 SUBJECT의 WEST COAST TERMINALS는 최초 통지 범위로 유지했다. 이후 Busan·Pyeongtaek·동해안 시설은 범위를 넓힌 조회 결과다. Busan이나 동해안을 서해안 항만으로 설명하지 않는다.
+(4) 예약, 인가·요청, 보험 발행·효력 개시, 예정 통제 시간, 선박 위치·영상의 시각은 서로 다른 사건이다. 배정된 berth window 자체를 실제 입·출항 기록으로 사용하거나 보험효력만으로 실제 항해를 확정하지 않았다. Park의 K2 언급은 그의 현장 설명이고 저해상도 위성영상의 확정 식별 결과가 아니다.
+(5) AIS 자료의 공백은 송신기 정지·비밀 작전의 증명이 아니다. 실제 남은 위치와 영상·거래 기록을 비교한다. 작업표에서 Korean time과 원래 time field를 나란히 남기는 행동을 보완했지만, 모든 공급자 시계의 독립 동기화 검사 성공을 새로 만들지 않았다.
+(6) 동일 통지를 전달한 복수 업체 메일은 별개의 독립 증거로 세지 않는다. 문서의 인증성과 본래 사건의 진실성, 별도 보관본과 별도 기원의 차이를 유지한다.
+(7) 동료가 본 것은 원 directive가 아닌 terminal summary이고 사본도 갖고 있지 않다. 마지막 여덟 자료에서 'multi-port readiness directive'를 실제 확보한 원문처럼 부르던 부분을 날짜가 있는 통화기록 메모로 바꿨다. 새로운 정부 문서 사본을 만들어 넣지 않았다.
+(8) 36시간 전은 공개자료에 기록된 inquiry 개시다. 유지만을 그 시각에 이미 용의자로 선정했다거나, warning·수송명령이 동시에 나갔다고 확정하지 않는다. 3주 전 기본 예약은 이 조사보다 앞서고 전날 밤 추가 요청은 뒤에 있으므로 그 두 층을 구분한다.
+(9) 지도는 서연이 확보한 자료의 표본이다. 국가 전체 배치나 모든 군부대의 실제 이동을 내려다보는 지도처럼 쓰지 않았다. 실선·점선 및 출처 표시, 업체 비용 분쟁을 통해 질문하는 이유, 문서 보존 요청의 실익은 이번의 서사적 명료화다.
+(10) 서연의 기관 구분은 공모 부정이나 책임 면제가 아니다. 여러 기관이 협력할 수 있으나 각자의 요청·승인·인식 범위를 찾아야 한다. 'We don't abandon responsibility. We locate it.'라는 대화를 이 취지로 보완했다.
+(11) 출동 여력이 먼저 확보되면 공개 선언 직후 집행이 빨라질 수 있다는 추론을 짧게 넣었다. 선박·부대의 이란 도착, 정확한 해외 하역항, 파병 선언의 날짜나 비밀 정치 거래를 확정하는 추가 증거는 만들지 않았다.
+(12) 원문의 'answer existing'과 'entitled to know it' 대화가 유족의 정당한 진상규명 요구를 부정하는 의미로 읽히지 않도록 고쳤다. 알 권리와 자료의 완전성은 별개이며 서연도 여전히 답을 원한다. 식사와 손의 피로에 관한 짧은 동작은 D1에서 제안하여 이번에 승인된 문학적 보완이다.
+(13) 두 기록군 사이의 동일 원인을 지지하지 않는 자료를 지우지 않는다. mother의 '입증 범위' 교정을 반복하는 일문일답과 Yes/No/Good 리듬은 압축했고, 배우자가 부당하게 죽었다고 여기는 조사 동기는 유지했다.
+(14) 컴퍼스는 벽 자체가 아니라 Ian이 노트에 옮긴 두 시간표를 둘러싼다. 그 페이지를 찢어 보관하는 후속 행동과 물리적으로 이어지도록 정리했다. 모든 관련 사건을 하나의 원으로 묶는 것은 그의 충동이지 원고가 입증한 인과관계가 아니다.
+(15) 원문의 정확한 수면시간과 'three days earlier'라는 기억 시차는 삭제했다. 직전 승인 Scene의 22:16 수면 묘사 및 장례 이후 상대 일정과 부당한 새 충돌을 만들지 않는다. 'fifth day'는 이번 물류 조사의 다섯째 날로 명료화했다. 후속 Departure Horizon의 세부 출국 시각은 여기서 바꾸지 않았다.
+
+4. 후속권 보호 — 작가용, 영문 본문에 넣지 않음
+
+가족이 의료실에서 본 사람은 실제 유지만이다. 얼굴 오인이나 대체 시신으로 돌아가지 않는다. 이 장면은 유지만이 살아 있다는 추론을 제공하지 않는다. 서연은 부당한 죽음의 원인·책임과 인계·처리 경과를 추적한다.
+미국 의료팀에 의한 지원, 유지만의 후속 생존과 정보기관 활동, Helios를 둘러싼 국가 간 거래는 가족이 아직 알지 못한다. logistics record의 조기 변화만으로 특정 국가·기관·인물의 붕괴 기획을 확정하지 않는다.
+과거 Book II 스케치의 RFID·WIM·+82.4kg·개인 호송차량은 Book I의 이 장면에 추가하지 않았다.
+Book II의 Operation Crimson Wedge는 현재 질문 → Helios 이후 파병기의 과거 전투 → 현재 자료 검증 구조로 회수한다. 한국 지형과 맞지 않았던 훈련의 의미는 당시 장병들의 경험과 후대 검증을 통해 밝혀질 예정이며 지금 서연의 화면에 완성된 답을 표시하지 않는다.
+Helios 이후 여론·파병 선언·신속한 투입을 가능하게 한 준비 및 일부 선행 이동의 가능성은 유지한다. '파병선언 직후 이동'과 '이미 일부 이동 중'의 구체적 실행 버전 및 개별 부대의 도착시각은 이 편집안에서 선택하지 않는다. 상업 선박 예약, 실제 국내 재배치, 해외 파병 승인, 항해, 상륙을 같은 순간으로 취급하지 않는다.
+
+5. 영문 본문 검증값
+
+전체 콘텐츠 블록: 310개.
+공백 구분 단어 수: 3,902개. 문서 표제·숫자·시각·독립 대시도 공백으로 나뉜 토큰이면 포함한다.
+본문 크기: 24,808 bytes.
+본문 SHA-256: fde75311c37b9458d4ad9909b2d9a83dfc707b54813e788a033a3b9b6fa87f30
+독립 수식: 0개.
+인코딩: UTF-8, BOM 없음.
+개행: LF, 각 블록 사이 LF LF, 본문 끝 LF 1개.
+문자형 역슬래시 n 문단 구분자: 0개.
+원문 독해본 4,709단어 → D1 3,902단어 / 807단어 감소 / 약 17.14%.
+위 블록 수는 본문 구성 기준이다. 새 paragraph Version 310개 생성 또는 PDF 추출 블록과의 기계적 차이만큼 Unit 제외를 지시하지 않는다.
+
+마커 추출 규칙:
+독립된 한 줄 BEGIN MANUSCRIPT의 다음 바이트부터 독립된 한 줄 END MANUSCRIPT 직전까지 읽는다. 마지막 문장 뒤 LF 1개를 포함한다. trim·개행 정규화·따옴표 치환·철자 자동교정·문단 재분할을 하지 않는다. 마커, 승인문, 목차 제목, 편집 해설, 이 작가용 메모는 저장 본문에서 제외한다.
+본문 해시와 전달 TXT 전체 해시는 다른 대상이다.
+
+6. 현재 발효하는 기술 반영 규칙 — 실제 실행 승인
+
+이 파일은 문안 최종 승인과 실제 반영의 실행 지시를 함께 담고 있다. 기술 담당자는 아래 사전조건을 통과하면 지정 Scene의 작업본과 기존 Reader DB 반영을 진행한다. 사전조건 검사는 필요한 실행 단계이지 같은 문안에 대한 추가 승인 요청이 아니다. 사용자 화면 정독은 반영 후에 이루어진다.
+
+- 대상·현행 본문·앞뒤 경계·기존 적용 여부를 실제 저장 계층에서 확인한다. 제목 문자열만의 전체 치환이나 추정 배열 위치로 실행하지 않는다.
+- 현행 작업본·Reader 원문을 각각 추출해 사전 해시와 차이를 기록한다. 과거 Canon 정규화 차이는 정확한 변경 이력으로 설명하며, 설명되지 않는 원문 차이는 임의로 덮어쓰지 않는다. PDF 독해본 해시를 DB 사전 해시로 사용하지 않는다.
+- 서로 다른 기존 작업본과 Reader를 각각 보존한다. 기존에 사용한 반영 전 작업본 매핑 체크포인트와 Reader Scene 전체 JSON 보존 방식을 사용할 수 있다. 새 보존 체크포인트의 잠금과 승인 Scene의 자동 잠금은 구분한다. 잠긴 기준본, 기존 Version·lineage, 역사적 Reader 이력을 수정하지 않는다.
+- 동일 문구라도 다른 위치의 발화·문서·노트를 같은 Unit으로 단정하지 않는다. 실제 같은 문맥에서 변경 없는 Version은 재사용하고 변경·병합에 필요한 Version과 계보만 생성한다. 승인 문단 경계와 순서는 기술 담당자가 바꾸지 않는다.
+- 사전조건과 승인 payload를 검사하고 동일 적용 계획의 ROLLBACK 시험 및 시험 후 미반영 확인을 거쳐, 원자적 트랜잭션으로 Supabase 작업본 및 localhost가 사용하는 기존 Reader Scene을 함께 반영한다. 같은 문안이 이미 정확히 저장됐으면 중복 Version·lineage·체크포인트를 생성하지 않고 독립 재조회와 화면 확인으로 진행한다. 실제 적용에 필요한 대상 메타데이터·작업 Snapshot 집계값의 변경은 기존 절차 범위에서 계산하고 별도 보고하며, 다른 Scene 본문이나 전권 canonical/release 지정은 변경하지 않는다.
+- 커밋 후 별도 연결 또는 독립 재조회로 두 본문·전체 블록·순서·본문 SHA-256을 대조한다. 같은 문서의 다른 Scene·제목과 다른 문서·기존 Version·잠긴 상태가 보존됐는지도 확인한다.
+- localhost에서 첫/마지막 문장, 보험 표제·broker 문구, 날짜가 붙은 시간표, 여덟 자료 항목, CAUSE: UNKNOWN 및 앞뒤 Scene 경계를 확인한다. DB 반영 → 독립 재조회 → localhost 기술 확인 → 사용자 정독 순서다. 사용자 localhost 최종 검수를 DB 반영의 선행조건으로 요구하지 않는다.
+- 기술 완료 후 상태는 '기술 반영 완료 / 사용자 localhost 최종 검수 대기'다. 화면 도구에 인증이 없거나 장애가 있으면 표시 검수만 PARTIAL로 남긴다. 정확히 반영된 원고를 자동 복원·재적용하지 않는다.
+- 공유 Reader가 갱신되므로 localhost에만 저장된 것이라고 보고하지 않는다. 별도 배포·접근 권한 확대는 승인하지 않는다.
+- 내용 교정, 제목·다른 Scene 변경, 스키마·RLS·권한·키·Gateway·Migration·Recovery 작업, Git 커밋·푸시·배포, Notion 추가 저장·Scene 자동 잠금은 별도 지시 없이는 수행하지 않는다.
+
+7. 최종 승인 문구 — 현재 발효
+
+“문안 A0-CH3-SC2-RESTART-D1의 아래 마커 사이 영문 전체를 최종 승인한다. 본문 SHA-256은 fde75311c37b9458d4ad9909b2d9a83dfc707b54813e788a033a3b9b6fa87f30이다. ACT 0 / Chapter 3 / Scene 2 — The Inverted Logistics의 B1_v1.1_STRUCT_DRAFT 작업본 저장 및 localhost가 사용하는 기존 Reader 원격 DB의 실제 반영을 승인하고 실행을 지시한다. 이 한 파일을 문안 확정·DB 반영의 승인 근거로 사용하며 별도 DB 승인본이나 같은 착수 확인을 다시 요구하지 않는다. 대상 대조와 기존본 보존 후 승인된 문자·문장부호·시간·문서 문구·문단 경계를 그대로 저장하고, 독립 재조회·localhost 기술 확인 뒤 사용자 최종 정독 대기로 보고한다. 제목·다른 Scene·잠긴 이력·스키마·권한·Git·배포·공개 범위 확대는 제외한다.”
+
+위 승인문은 현재 유효한 문안 확정 및 실제 실행 지시다. 기술 담당자는 이 파일을 승인 증적으로 보존하고 사전조건을 통과하면 실제 반영을 진행한다. 첨부 전달만 있고 별도의 요청란이 없다는 이유로 승인 효력을 보류하지 않는다. 다만 이번 파일 생성이 DB 반영 완료의 증거는 아니며, 실제 실행·검증 결과를 별도로 보고해야 한다. Notion 갱신은 이번 지시에 포함되지 않는다.
+
+8. 최종 산출 상태 및 승인 전환 검증
+
+문안 최종 승인: 완료.
+지정 작업본 저장 및 기존 Reader 원격 DB 실제 반영 승인: 완료 / 실행 지시 발효.
+본문 변경: 0건 — 기존 D1 검토안의 마커 사이 영문을 바이트 그대로 유지했다.
+Supabase·Reader 실제 반영: 이번 파일 제공 단계에서 미실행 — 기술 담당자가 승인된 범위에서 진행한다.
+localhost 기술 확인 및 사용자 최종 정독: 반영 후 수행 — 아직 완료로 기록하지 않는다.
+Notion 갱신·공개 범위 확대·배포·Scene 자동 잠금: 이번 승인 범위 밖.
+
+승인 기준 검토안 파일: A0-CH3-SC2-RESTART-D1_COPY_ALL.txt
+검토안 파일 전체 크기: 42,708 bytes.
+검토안 파일 전체 SHA-256: 2d5efd20bdd14ba1807af17b64ff77d29f0222500c2b2d788d85d0fdfa0054bd
+기존 검토안은 수정하지 않고 그대로 보존했다. 본문 24,808 bytes, 3,902단어, 310개 블록과 5절의 SHA-256을 승인판에서도 재계산하여 대조한다. 문안 버전은 D1을 유지하며 승인 상태 변경만으로 D2를 만들지 않는다.
+
+기술 담당자의 다음 보고는 실제 반영·독립 재조회·localhost 기술 확인 결과 또는 실제 차단 사유다. 정상 진행 가능한 단계의 착수 승인을 반복 요청하지 않는다. 사용자 정독 전에는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 보고하고, 본문 표시 확인을 못 했으면 그 항목만 PARTIAL 또는 NOT_PERFORMED로 명시한다.
+
+BEGIN MANUSCRIPT
+The second clock was not a clock.
+
+It was a ship.
+
+At 07:42 the following morning, Seo-yeon stood by the hotel window with a paper cup of coffee and her company tablet. Ian was asleep on the sofa. The crematorium records still covered the conference-room wall.
+
+She opened an archived message she had treated as routine before Helios fell.
+
+SUBJECT: URGENT HEAVY-LIFT CAPACITY RESTRICTION — WEST COAST TERMINALS
+
+08:11 — day of the Helios collapse.
+
+Just over six hours before the first structural failure.
+
+The notice warned industrial shippers that military-priority movements would reduce commercial heavy-vehicle capacity at two ports for the next seventy-two hours. Ro/Ro reservations had been displaced, a berth window reassigned to government cargo, a heavy-rail slot closed to civilian booking.
+
+Her company dealt with such notices every week. Their significance had been a delayed shipment and an angry customer, not a reason to remember the hour.
+
+Now she opened the booking histories behind the notice.
+
+The first cancellations were dated the previous evening.
+
+Seo-yeon set down the coffee. She searched beyond the terminals named in the email. Displaced bookings appeared at Busan, Pyeongtaek, and a smaller east-coast heavy-cargo facility. The notice had shown her only part of the disruption.
+
+Her employer retained these histories for claims. A late truck, a missed loading slot, a disputed handover: each could leave one company paying for another's delay. The records were useful because people had needed them before they had needed a story about Helios.
+
+The printer woke Ian.
+
+He sat up, then found his mother beside it in yesterday's clothes.
+
+"What time is it?"
+
+"Eight fifteen."
+
+"Did you sleep?"
+
+"Some."
+
+He picked up a page before she could collect it.
+
+"Another clock?"
+
+She nodded toward the table.
+
+Port advisories, booking cancellations, rail restrictions. None carried Ji-man's name.
+
+"What do these have to do with Appa?"
+
+"I don't know yet. They show what other systems were doing before the collapse."
+
+Ian read the earliest date.
+
+"Cargo is a clock?"
+
+"A shipment leaves an order behind it. Booking, release, loading, departure. Different people record different parts."
+
+"And one wrong entry ruins it."
+
+"Unless another record lets us check."
+
+She put the original booking beside its cancellation.
+
+"We reconstruct the movement first. Then we ask what it means."
+
+Her first call went to Park Dae-sik at Busan. She asked about an industrial generator shipment displaced from its loading slot. The booking was her company's; the delay and the customer's claim were real.
+
+"Military priority," Park said.
+
+"When did the terminal receive it?"
+
+"Twenty-one forty-six. Night before Helios."
+
+"What was taking the capacity?"
+
+"Tracked and wheeled vehicles. K2s, support trucks, recovery units. I didn't count them."
+
+Ian moved closer to the speaker.
+
+"Destination?" Seo-yeon asked.
+
+"Not on anything we issued to commercial clients. Government-chartered Ro/Ro."
+
+Park would not give her the vessel's name. He gave her the berth, its arrival and departure windows, and the period her company's cargo had been excluded from the apron.
+
+She read the details back. When the call ended, she marked the vehicle identification as Park's account, not something the booking record established.
+
+"They were loading tanks before the building fell," Ian said.
+
+"Park says they were handling armor. These are the allocated windows. We still need the vessel's actual movement."
+
+"An exercise. A rotation. Pre-positioning."
+
+"All possible."
+
+He waited for her to dismiss them. Instead, she wrote them down.
+
+The Pyeongtaek coordinator was less guarded. Twenty-two imported machine tools had lost their rail allocation, and he wanted someone to explain the storage charges.
+
+The original military reservation was three weeks old.
+
+Ian put down his pen.
+
+"So it was planned."
+
+"The reservation was," Seo-yeon said. "Was the volume unchanged?"
+
+The coordinator checked.
+
+"Two additional heavy trains. Request came Tuesday, around twenty-three hundred. Civilian slots started disappearing after midnight."
+
+Tuesday. The night before the collapse.
+
+"What cargo?"
+
+"Military load class. Heavy axle loads. That's all I can tell you."
+
+"You saw the vehicles?"
+
+"No. I saw what they did to my allocation."
+
+The additional trains were routed east. He could not give her their final destination or say whether they belonged to the scheduled exercise.
+
+Seo-yeon kept both entries: the three-week reservation and the late increase. Ian had wanted one to cancel the other. On the page they remained two different decisions.
+
+By noon, papers covered the table. She searched the records available through her work, public notices, and commercial archives: heavy-lift capacity, government charter, restricted berth, rail clearance. She called people about transactions they had handled. She did not have access to military orders.
+
+Several forwarder emails repeated the same terminal notice. She clipped them together rather than count each as a separate confirmation.
+
+Ian watched her remove half the apparent pattern.
+
+"Those came from different companies."
+
+"They forwarded the same warning. Five copies are still one source."
+
+He changed the tally in his notebook.
+
+She left the disputed generator booking in the file. It looked trivial beside the military entries: storage charges, a missed vessel, a customer asking who would pay. But that was why she could question Park about the date without asking him to explain a military operation.
+
+"These people weren't recording an emergency," Ian said.
+
+"They were recording what happened to their cargo."
+
+"That makes them harder to change."
+
+"It gives us other copies to compare. They can still be wrong."
+
+He put the booking back beside the notice instead of behind it.
+
+Military transport had preceded Helios. It also preceded days when no building fell. He wrote that down too, leaving room beside it for what had changed.
+
+At 13:18, the vessel's archived AIS track gave them something beyond a reservation. Its reported positions placed it off Busan at 03:12 on the morning of the collapse. The declared previous port was domestic; the passage time was plausible.
+
+The archive then lost it near the controlled loading area. Its next surviving positions, after the collapse, showed it under way. The gap did not supply a loading-completion time or an exact departure from the berth.
+
+"They switched it off," Ian said.
+
+"The archive has a gap. We don't know why."
+
+He looked again.
+
+"So we use the positions we have."
+
+"Yes."
+
+A commercial coastal image acquired at 05:40 showed a vessel of compatible size and outline at the assigned berth. Rectangular groups occupied the apron beside it. The resolution did not let them identify a K2, or determine what each vehicle carried.
+
+Seo-yeon saved the acquisition information with the image. Park's description, the berth records, and the image supported one another without becoming the same observation.
+
+A traffic notice added a scheduled heavy-vehicle corridor restriction from 01:30 to 04:30. It had been issued the previous afternoon.
+
+Ian set it beside the image.
+
+"More preparation."
+
+"A planned restriction. We haven't checked when the road actually closed."
+
+She sounded tired, not triumphant. He moved the page back into the notices pile.
+
+At 14:02, she stopped scrolling.
+
+The insurance endorsement concerned a privately owned vessel under government charter. The commercial papers included an amendment to its war-risk and special-cargo coverage, issued at 22:14 the night before Helios.
+
+CHANGE IN OPERATIONAL RISK AREA / GOVERNMENT-PRIORITY MOVEMENT
+
+The amendment added a coastal routing area outside the original voyage plan.
+
+EFFECTIVE: 00:01 — DAY OF COLLAPSE
+
+Ian read the issue time, then the effective time.
+
+"They changed where it could go before the collapse."
+
+"Where the endorsement covered it. That's not the same as a sailing order."
+
+The associated broker note was one sentence.
+
+Client requests accelerated repositioning due to anticipated domestic contingency activation.
+
+Ian read it twice.
+
+"Anticipated."
+
+Seo-yeon did not look away from the screen.
+
+"Somebody asked for an earlier move."
+
+"Before Helios. That's what we were looking for."
+
+"An earlier move, yes. We still don't have the trigger."
+
+He pushed his chair back.
+
+"At what point do you stop protecting every alternative?"
+
+"When we have something that distinguishes them. An exercise, a security warning, a decision about Helios. That phrase doesn't choose for us."
+
+They called the broker. He would not discuss the client's cargo or instructions. Seo-yeon asked what his office meant by the wording.
+
+"Context dependent."
+
+"For a routine exercise?"
+
+"Usually exercise support, or government charter adjustment."
+
+"Weather? A strike?"
+
+"Named hazard if known. Port disruption for industrial action. These aren't rules that identify the customer."
+
+"Then what does this wording normally cover?"
+
+"An emergency posture requested by the chartering authority when the specific trigger isn't disclosed to us."
+
+"Was it disclosed here?"
+
+"I can't discuss the account."
+
+"Is the phrase generated automatically?"
+
+"No. Our office writes the note."
+
+"From the client's instructions?"
+
+A pause.
+
+"From what we're authorized to record."
+
+She thanked him and ended the call.
+
+The note was not a message from whoever had issued the original order. It was what a broker had been allowed to put in a commercial record. Ian wrote the distinction beside it, pressing hard enough to dent the next sheet.
+
+Min-seok arrived shortly after fifteen hundred and stopped in the doorway.
+
+"Are you investigating a death or opening a freight office?"
+
+Seo-yeon moved a stack from the chair.
+
+"Sit."
+
+She showed him the old reservations before the amendments. Then the berth exclusions, vessel positions, and insurance change. Ian waited while the lawyer read the documents in that order.
+
+"Could the additions be part of the exercise?"
+
+"Yes. Or another contingency. We can show that capacity was being taken and routing changed before the public event. We cannot show the reason."
+
+"Then don't call them preparations for Helios."
+
+"I haven't."
+
+Ian looked at the notes beneath his hand. He had.
+
+"Then what can you do with it?" he asked the lawyer.
+
+"Ask which instructions were issued, when they were received, and which records should be preserved. I don't need to accuse everyone on this page to ask for an earlier version of it."
+
+"And if they refuse?"
+
+"We keep the refusal with the request. It doesn't prove what they withheld. It tells us where the answer stopped."
+
+Seo-yeon drew the port notice toward her. For once, she did not add a question. She wrote the name of the office it had come through.
+
+The map complicated his first idea further. The movements did not all point out to sea. Some went toward ports; others went inland. Engineering equipment, medical stores, and mobile communications appeared in different parts of the available records. Road-priority notices affected three provinces.
+
+Seo-yeon used solid lines where the records supported a movement and broken lines for requests or reserved capacity. She kept the source beside each line. A green restriction mark meant a civilian route had become unavailable, not that they knew who had used it.
+
+The map was only the part of the country her records reached.
+
+"When did it start?" Min-seok asked.
+
+"Routine activity is visible two days before Helios. Some reservations go back weeks. The additions we're isolating cluster late the night before."
+
+"Before they took Appa," Ian said.
+
+"Before the reported office pickup, yes."
+
+Another notice came from a fuel distributor. Commercial aviation deliveries had been rescheduled because tanker capacity had been assigned to government depots.
+
+06:52 — DAY OF COLLAPSE
+
+TEMPORARY GOVERNMENT PRIORITY LIFT — CENTRAL REGION
+
+The underlying dispatch instructions were dated 23:31 the previous night.
+
+Seo-yeon kept the two times separate. One recorded the instruction; the other recorded when affected customers were told. Neither, alone, told them when fuel entered a tank.
+
+Ian checked the public weather and incident archives. He found no announced event that explained the whole pattern. He started to say there had been no emergency, then looked at the redacted documents on Min-seok's lap.
+
+No announced emergency was all he could write.
+
+At 18:22, an old colleague at a maritime forwarding company sent Seo-yeon a message.
+
+Call me from a number you don't care about.
+
+They used Min-seok's office line. The number belonged to a law office; it did not make the conversation invisible.
+
+The colleague asked her not to write down his name. He had handled documents for a displaced commercial vessel and had seen a terminal summary of a security-readiness directive.
+
+"The night before," he said. "Government coordination office through terminal management."
+
+"Did you see the directive itself?"
+
+"Only the summary."
+
+"Do you have a copy?"
+
+"No."
+
+"What do you remember it saying?"
+
+He took time to answer.
+
+"Prepare for possible rapid restriction of major civilian transport corridors beginning next day. Multiple ports. Forty-eight hours initially."
+
+"Reason?"
+
+"Not stated."
+
+"Could it have been an exercise?"
+
+"Those usually have an exercise code. This didn't. People were guessing. North Korea. Terror alert. Cyberattack."
+
+Ian leaned toward the speaker.
+
+"Did anyone mention Helios?"
+
+"Who's that?"
+
+"My son," Seo-yeon said.
+
+The line went quiet.
+
+"I didn't know he was there."
+
+Ian waited. His mother repeated the question.
+
+"No," the colleague said. "Not in anything I saw."
+
+Afterward, Seo-yeon dated her notes and marked them as a telephone account. They had his recollection of a terminal summary, not the directive.
+
+Ian stared at the last answer. The witness made prior readiness more credible without connecting it specifically to Helios. He could not make the second result disappear because he needed the first.
+
+At 20:05, they rebuilt the wall chronology with the collapse at 14:17 as its reference. The working column used Korean time; the original time fields stayed with each source. That aligned the labels, not the clocks. Seo-yeon kept the dates and the kind of entry beside every time. A booking, an instruction, a coverage start, and a recorded position were not interchangeable events.
+
+THREE WEEKS EARLIER — ORIGINAL MILITARY RAIL RESERVATION
+
+PREVIOUS AFTERNOON — HEAVY-VEHICLE CORRIDOR NOTICE ISSUED
+
+PREVIOUS NIGHT, 21:46 — ADDITIONAL PORT PRIORITY NOTICE, ACCORDING TO PARK
+
+PREVIOUS NIGHT, 22:14 — INSURANCE ENDORSEMENT AMENDED
+
+PREVIOUS NIGHT, APPROX. 23:00 — ADDITIONAL HEAVY-RAIL REQUEST, ACCORDING TO COORDINATOR
+
+PREVIOUS NIGHT, 23:31 — GOVERNMENT-PRIORITY TANKER DISPATCH INSTRUCTIONS
+
+DAY OF COLLAPSE, 00:01 — INSURANCE AMENDMENT EFFECTIVE
+
+DAY OF COLLAPSE, 01:30–04:30 — SCHEDULED CORRIDOR RESTRICTION
+
+DAY OF COLLAPSE, 03:12 — VESSEL POSITION IN AIS ARCHIVE
+
+DAY OF COLLAPSE, 05:40 — COASTAL IMAGE ACQUISITION
+
+DAY OF COLLAPSE, 06:52 — FUEL DISTRIBUTOR NOTICE
+
+DAY OF COLLAPSE, 08:11 — COMPANY CAPACITY NOTICE
+
+DAY OF COLLAPSE, APPROX. 10:00 — JI-MAN TAKEN FROM OFFICE
+
+DAY OF COLLAPSE, 14:17 — HELIOS COLLAPSE
+
+The colleague's account of the readiness summary stayed alongside the dated entries. They did not give it a precise hour he had never supplied.
+
+"The state was preparing before they took him," Ian said.
+
+"Some parts of the state."
+
+"Same difference."
+
+Seo-yeon turned from the wall.
+
+"Never turn thousands of people and dozens of institutions into one person."
+
+Ian looked at the arrows.
+
+"Those offices could be acting together."
+
+"They could. The terminal operator may know only which berth to clear. The officer requesting it may know only where a unit is going. Someone else may know why."
+
+She pointed to the port notice, then the fuel instruction.
+
+"Who requested this? Who authorized that? What were they told? Calling them all 'the government' gives everyone knowledge we haven't shown they had."
+
+"It also lets each of them say they knew nothing."
+
+"Then we ask what each of them did. We don't abandon responsibility. We locate it."
+
+The next morning, Min-seok brought a partial administrative disclosure from the Joint Investigation Team. It recorded an infrastructure-security inquiry opened thirty-six hours before Helios collapsed.
+
+The stated concern was suspected unauthorized access to structural-security datasets associated with multiple major urban facilities.
+
+The facility names were redacted. So were the initiating intelligence and its receipt time.
+
+Ian put the sheet before the late-night entries.
+
+"The inquiry came first."
+
+"Before these additions," Seo-yeon said. "Not before the three-week reservation. And opening an inquiry isn't the same as deciding to question your father."
+
+"Was Helios on the list?" he asked Min-seok.
+
+"They haven't disclosed it."
+
+"Can we challenge that?"
+
+"Yes. I can't give you a date for an answer."
+
+Seo-yeon read the stated concern again. If a warning about infrastructure had reached the relevant authorities, readiness changes might have followed for reasons unrelated to a planned collapse. The disclosure gave that explanation a basis. It did not show what warning had been received or who had passed it on.
+
+Ian sat down.
+
+"Maybe they moved because of the inquiry."
+
+"We need the instruction linking them."
+
+"And Appa?"
+
+"We need to know when his name entered it."
+
+At noon, the destinations complicated that possibility without eliminating it. Most of the movements they could trace did not converge on Seoul: armor toward coastal staging areas, engineering equipment toward inland depots, medical supplies dispersed, fuel and communications redistributed across regional nodes.
+
+It was broader than preparing rescuers for one damaged building. It could fit a wider security alert. It could also support operations beyond the immediate emergency. None of the papers they held supplied a final overseas destination.
+
+Ian followed the line to a port.
+
+"If they announced a deployment, the transport would already be ready."
+
+"Some capacity would be. A cleared berth and a loaded vessel save time. They don't tell us where the vessel was ordered to go."
+
+"So an announcement wouldn't have to be the beginning."
+
+"No. But preparation alone doesn't tell us who knew what would make the announcement possible."
+
+They searched through the following days for a named destination, a dispatch order, or a warning tied to Helios. The papers they obtained did not provide one. Some requests went unanswered. Others returned dates with the reasons removed.
+
+The country on their map had been making room for something. Whether the separate changes belonged to one plan remained unresolved.
+
+Ian wanted a center. Each new source gave him another office.
+
+On the evening of the fifth day of the logistics search, Seo-yeon cleared the table. She selected eight items for their summary; the rest remained filed, not discarded.
+
+Rail allocation revision.
+
+Port priority notice.
+
+Fuel-distributor notice and its dispatch reference.
+
+Commercial insurance endorsement.
+
+Archived AIS track.
+
+Commercial satellite image.
+
+Memorandum of the colleague's telephone account.
+
+Disclosed inquiry chronology.
+
+"Eight independent clocks," Ian said.
+
+"Eight items. Some follow the same instructions. One is our note of a conversation."
+
+She laid the memorandum beside the other papers, not beneath them.
+
+"Keep what it can tell us. Keep what it can't."
+
+Ian took a blank sheet. He began with The government knew, then crossed it out before she spoke.
+
+He wrote:
+
+Records from several logistics systems show that government-linked transport allocations, routing, and readiness activity changed before the Helios collapse. Some planned movements also occurred before it.
+
+Some reservations were weeks old. Additional capacity was requested and commercial arrangements altered late the previous night.
+
+The available records do not establish whether Helios was the anticipated contingency.
+
+He paused over the last sentence.
+
+The public account begins with the collapse. Part of the preparation was already under way.
+
+Seo-yeon read it.
+
+"That one stays."
+
+There was now a question they could ask without first proving a conspiracy: which earlier instructions had produced the activity later described as a response?
+
+The crematorium had given them incompatible accounts of a physical sequence. The logistics records gave them an earlier beginning than the public story acknowledged. They had not shown that the same people were responsible for both.
+
+That night Ian stood between the two timelines. The papers on the left concerned the handling of his father after the hospital had made them say goodbye. On the right were berths, rail slots, fuel deliveries, and offices whose names he had not known a week ago.
+
+Under the first he wrote:
+
+The official chronology is physically inconsistent.
+
+Under the second:
+
+The public chronology begins too late.
+
+He began to connect them with a line, then stopped. A shared place on the wall was not a shared cause.
+
+This does not establish a common cause.
+
+The sentence irritated him. He left it.
+
+Seo-yeon came in with two cups of instant noodles. She put one on the only clear corner of the table.
+
+"Eat before you put a document in it."
+
+He moved the papers and took the cup. For a while they ate without looking at the wall.
+
+"How many records before coincidence stops being an answer?" he asked.
+
+"Which coincidence? A ship and the fuel for it may share an order. That doesn't connect either to your father's fall. We have to find the links, not count the sheets."
+
+Ian turned the cup in his hands.
+
+"With all the records, we could reconstruct it."
+
+"More of it."
+
+"All of it. Communications. Interviews. Everything people knew."
+
+"An interview isn't everything someone knew. Neither is a message."
+
+"Then what are we doing?"
+
+Seo-yeon put down her chopsticks.
+
+"You keep trying to turn uncertainty into a missing document."
+
+"Sometimes it is."
+
+"And sometimes uncertainty is what remains after every available document is correct."
+
+He looked at Ji-man's name on the hospital confirmation.
+
+"There is an answer to what happened to him."
+
+"Yes."
+
+"Then why talk as if we should stop?"
+
+"I haven't stopped."
+
+Her hand rested on the request Min-seok had sent for the clinical record. No reply was attached.
+
+"We have every right to ask what happened to him. That doesn't make the record complete. Truth and access to truth are not the same thing."
+
+Her chopsticks lay across the cup. She had broken them unevenly; one end was splintered. Ian had watched her spend days keeping damaged papers flat, making sure no digit disappeared into a fold. Her own hands she seemed scarcely to notice.
+
+He heard the distinction. What he could not accept was that it might remain a distinction forever.
+
+"I want to know," he said.
+
+"So do I."
+
+At 01:12, he returned to the conference room. His mother's cup was empty. His own had gone cold.
+
+He opened his notebook and copied the two timelines onto a fresh page. He left out the sources to make them fit. Then he set the silver compass at the gap between them and drew a circle.
+
+The line enclosed the detention, Helios, the account of suicide, the crematorium discrepancy, and the military movements. They looked coherent inside one boundary.
+
+He remembered his father at the dining table.
+
+If you keep moving the center every time the line becomes inconvenient, the circle means nothing.
+
+This time he had not moved it. He had chosen a center the evidence had never established.
+
+Ian tore out the page. He folded it once and kept it inside the notebook.
+
+Not every circle was discovered. Some were imposed.
+
+On the next page he began again. He kept the inquiry's recorded opening date separate from the time anyone had first suspected his father. He listed readiness changes, detention, collapse, the later sabotage investigation, the report of Ji-man's death, and the incompatible custody records. Where one entry did not explain the next, he left the space blank.
+
+Beneath the sequence he wrote:
+
+CAUSE: UNKNOWN
+
+For once, the word did not feel like surrender. It felt temporary. He did not know whether that was reasonable; he needed it to be.
+
+Below it, smaller:
+
+But the sequence is real.
+
+He closed the notebook.
+
+Outside, aircraft crossed the night. Ships moved through dark water. Trains changed tracks. Somewhere, someone was recording a departure while someone else waited for an arrival.
+
+Ian did not know why the country had begun making room before Helios fell, or how much of that preparation belonged to his father's story.
+
+He had learned how to distrust a timeline without inventing a replacement.
+END MANUSCRIPT

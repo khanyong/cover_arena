@@ -1,0 +1,680 @@
+『The Resonance of Space』 영문 Scene 최종승인본 — 단일 전달서 및 전체 본문
+
+문안 버전: A0-CH3-SC1-RESTART-D1
+작성일: 2026-09-08
+최종 승인일: 2026-09-08
+현재 상태: APPROVED — FINAL MANUSCRIPT / WORKING DRAFT & READER DB APPLICATION AUTHORIZED
+현재 효력: 아래 마커 사이 D1 영문 본문 전체를 변경 없이 최종 승인본으로 확정한다. 지정 Scene의 Supabase 작업본 저장과 localhost가 실제로 사용하는 기존 Reader 원격 DB 반영을 승인하며, 기술 담당자는 사전 대조와 기존본 보존 조건을 충족한 뒤 실제 반영을 진행한다. 이 파일 하나가 문안 승인과 해당 Scene DB 반영의 실행 지시를 함께 포함하므로 별도 DB 승인본이나 동일 범위의 착수 확인을 다시 요구하지 않는다.
+승인 근거: 사용자가 이 D1 검토안에 대해 “최종승인본을 제공해줘.”라고 명시적으로 요청했다. 문안 버전 D1은 유지하며 승인 상태·효력·전달 지시만 갱신한다.
+작업 순서: Supabase 작업본·Reader 반영 → 커밋 후 독립 재조회 → localhost 기술 확인 → 사용자 localhost 최종 정독·검수. 사용자 화면 검수가 아직 끝나지 않았다는 이유로 승인된 DB 반영을 보류하지 않는다.
+실행 상태: 이번 승인 파일 제공은 DB 반영 완료 보고가 아니다. 실제 반영·기술 검증 결과는 담당자가 별도 보고하며, 사용자의 localhost 최종 검수는 반영 이후 단계다. Notion 승인본 추가, Scene 자동 잠금, 별도 배포·접근 권한 확대는 이 전달서의 실행 범위에 포함하지 않는다.
+
+0. 편집 범위와 역할
+
+이번 최종 승인 대상은 Act 0 Chapter 3 Scene 1 — The Thermal Timeline이다. Prologue의 Local Execution을 승인 상태로 갱신한 것은 과거 검토본의 상태 정리이며, 이미 승인한 뒤쪽 Prologue 장면을 재개작하라는 지시로 해석하지 않는다.
+본문·인물·과학적 해석은 사용자와 이 대화에서 편집한다. 기술 담당자는 현재 발효된 승인에 따라 정확한 저장·버전관리·Reader 반영·검증을 수행하며 내용 편집을 맡지 않는다.
+이 파일은 부분 패치가 아니다. 현재 발효된 승인 문구·적용 위치·실행 규칙·검증 기준·영문 전문을 모두 포함한다. 다른 본문 파일이나 별도 DB 승인본을 합칠 필요가 없다.
+
+1. 대상과 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+구간: ACT 0: THE BROKEN VARIABLE
+논리적 Chapter: Chapter 3 — The Contradictions of the Ledger
+Scene: Scene 1 — The Thermal Timeline
+관계형 Scene ID(기존 대화의 등록 기록 승계): 897cef16-f551-501c-858d-4c74e5add72c
+작업 Snapshot: B1_v1.1_STRUCT_DRAFT
+작업 Snapshot ID(기존 기록 승계): 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+Reader Act 문서(기존 기록 승계): quantum-vibration-novel-en-act-3
+대상 Supabase 프로젝트(기존 기록 승계): khanyong_projects / iklsghevdtqqkjuaympc. 실행 전 실제 연결 대상과 대조한다.
+실제 Reader Scene ID·현재 Chapter 제목·JSON 배열 위치·현재 DB 본문 및 매핑 SHA-256: 이번 작업에서 조회하지 않음. 추정값을 실행 식별자로 사용하지 않는다.
+
+직전 Scene: ACT 0 / Chapter 2 / Scene 2 — The Official Verdict
+직전 승인 문안: A0-CH2-SC2-RESTART-D3 / HANDOFF_H02
+직전 마지막 문장: She kept it.
+직후 Scene: ACT 0 / Chapter 3 / Scene 2 — The Inverted Logistics
+직후 원문 첫 문장: The second clock was not a clock.
+본 승인본 첫 문장: At 08:07 the morning after the funeral, Jeon Seo-yeon placed three documents side by side on the hotel conference table.
+본 승인본 마지막 문장: Find another clock.
+가족 Canon: Yoo Ji-man / Jeon Seo-yeon / Ian Yoo.
+
+2. D1 편집 당시의 원천 확인 기록과 제한
+
+아래의 PDF·직전 승인본 확인 내역은 D1 작성 당시 전달서에 있던 출처 기록을 승계한 것이다. 이번 최종 승인 전환에서는 해당 자료를 새로 조회한 것으로 기록하지 않는다. 직접 확인한 대상은 첨부된 A0-CH3-SC1-RESTART-D1_COPY_ALL.txt 전체와 그 마커 사이 본문이며, 원본 전달서는 변경 없이 보존한다.
+원본 D1 전달 TXT 전체 크기: 35,598 bytes.
+원본 D1 전달 TXT 전체 SHA-256: ac8d4a50a30d832b859ddebc0b72157638be7957740b6fb03080e1b2f6364ce6.
+
+가. 장면 원문
+업로드된 The Resonance of Space20260828_1559.pdf의 현지 사본 The Resonance of Space20260828_1559(2).pdf에서 The Thermal Timeline 전 구간을 읽었다. PDF 물리 페이지 142–164, 인쇄 페이지 141–163에 해당한다. 다음 Scene 제목 직전에서 본문을 분리했다. 본문은 3,462단어다.
+PDF 전체: 2,058,930 bytes.
+PDF 전체 SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b.
+
+텍스트 추출본에는 PDF 조판의 행바꿈·합자·행말 분철이 있다. 편집용 독해본에서는 페이지 번호·Scene 표제를 제거하고, 합자와 행말 분철을 풀고, 같은 추출 블록 안의 조판 행을 연결했다. 역사적 PDF 파일 자체는 수정하지 않았다. 이 추출 정리는 운영 DB에 적용한 원고 정규화가 아니다.
+편집용 PDF 독해본: 24,484 bytes, 3,462단어, PDF 추출 블록 687개.
+독해본 SHA-256: d3dbf7c7602c2c2115e759bd8182e5334254f91d0572ab04140b1a8691121adc.
+위 해시·687개는 PDF 독해용 추출 결과이며 실제 DB 문단·Version 수 또는 DB 사전 해시가 아니다. 실제 DB의 문자·문단 경계 일치를 증명하는 값으로 쓰지 않는다.
+
+나. 직전 승인본
+A0-CH2-SC2-RESTART-D3_APPROVED_LOCALHOST_COPY_ALL.txt를 직접 읽었다. 의료실 대면 및 작가용 연속성 조건, 영문 본문의 장례·문서 발견 구간을 대조했다.
+직전 영문 본문 SHA-256 재계산: 732b333cce7554d36188ddb85c83a0cf3918d78710196b3e4b6d3d21778eaf57.
+이는 이전 승인값과 일치한다. 직전 승인본의 본문·전달서 바이트는 변경하지 않았다.
+
+다. 기준과 자료의 우선순위
+영문 원고 통합 검증 가이드라인의 관측/추론/모델 구분, 인물별 전문성, 장면별 리듬 및 후속권 발견 보호 원칙을 사용했다.
+과거 Act 0 감사의 시각·물류 검증 및 보호 문장 지침을 참고했다. 다만 과거의 대체 시신 해법·옛 가족 성씨·시신 신원 불확실성은 후속 사용자 결정과 D3에 의해 대체되었으므로 재사용하지 않았다.
+외부 의료·법률·장례 산업 자료는 새로 조사하지 않았다. 시설의 공정·접근 절차에 관한 대사는 기존 원고 속 시설의 설명을 편집한 것이며, 현실의 모든 화장시설에 적용되는 표준이나 법규로 제시하지 않는다.
+D1 편집 당시에는 Supabase·Reader·localhost·Notion의 원격 내용을 조회하거나 변경하지 않았다. PDF와 기존 승인 파일을 바탕으로 작성한 편집안이며, 이번에는 그 본문을 변경 없이 최종 승인본으로 확정했다. 이번 승인 파일 생성에서도 원격 조회·변경은 수행하지 않았다.
+
+3. 원문에서 보존한 사건 구조
+
+호텔의 세 문서 대조 → 시설 방문 → 통상 처리 순서를 먼저 질문 → 실제 시스템의 기록 확인 → 조기 라벨 발급과 완료 상태의 차이 → Choi Eun-seok 계정·근무·출입의 불일치 → 21:08 물리 인계 기록 → CCTV와 단말 로그의 불일치 → 자료 사본 확보·추가 보존 요청 → 호텔의 시각 대조 → 수사기관의 자료 요청 → Ian의 컴퍼스와 다음 조사 결정.
+
+고정한 주요 시각과 지위:
+08:07 — 장례 다음 날 호텔에서 대조 시작.
+09:54 — 방문 시 시설 표시 시각을 메모. 전날 시스템 동기화가 입증된 것은 아님.
+17:06 — 서류의 승인 입실 시각. 시설 조회 단계에서 기록된 입실 시각으로 확인되는 설명.
+18:24 — 유골함 라벨 생성. 사전 라벨 생성은 가능한 업무이므로 이것만으로 이상을 확정하지 않음.
+18:28:58 — Choi Eun-seok credential 인증 기록.
+18:29:02 — 유지만 이름의 유골함 barcode scan 기록.
+18:29:41 — REMAINS PROCESSING VERIFIED라는 전산 상태.
+18:30:07 — CUSTODY TRANSFER COMPLETE라는 전산 상태.
+19:48 — 기록된 1차 화장 주기 완료.
+19:48–20:30 — 기록된 후속 처리/냉각 구간.
+20:30 — 기록된 냉각 완료.
+21:03 / 21:13 — 장례 차량의 인계 차로 입·출차 기록에 대한 시설 설명.
+21:08 — 서명된 물리 인계 영수증 시각.
+18:28:56 / 18:29:00 / 18:29:04 — 영상에 표시된 재생 시각.
+18:21 / 18:23 / 18:37 — 영상의 청소직원·기술직원 출현 시각.
+22:16 — Ian의 저녁 재검토.
+
+사망 통보일의 의료실 대면 시각 21:40과 이후 장례/화장 기록의 날짜를 같은 날로 합치지 않는다. 기존 원고는 상대 일정을 제공하므로 임의의 달력 날짜를 추가하지 않았다.
+
+4. 이번 문안의 편집 판단 — 원문과 달라진 부분
+
+가. 반복된 한 단어 응답, 시각의 반복 독해, 같은 결론의 재설명을 압축하고 장면의 3단계를 살렸다: 작은 출력 오류 의심 / 시설에서도 설명되지 않는 전산·출입·영상 기록 / 미해결 상태에서 자료를 보존하고 다음 자료로 나아감.
+나. 단말의 barcode 기록을 유골의 실재·내용물·생물학적 신원 확인으로 승격하지 않았다. 전산의 VERIFIED·COMPLETE와 실제 처리 완료를 구분한다.
+다. 승인 입실·예정 시각과 실제 기록을 구분하는 질문을 보완했다. clock synchronization·correction log·camera time settings의 보존 요청을 추가했지만, 새로 검사에 통과한 기록이나 완전 동기화 증거를 만들어 넣지 않았다.
+라. CCTV의 부분 사각지대와 Choi의 미기록 출입을 인물의 비존재·범행·특정 침입 경로의 증명으로 만들지 않았다. USB 연결이라는 설명도 조작 불가능의 증거로 쓰지 않았다.
+마. 18:29:02→18:29:41은 39초의 기록 간격이다. 이를 화장·분쇄 자체에 걸린 시간으로 오인하지 않게 했다. 원문의 Seventy-one seconds라는 별도 서술은 제거했다. 고정한 인증·완료 시각의 차이는 69초이나, 수치를 맞추기 위해 로그아웃 시각을 새로 만들지 않았다.
+바. 병원의 실제 유지만을 보았다는 기억을 유지했다. 원문의 Therefore Appa’s death was staged.라는 미완성 결론은 제거하고, Ian이 기록 조작과 살해 은폐를 성급히 연결했다가 지우는 문장으로 바꿨다. 가족이 생존 가능성을 찾아 나서는 장면으로 전환하지 않는다.
+사. 원문의 He died where there was no camera.는 There's no footage of the fall.로 바꿨다. 추락의 영상 공백을 사망 장소·사망 검사 전체의 확정으로 확대하지 않으며, 앞선 의료실 대면과 충돌시키지 않는다.
+아. 벽의 색상은 '물리적 진실'이 아니라 각 자료의 출처·미해결 상태를 가리키도록 바꿨다. 라벨 생성·계정 인증·빈 용기 스캔 자체가 물리적으로 불가능하다고 쓰지 않았다. 불일치의 핵심은 같은 사례·같은 시간축에서 화장 완료 전에 내용물 처리와 실제 인계까지 완료했다고 읽히는 기록이다.
+자. 인증 사본과 실제 사건의 진실성도 구분했다. 사본을 확보한 것, 기록 보존을 요청한 것, 요청이 실제 이행되었음을 검증한 것은 서로 다르다.
+차. 종이의 이름에서 멈추는 서연의 손, 의료실에서 잡았던 손에 대한 Ian의 기억, 자동차 밖의 다른 유족 등 짧은 동작을 보완했다. 이들은 이번에 제안한 문학적 연결이며 기존 원문에 이미 있던 사실로 보고하지 않는다.
+카. 컴퍼스가 측정하는 것은 벽의 도식이지 시간 자체가 아니라는 점을 구체화했다. 기존 보호 문장 두 개를 유지하고 Find another clock.에서 끝냈다. 다음 장면에서 선박·국가적 물류를 보기도 전에 서술자가 그 답을 미리 예고하던 마지막 세 문장은 이 장면에서 제거했다.
+타. 기존 Yoo Seo-yeon, KIM JI-MAN 등의 이름은 승인된 가족 Canon에 맞게 Jeon Seo-yeon, YOO JI-MAN으로 작성했다. 역사적 원문이나 원격 과거 이력을 수정한 것은 아니다.
+
+5. 후속권과 다음 장면의 보호 조건 — 독자 본문에 삽입 금지
+
+가족이 의료실에서 대면한 사람은 실제 유지만이다. 대체 시신·가족의 얼굴 오인으로 돌아가지 않는다.
+서연은 남편이 부당하게 죽었다고 여기며 사망 원인·책임·처리 경과를 조사한다. 유골함 기록 모순은 생존·추출·부활 또는 특정 국가의 지시를 입증하지 않는다. 생존은 후속권의 새로운 독립 증거와 직접 확인을 통해 밝혀질 일이다.
+미국 의료팀의 회복 지원과 미국/한국 정치 거래는 이 장면 인물들의 지식이 아니다. 이를 전지적 후기로 삽입하지 않는다.
+장례·화장 문서의 실제 대상과 경로가 어떻게 구성됐는지는 후속 회수 과제다. 지금 라벨·계정·영상의 불일치만으로 완성된 작전 기제를 선언하지 않는다.
+WIM, +82.4kg, RFID, 개인 호송차량 추적은 이 장면의 기존 확립 사실이 아니므로 넣지 않았다.
+다음 The Inverted Logistics의 원문 도입에 'morning before Helios collapsed'와 '08:11 — day of Helios collapse'가 함께 나타난다. 다음 Scene 편집에서 날짜 귀속을 확인할 별도 연속성 과제로 남긴다. 이번 문안으로 어느 쪽을 원격 또는 이웃 Scene에서 수정하지 않는다.
+
+6. D1 본문 검증 기준
+
+영문 본문 전체 콘텐츠 블록: 261개.
+독립 수식: 0개.
+공백 구분 단어 수: 2,866개. 시각·독립 문서 표제·구분 대시도 공백으로 분리된 토큰이면 포함한다.
+본문 크기: 18,150 bytes.
+본문 SHA-256: 049eb40ff20319a1cb96abe3eeb39f5bc30d82cda5ca1da31ce2fbe79b53119b
+인코딩: UTF-8, BOM 없음.
+개행: LF, 각 블록 사이 LF LF, 본문 끝 LF 1개.
+문자형 역슬래시 n 문단 구분자: 0개.
+
+원문 독해본 3,462단어 → D1 2,866단어, 596단어 감소(약 17.22%).
+PDF 추출 블록 687개 → 새 문안 블록 261개. 이는 편집 자료의 비교이며, 실제 DB에서 신규 Version 261개를 생성하거나 기존 426개 Unit을 일률 제외하라는 지시가 아니다. DB 대응은 현재 저장본을 대조한 실제 적용 계획으로 별도 산정한다.
+
+독립된 한 줄 BEGIN MANUSCRIPT 바로 다음부터 독립된 한 줄 END MANUSCRIPT 바로 전까지 추출한다. 마지막 문장 뒤 LF 1개를 포함한다. 마커·승인문·지시문·작가용 설정·Chapter/Scene 제목은 저장 본문에서 제외한다. 추출 전후 trim, 따옴표 정규화, 개행 치환, 수식 자동 교정 등을 수행하지 않는다.
+본문 해시와 전달서 전체 해시는 서로 다른 대상이다.
+
+7. 기술 담당자의 실제 반영 실행 규칙 — 현재 승인·발효
+
+- 지정 Scene을 제목·계층·ID·현재 본문·앞뒤 경계로 식별한다. 배열 인덱스나 중복 Chapter 제목만으로 대상을 정하지 않는다.
+- 현재 작업본과 Reader의 원문을 각각 추출해 실제 사전 해시와 차이를 기록한다. PDF 추출 해시를 DB 사전 해시로 대신 사용하지 않는다. 이미 승인된 이름 정규화 차이는 그 이력과 정확한 위치를 제시하고, 설명되지 않는 차이는 임의로 덮어쓰지 않는다.
+- 적용 전 서로 다를 수 있는 작업본·Reader를 각각 보존한다. 잠긴 기준본, 기존 paragraph Version·lineage, 역사적 Reader 이력은 수정하지 않는다.
+- 최종 승인된 본문을 저장 편의상 병합·분할·교정·재정렬하지 않는다. 같은 문장의 재사용은 해당 문맥의 동일 Unit인지 확인한다. 변경된 블록에만 필요한 Version과 계보를 만든다. 제외 Unit은 이력을 보존한다.
+- 현재 승인에 따라 Supabase 작업본과 localhost가 실제로 읽는 해당 Reader Scene 모두를 정확히 반영한다. 파일 저장이나 작업본만의 갱신으로 완료 처리하지 않는다.
+- 원자적 반영, 사전조건 검사, 커밋 후 별도 재조회로 양쪽 원문과 261개 문단 경계·순서·SHA-256을 확인한다. 같은 문안이 이미 반영됐으면 중복 생성하지 않는다.
+- 같은 문서의 다른 Scene, 제목, 순서, 다른 문서·기준본·기존 Version이 그대로인지 확인한다.
+- localhost를 새로고침해 첫/마지막 문장, 서류 표제, 초 단위 단말 기록 네 줄, KNOWN 노트, 앞뒤 Scene 경계를 확인한다. 사용자의 localhost 정독은 DB 반영 후에 진행한다. 사용자 화면 검수 전이라는 이유로 이미 승인된 DB 반영을 보류하지 않는다.
+- 기술 반영 후 상태는 '기술 반영 완료 / 사용자 localhost 최종 검수 대기'로 구분한다. 사용자 확인 없이 검수 완료 또는 자동 잠금을 선언하지 않는다.
+- 화면 도구 장애만 있으면 표시 확인만 PARTIAL로 남긴다. 정확히 저장된 원고를 자동 복원하거나 중복 적용하지 않는다.
+- 기존 Reader를 공유하는 외부 화면에도 갱신이 보일 수 있다. localhost 검수라는 이유로 로컬에만 저장했다고 보고하지 않는다.
+- 새 시스템·Schema Baseline·보안·Gateway·RLS·권한·키 작업, Git 커밋·푸시·별도 배포, 다른 Scene·제목 변경은 이 문안 반영 범위 밖이다. 기술 담당자에게 내용 개작을 맡기지 않는다.
+- 이 파일은 최종 승인본이자 지정 Scene의 실제 반영 지시다. 정상 작업에 대해 별도 DB 승인 파일이나 같은 착수 승인을 다시 요구하지 않는다. 대상 불명확, 설명되지 않는 원문 차이, 기존본 보존 불가, 인증·권한 오류 등 실제 장애가 있을 때만 해당 단계에서 중단하고 구체적인 차단 사유를 보고한다.
+
+8. 최종 승인 문구 — 현재 발효
+
+“문안 버전 A0-CH3-SC1-RESTART-D1의 아래 마커 사이 전체 영문 본문을 최종 승인본으로 확정한다. 본문 SHA-256은 049eb40ff20319a1cb96abe3eeb39f5bc30d82cda5ca1da31ce2fbe79b53119b이다. 지정 Scene의 B1_v1.1_STRUCT_DRAFT 작업본 저장과 localhost가 사용하는 기존 Reader 원격 DB 반영을 승인한다. 본문·철자·문장부호·문단 경계·문서 표제·시각·노트를 변경하지 않는다. 대상 확인과 기존본 보존 후 Supabase 반영 → 독립 재조회 → localhost 기술 확인 → 사용자 최종 정독 순서로 실행한다. 제목·다른 Scene·잠긴 이력·Schema/RLS/권한·Git 커밋·배포·공개 범위 확대는 승인하지 않는다.”
+
+위 승인 문구는 현재 발효된 실행 지시다. 기술 담당자는 대상 확인·현재 저장본 대조·기존본 보존 조건을 충족하면 실제 반영을 진행한다. 동일 승인 문안이 이미 양쪽 저장 계층에 정확히 반영되어 있으면 새 Version·lineage·체크포인트를 중복 생성하지 않고 독립 재조회와 localhost 확인을 수행한다.
+본문의 단어 수·블록 수·본문 해시는 기존 D1과 동일하다. 승인 상태 및 지시문 변경으로 전달 TXT 전체의 바이트와 해시는 원본 검토안과 달라지며, 두 종류의 해시를 혼동하지 않는다.
+사용자가 localhost에서 직접 확인하기 전의 완료 표기는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”다. 사용자 검수 완료를 대신 선언하지 않는다. 실제 화면 도구가 막히면 기술 확인을 PARTIAL로 보고하되 승인 원고를 자동 복원·재적용하지 않는다.
+
+9. 전체 영문 본문 — 아래 마커 사이만 소설 본문
+
+BEGIN MANUSCRIPT
+At 08:07 the morning after the funeral, Jeon Seo-yeon placed three documents side by side on the hotel conference table.
+
+Ian sat opposite her in the black shirt he had worn the night before. Min-seok was at the window, speaking to the crematorium. Beyond the glass, traffic moved toward Gimpo under a pale winter sky.
+
+Seo-yeon aligned the papers: the cremation authorization, the chamber record, and the funeral service's transfer receipt.
+
+"Read the first one."
+
+CREMATION AUTHORIZATION
+
+DECEDENT: YOO JI-MAN
+
+AUTHORIZED ENTRY TO CREMATION CHAMBER: 17:06
+
+The next sheet listed burner cycles, temperatures, operator initials. Ian found the completion times.
+
+PRIMARY CREMATION CYCLE COMPLETE: 19:48
+
+SECONDARY PROCESS / COOLING HOLD: 19:48–20:30
+
+He turned to the smaller receipt.
+
+CREMATED REMAINS RECEIVED FROM FACILITY
+
+DISPATCH TIME: 18:30
+
+"That's wrong."
+
+"Which part?"
+
+"The dispatch. The primary cycle doesn't finish until nineteen forty-eight. Cooling ends at twenty-thirty."
+
+He laid the receipt across the operational sheet, covering his father's name.
+
+"They can't have sent his ashes before that."
+
+"Not if both entries describe the same process."
+
+"Different clocks?"
+
+"We need to check."
+
+"Or someone typed six-thirty instead of eight-thirty."
+
+"We need to check that too."
+
+The forms carried the same date. Ian looked from one to the next, searching for something simple enough to end the conversation.
+
+"Then it could just be a typo."
+
+"Yes. This record may be wrong. Or the chamber record may be wrong. Or a field may mean something different from what the heading suggests."
+
+She uncovered Ji-man's name.
+
+"The contradiction is real. The explanation isn't."
+
+Min-seok ended his call.
+
+"The administrator will see us at ten. He's already suggested a data-entry issue."
+
+"Before seeing the line?"
+
+"I haven't sent the documents."
+
+Seo-yeon put them into a clear folder.
+
+"Then let him explain the process first."
+
+"Why not show him?" Ian asked.
+
+"I want to know whether his explanation existed before our question."
+
+The crematorium stood behind winter-bare trees at the edge of the metropolitan area. Families carried flowers through glass doors. A cafeteria served coffee and soup. Digital boards assigned each service its place in the day.
+
+Seo-yeon noted the facility display.
+
+09:54
+
+She wrote it beside the date. A correct display this morning would not establish what either system had recorded the night before.
+
+Assistant Director Lee Sang-ho met them in a charcoal uniform, his identification badge straight against his chest. He bowed to Seo-yeon and led them into an office behind reception.
+
+A wall monitor showed chamber states.
+
+ACTIVE
+
+COOLING
+
+AVAILABLE
+
+"Are those entered by staff?" Seo-yeon asked.
+
+"The burner-control stages are automatic. Identification and transfer need operator confirmation."
+
+"Please take us through it. From admission to handover."
+
+Lee described the identity check before the coffin entered, the primary cycle, the completion stage, and cooling. Once handling was safe, the fragments went to a tray, then through processing before placement in the urn.
+
+"Processing means grinding?" Ian asked.
+
+"Pulverization. The calcined bone fragments are reduced to a consistent granular form."
+
+"Could the urn be filled while that cremation cycle was still running?"
+
+"Not with the remains from that cycle."
+
+"Could processing happen before they had cooled?"
+
+"Not safely."
+
+Seo-yeon asked how long the sequence took. Lee said it varied with the body, the coffin, and chamber conditions. Two and a half to three and a half hours was common at the facility; some cases took longer.
+
+"Which times can staff change?"
+
+"Initiation and burner stages come from furnace control. Corrections require an administrative event log. The transfer record belongs to a separate system."
+
+"Separate clocks?"
+
+"Both should synchronize to facility network time."
+
+"Should?"
+
+"They do, as far as I know. I've never seen an hour's difference. Certainly not two."
+
+Min-seok noted the qualification. Seo-yeon asked for the synchronization and correction logs covering the previous evening. Lee said the systems supervisor would have to check.
+
+Only then did she open the folder.
+
+Lee read all three sheets. His finger stopped on the dispatch time.
+
+"Where did you get this?"
+
+"The funeral director."
+
+"That's our facility identifier."
+
+"So this is genuine?" Ian asked.
+
+"I recognize the form. That isn't the same as verifying it."
+
+Seo-yeon turned the receipt so Lee could read the number without reaching across the other pages.
+
+"Can you check the transaction?"
+
+He entered it twice, then opened the chamber history alongside it.
+
+"The transaction exists. Created at eighteen thirty."
+
+"And the cremation record?"
+
+"Entry seventeen-oh-six. Primary cycle complete at nineteen forty-eight. Cooling complete at twenty-thirty."
+
+"Those are logged events, not the scheduled times?" Seo-yeon asked.
+
+"Yes. That's what these fields record."
+
+Ian leaned forward.
+
+"Can they all describe the physical sequence?"
+
+Lee looked between the screens.
+
+"Not as they're recorded here."
+
+Ian had spent days listening to people qualify what they knew. Here was something they could not explain away by changing the description of his father.
+
+"Then the receipt is false."
+
+"At least one entry is wrong, or attached to the wrong event," Lee said. "We haven't established which."
+
+Seo-yeon pointed to the transfer status.
+
+"Can someone create a transaction before the handover?"
+
+"A pending one."
+
+"Would it say received from facility?"
+
+"No."
+
+"What closes it?"
+
+"The identity scan and handover confirmation. The urn needs its barcode."
+
+"When was this label generated?"
+
+He searched.
+
+"Eighteen twenty-four."
+
+"Before the cycle ended."
+
+"The label can be printed in advance."
+
+"So an early label isn't itself an error."
+
+"Correct."
+
+"The scan?"
+
+"Eighteen twenty-nine. Transfer Station Two, in post-processing. There's a scanner device ID."
+
+Ian looked at the screen.
+
+"An urn with Appa's ashes was there."
+
+"The entry identifies a barcode," Seo-yeon said. "Not what was inside the object carrying it."
+
+"Could it be an empty urn?" she asked.
+
+"Yes."
+
+"Could someone type the number instead of scanning it?"
+
+"Not through that workstation."
+
+"Could the system generate a scan without the scanner?"
+
+"Not in normal operation."
+
+Ian had started to write that down as no. He added the last three words. They were investigating a record that did not describe normal operation.
+
+"Would an empty scan let someone close the transfer?" she asked.
+
+"It shouldn't. I need the supervisor."
+
+Within ten minutes, a systems supervisor and an operations manager joined them. They explained the expected workflow: the label could be prepared early, but a completed transfer required confirmation that processing was finished and the remains had been placed in the urn. Another operator was supposed to confirm the handover.
+
+The entries carried the required confirmations. They did not establish that the required work had been done.
+
+The final confirmation used Choi Eun-seok's credential.
+
+The operations manager leaned toward the screen.
+
+"He wasn't on shift."
+
+"Could he have come in?" Seo-yeon asked.
+
+"Possibly. I approve the roster, not every visit."
+
+They checked staff access. No badge entry appeared for Choi, and no biometric entry at the employee entrance.
+
+"Someone used his account," Ian said.
+
+"The system accepted his credential," the supervisor replied. "That doesn't yet tell us who used it. Or whether this event has been logged correctly."
+
+"Can you tell?"
+
+"Not from this screen."
+
+Seo-yeon wrote the credential name beside the missing entry record. She did not put a person's name in the space for the operator.
+
+"When did the funeral service actually receive the urn?"
+
+Lee checked the handover ledger and the loading-dock camera index.
+
+"The assigned vehicle entered the controlled lane at twenty-one-oh-three. It left at twenty-one-thirteen. The signed physical receipt is twenty-one-oh-eight."
+
+"Two dispatches," Ian said.
+
+"One electronic transaction. One physical handover."
+
+"Which records the change of custody?"
+
+"The signed handover."
+
+Seo-yeon placed the funeral receipt beside the screen.
+
+"Then why does this tell the family it was already complete at eighteen-thirty?"
+
+No one answered. Lee asked the supervisor to bring up the post-processing camera.
+
+The view covered a stainless-steel table, a trolley, and two sealed urn boxes. Most of Transfer Station Two was visible. The scanner surface was below the frame.
+
+The displayed time advanced.
+
+18:28:56.
+
+18:29:00.
+
+18:29:04.
+
+No one appeared.
+
+The scan log read 18:29:02.
+
+"Could it be triggered remotely?" Seo-yeon asked.
+
+"It's attached by USB to the terminal."
+
+"Does that establish how this entry was made?"
+
+The supervisor looked back at the log.
+
+"No. I'd have to investigate the terminal."
+
+"Could someone be outside the camera's view?"
+
+"At the scanner, yes. There's also maintenance access."
+
+The short service corridor had no camera. The main doorway remained visible throughout the interval.
+
+Ian thought of the terrace. He wanted the two blind spots to become one deliberate arrangement. He looked again at the edge of the picture. It showed only where this camera stopped seeing.
+
+"Twenty minutes either side," Seo-yeon said.
+
+They watched a cleaner enter at 18:21 and leave at 18:23. At 18:37, a technician crossed the room through the main door. No visible movement explained the scan.
+
+Seo-yeon asked that the camera's time settings be preserved with the recording. They had compared displayed times, not independently verified every clock behind them.
+
+The supervisor opened the terminal log.
+
+18:28:58 — SESSION AUTHENTICATION — CHOI EUN-SEOK
+
+18:29:02 — URN BARCODE SCAN — YOO JI-MAN
+
+18:29:41 — REMAINS PROCESSING VERIFIED
+
+18:30:07 — CUSTODY TRANSFER COMPLETE
+
+Logout followed.
+
+Ian read from scan to processing verification.
+
+"Thirty-nine seconds. They processed the remains in thirty-nine seconds?"
+
+"That's the interval between entries," the supervisor said. "It doesn't record when processing began."
+
+Seo-yeon put the chamber sheet beside the log.
+
+"But this says the primary cycle was still running."
+
+"Yes."
+
+"Could the remains from that cycle already have been processed and handed over?"
+
+"Not if these are the correct times for the same case," Lee said.
+
+"Then these records cannot all be an account of the same physical sequence."
+
+"Correct."
+
+Min-seok wrote down the answer. Ian copied it into his notebook without shortening it.
+
+They asked for the records. The facility initially refused to release internal access and security material. Min-seok kept the request specific: the case's furnace history, label creation, transfer-terminal events, and dock handover. Seo-yeon listed each item they had been shown and the staff member who had explained it.
+
+Eventually they received certified printouts. Lee checked the facility identifiers before signing. Seo-yeon watched him do it, then asked for the pages to be numbered.
+
+The video was to be preserved pending a formal request. Min-seok asked that the terminal records and clock histories be preserved too. He kept a separate list of what they had received and what had only been requested.
+
+While the pages were being stamped, Ian stood beside a glass partition overlooking part of the technical area. An operator moved a refractory tray away from a chamber, then waited. Pale fragments lay inside it. Heat shimmered above the tray.
+
+The operator checked before moving it farther. Ian watched his hand remain clear of the metal.
+
+He had held his father's hand in a room full of medical equipment. Now he was watching another man's gloved hands wait for heat to leave a tray. The records on Lee's desk had skipped over the work between such moments.
+
+His father's voice returned.
+
+The building cares about everything that is physically there.
+
+Then his mother's.
+
+Ask what had to move.
+
+He turned back toward the office. Seo-yeon was checking the page count before accepting the envelope. She reached the sheet bearing Ji-man's name and stopped. Her thumb rested on the margin while Lee waited.
+
+Then she turned it over and counted the next page.
+
+They left shortly after noon. In the car, she put the copies between them.
+
+"What do we know?"
+
+Ian looked through them. The recorded primary cycle ended at 19:48; the cooling hold ended at 20:30. The transfer system recorded the scan and completed custody at 18:29–18:30. Choi's credential appeared without a scheduled shift or recorded entry. The signed dock handover was at 21:08.
+
+"The electronic record is fake."
+
+Seo-yeon left the engine off.
+
+"That says someone made it false on purpose."
+
+"It claims something that couldn't happen."
+
+"Together, they contain a physically impossible chronology. We still need to establish which entry is wrong, what it was meant to record, and how it was created."
+
+She touched the certified stamp.
+
+"This confirms what they supplied. It doesn't make every event on the page true."
+
+"A mistake, then."
+
+"Or fabrication. A transaction closed early. An event attached to the wrong case. We don't choose because one explanation is easier to bear."
+
+Ian remembered the doctor holding the door while they left his father. His mother had asked where they would take him next.
+
+"They told us what would happen to him."
+
+"And gave us these afterward."
+
+Seo-yeon held the papers flat against her knees.
+
+"I want them to account for what they did."
+
+Through the windshield, Ian watched a family get out of a taxi. A boy carried flowers wrapped in paper. The driver waited while an older woman found her footing on the curb. Behind them the service board continued assigning times.
+
+His mother put the envelope back in its folder before starting the car.
+
+Back at the hotel, they put the chronology on the conference-room wall. Seo-yeon used black for the chamber record, blue for label generation, green for the signed dock handover, and red for unresolved transfer-system events.
+
+Each color named a source or a problem. None meant independently witnessed.
+
+17:06 — Chamber entry recorded
+
+18:24 — Urn label generated
+
+18:28:58 — Choi credential authenticated at Transfer Station Two
+
+18:29:02 — Ji-man urn barcode scan recorded
+
+18:29:41 — Remains processing verified in system
+
+18:30:07 — Electronic custody transfer complete
+
+19:48 — Primary cremation cycle complete
+
+20:30 — Cooling hold complete
+
+21:08 — Signed physical handover receipt
+
+The authentication and barcode entries could have occurred while the chamber was running. What could not fit was the completed processing and transfer they purported to certify.
+
+"Move the red ones after twenty-thirty," Ian said, "and the order works."
+
+"We don't move records because the sequence becomes inconvenient."
+
+He looked at her.
+
+"If we move the center every time the line becomes inconvenient..."
+
+"The circle means nothing."
+
+He left the entries where they were.
+
+He could show these pages to someone who had never known his father. They would not need to judge his fear of heights, his engineering work, or the way he had sounded on the telephone. They would need to explain the recorded order.
+
+That did not establish how he had died.
+
+Ian opened his notebook.
+
+KNOWN
+
+The official cremation and custody records contain mutually incompatible physical times.
+
+At least one recorded event cannot represent what the record claims occurred.
+
+He began another line.
+
+The records were altered to conceal Appa's murder.
+
+He read it with his pen still touching the paper. Nothing they had obtained connected the transfer entry to the fall. He struck the sentence through.
+
+Cause of discrepancy: unknown.
+
+Seo-yeon watched him finish. She did not tell him he had done well. He would have hated that. She reached for the next sheet, and he helped her hold it against the wall.
+
+That evening, the Joint Investigation Team called Min-seok. They had learned of the family's request and wanted copies.
+
+"Copies," Seo-yeon agreed. "We keep our set. And ask them to acknowledge what they receive."
+
+Ian waited until the call ended.
+
+"You're giving it to them?"
+
+"They should investigate an error in the custody record."
+
+"And if they're involved?"
+
+She took a moment before answering.
+
+"We don't know that they are."
+
+"They took Appa before the collapse. They wouldn't tell us where he was. There's no footage of the fall. Now this."
+
+"Yes."
+
+"How much do you need?"
+
+"Something that connects those facts instead of merely placing them beside each other."
+
+"They're already connected. By him."
+
+"They all concern him. That doesn't tell us who did what."
+
+Ian turned toward the wall. His father's name appeared on nearly every page. He could not understand how she could keep separating things that had all happened to the same man.
+
+"If you decide who did this before the evidence does," she said, "every new fact becomes decoration."
+
+"What if we're too careful and lose it?"
+
+"Then we preserve the evidence. Not the conclusion."
+
+At 22:16, Ian returned to the wall alone. Min-seok had gone home. His mother was asleep in the adjoining room, one hand still resting on the folder beside her.
+
+He took out the compass and placed its point against his own timeline at 18:30. He opened it toward 20:30.
+
+Two hours. A radius made from time.
+
+The width depended on how far apart he had placed the sheets. The compass was not a clock. It measured the diagram he had made, not the interval he was trying to understand.
+
+He closed it without marking the paper.
+
+The contradiction did not need a symbol. It needed the records kept intact and the unanswered questions pursued. He could not turn it into his father's innocence, or an account of his death, by drawing a cleaner shape around it.
+
+But he no longer had only a refusal to believe the official explanation. There was a sequence on the wall that the people responsible for it had been unable to reconcile.
+
+Ian drew a line beneath the last entry in his notebook.
+
+A record may lie. A physical sequence cannot negotiate with time.
+
+Below it, he wrote:
+
+Find another clock.
+END MANUSCRIPT

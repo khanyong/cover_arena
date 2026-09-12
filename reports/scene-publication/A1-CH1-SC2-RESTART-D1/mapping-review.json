@@ -1,0 +1,23 @@
+{
+  "reviewer": "primary agent",
+  "independent_reviewer": false,
+  "method": "Read approved full body and all initial mapped source passages and KEEP contexts; manually corrected moved content and omitted detail mappings.",
+  "reused": 69,
+  "new_versions": 106,
+  "lineages": 370,
+  "excluded": 358,
+  "unreferenced": 94,
+  "key_decisions": {
+    "17": "Original second ratio at 52–60 linked along with first ratio discussion",
+    "53": "Original common angular distortion passage167 moved into dialogue; rewrite, not exactreuse",
+    "79": "Originalcall261 exactcontext reused",
+    "89": "No replaces original Yes282; not reuse of another No",
+    "102": "Failure-preservation rules371–372 relocated beforefollowup",
+    "116": "Month six364–365 linked with398–399",
+    "145": "Geneva482 andNotNGC485 merged",
+    "161": "Array512 andPulsars515 merged",
+    "172": "Upstairs528 moved afterdirectionwithholding; no Scene2parent"
+  },
+  "caveat": "Low lexical similarity indicates contextual storage replacement, not direct literary derivation.",
+  "math": "14 and70 exact reused;57,71,117,118 changed approvedtext"
+}

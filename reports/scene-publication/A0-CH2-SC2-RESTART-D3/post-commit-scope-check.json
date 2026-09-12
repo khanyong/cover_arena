@@ -1,0 +1,21 @@
+{
+  "next_scene": {
+    "id": "dd5e34a3",
+    "first": "At 08:07 the next morning, Yoo Seo-yeon placed three documents side by side on the hotel conference table.",
+    "title": "[Scene 1: The Thermal Timeline]"
+  },
+  "queried_at": "2026-09-08T01:58:09.185707+00:00",
+  "previous_scene": {
+    "id": "f53f1704",
+    "last": "The causation was not.",
+    "publication": {
+      "applied_at": "2026-09-06T14:43:17.564064+00:00",
+      "approved_sha256": "7e39b3a31ea435c829709af348167368bb75d1663689933890feda60bb53fc54",
+      "editorial_version": "A0-CH2-SC1-RESTART-D1",
+      "revision_scene_id": "9da3ac4e-d7ab-5fae-94d2-5a4713b59b6e",
+      "working_snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710"
+    }
+  },
+  "reader_version_mapping_mismatches": 0,
+  "outside_target_restored_document_md5": "a79513278af334107f8b01f871d56d6e"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "observed_by": "Existing logged-in Google Chrome, native CUA, accessibility tree and screenshots",
+  "completed_by_kst": "2026-09-11 16:10:31 KST",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-e858f9a3",
+  "checks": [
+    "Refresh of existing Reader",
+    "Sidebar and main [v1] Scene 1 title",
+    "Previous final block, Chapter 4 title, approved first and second blocks",
+    "Four independent rendered equations at approved positions 10,17,28,37; no raw $$ observed",
+    "Holonomy results, modes 2/1 compatible and mode 3 unresolved",
+    "Five wall headings",
+    "Three statement paragraphs and three headlines including curly SCAR quotes",
+    "IF / AND IF / THEN / NOT OBSERVED / MODEL-INFERRED ONLY",
+    "Candidate nonlinear branch transition / Working shorthand rupture front",
+    "Approved final sentence followed by The Calculus of Rupture and first two sentences",
+    "Observed paragraph spacing"
+  ],
+  "chapter_counter": 9504,
+  "chapter_counter_note": "Whole Chapter raw tokens; target raw tokens 2340, not target word count 2332 excluding standalone $$",
+  "screenshots_saved": false,
+  "user_final_review": "PENDING",
+  "external_routes": "NOT_CHECKED",
+  "authentication_copied": false,
+  "navigation_note": "Scene is selected; final click did not establish return to its opening, so start-position placement is not claimed."
+}

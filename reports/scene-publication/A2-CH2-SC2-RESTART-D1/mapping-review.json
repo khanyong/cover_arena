@@ -1,0 +1,111 @@
+{
+  "reviewed_at": "2026-09-12",
+  "scope": "All 191 approved blocks and all reuse candidates reviewed against the 573-block preimage context.",
+  "candidate_method": "Sequence alignment plus within-gap lexical similarity; final plan was checked in context.",
+  "manual_adjustments": [],
+  "reviewed_focus": [
+    {
+      "new_positions": [
+        34
+      ],
+      "old_positions": [
+        126
+      ],
+      "reason": "Ian's answer to Sarah's question about inferring the state; same dialogue position."
+    },
+    {
+      "new_positions": [
+        54
+      ],
+      "old_positions": [
+        181
+      ],
+      "reason": "Aris ends the negotiated five-percent step exchange; same dialogue position."
+    },
+    {
+      "new_positions": [
+        95
+      ],
+      "old_positions": [
+        311
+      ],
+      "reason": "Ian names Phase fold in the same naming exchange."
+    },
+    {
+      "new_positions": [
+        99
+      ],
+      "old_positions": [
+        324
+      ],
+      "reason": "Ian confirms Sarah's under-the-model qualification; same exchange."
+    },
+    {
+      "new_positions": [
+        132
+      ],
+      "old_positions": [
+        402
+      ],
+      "reason": "Sarah repeats Not detected in the same vacuum-test exchange."
+    },
+    {
+      "new_positions": [
+        139,
+        140
+      ],
+      "old_positions": [
+        414,
+        415
+      ],
+      "reason": "Ian/Aris hurt-good exchange preserved in place."
+    },
+    {
+      "new_positions": [
+        149
+      ],
+      "old_positions": [
+        453
+      ],
+      "reason": "Marovic's Good follows Ian's inconclusive answer in the same review exchange."
+    },
+    {
+      "new_positions": [
+        121
+      ],
+      "old_positions": [
+        366,
+        367,
+        368,
+        369
+      ],
+      "reason": "New parameterization/frequency caveat replaces the corresponding post-C(s)-label transition; low lexical similarity is contextual storage lineage, not direct literary derivation."
+    },
+    {
+      "new_positions": [
+        188
+      ],
+      "old_positions": [
+        563,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569
+      ],
+      "reason": "New open-gate paragraph replaces the old premature six-month-gate conclusion; deliberate reversal of the claim, recorded as contextual storage lineage."
+    }
+  ],
+  "result": {
+    "approved_blocks": 191,
+    "reused_versions": 60,
+    "new_versions": 131,
+    "lineage_edges": 381,
+    "excluded_maps": 382,
+    "unreferenced_old_units": 132,
+    "canon_differences": 0
+  },
+  "limitations": "Lineage records storage-position replacement/merge context; it is not a claim of direct literary derivation for low-similarity replacements."
+}
+

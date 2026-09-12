@@ -1,0 +1,35 @@
+{
+  "status": "PARTIAL",
+  "observed_until_utc": "2026-09-12 05:43:40 UTC",
+  "browser": "Existing signed-in Google Chrome; native CUA",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-e9c8ba2a",
+  "reloaded": true,
+  "checked": {
+    "englishReader": true,
+    "actChapterSceneIdentity": true,
+    "sidebarV1Badge": true,
+    "bodyV1Badge": true,
+    "approvedFirstParagraphs": true,
+    "previousSceneBoundary": true,
+    "displayMath44": true,
+    "displayMath46": true,
+    "times": [
+      "06:43",
+      "08:10"
+    ],
+    "mathRawDollarDelimitersNotVisible": true,
+    "observedParagraphSpacing": true
+  },
+  "not_verified_on_screen": [
+    "All six required headings",
+    "Trial numeric values and FIELD ON boundaries",
+    "05:30 and 14:06",
+    "Final notebook and last two sentences",
+    "Boundary to The Phase Fold"
+  ],
+  "limitation": "During later heading navigation, a GoFullPage screen-capture popup became active. It reported splitting this page into 111 images and warned capture might not complete. Its origin was not established. The ongoing capture was not cancelled and further UI interaction stopped. No authentication copying or new login, restoration, duplicate DB write, application change, or forced capture cancellation was performed.",
+  "chapter_counter_observed": 5569,
+  "display_evidence": "Screenshots and accessibility responses observed directly through CUA; no screenshot files saved by this task.",
+  "starting_scene_position_left_open": "Not asserted; active screen is capture popup.",
+  "user_final_review": "AWAITING"
+}

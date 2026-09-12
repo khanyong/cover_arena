@@ -1,0 +1,38 @@
+{
+  "status": "COMPLETE",
+  "user_final_review": "PENDING",
+  "completed_by": "2026-09-09T11:26:37Z",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-f18137d0",
+  "method": "Existing logged-in Google Chrome, native CUA, refresh, accessibility tree and direct screenshots; no credential copying, new login or token operations.",
+  "checks": {
+    "sidebar_and_body_v1": true,
+    "first_two_blocks": true,
+    "previous_boundary": true,
+    "six_release_headings_and_sterling_letter": true,
+    "equation_87_rendered": true,
+    "equation_147_rendered": true,
+    "raw_math_delimiters_not_visible_in_equation_views": true,
+    "no_external_timing_label": true,
+    "cartridge_hash_record_label": true,
+    "central_local_event_order_and_model_cause_open": true,
+    "alarm_1311_and_seven_degrees": true,
+    "three_not_equal_notes": true,
+    "cross_domain_decomposition_accessibility": true,
+    "estimated_completion_0612": true,
+    "last_sentence_and_next_chapter_scene_first_sentence": true,
+    "paragraph_spacing_in_observed_sections": true
+  },
+  "chapter_counter": 6953,
+  "chapter_counter_basis": "3018 previous raw whitespace tokens + 3935 current raw whitespace tokens; 10 standalone $$ tokens across Chapter included by existing UI.",
+  "limitations": [
+    "Full character/order/boundary equality comes from database readback, not screenshots.",
+    "Screenshots observed in tool responses, not saved as image files.",
+    "External logged-in/non-logged-in domain and alternative API access not tested.",
+    "Brief older fallback content during refresh resolved to the current English Reader; no app code changed."
+  ],
+  "browser_left_at": "Scene opening with previous ending and approved opening visible",
+  "tool_notes": [
+    "agent-browser executable unavailable; existing Chrome native CUA used.",
+    "One scroll argument-format error corrected before continuing; no editing controls used."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PARTIAL",
+  "checked_on": "2026-09-13 KST",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-7b33b295",
+  "methods": {
+    "agent_browser": "Unavailable: no agent-browser executable was found.",
+    "curl": "Failed to connect to localhost:3000 from the execution environment.",
+    "native_cua_chrome": "Existing Chrome English Reader tab was identified, selected, reactivated, and reloaded.",
+    "iab": "Unavailable: Browser is not available: iab."
+  },
+  "observed": [
+    "The existing Chrome tab title is [EN] The Resonance of Space: Architects of Spacetime - 소설 집필 & 버전 스튜디오.",
+    "After reload the English Reader application rendered on localhost:3000.",
+    "The actual screen showed the ACT 2: THE IMPOSSIBLE INVESTMENT menu and its Chapter 3: Math vs Metal entry.",
+    "The page was rendered in English mode."
+  ],
+  "not_observed_after_commit": [
+    "[v1] Scene 3: Test Forty-Two title and approved first/last blocks",
+    "The eight display formulas and absence of raw $$ markers",
+    "The principal calibration, support-load, phase-scramble, operational gamma_eff, release-run, and notebook anchors",
+    "The previous The Current-Sharing Boundary to Test Forty-Two and next The Weightless Block screen boundaries",
+    "The Chapter 3 word counter after refresh"
+  ],
+  "blocking_reason": "After the Reader had loaded, attempts to direct the existing native Chrome window to the target anchor failed with noWindowsAvailable. The accessible in-app browser surface was not available. No authentication state, browser profile, server process, or application setting was changed.",
+  "db_verification_separate": true,
+  "reapply_or_restore_performed": false,
+  "user_final_review": "pending"
+}

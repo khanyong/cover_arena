@@ -1,0 +1,70 @@
+{
+  "act": {
+    "id": "quantum-vibration-novel-en-act-5",
+    "slug": "quantum-vibration-novel-en-act-5",
+    "scene": {
+      "id": "e9c8ba2a",
+      "title": "[Scene 1: The Sealed Kilometer]",
+      "number": 1
+    },
+    "title": "ACT 2: THE IMPOSSIBLE INVESTMENT",
+    "number": 5,
+    "chapter": {
+      "title": "Chapter 2: The Optical Delay Line",
+      "number": 2
+    },
+    "id_in_json": null
+  },
+  "main": {
+    "id": "quantum-vibration-novel-en",
+    "acts": [
+      {
+        "title": "Unknown Act",
+        "number": 1,
+        "synopsis": ""
+      },
+      {
+        "title": "PROLOGUE: THE NODE",
+        "number": 2,
+        "synopsis": ""
+      },
+      {
+        "title": "ACT 0: THE BROKEN VARIABLE",
+        "number": 3,
+        "synopsis": ""
+      },
+      {
+        "title": "ACT 1: THE RETURNING SIGNATURE",
+        "number": 4,
+        "synopsis": ""
+      },
+      {
+        "title": "ACT 2: THE IMPOSSIBLE INVESTMENT",
+        "number": 5,
+        "synopsis": ""
+      },
+      {
+        "title": "ACT 3: WHEN THE SKY LOSES ITS RULES",
+        "number": 6,
+        "synopsis": ""
+      },
+      {
+        "title": "ACT 4: THE CANCELLATION HORIZON",
+        "number": 7,
+        "synopsis": ""
+      },
+      {
+        "title": "EPILOGUE: THE OWNER OF THE BOUNDARY",
+        "number": 8,
+        "synopsis": ""
+      },
+      {
+        "title": "APPENDIX",
+        "number": 9,
+        "synopsis": ""
+      }
+    ],
+    "slug": "quantum-vibration-novel-en"
+  },
+  "queried_at": "2026-09-12T05:32:07.375185+00:00"
+}

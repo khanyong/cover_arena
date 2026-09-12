@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "mode": "post-commit",
+  "blocks": 197,
+  "words": 2522,
+  "raw_tokens": 2526,
+  "bytes": 16167,
+  "math_positions": [
+    34,
+    39
+  ],
+  "sha256": "5cecd7602d1eaf5cdb288951c8748eb48143f3afce0642eaee4b2dc124d68de5",
+  "reused": 60,
+  "new": 137,
+  "lineages": 391,
+  "workingEqualsApproved": true,
+  "readerEqualsApproved": true,
+  "historyEqualsOld": true,
+  "backupMapEqualsOld": true,
+  "outsideSceneUnchanged": true,
+  "versionLinksVerified": true,
+  "old_working_reconstructed_sha256": "18d48d5d3d5d98d01aaa1556acfa9ce329dadc6259c701bc6201a4cd1b5f3dfc",
+  "old_reader_raw_sha256": "88bdb1b475e2c1b19f90ce91ee5165ff6bb4cc93d638547a7c0b8981994af942",
+  "old_reader_raw_ending": "No final LF; all 594 blocks identical to working blocks"
+}

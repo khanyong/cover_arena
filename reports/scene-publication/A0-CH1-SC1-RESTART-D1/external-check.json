@@ -1,0 +1,53 @@
+{
+  "version": "A0-CH1-SC1-RESTART-D1",
+  "verificationScope": "Post-COMMIT anonymous external route access in an independent clean browser session",
+  "requestedUrl": "https://khanyong-portfolio.vercel.app/novel/quantum-vibration-novel/en",
+  "checkedAtUtc": "2026-09-06T12:13:34.477Z",
+  "finalUrl": "https://khanyong-portfolio.vercel.app/auth",
+  "title": "로그인 - Cover Battle Arena 100",
+  "visibleHeading": "🔐 로그인",
+  "visibleControls": [
+    {"type": "email", "placeholder": "이메일을 입력하세요", "valueLength": 0},
+    {"type": "password", "placeholder": "비밀번호를 입력하세요", "valueLength": 0},
+    {"type": "submit", "text": "로그인"},
+    {"type": "submit", "text": "계정이 없으신가요? 회원가입"},
+    {"type": "link", "text": "← 메인 페이지로 돌아가기", "href": "/"}
+  ],
+  "visibleBody": "🔐 로그인\n\nCover Battle Arena 100에 로그인하세요\n\n이메일\n비밀번호\n로그인\n계정이 없으신가요? 회원가입\n← 메인 페이지로 돌아가기\n\n로그인 - Cover Battle Arena 100",
+  "rawBodyText": "🔐 로그인Cover Battle Arena 100에 로그인하세요이메일비밀번호로그인계정이 없으신가요? 회원가입← 메인 페이지로 돌아가기{\"props\":{\"pageProps\":{}},\"page\":\"/novel/[...slug]\",\"query\":{},\"buildId\":\"xk7KVkOii6qHyr-HuAPFr\",\"nextExport\":true,\"autoExport\":true,\"isFallback\":false,\"scriptLoader\":[]}로그인 - Cover Battle Arena 100",
+  "manuscriptChecks": {
+    "scope": "document.body.textContent after navigation settled",
+    "firstSentence": "The compass had belonged to Ian's grandfather before it belonged to his father.",
+    "firstSentenceFound": false,
+    "lastSentence": "Then refuse to move it.",
+    "lastSentenceFound": false,
+    "sceneTitle": "The Silver Compass",
+    "sceneTitleFound": false
+  },
+  "manuscriptVisible": false,
+  "result": "REDIRECTED_TO_SIGN_IN",
+  "browserSession": "a0-ch1-sc1-anon-postcommit-20260906",
+  "browserSessionClosed": true,
+  "closeCommandResult": "Browser closed",
+  "closureRecordedAtUtc": "2026-09-06T12:13:50Z",
+  "credentialsUsed": false,
+  "authenticationStateCopied": false,
+  "browserSetup": {
+    "tool": "agent-browser",
+    "usedExistingInstallation": true,
+    "namedFreshSession": true,
+    "agentBrowserEnvironmentOverridesPresent": false,
+    "userConfigPresent": false,
+    "projectConfigPresent": false,
+    "profileRestoreStateOrCdpArgumentsUsed": false
+  },
+  "limitations": [
+    "This records the observed anonymous page route after COMMIT, not a comprehensive access-control or API security audit.",
+    "Raw body means the settled DOM document.body.textContent, including its script text; raw HTTP response bodies, network API payloads and transient earlier states were not captured.",
+    "Authenticated external manuscript rendering, paragraph boundaries and cache state were not tested in this clean session.",
+    "No credentials were entered, cookies or authentication state were not copied, and no token Reader route was visited.",
+    "No deployment, authentication change, access-control change, manuscript mutation or database write was performed by this verification.",
+    "The existing user browser, previous Scene verification sessions and localhost development server were not controlled or closed.",
+    "The final URL, page title, input metadata, visible text and DOM text were read from the browser; no screenshot file was saved."
+  ]
+}

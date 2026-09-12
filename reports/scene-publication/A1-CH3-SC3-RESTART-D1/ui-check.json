@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "completed_by": "2026-09-11T00:15:26+09:00",
+  "method": "Existing logged-in Google Chrome native CUA; reload, accessibility tree and actual screenshots",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-2a1a4b0d",
+  "checks": [
+    "[v1] Scene 3 menu and heading",
+    "Previous last sentence → target first sentence and 07:03",
+    "486ms description and pre-counter-field-actuation primary window",
+    "Eight independent math blocks: positions 29,31,35,56,81,83,85,121; fraction/exponent/subscript rendering, no raw $$ observed",
+    "DECOMPOSITION and SHAPE COHERENCE 0.99998 with both limitations",
+    "1,000,000 and 11 counters; 00:41; nine frequency failures, one directional failure, one survivor",
+    "Both all-caps conclusions",
+    "Full Sterling observing-request sentence; thirty-seven-day new optical epoch",
+    "DECOMPOSITION RESULT, Therefore the same process— and final paragraph",
+    "Target last paragraph → Chapter 4 The Rupture Front / Topological Invariants Match / first two sentences"
+  ],
+  "chapter_counter": 7621,
+  "limitations": [
+    "Screenshots observed in tool output, not saved as image files",
+    "Whole-manuscript equality established by independent DB readback, not visual sampling",
+    "External routes and user final acceptance not verified"
+  ],
+  "auth_manipulation": false,
+  "restored_or_reapplied": false
+}

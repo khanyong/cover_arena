@@ -1,0 +1,152 @@
+{
+  "task_id": "LOCAL_SCHEMA_BASELINE_CAPTURE_AUTHORIZATION_20260907",
+  "continuation_date_kst": "2026-09-08",
+  "phase": "IMAGE_VERIFIED_PULL_STOPPED_FOR_LOCAL_PASSWORD",
+  "previous_report": "../LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/result.md",
+  "authorization_path": "/Volumes/ACASIS/Downloads_ACASIS/Office/LOCAL_SCHEMA_BASELINE_CAPTURE_AUTHORIZATION_20260907_COPY_ALL.txt",
+  "authorization_sha256": "fb200252c187647140bae35966fca30b84cf0bd1a3dddab1af445bc1bf287988",
+  "image": {
+    "download_actor": "USER",
+    "repository_tag": "public.ecr.aws/supabase/postgres:15.8.1.073",
+    "user_reported_digest": "sha256:110e26cd699b88885de75950866ba04d03ee33b6b4275b6b79f7527abc86b637",
+    "verified_inspection": {
+      "chunk_id": "a2f2a5",
+      "wall_time_seconds": 0.000005792,
+      "exit_code": 0,
+      "original_token_count": 49,
+      "output": "[\"public.ecr.aws/supabase/postgres@sha256:110e26cd699b88885de75950866ba04d03ee33b6b4275b6b79f7527abc86b637\"] sha256:86ae7832477f3dcc2424542666e5dd605de9f0424c39094efadc386fff5efddb linux/arm64\n"
+    },
+    "agent_downloads": 0
+  },
+  "preconditions": {
+    "branch": "chore/supabase-migration-baseline",
+    "cli": "/usr/local/bin/supabase",
+    "cli_version": "2.22.6",
+    "help_checked": "supabase db pull --help",
+    "migrations_empty": true,
+    "project_ref": "iklsghevdtqqkjuaympc",
+    "postgres_tag": "15.8.1.073",
+    "process_password_present": false,
+    "process_registry_override_present": false,
+    "dotenv_environment": "development",
+    "guarded_dotenv_assignments": 0,
+    "config_sha256": "036acf9475213ca71f725ab15fc2605cd17277ced6ba8d19a0aa2a9c748c7a19"
+  },
+  "remote_query": "BEGIN READ ONLY; SET LOCAL statement_timeout='10s'; SELECT clock_timestamp() AS observed_at_utc,current_setting('server_version') AS postgres_version,to_regnamespace('supabase_migrations') IS NOT NULL AS history_schema_exists,to_regclass('supabase_migrations.schema_migrations') IS NOT NULL AS migration_table_exists,to_regclass('supabase_migrations.seed_files') IS NOT NULL AS seed_history_table_exists; COMMIT;",
+  "remote_before": [
+    {
+      "observed_at_utc": "2026-09-07 15:12:51.924508+00",
+      "postgres_version": "15.8",
+      "history_schema_exists": false,
+      "migration_table_exists": false,
+      "seed_history_table_exists": false
+    }
+  ],
+  "attempt": {
+    "command": "supabase db pull",
+    "cli_version": "2.22.6",
+    "project_ref": "iklsghevdtqqkjuaympc",
+    "started_at_utc": "2026-09-07T15:15:05.788470+00:00",
+    "ended_at_utc": "2026-09-07T15:15:11.165029+00:00",
+    "exit_code": -15,
+    "stop_reason": "USER_LOCAL_DATABASE_PASSWORD_REQUIRED",
+    "database_password_supplied": false,
+    "history_question_seen": false,
+    "history_question_answer": null,
+    "finished_pull_message_seen": false,
+    "history_repair_message_seen": false,
+    "authentication_error_seen": false,
+    "network_error_seen": false,
+    "raw_output_bytes": 160,
+    "raw_output_sha256": "7347a3d1061be925845c5cd87189c0bfaa89ac1fa112c06577a6fb61c4e18525",
+    "raw_output_persisted": false,
+    "raw_output_displayed": false,
+    "generated_migrations": []
+  },
+  "remote_after": [
+    {
+      "observed_at_utc": "2026-09-07 15:16:03.715554+00",
+      "postgres_version": "15.8",
+      "history_schema_exists": false,
+      "migration_table_exists": false,
+      "seed_history_table_exists": false
+    }
+  ],
+  "local_after": {
+    "observed_at_utc": "2026-09-07T15:16:03.959Z",
+    "config": {
+      "path": "supabase/config.toml",
+      "bytes": 492,
+      "sha256": "036acf9475213ca71f725ab15fc2605cd17277ced6ba8d19a0aa2a9c748c7a19"
+    },
+    "migrations": [],
+    "project_ref": "iklsghevdtqqkjuaympc",
+    "tempFiles": [
+      {
+        "path": "supabase/.temp/cli-latest",
+        "bytes": 8,
+        "sha256": "777fd6d651101226cf5d67775d803518c5e94912772c3f936a458353b58ec9d1"
+      },
+      {
+        "path": "supabase/.temp/gotrue-version",
+        "bytes": 8,
+        "sha256": "edd7ec89eb825b9b493b8d50c805d706111f50b26f5245657c9cd2cac643cb1d"
+      },
+      {
+        "path": "supabase/.temp/pooler-url",
+        "bytes": 113,
+        "sha256": "74e8353b75dc730990783df784e76349254eb9d0e20bda634c3f40f2306b14cf"
+      },
+      {
+        "path": "supabase/.temp/postgres-version",
+        "bytes": 10,
+        "sha256": "0145bdbcfd8e10d70c84340a5316b79621514a81786714c78d3daf8497e26f2b"
+      },
+      {
+        "path": "supabase/.temp/project-ref",
+        "bytes": 20,
+        "sha256": "245810e9e05d27e2351d165828650408b35aad4142307dfd8d9f7ef32ccb4ba6"
+      }
+    ],
+    "git_status": [
+      "?? reports/scene-publication/A0-CH1-SC1-RESTART-D1/",
+      "?? reports/scene-publication/A0-CH1-SC2-RESTART-D1/",
+      "?? reports/scene-publication/A0-CH2-SC1-RESTART-D1/",
+      "?? reports/scene-publication/PRO-CH2-SC1-RESTART-D1/",
+      "?? reports/scene-publication/PRO-CH3-SC1-RESTART-D1/",
+      "?? reports/scene-publication/PRO-CH3-SC2-RESTART-D1/",
+      "?? reports/schema-baseline/"
+    ],
+    "tracked_diff_name_status": "",
+    "wrapper": {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/safe-pull.py",
+      "bytes": 6964,
+      "sha256": "36949e66bf7f6fb403f4ca104fddfd092e71cdc5818cf2dbbdfb850f88e58545"
+    }
+  },
+  "local_cli_cache_observation": {
+    "path": "supabase/.temp/cli-latest",
+    "after_initial_version_help_bytes": 0,
+    "after_capture_attempt_bytes": 8,
+    "initial_before_any_resume_command_not_measured": true,
+    "prior_turn_reported_bytes": 8,
+    "other_connection_metadata_hashes_unchanged": true
+  },
+  "statuses": {
+    "LOCAL_SCHEMA_CAPTURE": "FAILED",
+    "failure_stage": "USER_LOCAL_DATABASE_PASSWORD_REQUIRED_BEFORE_DUMP",
+    "STATIC_P0_REVIEW": "NOT_STARTED",
+    "LOCAL_REPLAY_VERIFICATION": "NOT_PERFORMED",
+    "REMOTE_HISTORY_REGISTRATION": "NOT_PERFORMED",
+    "HISTORY_VERSION_ALIGNMENT": "NOT_CHECKED",
+    "SCHEMA_PERMISSION_EQUIVALENCE": "NOT_VERIFIED",
+    "MANUSCRIPT_MUTATION_BY_TASK": "NONE"
+  },
+  "remote_schema_acl_management_mutation_by_task": "NONE",
+  "source_scope": "Metadata only; no manuscript/Reader rows fetched; no proof of absence of concurrent changes by other actors",
+  "sources": [
+    "https://github.com/supabase/cli/blob/v2.22.6/pkg/migration/list.go#L19-L30",
+    "https://github.com/supabase/cli/blob/v2.22.6/internal/db/pull/pull.go#L51-L106",
+    "https://github.com/supabase/cli/blob/v2.22.6/internal/db/dump/dump.go#L172-L185"
+  ]
+}

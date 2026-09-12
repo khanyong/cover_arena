@@ -1,0 +1,55 @@
+{
+  "status": "EXPLAINED_PREIMAGE_DIFFERENCE",
+  "queried_at": "2026-09-06T13:26:01.550056+00:00",
+  "current_working_sha256": "21dc17fb65e63ca0d89c0d37bafe6c94dc7c971d30abe10ccff6e51c1c68ce59",
+  "current_reader_sha256": "ad7bc0e3183d53b715af256cf4f274ac86653c86ac8811c3d0262c72df950dae",
+  "blocks": 615,
+  "words": 3017,
+  "working_bytes": 19178,
+  "reader_bytes": 19177,
+  "differences": [
+    {
+      "position": 330,
+      "reader": "\"Mrs. Yoo Seo-yeon?\"",
+      "working": "\"Mrs. Jeon Seo-yeon?\"",
+      "working_version": {
+        "id": "cecaaa14-0648-40d4-b502-4a9dc59095ef",
+        "body_hash": "74f27539bdaa3d352fa16720d3c03b2c",
+        "created_at": "2026-09-03T14:40:15.197162+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 3,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "\"Mrs. Jeon Seo-yeon?\"",
+        "base_version_id": "7a9bfe41-46b1-51cc-8b59-a1d8b22fd6de",
+        "paragraph_unit_id": "9e5e03c4-d300-5589-a3be-ecafd9e5cf53"
+      }
+    }
+  ],
+  "unexplained_body_differences": 0,
+  "approved_salutation_change": {
+    "body": "\"Ms. Jeon Seo-yeon?\"",
+    "authority": "Explicit manuscript wording approved in this handoff; not an automatic name/copyediting operation."
+  },
+  "adjacent_chapter_label_difference": {
+    "handoff": "Act 0 / Chapter 2 / Scene 1 — The Raid",
+    "reader": "Chapter 1: The Architectural Flaw / [Scene 1: The Raid]",
+    "reader_scene_id": "f53f1704",
+    "first_sentence": "By 05:12, the apartment no longer looked inhabited.",
+    "source_evidence": [
+      "docs/novel_v2/act0.md:2047",
+      "docs/revision-platform/pass-1-act-0-inventory.md:100",
+      "exports/B1_v1.0_LOCKED.scene-hashes.json"
+    ],
+    "classification": "Pre-existing duplicate Reader/export Chapter 1 title; Scene title, first sentence and source correspondence establish the adjacent scene. This application does not rename or move it."
+  },
+  "source_evidence": [
+    "exports/B1_v1.0_LOCKED.clean.md",
+    "exports/B1_v1.0_LOCKED.scene-hashes.json",
+    "docs/novel_v2/act0.md",
+    "reports/pass-2a-canon-normalization-audit.json"
+  ],
+  "preservation": "Checkpoint preserves normalized working source; Reader history preserves historical Reader source. No automatic source normalization writes.",
+  "pdf_limit": "PDF is editorial source, not DB byte preimage; current source is verified against local historical baseline and existing canon history."
+}

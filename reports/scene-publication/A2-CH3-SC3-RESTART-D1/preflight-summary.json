@@ -1,0 +1,162 @@
+{
+  "c01": {
+    "versions": 142,
+    "active_links": 142
+  },
+  "next": {
+    "id": "7999ed7c",
+    "first": "The tungsten cylinder was still there the next morning.",
+    "title": "[Scene 1: The Weightless Block]",
+    "second": "Ian found that reassuring."
+  },
+  "counts": {
+    "maps": 45647,
+    "lineages": 11181,
+    "versions": 49927,
+    "content_units": 45647,
+    "locked_snapshots": 31
+  },
+  "reader": {
+    "bytes": 29908,
+    "title": "[Scene 3: Test Forty-Two]",
+    "number": "3",
+    "sha256": "11047e39eee7f186b95b7739faf1dd3257f426e854bd30db41a945e7777cf9e0",
+    "scene_id": "7b33b295",
+    "raw_tokens": 4277,
+    "publication": null,
+    "history_count": 0,
+    "logical_blocks": 942,
+    "stored_paragraphs": 1
+  },
+  "target": {
+    "id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+    "title": "[Scene 3: Test Forty-Two]",
+    "unit_type": "scene",
+    "created_at": "2026-09-03T01:56:58.492562+00:00",
+    "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+    "source_key": "act:5:ch:3:sc:3",
+    "source_path": "act-5/ch-3/sc-3",
+    "original_position": 3,
+    "original_parent_id": "793afd2f-abf2-5f36-94b3-ccc52bff9edd"
+  },
+  "working": {
+    "last": "They still did not know whether inertia had.",
+    "bytes": 29908,
+    "first": "The tungsten cylinder weighed 19.61 kilonewtons.",
+    "blocks": 942,
+    "sha256": "11047e39eee7f186b95b7739faf1dd3257f426e854bd30db41a945e7777cf9e0",
+    "raw_tokens": 4277,
+    "stored_tokens": 4277
+  },
+  "document": {
+    "id": "quantum-vibration-novel-en-act-5",
+    "md5": "2e92af0f9c82ded6901148a9e77131a0",
+    "updated_at": "2026-09-12T12:51:15.896305+00:00",
+    "chapter_title": "Chapter 3: Math vs Metal",
+    "chapter_number": "3"
+  },
+  "previous": {
+    "id": "ec639075",
+    "last": "First, they would measure what it took to hold the cylinder still.",
+    "title": "[Scene 2: The Current-Sharing Boundary]",
+    "sha256": "759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77"
+  },
+  "snapshot": {
+    "id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "code": "B1_v1.1_STRUCT_DRAFT",
+    "name": "Book 1 v1.1 Structural Revision Draft",
+    "state": "draft",
+    "locked_at": null,
+    "locked_by": null,
+    "created_at": "2026-09-03T03:51:20.430952+00:00",
+    "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+    "updated_at": "2026-09-12T12:51:15.896305+00:00",
+    "word_count": 201892,
+    "description": "Working draft cloned from B1_v1.0_LOCKED",
+    "is_canonical": true,
+    "manifest_hash": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f",
+    "snapshot_kind": "formal",
+    "base_snapshot_id": "1f54a517-1921-5d5d-8a16-048597a41a93",
+    "is_current_release": false,
+    "is_primary_working": true
+  },
+  "hierarchy": [
+    {
+      "id": "97ada920-0018-5af7-8b60-c0228f0c7ff4",
+      "title": "ACT 2: THE IMPOSSIBLE INVESTMENT",
+      "unit_type": "act",
+      "created_at": "2026-09-03T01:56:57.534299+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:5",
+      "source_path": "act-5",
+      "original_position": 5,
+      "original_parent_id": null
+    },
+    {
+      "id": "793afd2f-abf2-5f36-94b3-ccc52bff9edd",
+      "title": "Chapter 3: Math vs Metal",
+      "unit_type": "chapter",
+      "created_at": "2026-09-03T01:56:58.144278+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:5:ch:3",
+      "source_path": "act-5/ch-3",
+      "original_position": 3,
+      "original_parent_id": "97ada920-0018-5af7-8b60-c0228f0c7ff4"
+    },
+    {
+      "id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title": "[Scene 3: Test Forty-Two]",
+      "unit_type": "scene",
+      "created_at": "2026-09-03T01:56:58.492562+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:5:ch:3:sc:3",
+      "source_path": "act-5/ch-3/sc-3",
+      "original_position": 3,
+      "original_parent_id": "793afd2f-abf2-5f36-94b3-ccc52bff9edd"
+    }
+  ],
+  "queried_at": "2026-09-12T16:07:23.892494+00:00",
+  "target_maps": {
+    "hash": "1a2aa1e8a12b64de4351b2049e8c0d07",
+    "total": 942,
+    "excluded": 0,
+    "included": 942
+  },
+  "fingerprints": {
+    "matrices_hash": "d0e07891a5c201ccfd7f70c9414f1fb5",
+    "target_map_hash": "1a2aa1e8a12b64de4351b2049e8c0d07",
+    "outside_map_hash": "5e6b1739da381672721be8cf2f0ff370",
+    "working_map_hash": "e6c5a1fce6eb0f0469aed156932f655f",
+    "content_units_hash": "8ec369ffab0b257d17d4a6f7f5d1ca43",
+    "other_documents_hash": "39cf91b8bd2cccc8c81a060c780a40e1",
+    "other_snapshots_hash": "3762ddfe828c5fecfc0b77ecb23291b0"
+  },
+  "default_target": {
+    "id": "7b33b295",
+    "md5": "ba751d09e278fc87f0205de568b6373e",
+    "title": "[Scene 3: Test Forty-Two]"
+  },
+  "outside_target": {
+    "raw_sum": 197661,
+    "join_rows": 32834,
+    "stored_sum": 197615,
+    "included_maps": 32932,
+    "included_null_version": 98
+  },
+  "prior_application": {
+    "versions": 0,
+    "checkpoints": 0
+  },
+  "snapshot_aggregate": {
+    "raw_sum": 201938,
+    "join_rows": 33776,
+    "stored_sum": 201892,
+    "excluded_maps": 11773,
+    "included_maps": 33874,
+    "null_word_counts": 0,
+    "distinct_joined_maps": 33776,
+    "missing_version_refs": 0,
+    "included_null_version": 98,
+    "distinct_joined_versions": 33776
+  }
+}

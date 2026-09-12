@@ -1,0 +1,23 @@
+{
+  "status": "PARTIAL",
+  "observed_until": "2026-09-12T11:17:56+09:00",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-b7c0daf4",
+  "method": "Existing authenticated Chrome via native CUA; reload; accessibility tree and screenshot",
+  "observed": [
+    "Sidebar [v1] Scene 1: The Man Who Owns Delay",
+    "DENVER TEST OBJECTIVE and following separate paragraphs",
+    "ATLAS SYSTEMS CAMPUS — EAST RANGE and following prose",
+    "Reader search found one match for final sentence; this is not a visual boundary verification"
+  ],
+  "not_verified": [
+    "First sentence and previous Scene boundary on screen",
+    "All remaining prescribed headings on screen",
+    "Last sentence and next Scene boundary on screen"
+  ],
+  "notes": [
+    "Navigation/search did not reliably scroll to intended position. Search cleared afterward.",
+    "Initial reload temporarily showed fallback content before English DB content loaded.",
+    "Full manuscript equality verified independently from DB, not inferred from screenshots.",
+    "No authentication copying, new login, DB restore or duplicate publication."
+  ]
+}

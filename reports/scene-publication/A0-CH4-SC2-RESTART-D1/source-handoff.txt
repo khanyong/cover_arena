@@ -1,0 +1,808 @@
+A0-CH4-SC2-RESTART-D1 — The Absolute Boundary
+최종승인본 · 실제 반영 요청·위치·보존·검증·영문 본문 통합 TXT
+D1 검토안 작성일: 2026-09-08
+최종 승인 전환일: 2026-09-08
+문안 상태: APPROVED — FINAL MANUSCRIPT
+전달서 상태: APPROVED_EXECUTION_HANDOFF_H02
+문안 버전: A0-CH4-SC2-RESTART-D1 — H01 검토안의 영문 본문과 바이트 단위 동일.
+승인 근거: 사용자의 이번 대화 요청 “최종승인본을 작성해줘”.
+
+0. 요청란 — 실제 반영 실행 지시 / 현재 발효
+
+「The Absolute Boundary」의 A0-CH4-SC2-RESTART-D1 영문 본문 전체를 최종 확정한다. 기술 담당자는 본 전달서의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 승인 본문을 변경 없이 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 지정 Scene에 실제 반영한다. 이번 전달서는 파일 확인이나 실행 계획 제출만을 요청하는 문서가 아니다.
+
+문안 최종 승인: GRANTED.
+지정 Scene의 작업본 저장: AUTHORIZED — 사전조건과 보존 검사 통과 후 실행.
+지정 Scene의 기존 Reader 원격 DB 반영: AUTHORIZED — 작업본과 함께 반영.
+커밋 후 독립 재조회·본문 동일성·범위 보존 검증: REQUIRED.
+localhost 기술 화면 확인: REQUIRED — DB 반영 및 독립 재조회 이후 수행.
+사용자 localhost 최종 정독: PENDING — 실제 반영 후 사용자가 직접 수용 여부를 확인.
+실제 DB 적용 상태: NOT VERIFIED IN THIS FILE-CREATION TASK — 최종승인본 작성 단계에서는 원격 조회·반영을 수행하지 않았다.
+Notion 갱신·Git·배포·권한 변경·Scene 자동 잠금: NOT AUTHORIZED.
+
+진행 순서:
+대상·기존 적용 여부 대조 → 변경 전 작업본·Reader 보존 → 승인 본문 Supabase 작업본·기존 Reader 반영 → 커밋 후 독립 재조회 → localhost 기술 확인 → 사용자 최종 정독.
+
+사용자의 localhost 검수는 DB 반영의 선행조건이 아니다. 사용자가 실제 수정본을 볼 수 있도록 localhost가 읽는 기존 Reader도 반영해야 하며, 로컬 원고 파일이나 관계형 작업본 저장만으로 종료하지 않는다. 같은 범위의 착수 승인이나 별도 DB용 승인 파일을 반복 요구하지 않는다. 실제 대상 불명확·설명되지 않는 원문 차이·보존 불가·인증 또는 권한 오류 등 구체적인 차단 사유가 있을 때만 해당 단계에서 중단하고 보고한다.
+동일 승인본이 이미 양쪽에 정확히 반영되어 있다면 중복 Version·lineage·체크포인트를 만들지 않고 독립 재조회와 화면 확인만 수행한다. 부분 반영이나 설명되지 않는 차이는 자동 덮어쓰기·자동 복원하지 않는다.
+
+이 파일 하나에 유효한 승인문, 실제 반영 요청, 위치와 보존·검증 규칙, 영문 본문 전체가 들어 있다. 문안은 사용자와 편집 담당자가 확정하며 기술 담당자는 저장·게재·버전관리만 수행한다. 승인된 문장의 철자·문장부호·띄어쓰기·노트·표제·문단 경계를 추가 교정하거나 재분할하지 않는다.
+본문은 후반의 독립된 BEGIN MANUSCRIPT 다음부터 독립된 END MANUSCRIPT 직전까지다. 설명·제목·메타데이터·마커·작가용 연속성 메모는 독자 본문에 포함하지 않는다.
+
+기록의 구분:
+1–5절에 보존한 원천·독해·편집 판단은 H01 작성 당시 기록이다. H02 승인 전환에서 PDF·과거 감사·외부 운항규정·DB를 다시 검증했다는 뜻이 아니다. 이번에는 첨부 H01 TXT와 생성 H02 TXT의 본문 바이트, 블록·단어·크기·SHA-256 및 승인 효력 문구를 직접 대조했다. 현실 운항규정에 관한 미확정 조건 등 기존 검토 한계는 그대로 유지한다.
+
+1. 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I.
+구간: ACT 0: THE BROKEN VARIABLE.
+Chapter: Chapter 4 — Escape Velocity.
+Scene: Scene 2 — The Absolute Boundary.
+이번 문안 식별자: A0-CH4-SC2-RESTART-D1.
+역사적 원문 첫 문장: Dawn reached the aircraft somewhere over Central Asia.
+이번 D1 첫 문장: The horizon had begun to pale before Ian could place the aircraft on a map.
+이번 D1 마지막 문장: And because the choice felt like relief, he mistook it for a conclusion.
+역사적 마지막 문장과 이번 마지막 문장은 같다.
+
+직전 Scene: Chapter 4 / Scene 1 — Departure Horizon.
+직전 승인 문안: A0-CH4-SC1-RESTART-D1 / APPROVED H02.
+직전 마지막 문장: Then he closed the notebook without labeling it at all.
+직전 승인 본문 SHA-256: a8ef637b2cf6f1b15450d696f6cd4d5572f43080b6abeb29b3b500b8fe7a6ade.
+직전 본문: 2,705단어 / 218블록 / 16,872 bytes.
+이 값은 H01 편집 당시 로컬 첨부 파일의 본문 재추출로 확인한 기록이다. 이번 H02에서 직전 Scene 파일이나 원격 DB를 다시 조회한 결과가 아니다.
+
+직후 서사 구간: ACT 1: THE RETURNING SIGNATURE / Chapter 1 — Atmospheric Exile / Scene 1 — The Calculus of Isolation.
+직후 역사적 첫 문장: Three years after Geneva, Ian Yoo had reduced his life to systems that could fail independently.
+이번 Scene은 17세 Ian의 출국 직후를 다룬다. 다음 Act의 연대·Coats 운영 기간·관측 장비·A-173 발견을 이 Scene에 새로 추가하지 않는다. 다음 Act의 본문을 수정하지 않는다.
+
+기술 대상의 기존 대화 기록:
+- Supabase 프로젝트: khanyong_projects / iklsghevdtqqkjuaympc.
+- 작업 Snapshot: B1_v1.1_STRUCT_DRAFT / 66cda81f-6a3a-4c8b-a226-c7169ffd2710.
+- Reader 문서: quantum-vibration-novel-en-act-3.
+- 대상 Reader Scene ID: 03a2c338 — 직전 Scene 반영 보고서에 등장한 후속 Scene 식별자. 이번 편집에서 원격 재확인하지 않음.
+- 논리적 관계형 경로: act-3/ch-4/sc-2 — 기존 장면 체계의 식별 참고값이며 실제 객체 대조 필요.
+- 대상 관계형 UUID, 실제 Reader JSON 경로, 현재 포함 매핑 수·원문 해시: 이번 작업에서 조회하지 않음.
+최종 반영 담당자는 제목·실제 부모 계층·ID·원문·앞뒤 경계를 함께 대조한다. 제목이나 배열 순서만으로 대상을 추정하지 않는다.
+
+2. 실제 원천과 증거 수준 — H01 편집 당시 기록 보존
+
+2.1 역사적 Scene
+원천: 사용자 업로드 The Resonance of Space20260828_1559.pdf의 로컬 사본 The Resonance of Space20260828_1559(2).pdf.
+PDF 크기: 2,058,930 bytes.
+PDF SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b.
+범위: PDF 물리 페이지 216–240 / 인쇄 페이지 215–239, The Absolute Boundary 제목 다음부터 ACT 1 제목 직전까지.
+전체 장면의 독해용 텍스트를 읽었고 선택한 페이지의 렌더링을 확인했다. OCR은 사용하지 않았다.
+페이지 번호·제목을 제외하고 PDF 텍스트 블록 안의 조판 줄바꿈을 연결했으며 합자와 추출 제어문자를 독해용으로 처리했다. 별도의 후처리에서 겹인용 시작 부분의 “ ‘Coffee를 “‘Coffee로 한 번 연결했다. 이 간격 때문에 단독 여는 인용부호가 공백 토큰 한 개로 집계됐다.
+후처리 전 독해본: 3,766 공백 토큰 / 25,960 bytes / SHA-256 9e1801e2be3ac93784d4ec7aa75918b100517b65d6f97cc9b3db7182f2e11230.
+인용부호 간격 한 곳을 연결한 독해본: 3,765단어 / 25,959 bytes / SHA-256 b06fb71deecb07e4210aac7c84f764cb2d2598a531c10bf33153be9a7acdc2c8.
+PDF 독해 블록: 738개. 이는 이번 PDF 추출 단위이며 현행 DB의 content unit·매핑 수로 단정하지 않는다.
+원본 PDF와 후처리 전 독해본을 보존했다. 이 독해용 해시는 현행 작업본이나 Reader의 사전 바이트 해시가 아니다. 최종 반영 때 해당 해시를 DB 사전조건으로 대체해서는 안 된다.
+
+2.2 현재 승인된 앞선 문안
+로컬 A0-CH4-SC1-RESTART-D1_APPROVED_COPY_ALL.txt를 읽어 직전 노트와 출국·동행 업무 설정을 대조했다. 선행 문안의 바이트는 변경하지 않았다.
+The Official Verdict D3·H02 및 앞선 두 물류 Scene에 관해서는 대화에서 확정된 최신 계약을 승계했다. 가족은 의료실에서 실제 유지만과 대면했고 죽음을 받아들였으며, 그 이후 처리의 기록과 책임을 요구한다. 오래된 영안실·대체 시신 제안은 현재 Canon이 아니다.
+
+2.3 검증 기준
+사용자 제공 English Manuscript Validation Guide의 증거·추론·모델 구분, 인물별 전문성, 반복 압축, 후속권 보호 원칙을 적용했다.
+과거 Act 0 감사의 Scene 7/8 보호 문장 귀속을 참조하되, 그 감사의 과거 DB 완료 상태·가족 이름·시신 교체 해법을 현재 사실로 가져오지 않았다.
+이번 작업은 원고 편집이다. 논문의 결정론적 가정을 실증된 세계의 정리로 만들거나, 반대로 이 Scene이 결정론의 오류를 물리학적으로 증명했다고 서술하지 않는다. 인물의 선택과 작품의 확립된 과학을 구분한다.
+실제 항공사·운항일·허가 규정·열차 시간표에 대한 외부 검증은 이번에 새로 수행하지 않았다. 원격 DB·사이트·Notion도 읽거나 변경하지 않았다.
+
+3. 장면의 역할과 보존한 사건 순서
+
+핵심 변화: 직전 장면에서 미확인 가설임을 알아차리고도 이름표를 붙이지 않은 Ian이, 이번에는 서연의 반박을 이해한 뒤에도 자신의 원칙으로 채택한다. 알아차리지 못한 실수에서 갑자기 천재적 발견으로 뛰는 장면이 아니다.
+
+원문의 진행을 유지했다.
+기내 위치 추정 → 어머니와 탐색적 대화·커피 기억 → Frankfurt 착륙·입국 → 서류 사본 인계와 주장의 한계 확인 → 서행 철도에서 두 열 작성 → Brussels 환승·Channel Tunnel 대화 → London 도착·임시 거처 → 심야의 컴퍼스와 인식론 논쟁 → 미증명 원칙 채택 → 동심원 결말.
+새 범인·생체 증거·물류 단서·은밀한 운송 노선은 추가하지 않았다. 사건 구조를 다른 Scene과 병합하거나 순서를 변경하지 않았다.
+
+4. 주요 편집 선택 — 무엇을 고쳤는지 명시
+
+4.1 시각과 위치
+원문의 Central Asia 위치 단정을 D1에서는 Ian의 추정인 “Central Asia, perhaps.”로 바꿨다. 창밖에서 확인되는 것은 밝아지는 수평선과 구름이며 좌표를 알아냈다는 뜻이 아니다.
+23:43은 앞선 승인본에 따라 Incheon 주기장에서 출발한 시각으로 명시했다. 이를 이륙 시각이나 실제 항공시간으로 바꾸지 않았다.
+원문의 “shortly after noon local time” Frankfurt 도착 설명은 삭제했다. 출발 시각과 노선만으로 정확한 도착 시각을 보완하지 않았으며, 해당 일정이 불가능하다고 검증한 것도 아니다. 장거리 우회·미공개 중간 기착·추가 지연을 새 설정으로 만들지 않았다.
+원문의 23:43 두 차례, 03:31 한 차례는 같은 숫자로 유지했다. “Two forty-eight.”도 유지했다. 오후 철도 이동, London 일몰 후 도착, 자정 이후 대화의 상대적 순서는 보존했다.
+
+4.2 실제 이동과 완전한 지식의 분리
+승무원 구역의 계측 정보를 Ian이 받았다는 새 사건은 없다. 어머니는 조종사에게 계기가 있다는 점과 아들의 출발시각·속도 가정을 구분한다.
+Ian이 좌표를 얻었다고 가정하는 순간 다음 갱신을 원하게 되는 대화는 새 문학적 보완이다. 원문이 다루던 “지식이 주는 안도감과 통제 욕구”를 구체적인 동작으로 이어간다.
+기내·터널의 위치 불확실성을 미시적 양자 불확실성이나 결정론적 우주론의 증명으로 자동 연결하지 않는다.
+
+4.3 Frankfurt와 실제 화물 업무
+앞선 승인본에서 서연이 맡은 봉인·운송 상태·인계 서류 업무를 Frankfurt에서도 완료하는 짧은 문단을 보완했다. 서연에게 제조사 commissioning 능력을 부여하지 않았으며, 새 의학·정보기관 관계를 만들지 않았다.
+인수인의 서명과 사본 보관은 이번에 장면화한 허구적 연결 동작이다. 역사적 Scene에 같은 문장이 있었거나 실제 운항 절차를 전수 검증했다고 주장하지 않는다.
+서연의 cargo escort와 Ian의 개별 동행 허가는 기존 승인된 허구 설정을 승계한다. 해당 운항의 현실 규정상 허가 근거가 이전 전달서에서 미확정이었던 점은 이번에도 해소됐다고 선언하지 않는다.
+London으로 사본을 보냈다는 사실과 수령 완료를 구분했다. 여기서 새로운 수령 확인을 만들지 않았다.
+
+4.4 서류의 종류와 사망 기록
+원문의 OBSERVATION 열에는 기관 발표·기록에 의존하는 정보도 있으므로 OBSERVATIONS AND RECORDS로 바꿨다. 반대편은 UNCONFIRMED INFERENCES다. 양쪽 여섯 항목과 다섯 인과 가설의 기능은 보존했다.
+“Ji-man died from fall”를 독립 관찰로 다시 확정하지 않는다. 병원 확인서는 사망을 기록하며, 예비 법의학 보고서는 추락 외상을 원인으로 기재한다는 문서 귀속을 표시했다.
+서연의 “Your father is dead.”는 가족의 당시 믿음을 드러내는 발화다. 그것을 객관적으로 확인된 불가역적 생물학적 죽음에 대한 새 서술로 바꾸지 않았다.
+가족은 실제 유지만을 보았다. 머리카락·손·신원이 가짜였다는 의심이나 생존 신호를 새로 넣지 않았다. 시신 바꿔치기·소생·미국 의료진은 본문에 없다.
+RDX는 원문처럼 보고된 잔류물이며, 폭발물의 기획·설치자까지 증명하는 관찰이 아니다. 사전 readiness와 Helios 기획의 연결도 미확정으로 유지했다.
+
+4.5 서연의 신중함은 조사 포기가 아님
+서연은 남편이 억울하게 죽었다고 믿으며 기관이 준 설명을 받아들이지 않는다. 다만 자신의 편지에 적을 믿음과 법의학 문서의 내용을 섞지 않는다.
+“그렇게 생각한다면 그 내용을 기록하라”는 Ian의 요구에 대한 답, 요청을 계속하고 있다는 대화는 이번 보완이다. 후속권에서 밝혀질 정답을 서연이 지금 알고 있다는 뜻이 아니다.
+서연을 모든 불확실성을 초월한 논리 교사로만 두지 않고, 물병·봉투·잠·서류 대기·임시 침상에서 드러나는 피로와 일상적 판단을 남겼다. 임시 거처에서 둘이 식탁을 옮겨 소파를 펴는 동작은 새 문학적 보완이다.
+
+4.6 반복된 비약을 단계적으로 구분
+원문의 London 대목 “He did not recognize it as one.”는 직전 승인본에서 이미 가설의 미입증을 알고 있는 Ian과 충돌할 수 있어 사용하지 않았다.
+기내에서는 안도감을 원한다. 철도에서는 “not necessarily”를 빼고도 차이를 안다. London에서는 완전한 접근을 약속받을 수 없음을 듣고도 원칙을 밑줄 친다. 같은 깨달음을 세 번 처음으로 발견하지 않는다.
+낮은 불확실성을 달성한 것과 0에 도달할 수 있음을 보인 것은 다르다. 이 한계를 Ian도 알아차리지만 선택을 바꾸지 않는다. 작품이 결정론을 증명하거나 반증하는 장면으로 바꾸지 않았다.
+
+4.7 컴퍼스·INVARIANTS·결말
+컴퍼스의 중심은 사람이 고른다. 한 점을 계속 유지하는 것은 선택의 일관성이지 그 점이 실제 사건의 옳은 기준이라는 새 증거가 아니다.
+INVARIANTS의 원래 일곱 항목을 그대로 남겼다. Position·Time·Boundary conditions 등을 작가가 보증한 불변량으로 설명하지 않고, 17세 Ian의 아직 미숙한 분류라고 구분했다. 올바른 전문 물리 목록으로 몰래 교체하지 않았다.
+후일 습득할 학문 분야를 나열하는 장황한 예고는 압축했다. 미래 연구의 결과·A-173·통제 기술을 선행 설명하지 않는다.
+동심원이 줄어드는 최종 동작과 원문의 마지막 세 문장은 그대로 보존했다. 이는 Act 0의 인물 선택이며 원고 전체의 “I must control it.” 종착점을 여기서 먼저 사용하지 않는다.
+
+5. 보호 문장과 장면 귀속
+
+이번 Scene의 정확한 보호 문구:
+- You are using physics to escape philosophy.
+- Neither of us taught you certainty.
+- At complete information, uncertainty = 0.
+- Find the variables no institution can rewrite.
+
+후반부의 회상 연결을 위해 보존한 원문:
+- Reduce the distance to zero and uncertainty disappears.
+해당 문장은 제1권 후반부에서 London에서 쓴 생각으로 다시 언급된다. 이번에는 현 장면에 남겨 회수 대상을 없애지 않았다. 그 후반 Scene 자체는 수정하지 않았다.
+
+결말의 정확한 세 블록:
+He had not discovered determinism.
+He had chosen it.
+And because the choice felt like relief, he mistook it for a conclusion.
+
+직전 Departure Horizon에 속하는 문장을 이번 Scene의 최초 작성으로 옮기지 않는다.
+One reality. Incomplete observation.
+Uncertainty belongs to the observer, not necessarily to the event.
+If all relevant variables were known, the ambiguity would disappear.
+현재 Scene에서는 앞서 쓴 문장을 되돌아보고 일부를 더 단정적으로 바꾸는 동작을 쓴다. 앞 장면의 승인 원고는 변경하지 않는다.
+
+6. 검증값 — 이 D1의 마커 사이 본문만 계산
+
+공백 구분 단어 수: 3,112.
+콘텐츠 블록 수: 281.
+독립 $$ 수식 블록: 0. “uncertainty = 0”는 일반 노트 문장이며 별도 수식 블록으로 전환하지 않는다.
+본문 UTF-8 크기: 19,175 bytes.
+본문 SHA-256: cf95b85dd1283ef777a752c91075f3e148a938bc4787518f123dcb9882b312f2.
+인코딩: UTF-8, BOM 없음.
+개행: LF. 블록 사이: LF LF. 본문 끝: LF 정확히 1개.
+문자형 역슬래시 n 문단 구분자: 없음.
+공백 집계: Python str.split()과 동일. 문서 표제·노트·시각·독립 등호 토큰도 포함한다.
+역사적 독해 기준 3,765 → 이번 D1 3,112, 653단어 감소, 약 17.34%.
+PDF 추출의 단독 여는 인용부호 토큰 한 곳에 관한 2.1절을 함께 읽는다. 현행 DB의 원문·블록 수·해시를 이번에 확인했다고 주장하지 않는다.
+
+주요 표시 블록 순서(1부터):
+OBSERVATIONS AND RECORDS — 107.
+UNCONFIRMED INFERENCES — 114.
+Reduce the distance to zero and uncertainty disappears. — 196.
+At complete information, uncertainty = 0. — 254.
+INVARIANTS — 261.
+Find the variables no institution can rewrite. — 271.
+
+281개는 승인 본문의 블록 수이며 신규 paragraph Version·lineage 수가 아니다. 실제 매핑·재사용·교체·병합 계보 수는 기술 담당자가 이번 실행의 사전 대조로 산출한다.
+
+7. 최종 승인에 따라 현재 적용하는 저장·검증 규칙
+
+아래 규칙은 0절과 8절의 현재 발효된 실행 지시에 적용한다. 동일 범위의 별도 승인 파일은 필요하지 않으며 실제 사전조건과 기존본 보존을 통과한 뒤 지정 Scene만 반영한다.
+
+(1) 대상과 사전조건
+실제 작품·Act·Chapter·Scene·부모 계층·ID·현행 원문·앞뒤 경계를 대조한다. 작업본과 Reader의 본문 및 포함 매핑을 각각 읽어 사전 해시를 확보한다. 기존 Canon 차이가 있으면 승인된 과거 Version 이력으로 설명되는 정확한 차이만 구분한다. 설명되지 않는 차이는 그 부분에서 중단·보고한다. PDF 독해본으로 DB 사전 바이트를 대체하지 않는다.
+
+(2) 기존본 보존
+변경 전 작업본 매핑과 Reader Scene 전체 JSON을 각각 보존한다. 기존 Version·lineage·잠긴 기준본과 publicationHistory를 소급 수정하지 않는다. 전체 작업본 매핑 체크포인트를 만들면 그것이 전체 시스템 백업이 아니라는 범위를 기록한다. 역사적 이름을 보존 이력에서 자동 교정하지 않는다.
+
+(3) 본문과 단위
+최종 승인된 마커 사이 본문만 저장한다. 문자·철자·따옴표·대시·숫자·문장부호·문단 경계를 임의로 고치지 않는다. 노트 표제와 짧은 독립 문장도 승인된 경계를 유지한다. 동일한 본문은 기존 문맥·Unit을 대조해 Version 재사용을 우선하고 바뀐 단위만 필요한 새 Version을 만든다. 동일 문장이라는 이유만으로 다른 발화 위치의 Unit을 바꿔 끼우지 않는다.
+교체·병합의 부모 계보는 실제 저장 이력으로 기록하며 어휘 유사성만으로 문학적 유래를 확정하지 않는다. 제외 단위는 기존 버전 이력을 보존하며, 기존 승인된 저장 규칙을 따른다. 제목·다른 Scene·소속·순서는 이번 편집의 승인 대상이 아니다.
+
+(4) 원자성과 중복 방지
+이미 정확히 같은 최종 승인본이 작업본·Reader 양쪽에 있으면 중복 Version·lineage·체크포인트를 생성하지 않는다. 읽기 전용 대조와 화면 확인으로 끝낸다. 부분 반영·불명확한 차이가 있으면 자동 덮어쓰기·복원하지 않고 보고한다.
+사전조건과 보존 검사를 포함하는 제한된 트랜잭션을 사용하고, 승인된 기존 절차대로 시험과 실제 적용을 구분한다. 임시 시험 생성물이 남지 않았는지 확인한 뒤 실제 적용한다. 이 문서는 새로운 RPC·Gateway·스키마·RLS 또는 별도 Migration 구현을 요구하지 않는다.
+
+(5) 독립 재조회
+실제 적용 후 새 읽기 전용 조회에서 포함 블록을 실제 순서대로 LF LF로 연결하고 마지막 LF 하나를 붙인다. 승인 본문과 양쪽 재조회 본문을 바이트 단위로 대조한다. 보존본·대상 밖 본문·기존 Version·실제 Reader Version 연결을 별도로 검사한다. 요약 카운터만으로 본문 동일성을 대신하지 않는다.
+본문 hash, 전체 전달 파일 hash, Snapshot manifest는 서로 다른 값이다. 같은 것으로 비교하거나 서로 대입하지 않는다.
+
+(6) localhost 최종 검수 순서
+최종 승인·실행 지시 → 사전 대조·보존 → Supabase 작업본 및 localhost가 실제로 읽는 기존 Reader 반영 → 독립 재조회 → localhost 기술 화면 확인 → 사용자 최종 정독.
+사용자 검수는 DB 반영 이후다. 문안 승인과 반영 지시는 이미 발효됐으므로 사용자가 아직 localhost에서 읽지 않았다는 이유만으로 이번 DB 반영을 보류하지 않는다.
+화면에서는 앞 Scene 마지막, 새 첫 문장, 두 열 표제와 항목, London 노트, 일곱 INVARIANTS, 마지막 세 문장과 ACT 1 경계를 확인한다. 배지·Chapter 전체 단어 수만으로 장면 동일성을 대신하지 않는다.
+브라우저 인증·도구 문제라면 화면 확인만 PARTIAL로 기록한다. 정확히 저장된 원고를 화면 장애 때문에 재적용하거나 자동 복원하지 않는다. 사용자 정독 전 보고 상태는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”다.
+
+(7) 범위 밖
+다른 Scene·제목·잠긴 이력 변경, 본문 자동 교정, 스키마·권한·RLS·보안·Gateway·Migration, Git 커밋·푸시·배포, Notion 갱신, 독자 공개 권한 확대, Scene 자동 잠금은 별도 승인 없이는 하지 않는다.
+공유 원격 Reader를 갱신하면 기존 외부 독자 화면도 영향을 받을 수 있다. localhost가 개발 화면이라는 이유로 원격 변경이 localhost에만 저장된다고 설명하지 않는다.
+
+8. 최종 승인·실제 실행 지시 — 현재 발효
+
+[유효한 최종 승인문 시작]
+「The Absolute Boundary」의 A0-CH4-SC2-RESTART-D1 영문 본문 전체를 최종 승인한다. 기술 담당자는 이 APPROVED H02 전달서의 실제 반영 요청에 따라 대상 대조·사전조건·기존본 보존·검증 규칙을 준수하여 승인 본문을 변경 없이 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 지정 Scene에 지금 실제 반영한다. 커밋 후 독립 재조회와 localhost 기술 확인을 수행하고 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고한다. 동일 본문이 이미 반영되어 있으면 중복 적용하지 않는다. 실제 차단 사유가 없는 한 같은 착수 확인을 반복 요청하지 않는다. 제목·다른 Scene·잠긴 이력·스키마·권한·Git·배포·Notion·Scene 자동 잠금은 제외한다.
+본문 기준: 281블록 / 3,112단어 / 19,175 bytes / SHA-256 cf95b85dd1283ef777a752c91075f3e148a938bc4787518f123dcb9882b312f2.
+[유효한 최종 승인문 끝]
+
+기술 담당자에게 이 파일을 전달할 때 그대로 사용할 수 있는 한 문장:
+「The Absolute Boundary」의 A0-CH4-SC2-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 사전조건·기존본 보존·검증 규칙에 따라 Supabase 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 거쳐 사용자 최종 검수가 가능한 상태로 결과를 보고하십시오.
+
+H02 전환·동일성 기록:
+- 기준 검토안: A0-CH4-SC2-RESTART-D1_COPY_ALL.txt / DRAFT_EDITORIAL_HANDOFF_H01.
+- 기준 검토안 전체: 42,009 bytes.
+- 기준 검토안 전체 SHA-256: f3355949a5077099d0f0cd1ade0a99153004ef7d39a12eed27914688d708a36d.
+- 최종 파일: A0-CH4-SC2-RESTART-D1_APPROVED_COPY_ALL.txt / APPROVED_EXECUTION_HANDOFF_H02.
+- 변경 범위: 문안·전달서 승인 상태, 요청란, 현재 효력, 적용 규칙의 시점 표현, 최종 실행 지시와 승인 전환 기록. H01의 편집 판단과 검토 한계는 보존.
+- 영문 본문 변경: 0건. H01 마커 사이 바이트를 그대로 복사하고 H02를 다시 읽어 동일성 확인.
+- 기준 DRAFT 원파일: 변경하지 않고 보존.
+- 6절의 본문 SHA-256·크기·블록·단어·주요 표시 위치: 모두 유지.
+- 최종 전달 파일 전체의 SHA-256은 파일 생성 후 별도로 계산한다. 본문 전용 해시와 혼동하지 않는다.
+- 실제 대상 DB 사전 해시·매핑 수·Version 및 이번 반영·사용자 검수 완료: 본 파일 생성으로 확정하지 않음.
+
+최종 승인 이후 영문 본문을 다시 바꾸려면 별도의 새 문안으로 제시하고 검증값과 사용자 승인을 다시 확보한다. 이번 승인으로 Act 0 전체의 기술 반영·사용자 검수·Scene 잠금·출판 준비가 자동 완료되는 것은 아니다.
+
+9. 영문 본문 — 이하 두 독립 마커 사이만 원고
+
+BEGIN MANUSCRIPT
+The horizon had begun to pale before Ian could place the aircraft on a map.
+
+Central Asia, perhaps. He had been calculating for almost an hour.
+
+The 747-8F had left its stand at Incheon at 23:43 Korea Standard Time. He had the scheduled block time to Frankfurt, an assumed cruise speed, and a general westbound route. He had noted two turns. None supplied the wind vector or told him how far the actual route departed from the one he imagined.
+
+No live flight map was available in the supernumerary area. His phone had no network. Beyond the small window, cloud concealed the ground.
+
+He opened his notebook.
+
+Known:
+
+Departure from stand — 23:43 KST.
+
+Flight — Incheon to Frankfurt.
+
+Aircraft — Boeing 747-8F.
+
+Direction — generally westbound.
+
+Unknown:
+
+Exact position.
+
+Ground speed.
+
+Wind vector.
+
+Route changes.
+
+Current latitude.
+
+Current longitude.
+
+He crossed out one estimate and tried a slower speed. The point moved hundreds of kilometers across his imagined map. The aircraft did not change course because he changed a number.
+
+He wrote:
+
+The state exists whether or not it is observed.
+
+Below it:
+
+Ignorance changes the model. It does not change the state.
+
+He underlined the second sentence.
+
+The bunk curtain opened. Seo-yeon climbed down carefully, her hair loose from sleep. A disposable toothbrush protruded from her sweater pocket like a pen.
+
+"What are you doing?"
+
+"Trying to calculate where we are."
+
+She looked through the window.
+
+"On the plane."
+
+"Very useful."
+
+She sat beside him and accepted his bottle of water.
+
+"Do you know where we are?" he asked.
+
+"Far enough from Korea that you should sleep."
+
+"That's not a coordinate."
+
+"Do you need one?"
+
+He looked toward the cockpit bulkhead.
+
+"The pilots do."
+
+"They have instruments. You have a departure time and guesses."
+
+"So information reduces uncertainty."
+
+"Congratulations. You have discovered navigation."
+
+"If I could see their instruments, I wouldn't be worrying."
+
+"Would you stop at the position?"
+
+He looked at the unknowns. Ground speed, wind, route changes. Each answer would need a time attached to it. Already he wanted an update to the reading he had imagined receiving.
+
+"It would be a start."
+
+She waited for him to put the notebook away. He did not.
+
+"My not knowing where we are doesn't make the aircraft uncertain about its position."
+
+"The aircraft isn't uncertain about anything. You are."
+
+"Exactly."
+
+She watched him reach for the pen.
+
+"And now you want that to answer a different question."
+
+"Which question?"
+
+"Whether enough information can settle everything."
+
+He turned back to the line he had left unlabeled during the night and covered it with his hand.
+
+"Why shouldn't it?"
+
+"Your father tried that argument with coffee. 'Coffee improves concentration.' Then six cups must make him six times smarter."
+
+Despite himself, Ian almost smiled.
+
+"It doesn't scale linearly."
+
+"That was my argument."
+
+Her smile lasted until she looked at the empty cup holder. Ian lowered his hand from the notebook. Neither of them said Ji-man's name again before the descent.
+
+Frankfurt appeared through gray cloud: fields, rail lines, warehouses, then taxiways crowded with moving aircraft and service vehicles. Ian could see trucks stop at painted lines and wait for instructions he could not hear. An entire system was operating beyond his view.
+
+The landing shook the upper deck. As the engines reversed, he watched the runway markers pass and felt his argument settle more firmly. The flight had carried them across a continent whether or not he had been able to reconstruct it.
+
+Their entry into Germany was anticlimactic. The officer checked their passports and entry documents, then asked about the escort assignment and Ian's accompanying approval. He spent longer with the papers than Ian liked before returning them. There was no interview room waiting beyond the desk.
+
+Before leaving the cargo operation, Seo-yeon completed the transport-condition and seal checks required for the handover. The receiving representative signed. She kept her copy, collected their two bags, and led Ian toward the public arrivals hall.
+
+Travelers held signs. A child slept on a suitcase while an elderly couple argued beneath a departures board. Ian waited for someone to look twice at him. Nobody did.
+
+In Korea, his father's face had interrupted other people's days. Here, Ian had to carry it himself.
+
+Seo-yeon stopped beside a row of metal seats.
+
+"Where now?" he asked.
+
+"London. Our outside counsel is there. Train to Brussels, then London."
+
+"Why not fly?"
+
+"I want time to think."
+
+"That's unusual."
+
+"Careful."
+
+She sat beside him. For a while they watched the arrivals doors open for strangers. Then she took a document envelope from her bag and handed it to him.
+
+"Keep these."
+
+Inside were copies of the crematorium records and their eight-item logistics packet.
+
+"You and Min-seok have copies. Another set was sent to London."
+
+"We'll confirm that delivery with counsel. This set is yours."
+
+"Why?"
+
+"Because I want you to remember what they actually say."
+
+She drew out the crematorium sheet. Ian recognized the question before she asked it.
+
+"The process and custody records can't all describe the same physical sequence. At least one entry doesn't represent what it claims."
+
+"And the cause?"
+
+"Unknown."
+
+She placed the logistics summary beside it.
+
+"Preparations began before Helios," he said. "Government-priority transport and readiness requests. Not all the activity followed the collapse."
+
+"Were they preparing for Helios?"
+
+"We haven't established that."
+
+The hospital confirmation was underneath. His mother's thumb stopped on its edge.
+
+"The doctor said Appa died," Ian said. "The preliminary report attributes his death to injuries from a fall. It leaves the manner undetermined."
+
+"His fear of heights?"
+
+"Relevant. Not proof he was pushed."
+
+He kept looking at the sheet. Saying the limit aloud felt disloyal, even though he could not find anything on the paper that would let him change it.
+
+"And his note?" she asked.
+
+"The quotation lost its engineering context. We don't have the chain showing who selected it or what they knew."
+
+She returned the papers to the envelope.
+
+"What do you think happened?" he asked.
+
+She kept her eyes on the folder.
+
+"I don't believe the account we've been given. I want the people responsible for him to answer for it."
+
+"Then write that."
+
+"I have. In my letters. Not in the examination findings."
+
+He wanted her belief beside his, in the same column. She would give him the belief but not move the heading.
+
+"Why do this again?"
+
+"Because distance edits memory. You'll remember what frightened you. You'll connect it more cleanly than the evidence did."
+
+"I won't."
+
+"Don't rely on that. Neither will I."
+
+She gave him the envelope without letting go until he had taken its weight.
+
+By afternoon they were on a train moving west. Ian watched Frankfurt recede, then divided a fresh page into two columns. He changed the first heading before putting anything beneath it. Some of their evidence was an observation; some was a record of what another person claimed.
+
+OBSERVATIONS AND RECORDS
+
+Detention chronology places Ji-man in custody before Helios collapsed.
+
+Released inquiry chronology begins before the collapse.
+
+Commercial records show government-priority preparations before the collapse.
+
+RDX residue later reported at Helios.
+
+Hospital confirmation records Ji-man's death; preliminary forensic report attributes it to fall injuries.
+
+Crematorium process and custody records contain mutually incompatible times.
+
+UNCONFIRMED INFERENCES
+
+Authorities knew Helios would collapse.
+
+Ji-man's detention was directly connected to the collapse.
+
+Ji-man was murdered.
+
+The cremation discrepancy was intentionally fabricated.
+
+All pre-event mobilization had one cause.
+
+The right-hand column contained the story he believed. The left did not establish it. He could make that distinction on paper. He resented having to leave it there.
+
+Whatever had happened to Appa had happened. Orders had been given, people had acted, and something had brought his father to the bed where they had said goodbye. The missing records did not mean those hours had been empty.
+
+Somewhere after Cologne, Seo-yeon fell asleep with her head against the glass. Ian returned to his earlier sentence.
+
+Uncertainty belongs to the observer.
+
+Then:
+
+Not to the event.
+
+He had left out two words from the aircraft: not necessarily. He could hear how his mother would read the difference. He continued before she woke.
+
+An event has one physical history.
+
+Conflicting descriptions do not imply conflicting realities.
+
+The supports for the overhead wires passed outside. He counted three, lost the rhythm, and began again. Nothing waited for him to count correctly. To Ian, that was the reassurance the records had withheld.
+
+If every relevant state variable were known with sufficient precision, competing narratives would collapse toward one physically consistent history.
+
+He read the sentence. It did more than insist that events had occurred. It promised they could be completely known. He had made the same move on the aircraft and had still found no evidence for it.
+
+He wrote beneath it:
+
+Uncertainty is therefore not fundamental. It is incomplete access to state.
+
+A tunnel darkened the window, returning his reflection. His mother slept behind it. He left the sentence where it was, outside both columns.
+
+At Brussels they changed trains. Security queues advanced in uneven waves beneath announcements in French, Dutch, and English. Their documents were checked for the journey to London. No one asked about Ji-man.
+
+When the train entered the Channel Tunnel, Ian searched the information screen for a depth reading. There was none.
+
+"How far below the seabed are we?"
+
+Seo-yeon looked up from an email.
+
+"I don't know."
+
+"There is a depth. At every point."
+
+"And knowing it would let you do what?"
+
+"That's not the question."
+
+She put down the phone.
+
+"Ian. Your father is dead."
+
+His hand closed on the edge of the seat.
+
+"I know."
+
+"You can be angry. Frightened. You can want an answer so badly that you can't think about anything else."
+
+Her eyes were wet. She kept her voice low.
+
+"But don't turn that need into physics."
+
+"I'm not."
+
+"You want the universe to promise that nothing can remain unknowable."
+
+"Something happened to him. There has to be a correct account."
+
+"What happened and what we can recover are different questions."
+
+"That's an information problem."
+
+"It's the problem in front of us. It doesn't settle what uncertainty can be everywhere else."
+
+He turned toward the dark window. Beside his reflection, his mother was watching him rather than the screen.
+
+"You think I should stop asking."
+
+"I have requests waiting in two countries. Do I look as if I've stopped?"
+
+He looked at the phone she had set down.
+
+"Then why say we might never know?"
+
+"Because I won't promise you an answer before we have it. Not even to make this easier."
+
+After the train emerged into England, fields returned beyond the glass. Ian felt the relief of seeing ground again. The train had kept moving while he could see only himself. He wanted to make the return of daylight support his argument.
+
+Seo-yeon caught him looking at the notebook.
+
+"I can see the theory forming."
+
+"You can't see a theory."
+
+"A mother can."
+
+He almost smiled.
+
+"Appa said a committee can't vote a weak column stronger."
+
+"Yes."
+
+"People choose interpretations. The structure doesn't."
+
+"The structure can still be misunderstood."
+
+"That's the observer."
+
+"Exactly."
+
+He heard confirmation. She put the unanswered email back on her screen.
+
+They reached London St Pancras after sunset. Rain was falling outside. Seo-yeon refused the first taxi when the driver would not use the meter; the second took them west to a serviced apartment near Paddington, arranged by counsel.
+
+One bedroom, a fold-out sofa, a kitchenette. The table faced a brick wall beyond the window.
+
+"So this is home?" Ian asked.
+
+"For a few weeks."
+
+"And school?"
+
+"We'll work it out."
+
+"Here?"
+
+"Maybe."
+
+He gave her a look. She set the document envelope on the table.
+
+"You're going to have to survive that word."
+
+The sofa would not open until they moved the table. Ian lifted one end while she pulled it away from the wall. A lamp cord caught beneath a leg; they set the table down and freed it, then tried again. There was just enough room.
+
+She laid a folded sheet on the mattress. He put the envelope where neither of them could spill water on it. Neither mentioned the room he had left in Korea.
+
+After midnight she slept. Ian spread the cremation and logistics timelines, the forensic summary, and his father's engineering note across the table. Beside them he laid his own pages. He had kept the sources separate. The conclusions were becoming harder to keep apart.
+
+He took a sheet from the apartment's writing pad and set the compass point beneath the printed logo. The graphite leg completed a circle.
+
+Set the center before you draw.
+
+His father had meant: choose the reference, then do not move it to rescue the result. But people could change a report's context. A headline could turn a conditional warning into a confession. An electronic system could certify custody before its own process records allowed it.
+
+Ian wanted a reference beyond anyone's permission to alter.
+
+Reality has one center.
+
+He crossed out center. Metaphor was not enough.
+
+Reality has one physically realized state.
+
+Human uncertainty is the distance between that state and our knowledge of it.
+
+Reduce the distance to zero and uncertainty disappears.
+
+He sat back. The last sentence made the gap sound measurable, something he could work on until there was none left. He had not defined its units or shown that zero was reachable. He could already picture it.
+
+His father had tested models against structures. His mother had compared records against physical sequences. Ian extended those methods beyond anything they had tested.
+
+There are no contradictory events. Only contradictory models.
+
+There are no ambiguous physical histories. Only incomplete observers.
+
+Rain tapped the window. He read the two lines until he no longer heard it.
+
+The bedroom door opened.
+
+"What time is it?"
+
+"Two forty-eight."
+
+"You need sleep."
+
+"So do you."
+
+"I was."
+
+He closed the notebook, but she had seen the circle. Seo-yeon sat opposite him and picked up the compass.
+
+"You know what your father meant by this."
+
+"Don't change the reference because the result is inconvenient."
+
+"Yes."
+
+"The center exists before the circle."
+
+She looked at the tool.
+
+"In drafting. You still have to choose where to put the point."
+
+"Something actually happened to Appa. It didn't change because somebody wrote the wrong time."
+
+"I know."
+
+"Then with sufficient information—"
+
+"Where do you get sufficient information?"
+
+He put his hand on the closed notebook.
+
+"More records. Better measurements. Cross-checks. Everything you've been doing."
+
+"Suppose every surviving record agrees. How do you know what none of them recorded?"
+
+"Model it."
+
+"How do you check the model?"
+
+"With another source."
+
+"And when you can't find one?"
+
+"Keep looking."
+
+She lowered the compass to the table.
+
+"I'll keep looking with you. That is not a promise that everything we need survives."
+
+"Then use better instruments."
+
+"Every instrument measures something. Tell me what you could measure now that would answer every question about that room."
+
+He could name things he wanted: the complete chart, the transfer record, an uninterrupted account. Naming them did not put them on the table.
+
+"You're arguing about what we can get. I'm talking about what's real."
+
+"You keep treating those as the same problem when it helps you."
+
+"This is philosophy."
+
+"You are using physics to escape philosophy."
+
+His jaw tightened. Seo-yeon put the compass between his hand and hers, neither offering it nor taking it away.
+
+"I'm not telling you truth doesn't exist. I'm telling you that having a truth does not give you ownership of it."
+
+"I don't want to own it."
+
+"Then leave room for what you haven't established. Even when you need it to be otherwise."
+
+She touched his father's note, then the timelines.
+
+"Your father taught you integrity. I taught you verification."
+
+She looked at him.
+
+"Neither of us taught you certainty."
+
+After she returned to bed, Ian opened the notebook. Her objection was clear. Finite records could leave gaps no later inquiry would close. He had no answer to that. He did not mistake her for someone who wanted the investigation to end.
+
+But he wanted her limits to be problems of equipment, access, persistence. Problems someone could eventually solve.
+
+Otherwise the cause of his father's death might remain among alternatives for the rest of his life: suicide, murder, accident, coercion. His mother could continue asking and still die without an answer. He imagined her hand on the hospital folder, then on the papers tonight. The same hand, still waiting.
+
+He wrote:
+
+The failure is not in reality.
+
+The failure is in access.
+
+Access can be improved.
+
+Therefore uncertainty can be reduced.
+
+They had reduced it. The records had let them reject things they had once been told. He read those four sentences as a route he had already begun to follow.
+
+Then he added:
+
+At complete information, uncertainty = 0.
+
+No proof.
+
+No experiment.
+
+No theorem.
+
+He underlined it anyway.
+
+Reducing a gap was work he understood. Reaching zero was something else. The distinction stood in front of him as clearly as the two columns on the train. He pressed the pen harder on the second stroke, darkening the line rather than adding a condition.
+
+On the next page he wrote:
+
+INVARIANTS
+
+Mass.
+
+Energy.
+
+Position.
+
+Time.
+
+Boundary conditions.
+
+Load path.
+
+Causal sequence.
+
+It was not a list of demonstrated invariants. At seventeen, he was naming what he wanted to remain beyond alteration, grouping quantities, conditions, and histories beneath a word whose demands he had not yet learned.
+
+At the bottom:
+
+Find the variables no institution can rewrite.
+
+Better mathematics might replace half the list. For now, it gave him work to do. He could begin learning without waiting for someone to release a file. He did not ask whether that work could ever deliver the completeness he had put at its end.
+
+At 03:31, Ian closed the notebook and took a fresh sheet.
+
+He pressed the compass needle hard enough to leave a visible puncture, then rotated the graphite leg. A complete boundary formed around the point.
+
+He adjusted the wheel. Smaller. Another circle. He continued until the legs almost touched.
+
+Each boundary enclosed less paper. The puncture stayed where he had chosen it. No new measurement had established that choice, but the narrowing circles made it feel harder to mistake.
+
+Outside, London approached dawn. Traffic lights changed on empty streets. Servers wrote timestamps. Ian held the compass above the smallest circle.
+
+For the first time since the hospital, the world felt containable.
+
+He had not discovered determinism.
+
+He had chosen it.
+
+And because the choice felt like relief, he mistook it for a conclusion.
+END MANUSCRIPT

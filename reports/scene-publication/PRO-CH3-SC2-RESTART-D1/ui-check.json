@@ -1,0 +1,36 @@
+{
+  "version": "PRO-CH3-SC2-RESTART-D1",
+  "checked_at": "2026-09-06T10:42:19.216Z",
+  "surface": "Existing logged-in Google Chrome localhost continuous reader",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en",
+  "reload_after_commit": true,
+  "first_sentence": "The formal suspension arrived forty-eight hours later.",
+  "previous_scene_last_sentence": "Access to its meaning did not.",
+  "scene_title": "[Scene 2: Exile and the Geometric Boundary]",
+  "first_sentence_and_previous_scene_boundary_visible": true,
+  "display_equation": {
+    "approved_position": 94,
+    "source": "$$ Q_s(r) + C_s(r) = (q_0 + c_0) + \\mathcal{O}(r^2) $$",
+    "visually_rendered": true,
+    "features": "Q/C subscripts, q0/c0 subscripts, calligraphic O and r superscript 2; no raw dollar delimiters visible"
+  },
+  "last_sentence": "The cartridge could not tell him whether anything had propagated beyond the stabilized interaction region.",
+  "last_sentence_visible": true,
+  "next_act": "ACT 0: THE BROKEN VARIABLE",
+  "next_chapter": "Chapter 1: The Architectural Flaw",
+  "next_scene": "[Scene 1: The Silver Compass]",
+  "next_scene_first_sentence": "The compass had belonged to Ian's grandfather before it belonged to his father.",
+  "last_sentence_and_next_act_boundary_visible": true,
+  "paragraphs": "Individual paragraph spacing visible; exact 126-block identity separately verified using DB readbacks",
+  "chapter_counter": 3486,
+  "chapter_counter_scope": "Entire Chapter 3; includes standalone $$ tokens as words. Scene 2 approval is 1519 excluding $$.",
+  "raw_escape_separator_visible": false,
+  "placeholder_visible_in_current_scene": false,
+  "screenshots": "Observed directly in tool responses; no standalone image evidence files saved",
+  "writes_via_ui": false,
+  "authentication_or_access_changed": false,
+  "limitations": [
+    "Not a full visual comparison of every character; byte verification is separate.",
+    "External logged-in reader and its cache not verified."
+  ]
+}

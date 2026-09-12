@@ -1,0 +1,970 @@
+A2-CH1-SC2-RESTART-D1 — APOCALYPSE AND LATENCY
+단일 최종승인·실행 전달 파일 / APPROVED H02
+원검토안 작성 기준일: 2026-09-12 / H02 재작성 기준일: 2026-09-12
+문서 성격: 사용자 제공 H01에서 재작성한 H02 — 이전 전달 H02 원파일의 바이트 복제본 아님
+
+0. 현재 효력 — 최종 문안 승인 및 지정 Scene 실제 반영 요청
+
+문안 상태: APPROVED — FINAL MANUSCRIPT
+문안 ID: A2-CH1-SC2-RESTART-D1
+전달서 버전: H02
+승인 근거: 이 대화의 “최종승인본을 제공해줘야 한다” 요청, 첨부된 직전 Scene의 APPROVED H02 형식, 사용자가 이번에 제공한 해당 D1/H01 전체.
+문안 최종 승인: GRANTED — 마커 사이 영문 전체
+작업본 B1_v1.1_STRUCT_DRAFT 저장: AUTHORIZED
+localhost가 사용하는 기존 Reader 원격 DB의 대상 Scene 반영: AUTHORIZED
+사전 대상 대조·기존본 보존·제한된 적용 시험·독립 재조회·localhost 기술 확인: AUTHORIZED WITHIN THIS HANDOFF
+사용자 localhost 최종 정독·검수: 완료 증적 미확인 — 실제 반영 이후 별도 확인 단계
+이번 파일 발행에 따른 실제 DB 반영·기술 화면 검증: NOT PERFORMED
+현재 DB 반영 여부·실제 식별자: NOT QUERIED AT THIS ISSUANCE
+Notion·Git 커밋/푸시·배포·DB 스키마·권한 변경: NOT AUTHORIZED
+제목·다른 Scene·잠긴 기존 이력 변경·Scene 자동 잠금: NOT AUTHORIZED
+
+[요청란 — 실제 실행 지시]
+「Apocalypse and Latency」의 A2-CH1-SC2-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 최종 수행작업 결과보고서를 제출하십시오.
+
+이 요청은 전달서 검토나 계획 작성만을 지시하는 것이 아니다. 기술 담당자는 실제 대상·사전조건·보존 가능성을 확인한 뒤 승인 범위 안에서 반영을 진행한다. 요청란이 비었다거나 사용자 정독 전이라는 이유로 동일 범위의 착수 승인 또는 별도 DB용 승인 파일을 반복 요구하지 않는다. 실제 대상 불일치·설명되지 않는 원문 차이·보존 불가·인증/권한 오류 등 차단 사유가 있으면 해당 단계에서 멈추고 구체적인 사실을 보고한다.
+
+사용자는 이 H01을 최종승인본으로 재작성한 뒤 전달했다고 설명했다. 그 전달 사실은 사용자 보고로 기록한다. 이전에 전달된 해당 Scene의 H02 원파일, 수신·적용 증적, 최종 수행작업 결과보고서는 이번 발행 단계에서 확보하지 않았다. 따라서 과거 H01의 NOT GRANTED를 현재 상태로 되돌려 쓰지 않으며, 과거 H02의 정확한 전체 파일 해시나 실제 적용 완료를 추정하지 않는다. 이번 파일은 제공된 D1을 승인 형식으로 재작성한 문서이지, 과거 H02와 전달서 전체 바이트까지 동일함을 입증한 복제본은 아니다.
+
+기존 H02·기술 결과보고서·실제 저장본이 있으면 먼저 대조한다. 동일한 승인 본문이 작업본과 Reader 양쪽에 이미 정확히 반영돼 있으면 재적용하지 않고 독립 재조회·화면 확인·결과보고만 수행한다. 이번 파일의 수신을 중복 Version·lineage·checkpoint 생성 사유로 사용하지 않는다. 이전 H02가 존재하면 그 파일을 덮어쓰지 않고 두 전달서의 전체 해시와 본문 해시를 구분해 기록한다. 이전 승인본과 본문이 다르거나 이후 개정 증거가 있으면 자동으로 어느 쪽도 덮어쓰지 않는다.
+
+이번 H02는 기존 D1의 승인 상태와 실행 지시를 확정하는 전달서다. 영문 본문·문장부호·표제·조달 목록·계획 항목·문단 경계는 변경하지 않는다. 문안 D2가 아니다. 문안 변경이 필요하면 별도 편집 검토와 새 문안 승인 절차를 거친다.
+
+[원검토안 보존과 승계 범위]
+직접 수신한 원천: 사용자가 대화에 붙여 넣은 A2-CH1-SC2-RESTART-D1 / HANDOFF_H01 전체.
+원래 H01 TXT 바이너리: NOT SUPPLIED — 그 파일의 전체 bytes·SHA-256은 확인하지 않음.
+로컬 수신 전사본: A2-CH1-SC2-RESTART-D1_H01_RECEIVED_TRANSCRIPT.txt
+로컬 수신 전사본 크기: 53,318 bytes
+로컬 수신 전사본 SHA-256: b8f358d08fdf4eca91bf57078cb94e27fbf24f50ad219c5a5809d18a8f7ae537
+H01 제1–8절 수신 전사 보존 구간: 25,980 bytes
+보존 구간 SHA-256: 9571a0084ad897f5d04f334a81d3ceda31f10ec8b8eba4c4a711fc48bb4297d5
+
+위 전사본은 대화에 제공된 텍스트를 UTF-8/LF로 저장한 감사용 사본이다. 전사본의 전체 해시를 사용자가 과거 생성한 원래 H01 파일의 전체 해시라고 부르지 않는다. 영문 본문은 별도로 추출해 사용자가 제8절에 제시한 17,226 bytes 및 SHA-256과 정확히 일치함을 확인했다.
+
+이 파일의 제1–8절은 수신 전사본의 대상·원천·편집 판단·후속 과제·핵심 문구·외부 확인 한계·본문 검증값을 그대로 보존한 과거 검토 기록이다. 보존 구간 안의 HANDOFF_H01, “이번”, “D1 제안”, “향후”, NOT QUERIED, 과거 독해·외부 확인·미승인 표기는 H01 작성 당시의 기록이다. 제3절 말미의 “이 전달서가 실제 사이트 반영…을 승인하는 것은 아니다”도 당시 H01의 효력 설명이다. 현재 H02의 승인 효력과 실행 범위는 제0·9·10·11·12절에 따른다. 과학적 확인 한계와 후속 연속성 과제는 승인 후에도 그대로 남는다.
+
+대화에 표시된 Markdown escape와 링크 표기는 본문 밖의 과거 전사 기록에 남겼다. 그것을 실제 파일명·DB 식별자·SQL payload의 일부로 사용하지 않는다. 현재 기술 지시의 실제 작업본 표기는 B1_v1.1_STRUCT_DRAFT이며, 프로젝트 배경 표기는 khanyong_projects / iklsghevdtqqkjuaympc다. 이는 실제 연결 대상 확인을 대신하지 않는다. 영문 본문에는 이런 표시 변환을 적용하지 않았다.
+
+H01에 적힌 PDF 전체 독해·24페이지 렌더·외부 자료 확인·다음 Scene 도입부 독해를 이번 H02 발행 때 다시 수행했다고 주장하지 않는다. 이번에는 수신 H01과 그 영문 전체, 실제 첨부된 직전 Scene의 H02, 로컬 생성 결과를 확인했다. 원래 H01 파일이나 원천 PDF에 새 접근을 하지 않은 것은 확인 범위의 한계이며, 해당 자료가 영구히 접근 불가능하다는 의미가 아니다.
+
+현재 승인은 미측정 도달시각을 복원하지 않는 처리, 제어 지연의 측정 구간 구분, 과학적 비검출과 지출 중단의 구분, 미확정 검출 기준·열적 허용치를 후속 장면에 남기는 D1 문안을 포함한다. 실제 장비·제조납기·검출력·연구비 계약의 검증 완료가 아니다. The Sealed Kilometer나 다른 Scene을 함께 수정하는 권한도 아니다.
+
+원고의 내용·문체·인물·과학적 해석은 사용자와 편집 대화에서 결정한다. 기술 담당자는 승인된 본문을 정확히 저장·표시·버전관리하고 최종 수행작업 결과보고서를 제출한다. 기술 반영 과정에서 임의로 교정·축약·보완하지 않는다. 원본 DRAFT와 이전 승인본은 덮어쓰지 않는다.
+
+1. 편집 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+Act: ACT 2: THE IMPOSSIBLE INVESTMENT
+Chapter: Chapter 1 — The Predator of Logistics
+Scene: Scene 2 — Apocalypse and Latency
+문안 ID: A2-CH1-SC2-RESTART-D1
+전달서 ID: HANDOFF\_H01
+
+이번 D1 첫 문장:
+At 08:00 the next morning, Marcus Vance wrote one word on the conference-room wall.
+
+이번 D1 마지막 문장:
+And somewhere beneath that discipline, deeper and less respectable, another part of him was already calculating what came after success.
+
+직전 Scene:
+ACT 2 / Chapter 1 / Scene 1 — The Man Who Owns Delay
+현행 대조 파일: A2-CH1-SC1-RESTART-D1\_APPROVED\_COPY\_ALL.txt / H02
+직전 승인 마지막 문장: The sample held the page flat.
+직전 승인본이 다음 날 08:00 회의를 예고하므로 이번 Scene은 08:00 the next morning에서 시작한다.
+
+직후 Scene:
+ACT 2 / Chapter 2 — The Optical Delay Line / Scene 1 — The Sealed Kilometer
+역사적 다음 첫 문장: The kilometer of glass arrived looking disappointingly small.
+이번에는 다음 Scene의 도입부(인쇄 p515–521)만 대조했다. 다음 Scene 전체의 새 편집·승인·구현을 수행하지 않았다. 이후 The Phase Fold, Test Fourteen 등은 이번 본문 범위가 아니다.
+
+기술 식별자 상태:
+
+- 프로젝트 배경: khanyong\_projects / iklsghevdtqqkjuaympc — 기존 사용자 보고의 프로젝트 정보이며 이번 조회로 재확인하지 않음.
+- 작업본 배경: B1\_v1.1\_STRUCT\_DRAFT — 기존 작업본 명칭을 승계하며 현재 DB 상태를 확인하지 않음.
+- 실제 관계형 Scene UUID·Chapter UUID·Reader document/Scene ID·JSON 경로·현재 포함 매핑 수·현재 원문 해시: NOT QUERIED.
+- 내부 act/ch 인덱스나 배열 위치를 사용자용 제목에서 추정하지 않는다. ACT 1의 이전 Scene ID·SQL을 이번에 재사용하지 않는다.
+
+2. 직접 사용한 원천과 독해 전사 기록
+
+2.1 역사적 본문 원천
+문서명: The Resonance of Space20260828\_1559.pdf
+실제 로컬 사본명: The Resonance of Space20260828\_1559(1).pdf
+전체 PDF: 2,058,930 bytes / 1,487 pages
+전체 PDF SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b
+대상 범위: 인쇄 p492–515 / PDF viewer 1-based pages 493–516.
+시작 경계: [Scene 2: Apocalypse and Latency] 다음 첫 문장.
+종료 경계: Chapter 2: The Optical Delay Line / [Scene 1: The Sealed Kilometer] 직전.
+대상 본문 전체를 텍스트로 읽었고 해당 페이지들을 렌더링한 네 묶음의 이미지에서도 조판·경계를 확인했다. OCR은 사용하지 않았다. 다른 “최종조합본-15.txt” 계열의 옛 전개를 이번 원천 대신 섞지 않았다.
+
+2.2 독해용 전사와 단어 수
+PDF 추출 블록: 699개. 이는 PDF 텍스트 상자 수이며 현재 DB Unit·문단 수가 아니다.
+추출 블록 내부 줄을 공백으로 연결한 처리 전 독해본: 3,203 공백 토큰 / 24,016 bytes.
+처리 전 독해본 SHA-256: 67687405f11793652ff2c6d7580b96c475598e7366ec19da9a25706c9e201ea7
+분철·합자 전사 후 독해 비교본: 3,195단어 / 23,998 bytes.
+전사 후 독해 비교본 SHA-256: 7c93ada3839316cb97104543711e8e51b0f6a49e1e273a220c51381800e9cac0
+
+다음 처리는 독해용 새 추출본에만 적용했다. 원본 PDF·현행 DB·직전 승인본의 바이트 정규화가 아니다.
+
+- 인쇄 p493: closed-[조판 줄바꿈]loop → closed-loop / 1곳 / preserve lexical compound
+- 인쇄 p494: ﬀ → ff / 1곳 / ligature reading transcription
+- 인쇄 p495: ﬀ → ff / 1곳 / ligature reading transcription
+- 인쇄 p495: rep-[조판 줄바꿈]resent → represent / 1곳 / remove discretionary hyphen
+- 인쇄 p498: Kilometer-[조판 줄바꿈]scale → Kilometer-scale / 1곳 / preserve lexical compound
+- 인쇄 p498: cryo-[조판 줄바꿈]genic → cryogenic / 1곳 / remove discretionary hyphen
+- 인쇄 p498: ﬀ → ff / 1곳 / ligature reading transcription
+- 인쇄 p504: ex-[조판 줄바꿈]pansion → expansion / 1곳 / remove discretionary hyphen
+- 인쇄 p504: timing-[조판 줄바꿈]reference → timing-reference / 1곳 / preserve lexical compound
+- 인쇄 p510: ﬀ → ff / 1곳 / ligature reading transcription
+- 인쇄 p511: ﬀ → ff / 1곳 / ligature reading transcription
+- 인쇄 p512: reser-[조판 줄바꿈]vations → reservations / 1곳 / remove discretionary hyphen
+- 인쇄 p515: impor-[조판 줄바꿈]tant → important / 1곳 / remove discretionary hyphen
+
+분철 접합 8곳 중 3곳은 실제 합성어의 하이픈을 유지하고, 5곳은 조판상 분철 하이픈을 제거했다. 합자 ﬀ 5곳을 ff로 전사했다. 본문 안의 조판 줄바꿈은 공백으로 연결하고, PDF 블록 사이는 빈 줄로 유지했다. 이 비교본의 3,195단어를 현재 DB 원문의 단어 수라고 부르지 않는다. 실제 DB 원문·원문 해시·신규 Version 수는 향후 별도 대상 조회가 필요하다.
+
+2.3 직전 승인본 대조
+실제 파일: /mnt/data/approved\_act2\_ch1\_sc1\_20260912/A2-CH1-SC1-RESTART-D1\_APPROVED\_COPY\_ALL.txt
+전체 파일: 66,386 bytes
+전체 파일 SHA-256: d31bea68b68a276bd6acd83274b52a494a2c57ac568ee7461cdf8170ae8cf04c
+본문: 3,610단어 / 317개 블록 / 23,123 bytes
+본문 SHA-256: addabfaf2a895d03cd9f9b6d3867db6cc53a09f06c4e4ebd6a2e209c5ab82e36
+마커 사이 영문 전체를 읽어 회의 예고, 수정된 일정, 50 kHz 지연의 endpoint, 미측정 도달시간, 60 ps의 지위를 확인했다. 새 본문을 작성하기 위해 이 승인 파일을 덮어쓰지 않았다.
+
+2.4 다음 Scene 도입부 대조
+직후 The Sealed Kilometer의 인쇄 p515–521 도입부를 읽었다. 06:43의 밀폐된 1km 조립체 이동, 온도 평균과 구배, 후속 20 ps threshold 논의와 환경·참조 오차 배분을 확인했다. 이번 Scene에 그 수치나 성공을 선행 삽입하지 않았다. 이 도입부의 검토와 이후 장면 전체 검증을 혼동하지 않는다.
+원본 PDF 해시는 제2.1절과 같다. 작업용 next-opening 전사의 SHA-256: 8974810f5121412f2a733084ecca0f88f6e33452bfb40a23d87284faa7211fc6.
+
+3. 원문 사건 구조와 보존 결정
+
+원문 사건 순서는 유지한다.
+08:00 APOCALYPSE 표제와 Ian의 거부 → 관측/모형/미확립 구분 → 극단적 피해 가능성·도달시간 질문 → 산업 일정·두 조달 목록 → 제어 지연과 제조 지연의 비교 → 기다림의 가치와 비용 → 초기 실험의 의미 → 6개월 의사결정 gate → 실패에 따른 지출 중단과 이해관계 → 광학팀의 열적 요구조건 → 11:26 phase-one 지원 승인 → Vance의 투자자 앞 진술 경고 → 세 latency 정의와 밀폐되는 1km 광섬유.
+
+유지한 구체적 설정:
+
+- Ian·Sarah·Aris·Marcus Vance 네 사람의 전문 역할.
+- 08:00 시작, 11:26 회의 종료. 원문 HH:mm 시각 두 종류 모두 유지.
+- 프로젝트 TODAY, +6, +18, +36, +60 MONTHS 및 여덟 개발 축.
+- 첫 조달 목록의 7개 행동, 덜 되돌리기 쉬운 두 번째 목록의 6개 행동.
+- 저전류/광학 실험, local control, 두 conductor-development paths, cryogenic test capacity, 별도 metrology chain, supplier qualification의 6개월 phase-one 지원 범위.
+- 공장·궤도 프로그램·행성 방어망은 이번에 승인하지 않는 작중 결정.
+- 검출 기준을 뒤늦게 낮추어 옛 실패를 성공으로 바꾸지 않는 규칙.
+- 고장시험·반복 펄스·별도 측정 chain이 gate에 필요하다는 내용. 아직 완료 결과가 아님.
+- 60 ps는 interesting scale, 최초 실험의 실제 성능·결과·보장된 예측이 아님.
+- 정량적 투자금액을 새로 만들지 않음. 실제 제조사 납기·계약조건·재무모형을 검증한 것도 아님.
+
+소설 안의 phase-one 지원 승인은 사건이다. 이 전달서가 실제 사이트 반영·투자·연구를 승인하는 것은 아니다.
+
+4. 실질 변경 기록 — 단순 압축과 구분
+
+4.1 카운트다운의 재등장 방지
+원문: 약 3.02 ly, 0.23c, 현재부터 약 9.5년 및 약 ±1년을 회의에서 다시 제시한다.
+D1: 약 3광년은 기하학적 해석 아래의 척도, 약 0.23c는 조건부 pattern-speed scale로 유지한다. 현재부터 9.5년·±1년을 정당한 마감일로 복원하지 않는다. launch history, path, front-speed law가 아직 확립되지 않았음을 대화로 쓴다.
+근거: 앞선 승인 장면에서 수신 시각·발원 시각·현재 시각, pattern speed와 actual front speed를 구분한 편집 합의. 새로운 발원일·도달일·단일 위협 확률은 만들지 않았다.
+원문에서 실제로 제시된 카운트다운을 완화하는 편집이며, 같은 주장을 단순히 다른 문체로 바꾼 것이라고 표시하지 않는다. 조달 필요성 자체는 유지한다.
+
+4.2 관측과 해석의 표제
+원문은 발산 감소를 그대로 observed라 답하고, 공통 구조의 여러 증거를 짧게 묶는다.
+D1은 실제 기록된 optical/timing response와 finite residual을 먼저 쓰며, 무한대 자체가 검출된 것이 아니라고 구분한다. derived transport structure·mode ratios에는 모형 가정을 남기고 PTA가 별도의 공간 loop를 제공하지 않음을 명시한다.
+OBSERVED / MODEL-INFERRED / UNKNOWN의 세 표제는 유지한다. 새 관측·새 p-value·통계적 합의 확률·MSV 증명을 추가하지 않았다.
+
+4.3 잘못됐을 때의 손실과 되돌릴 수 있는 구매
+원문의 IF WRONG / MONEY LOST는 보존하지만 Sarah가 unsafe experiment의 인명 위험을 지적한다. Vance는 안전을 정보 구매의 허용 가능한 비용으로 취급하지 않고 gate 제약으로 둔다. 이 교환은 새 보완이다.
+REVERSIBLE의 7개 행동을 삭제하지 않고, Ian의 반론 뒤 표제를 REUSABLE CAPACITY / LIMITED COMMITMENT로 수정한다. 다른 사업에 쓸 수 있는 설비와 원금을 돌려받는 거래는 다르다. 비용·exit terms가 필요하다는 말도 새 보완이다.
+새 환불 계약·재판매 가격·낭비가 0이라는 가정을 만들지 않았다. 두 번째 LESS REVERSIBLE 목록은 그대로다. 이는 Vance의 작중 의사결정 방식의 정교화이지 일반적인 최적 투자전략 인증이 아니다.
+
+4.4 제어 지연의 경계
+원문의 50 kHz, 20 μs sample period, 약 18 μs bench path, 약 38 μs 합산을 유지한다.
+직전 H02에 따라 sampled input→drive command를 bench의 비교 구간으로 쓴다. 사건이 sample 직후이면 거의 한 주기를 더 기다릴 수 있다. 합산 약 38 μs는 전체 기계의 검증된 worst-case bound가 아니다.
+측정 구간 밖의 sensor/filter/ADC/output 경로가 있으면 별도 지연이며, power stage·current rise·useful field response를 명령 도착과 같게 쓰지 않는다. 실제 ADC·필터·코일 rise time·jitter 수치는 제공되지 않았고 새 값을 넣지 않았다. 이 endpoint 명확화는 편집 제안이다.
+산업 지연과 control latency는 비유적으로 연결되지만 같은 전달함수나 동일한 최적제어 문제로 선언하지 않는다.
+
+4.5 비검출, 반증, 중단의 구분
+원문은 propagation-delay anomaly를 찾지 못하면 현재 local cancellation architecture가 일반화되지 않는다고 강하게 말한다.
+D1은 먼저 특정 구현이 주장하는 반응에 충분히 민감했는지 확인해야 한다고 쓴다. 검출 가능한 최소 예측이 없다면 비검출로 이론 전체를 배제했다고 할 수 없다. 그 경우에도 합의된 지원·확대 gate는 실패할 수 있다.
+핵심 새 문장: We need a scientific conclusion and a spending decision. They don't have to be the same sentence.
+낮은 결과를 본 뒤 예측을 바꾸려면 새 실험이며, 옛 결과를 다시 성공이라고 이름 붙이지 않는다. 이 규칙은 원문에서 승계했다.
+이 변화는 재현성이 없는 주장을 무한정 지원하자는 뜻이 아니다. 제한된 지출을 중단하는 결정과 측정으로 배제한 과학적 범위를 각각 보고하자는 편집이다.
+
+4.6 6개월 gate의 주장 강도
+원문의 reproducible geometric response는 specified observable의 reproducible response로, blind artifact exclusion은 masked artifact tests with a declared uncertainty budget로 제안한다. 효과를 찾았다는 사실만으로 원인을 기하학이라고 확정하지 않는다.
+controlled cancellation은 declared local observable에서 measured conditions 아래 수행해야 하는 목표로 보존한다. 제어가 readout만 바꾸는 것은 아닌지 검증하자는 짧은 대화를 추가한다.
+credible path는 한 conductor/cooling route의 반복시험과 next load case를 방어할 수 있다는 뜻이지 더 큰 장치를 이미 검증했다는 뜻이 아니다.
+pulse count·수치 threshold·fault profile·안전 여유·공유 calibration이 아직 정해지지 않았음을 명시한다. 회의 표제가 완성된 사전등록 protocol, 독립 실험 성공, scale-up 승인으로 바뀌지 않는다.
+
+4.7 심사의 독립성과 이해관계
+제조예약 소유팀과 science gate 승인팀을 분리하는 원문 원칙을 유지한다. Sterling·Kovacs·Marovic는 기존 결과에 관여했으므로 이름만 적었다고 완전히 독립된 심사가 되지는 않는다. 역할 공개와 추가 reviewer 요구를 새로 쓴다.
+새 인물 이름이나 실제 위원 선임, 독립 기관의 승인 성과는 만들지 않았다. 같은 회사의 별도 chain도 공통 보정을 검사해야 한다.
+
+4.8 60 ps와 열적 허용치
+원문 60 ps와 interesting, not predicted 구분을 유지한다. 원문의 “target보다 한 자릿수 낮게”를 보편적 충분조건으로 인증하지 않고, 미리 정의할 detection/acceptance criterion과 측정된 불확실성 예산 아래에 환경 잔차를 놓는 목표로 쓴다.
+D1에서는 최종 numerical threshold와 thermal envelope를 아직 입력하지 않는다. 다음 장면의 20 ps, 평균 4mK, 구배 2mK, artifact allocation 수치를 여기서 미리 확정하지 않았다.
+이 변경은 시험 성공을 지연시키려는 임의 장애가 아니라, 다음 Scene이 실제로 정해야 할 항목을 남기는 것이다. 초과 신호나 실제 geometry-control 성공은 없다.
+
+4.9 지원 승인과 계약 규모
+11:26의 작중 phase-one 승인은 유지한다. 6개월은 검토시점이며 무제한 지출의 허가가 아니다. 원문에 없는 투자금액·확정 계약·지출 한도를 수치로 발명하지 않았다. 승인 scope는 앞의 여섯 작업 범주이고, factory/orbit/shield는 제외한다.
+프로젝트 표의 18개월은 직전 H02의 12→18개월 정정과 연결하고, 뒤 일정의 dependencies는 재검토할 것으로 둔다. 실제 공정 일정의 최적성이나 견적을 검증하지 않았다.
+
+4.10 인물과 동작 — 이번에 새로 쓴 부분
+
+- 도달일을 말하면 회의가 쉬워지지만 그 날짜가 모든 일정의 잘못된 출발점이 된다고 Ian이 생각하는 내면.
+- metrology 구매와 furnace 예약을 분리하자고 표시하고 Vance가 선을 긋는 행동. 새 계약 성립이 아님.
+- Aris가 아래층으로 갔다가 thermal question을 가지고 돌아오는 짧은 동선.
+- Ian이 전날의 clamp sketch를 열어 아직 답하지 않은 load case를 떠올림.
+- 중단 규칙이 자기 계산뿐 아니라 다른 사람이 시작한 일을 멈추게 한다는 내면.
+- 자기가 말한 원칙을 Vance에게도 나중에 확인할 수 있도록 기록하는 행동.
+- 기다리는 다른 팀을 보고 Vance가 일정표를 닫는 장면. 원문 “다른 팀이 회의실을 사용해야 한다”를 시각화.
+- 돈이 승인되어도 protocol의 빈칸은 남되, 함께 채울 사람이 생긴다는 내면.
+- 자신을 미리 알리지 않고 시험한 Vance에게 호감만 느끼지는 않는 Ian의 동작.
+  위 사항은 역사적 원문의 잃어버린 문장을 복원한 것이 아니라 이번 문학적 보완이다. 과거 source evidence로 취급하지 않는다.
+
+4.11 결말과 반복 압축
+원문의 짧은 Yes/Good/Unknown 확인 문답은 같은 결론을 반복하는 곳을 압축했다. 네 전문 역할과 반론이 실제로 계획을 바꾸는 순간은 남겼다.
+원문의 “For the first time since Geneva”는 앞선 승인 장면들에서 이미 실패를 보존하는 선택을 여러 번 했으므로 덜어냈다. 처음으로 과학적 겸손을 배운 인물로 되돌리지 않는다.
+마지막 문장은 원문 그대로 유지한다. Ian은 실험에 실패할 권리를 주지만 성공 뒤의 계획을 상상하는 욕구도 남는다. 확실성에 대한 욕구의 최종 극복을 여기서 완료하지 않는다.
+
+5. 보존한 핵심 문구와 표시
+
+아래 14개는 이번 Scene에서 직접 골라 대조한 원문 핵심 문구다. 전 작품의 모든 protected-lines 데이터베이스를 조회했다는 뜻은 아니다. 원문 곡선 따옴표·합자·조판 줄바꿈과 새 D1의 문장 경계는 구분했다. 문구 확인을 위한 독해 비교만 사용했으며 DB 적용에서 따옴표 정규화를 허용하지 않는다.
+
+1. Because uncertainty is cheaper than false precision.
+2. Because they prevent sunk cost from becoming theology.
+3. You can't refinance time.
+4. Vance was not buying Ian's conclusion.
+5. He was buying time against it.
+6. If I cannot kill a program because I spent money on it, I shouldn't run programs.
+7. If you ever become more certain in front of investors than you are in front of Sarah, I stop funding you.
+8. If you tell the scientists 'unknown' and tell the capital committee 'probable,' you're done.
+9. Physics latency: time required for evidence to reduce uncertainty.
+10. Control latency: time required for a machine to detect and respond.
+11. Industrial latency: time required for society to create the machine.
+12. Waiting is also a control decision.
+13. But acting early does not make the model more true.
+14. And somewhere beneath that discipline, deeper and less respectable, another part of him was already calculating what came after success.
+
+원문 행위 목록 7개와 6개, project milestones 다섯 개, 개발 분야 여덟 개는 단어 순서를 유지했다. REVERSIBLE은 새 이름으로 바로 덮어쓰지 않고 기존 이름을 보고 반박한 뒤 수정하는 사건으로 남겼다.
+대문자 표제의 중복 OBSERVED / MODEL-INFERRED / UNKNOWN은 회의 초반과 마지막 노트에 각각 존재하며 중복 데이터 오류가 아니다.
+
+6. 남은 과학적·연속성 과제
+
+- 이 D1에 실험 원자료·실행 코드·합성 회수 결과·검출력 계산·측정 공분산·실제 부품 납기는 제공되어 있지 않다. 원문의 허구적 성과/계획을 유지했으며 새 실험을 실행해 입증하지 않았다.
+- 공통 기원, 실재하는 inward front, Earth intercept, 정확한 onset, 행성 보호 기술은 확립되지 않는다. 계산이 틀릴 수 있다고 해서 위험 가능성 자체를 지워 버리지도 않는다.
+- control law가 외부 조건과 이력이 달라도 동일하게 작동한다는 일반화는 없다. 초기 광학계 시험과 고자장 장치 qualification은 서로 다른 순서·장비 의존성을 가진다.
+- sample period 20 μs와 약 18 μs의 현재 bench endpoint는 후속 구현에서 측정 기준점을 확인해야 한다. 실제 field settling이나 안전하게 정지할 시간으로 자동 사용하지 않는다.
+- threshold·thermal budget·cycle count·fault cases·second chain의 공유참조 범위를 후속 The Sealed Kilometer에서 구체화해야 한다. 원문의 후속 20 ps를 60 ps의 3분의 1이라는 이유만으로 정당화하거나 3-sigma로 바꾸지 않는다. uncertainty budget과 오검출/비검출 위험, operational trigger와 scientific inference는 별도로 검토한다.
+- 후속 도입부의 “Yesterday it was fine”와 provisional temperature tolerance가 가리키는 값을 현재 Scene의 미확정 envelope와 대조해야 한다. 이번에 다음 문장을 수정하거나 수치를 자동 교정하지 않았다.
+- 밀폐 조립체가 이번에 닫히는 사건과 다음 06:43에 test bay로 옮기는 사건은 구분한다. 이번 D1은 최종 계측 위치에 이미 설치·안정화 완료됐다는 문장을 쓰지 않았다. 실험 시작·phase fold 성공은 다음 장면 몫이다.
+- 처음 광학효과가 나오는 후속 장면이 6개월 gate의 모든 조건을 자동 통과했다고 말하는지 점검해야 한다. 반복 운용·취약조건 shutdown·conductor readiness·controlled cancellation이 각각 아직 남을 수 있다.
+- 6개월은 지원 검토시점이며 천문 도달시점이 아니다. 현재로부터 9.5/9.6년 또는 ±1년을 후속 대화에서 관측값으로 복원하지 않는다.
+- Vance가 틀렸을 때 program을 종료하겠다고 말하는 것과 실제로 불리한 결과 앞에서 그 약속을 지키는 것은 다르다. 후속 conflict를 없애지 않는다.
+- The Sealed Kilometer 이후의 실험 횟수·성공 출력·Test Fourteen·궤도 node·행성 계획은 이번에 앞당기지 않았다.
+
+7. 제한적으로 참고한 외부 자료
+
+이 자료들은 새 수치나 이야기의 누락 사건을 대신하지 않는다. 일반적인 기술 구분을 확인하기 위한 1차 자료이며, 소설 속 실험·장비·과학적 가설을 검증한 것은 아니다. 확인 기준일은 2026-09-12이다. 본문에 학술 인용이나 외부 문장을 삽입하지 않았다.
+
+R1. NIST/SEMATECH e-Handbook, 7.1.3, What are statistical tests?
+[https://www.itl.nist.gov/div898/handbook/prc/section1/prc13.htm](https://www.itl.nist.gov/div898/handbook/prc/section1/prc13.htm)
+사용 범위: 비기각/비검출이 검정력과 데이터 한계에 달릴 수 있다는 일반 구분. 연구비의 종료 결정을 통계적 반증으로 바꾸지 않기 위한 참고. 이 문서로 소설의 검출력을 계산하지 않았다.
+
+R2. NIST/SEMATECH e-Handbook, 7.1.3.1, Critical values and p values.
+[https://www.itl.nist.gov/div898/handbook/prc/section1/prc131.htm](https://www.itl.nist.gov/div898/handbook/prc/section1/prc131.htm)
+사용 범위: 판정 기준의 사전 선택과 검정량·위험의 관계. 60 ps가 저절로 threshold나 sigma를 정해 주지 않는다는 편집 판단의 일반 참고. 새 p-value·유의수준을 본문에 넣지 않았다.
+
+R3. Jens Sorensen, Analog Devices, Sigma Delta Conversion Used for Motor Control (2015).
+[https://www.analog.com/en/resources/technical-articles/sigma-delta-conversion-used-for-motor-control.html](https://www.analog.com/en/resources/technical-articles/sigma-delta-conversion-used-for-motor-control.html)
+사용 범위: 샘플/갱신 주파수와 필터 group delay·제어 실행 경로가 같은 숫자가 아니라는 일반 기술 구분. 이 논문의 ADC·motor·필터 모델을 소설 장치라고 간주하지 않았다. 실제 18 μs 검증의 출처가 아니다.
+
+R4. NIST, A Measurement of Propagation Delay (2007).
+[https://www.nist.gov/publications/measurement-propagation-delay](https://www.nist.gov/publications/measurement-propagation-delay)
+사용 범위: 광섬유 지연을 실제 측정하고 불확실성을 보고해야 한다는 metrology 맥락. 해당 연구의 길이·오차·결과를 소설에 가져오지 않았다. 이번 Scene에 새로운 fiber delay 측정값은 없다.
+
+R5. Hollow-core fibres for temperature-insensitive fibre optics and its demonstration in an Optoelectronic oscillator (연구 논문).
+[https://pmc.ncbi.nlm.nih.gov/articles/PMC6302091/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6302091/)
+사용 범위: 전파시간의 온도 의존성이 길이와 굴절률에 관련된다는 일반 설명의 교차 확인. 원문의 상용 단일모드 유리를 hollow-core fiber로 교체하지 않았으며, 논문의 수치를 이번 허용치에 대입하지 않았다.
+
+8. D1 영문 본문 검증 기준
+
+문안 ID: A2-CH1-SC2-RESTART-D1
+영문 본문 bytes: 17,226
+공백 구분 단어 수: 2,627
+전체 공백 토큰: 2,627
+콘텐츠 블록: 242개
+산문·대화·표시·계획 블록: 242개
+독립 수식: 0개
+대문자 독립 표제: 31개
+인코딩: UTF-8, BOM 없음
+개행: LF
+블록 경계: LF LF
+본문 끝: LF 1개
+문자형 역슬래시-n 문단 구분자: 없음
+본문 SHA-256: 31ef02bab5df8f4ad37c745dc4a8ff90b1eef9d27f0b5df3fb0ff9be54eb9b09
+
+비교 기준 3,195 → 2,627단어, 568단어 감소(17.78%). 이는 독해 전사본 대비 편집 통계다. 현재 DB 단어 집계 감소량이 아니다.
+
+대문자 표제의 1-based 블록 위치:
+002 | APOCALYPSE
+008 | CONDITIONAL NONLINEAR GEOMETRIC HAZARD
+013 | OBSERVED
+014 | MODEL-INFERRED
+015 | UNKNOWN
+035 | IF WRONG
+036 | MONEY LOST
+040 | IF RIGHT
+047 | CONSEQUENCE POTENTIALLY EXTREME
+048 | MAGNITUDE UNRESOLVED
+052 | TODAY
+053 | +6 MONTHS
+054 | +18 MONTHS
+055 | +36 MONTHS
+056 | +60 MONTHS
+058 | PHYSICS VALIDATION
+059 | CONDUCTOR QUALIFICATION
+060 | CRYOGENICS
+061 | POWER ELECTRONICS
+062 | CONTROL ARCHITECTURE
+063 | TOOLING
+064 | SECOND-SOURCE DEVELOPMENT
+065 | MANUFACTURING SCALE
+083 | REUSABLE CAPACITY / LIMITED COMMITMENT
+086 | LESS REVERSIBLE
+139 | DECISION GATE ONE
+140 | REQUIRED BY GATE
+228 | OBSERVED
+229 | MODEL-INFERRED
+230 | UNKNOWN
+232 | LATENCY
+
+본문의 문자열·순서·문단 경계는 위 전체 SHA-256과 블록 배열로 대조한다. source 단어 수나 UI의 Chapter 전체 카운터에 맞춰 영문을 다시 교정하지 않는다. 242개 블록을 신규 Version 242개 생성 지시로 해석하지 않는다.
+전달서 전체 해시는 본문 해시와 다르다. 자체 파일 해시를 파일 내부에 자기참조 방식으로 삽입하지 않는다.
+
+9. 승인된 저장·버전관리·실행 규칙 — 현재 발효
+
+아래 규칙은 제0절의 승인과 함께 현재 효력이 있다. 대상 Scene의 본문 저장과 그에 필요한 보존·검증에만 적용한다. 원고 전반·코드·권한·스키마를 변경하는 포괄적 승인이 아니다. 이번 전달서에는 실제 대상 UUID를 추정한 SQL이나 실행용 apply.sql을 포함하지 않았다.
+
+9.1 대상 확인과 사전조건
+
+- 현재 연결 프로젝트가 khanyong_projects / iklsghevdtqqkjuaympc인지 확인한다. 작업본은 B1_v1.1_STRUCT_DRAFT다. 이름뿐 아니라 실제 프로젝트·Snapshot 식별자와 현재 상태를 대조한다. 배경 참조를 이번 원격 실측으로 간주하지 않는다.
+- 대상은 The Resonance of Space: Architects of Spacetime — English / Book I / ACT 2: THE IMPOSSIBLE INVESTMENT / Chapter 1 — The Predator of Logistics / Scene 2 — Apocalypse and Latency다. 실제 부모 계층·제목·관계형 Scene UUID·Chapter UUID·Reader document와 Scene ID·JSON 경로·현행 전체 본문·앞뒤 경계를 읽기 전용으로 확인한다.
+- 직전은 The Man Who Owns Delay이며 승인 마지막 문장은 The sample held the page flat.이다. 직후는 Chapter 2 — The Optical Delay Line / Scene 1 — The Sealed Kilometer이며 역사적 도입은 The kilometer of glass arrived looking disappointingly small.이다. 다음 Scene의 현행 저장 내용이 역사적 참조와 다르면 실제 승인 이력으로 설명한다. 역사적 문장에 맞춰 자동 복구하지 않는다.
+- 내부 Act 번호·ch 인덱스·배열 위치·UUID를 사용자용 제목만으로 추정하지 않는다. ACT 1 또는 직전 Scene의 ID·Reader 경로·apply.sql을 대상값으로 재사용하지 않는다.
+- 작업본과 Reader의 현재 포함 본문을 각각 실제 저장 구조에 따라 재구성하고, 방법·정렬 기준·범위·bytes·블록 수·단어 수·SHA-256을 따로 기록한다. H01의 PDF 추출본 해시, 3,195단어, 699개 PDF 블록은 DB 사전조건이 아니다.
+- 현재 Scene의 기존 승인본·결과보고서와 비교한다. 제목·계층·본문·이력의 설명되지 않는 차이, 이후 개정, 불명확한 적용 상태가 있으면 덮어쓰지 않는다. 역사적 Canon 차이는 실제 Version과 승인 이력으로만 설명하며 자동 find/replace로 해결하지 않는다.
+- 같은 D1 본문이 작업본과 Reader 양쪽에 이미 정확히 저장됐으면 중복 Version·lineage·checkpoint를 생성하지 않는다. 새 쓰기 없이 독립 재조회와 필요한 기술 표시 확인을 수행하고 “기존 반영 확인”으로 보고한다. 한쪽만 반영됐거나 부분 적용·혼합 버전이면 부분 상태를 먼저 보고하고 임의의 일괄 덮어쓰기나 과거 복원을 하지 않는다.
+- 이전 H02와 이번 재작성 H02의 본문이 같아도 전체 전달서 해시는 다를 수 있다. 전달서 차이만으로 D2나 신규 본문 Version을 만들지 않는다. 본문 또는 승인 범위에 설명되지 않는 충돌이 있으면 구체적으로 보고한다.
+
+9.2 기존본 보존과 기술적 계보
+
+- 변경 전 작업본 매핑과 Reader Scene 전체 JSON을 각각 실제 preimage 그대로 보존한다. 서로 다른 두 계층의 원문을 한쪽 내용으로 통일한 뒤 보존하지 않는다. 기존 Version·lineage·잠긴 Snapshot·baseline·publicationHistory를 소급 수정하거나 삭제하지 않는다.
+- 현행 승인 절차에 필요한 대상 범위의 audit checkpoint 및 이전 Reader Scene 전체 JSON 보존을 허용한다. 실제 보존 범위·식별자를 기록하고 매핑 checkpoint를 전체 시스템·DB 백업 또는 다른 테이블 복제로 과장하지 않는다. 보존용 checkpoint의 잠금과 현행 Scene·작업 Snapshot 자동 잠금을 구분한다.
+- 승인 본문은 242개 콘텐츠 블록이다. 문단 경계와 순서를 그대로 유지한다. 짧은 발화의 문자열 일치만으로 다른 위치의 Unit을 가져오지 않는다. 문맥·위치가 정확히 일치하는 기존 Version만 재사용하며 변경된 블록에 필요한 Version만 추가한다. 242개 블록을 신규 Version 242개 생성 지시로 해석하지 않는다.
+- rewrite·merge·move 등 계보의 부모와 관계는 대상 Scene 내부의 실제 문맥과 대조한다. 기술적 위치 대체·병합 이력과 문학적 직접 유래를 구분한다. 저장 편의를 이유로 승인 문단을 합치거나 쪼개지 않는다.
+- 제외 매핑과 원 Version을 삭제하거나 덮어쓰지 않는다. 위치 보존·충돌 회피는 현행 저장 구조를 확인한 뒤 적용한다. 새 Unit이나 예외 처리가 필요하면 이유와 범위를 기록하며 스키마 변경으로 임의 해결하지 않는다.
+- Act·Chapter·Scene 제목, 에피그래프, 소속, 순서, 다른 본문은 변경하지 않는다. 새로 발견한 제목 오류나 display bug는 별도 보고한다. 이번 payload를 수정하여 그 오류를 함께 고치지 않는다.
+
+9.3 실제 반영·적용 시험·마커 추출
+
+- 제12절의 독립 마커 사이에서 추출한 영문 바이트만 payload로 사용한다. source text→payload→실제 저장 블록→커밋 후 독립 readback을 모두 대조한다. 문서 제목·승인문·출처·검증 통계·마커를 소설 본문에 넣지 않는다.
+- UTF-8/BOM 없음/LF, 블록 사이 LF LF, 본문 끝 LF 1개를 유지한다. .strip()·Unicode 정규화·smart quote·dash·apostrophe·숫자·슬래시·공백 치환을 하지 않는다. 문자형 역슬래시-n을 문단 구분자로 저장하지 않는다. 본문에 수식이 없다는 이유로 다른 Scene의 수식·문장 교정 루틴을 적용하지 않는다.
+- 로컬 payload 생성에서 인용부호·역슬래시·달러 문자·템플릿 치환이 내용에 영향을 주는지 검사한다. 기술적 escape 처리는 최종 저장 바이트가 승인 본문과 같도록 할 뿐, 원고 문자를 바꿀 권한이 아니다.
+- 권한이 허용된 정상 저장 경로를 사용한다. 실제 trigger·함수·제약·외부 부수효과·권한을 먼저 확인한다. ROLLBACK이 외부 호출·메시지 등 모든 부수효과까지 취소한다고 가정하지 않는다. 범위 밖 부수효과나 안전한 시험 불가가 확인되면 실제 커밋 없이 차단 사유를 보고한다.
+- 실제 변경이 필요한 경우 현재 대상에 맞춘 사전조건, 제한된 잠금, timeout, 원자적 쓰기, 보존, 사후 검증을 설계한다. 부수효과 안전성을 확인한 제한적 ROLLBACK 적용 시험을 수행하고, 시험 종료 후 별도 읽기에서 사전 상태 유지를 확인한다. 검증한 동일 payload·사전조건으로 실제 COMMIT을 수행한다. 시험 뒤 사전조건이 달라졌으면 재확인 없이 커밋하지 않는다.
+- 작업본과 localhost가 실제로 읽는 기존 Reader를 검증된 동일 트랜잭션 범위에서 갱신한다. 현행 구조상 이 조건을 안전하게 충족할 수 없으면 한쪽만 적용하지 말고 그 제약을 보고한다. 로컬 TXT 생성 또는 관계형 작업본만 저장한 상태를 사이트 반영 완료로 보고하지 않는다.
+- payload 검증이나 시험 실패 시 실제 쓰기 여부를 먼저 확인하고 기술적 생성·저장 문제를 수정한다. 승인 영문을 고쳐 검증을 통과시키지 않는다. 과거의 apply.sql은 성공 기록이지 이번 실행 수단이 아니다.
+- 부수 범위는 대상 Scene의 실제 Version 연결·publication 메타데이터·필요한 보존 이력 및 현행 정의에 따른 작업본 word_count·manifest 집계 갱신에 한정한다. 원고 통계와 저장 집계의 차이를 보고하고 집계값을 맞추려고 본문을 바꾸지 않는다. canonical/current-release/primary-working 지정은 변경하지 않는다.
+
+9.4 커밋 후 독립 재조회와 localhost 기술 확인
+
+- 커밋과 분리된 새 읽기에서 작업본과 Reader의 실제 포함 블록을 순서대로 읽는다. LF LF로 연결하고 마지막 LF 1개를 붙인 전체 원문을 승인 본문과 바이트 단위로 비교한다. 첫·마지막 문장만으로 전체 동일성을 대신하지 않는다.
+- 승인 기준: 242블록 / 2,627단어·전체 공백 토큰 / 17,226 bytes / 독립 수식 0개 / 대문자 독립 표제 31개.
+- 승인 본문 SHA-256: 31ef02bab5df8f4ad37c745dc4a8ff90b1eef9d27f0b5df3fb0ff9be54eb9b09
+- 실제 Version ID·base_version_id·lineage 부모 순서와 관계·포함/제외 매핑·Reader 연결·보존된 실제 preimage를 검사한다. 대상 밖 작업 매핑, 같은 Reader 문서의 대상 밖 내용, 다른 Reader 문서, 기존 Version, 보존 대상 metadata의 확인 가능한 범위를 검증한다. 검증하지 않은 전역 이력 감사나 외부 검수를 PASS로 표시하지 않는다.
+- word_count·manifest는 현행 계산 정의를 유지하고 null-Version 처리·정렬·집계 범위를 기록한다. UI의 Chapter 전체 단어 수를 2,627에 맞추지 않는다. 2,627은 이번 Scene 본문의 공백 구분 토큰 수다.
+- 순서는 Supabase 반영 → 독립 재조회 → 기존 로그인 localhost 기술 표시 확인 → 사용자 최종 정독이다. 사용자 정독 전이라는 이유로 승인된 DB 반영을 보류하거나 동일 착수 승인을 반복 요구하지 않는다.
+- Reader 새로고침 후 실제 작품/Act/Chapter/Scene 제목과 앞뒤 경계를 확인한다. 첫 문장은 At 08:00 the next morning, Marcus Vance wrote one word on the conference-room wall.이다. 마지막 문장은 And somewhere beneath that discipline, deeper and less respectable, another part of him was already calculating what came after success.이다.
+- 08:00·11:26, 제8절의 31개 독립 대문자 표제와 1-based 위치, 다섯 milestones, 여덟 개발 축, 두 조달 목록의 7개·6개 항목, funding dialogue, 마지막 LATENCY 노트의 표시·문단 경계를 확인한다. 초반과 마지막의 OBSERVED / MODEL-INFERRED / UNKNOWN 반복은 승인된 구조다. REVERSIBLE에 대한 반론과 표제 수정 순서도 그대로 유지한다.
+- 마커·지시문·해설·문자형 문단 구분자가 본문에 노출되지 않는지 확인한다. [v1] 배지나 화면 카운터를 본문 해시·사용자 검수 완료의 증거로 사용하지 않는다.
+- 기존 로그인 세션을 사용하되 인증정보·쿠키 복사·새 토큰 발급·우회 경로 생성·공유 권한 확대를 자동 실행하지 않는다. 로그인 부재·브라우저 도구 문제만 발생하면 DB 성공과 분리해 화면 확인만 PARTIAL로 보고한다. 정확히 저장된 원고를 자동 복원하거나 중복 적용하지 않는다.
+- 기술 완료 상태는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”다. 사용자 최종 수용은 실제 사용자 확인으로만 갱신한다. 이미 최종 검수 완료 증적이 있다면 이번 재확인으로 상태를 대기로 되돌리지 않는다. 기술 확인·사용자 검수는 배포·외부 공개·Scene 잠금을 자동 승인하지 않는다.
+- 원격 Reader가 갱신되면 localhost에만 저장했다고 부르지 않는다. 외부 로그인·비로그인 화면/API를 별도 확인하지 않았다면 그 범위는 미검증으로 남긴다. 실행 SQL의 재실행이나 자동 복원은 허용하지 않는다.
+
+9.5 명시적 제외
+
+기술 담당자의 문안 편집, 제목·에피그래프·다른 Scene 변경, baseline/locked history 교체, 전체 recovery/exact import, 과거 적용 SQL 재실행, Gateway·P0·migration, migration 이력 repair, DB schema/ACL/RLS·role·credential 변경, 애플리케이션 코드 수정, Git commit/push/merge, deployment, 외부 공개·공유권한 확대, Notion 갱신, n8n·기타 외부 서비스 변경, Scene·작업 Snapshot 자동 잠금은 승인 범위 밖이다. 새 audit 보존본의 생성·보존을 현행 Scene 잠금이나 공개 release 지정으로 확대하지 않는다.
+
+9.6 최종 수행작업 결과보고서 — 필수 산출물
+
+다음 응답은 동일한 착수 여부 질문이 아니라 실제 수행·검증 결과 또는 실제 차단 사유를 담은 보고서다. 문안 ID A2-CH1-SC2-RESTART-D1 / APPROVED H02 및 Scene 제목 Apocalypse and Latency를 정확히 기재한다. 다른 Scene의 ID·시각·통계·체크포인트를 복사하지 않는다.
+
+보고서에는 실제 결과에 따라 다음 항목을 포함한다.
+
+A. 최종 상태와 수행 유형
+실제 신규 반영 / 기존 동일 본문 읽기 전용 재확인 / 부분 상태 발견 / 차단 중 해당 사실을 구분한다. 기술 DB 반영, 독립 재조회, localhost 기술 확인, 사용자 최종 검수를 각각 표시한다. 미확인·미수행·실패·차단을 서로 다른 상태로 기록한다.
+
+B. 승인 근거와 실제 대상
+실제 사용한 H02 전체 파일 해시와 본문 해시, 이전 H02 존재 여부와 비교 결과, 프로젝트·Snapshot·Scene·Chapter UUID, Reader document·Scene ID·JSON 경로, 대상 식별 근거와 앞뒤 경계를 기록한다. 이번 문서에 미기재된 식별자를 추정하지 않는다.
+
+C. 실행 시각과 보존
+사전 조회·시험·실제 적용·독립 재조회·화면 확인의 실제 시각과 시간대를 기록한다. 트랜잭션 시작 시각을 정확한 커밋 완료 시각으로 부르지 않는다. 작업본과 Reader 각각의 사전 해시·preimage·보존 식별자·보존 범위를 기록한다.
+
+D. 저장 변화와 독립 검증
+포함/제외 매핑, 재사용·신규 Version, 신규 Unit, lineage, checkpoint, Reader 이력 변화의 실제 개수를 보고한다. 작업본과 Reader 각각의 사후 242블록·2,627단어·17,226 bytes·본문 SHA-256 및 전체 바이트 비교 결과를 기재한다. 기존 동일 본문 재확인이면 새 쓰기와 중복 생성 0개 여부를 실제 측정 결과로 보고한다.
+
+E. 대상 밖 보존·통계·화면
+대상 밖 내용·매핑·metadata·잠긴 이력을 실제 확인한 범위와 미확인 범위로 나눈다. word_count·manifest 계산 범위와 결과, localhost 표제·문단·목록·시각·첫끝·인접 경계 확인을 기재한다. 외부 배포나 전역 이력감사를 수행하지 않았다면 그렇게 표시한다.
+
+F. 미완료·차단 사유
+막힌 단계, 확인한 오류 사실, 실제 쓰기 여부, 현재 저장 상태와 안전조치, 추가로 필요한 조건을 구체적으로 기록한다. 브라우저 장애만 있는 경우 DB 성공을 실패로 바꾸지 않는다. 원고의 새 편집안을 해결책으로 대신 만들지 않는다.
+
+10. 최종 승인 및 실행 문구 — 현재 발효
+
+[최종 승인문]
+「Apocalypse and Latency」의 A2-CH1-SC2-RESTART-D1 전체 영문을 내용 변경 없이 최종 승인한다. 이 H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 지정 Scene에 실제 저장·반영하는 것을 승인한다. 문안 승인, 실제 DB 반영, 독립 재조회, 기술 화면 확인, 사용자 최종 수용은 각각 별도 상태로 기록한다.
+
+[기술 담당자에게 함께 전달할 실행 메시지]
+「Apocalypse and Latency」의 A2-CH1-SC2-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 최종 수행작업 결과보고서를 제출하십시오.
+
+위 실행 문구는 제0절 요청란과 동일하다. 별도 DB용 승인 파일은 필요하지 않다. 동일 본문이 이미 저장돼 있으면 재적용하지 않는 제9.1절의 조건을 따른다. 사용자 설명에 있는 과거 최종승인본 전달을 실제 DB 적용 증적으로 대체하지 않는다. 제목·다른 Scene·권한·스키마·Git·배포·Notion·Scene 자동 잠금은 포함하지 않는다.
+
+영문 본문이 그대로이므로 문안 D1을 유지한다. 이번에 기존 H02 원파일을 확보하지 못했다는 이유로 영문을 새로 쓰거나 D2를 만들지 않는다. H02는 제공된 H01에서 재작성한 최종승인 전달서다. 원래 H01과 이미 전달된 H02는 보존하고, 실제 실행 완료는 기술 담당자의 수행·검증 증적이 확보된 뒤에만 기록한다.
+
+11. 이번 H02 재작성·검증의 정확한 범위
+
+[이번에 직접 확인한 자료]
+- 사용자 제공 H01 전달 내용과 마커 사이 D1 영문 전체.
+- 첨부 원파일 A2-CH1-SC1-RESTART-D1_APPROVED_COPY_ALL.txt — 직전 Scene의 APPROVED H02.
+- 이번에 로컬 저장한 H01 수신 전사본, 제1–8절 보존 구간, D1 본문, 이 H02 파일.
+
+[로컬 검증 결과]
+수신 D1 전체 영문 독해: COMPLETE
+D1 본문 바이트·블록·공백 토큰·마커 검증: PASS
+수신 H01 기재 본문 SHA-256과 일치: PASS
+D1 본문 변경: NONE
+H01 제1–8절 수신 전사 보존 구간과 H02 해당 구간의 전체 바이트 일치: PASS
+직전 Scene 첨부 파일 전체 해시: d31bea68b68a276bd6acd83274b52a494a2c57ac568ee7461cdf8170ae8cf04c
+직전 Scene 첨부 본문 해시: addabfaf2a895d03cd9f9b6d3867db6cc53a09f06c4e4ebd6a2e209c5ab82e36
+위 직전 파일·본문 해시의 H01 기록과 일치: PASS
+이번 D1의 31개 독립 대문자 표제와 1-based 블록 위치: PASS
+제5절의 14개 핵심 문구가 수신 D1과 H02 본문에 유지됨: PASS — 역사적 PDF 문구를 이번에 재검증했다는 뜻 아님
+다섯 milestones·여덟 개발 축·7개/6개 조달 항목·08:00/11:26·첫/마지막 문장: PASS
+저장한 H02를 별도 검증 프로세스에서 다시 열어 마커 추출·본문 바이트 대조: PASS
+직전 승인 파일 변경: NONE
+
+[문체·연속성에 관한 이번 확인 범위]
+이번 승인 전환은 기존 D1의 문장을 다시 편집하지 않는다. 직전 승인본의 08:00 회의 예고가 이번 첫 문장으로 이어지고, 전날 clamp sketch와 아직 제시하지 못한 load case가 Ian의 후속 행동에 남는 것을 확인했다. 짧은 대화와 동작·내면 문단의 배치, 네 사람의 역할, 마지막 문장의 미완결된 욕구는 수신 D1 그대로 보존한다. 전 작품의 문체·인물·Canon에 대한 완전한 재감사를 수행한 것은 아니다.
+
+두 Scene의 제안 일정은 동일한 완성표라고 선언하지 않는다. 직전 장면의 0/6/12→18/24/36개월과 이번 회의의 TODAY/+6/+18/+36/+60 MONTHS를 각각 유지한다. D1의 Eighteen includes yesterday's correction. 및 후속 dependencies 재검토 문장을 그대로 보존하며, 일치시키기 위한 수치 치환이나 확정 납기 인증을 하지 않았다.
+
+미측정 도달시각, command 경로와 실제 field 응답의 구분, 60 ps의 미확정 지위를 직전 승인본과 대조했다. 과학적 비검출과 지출 중단을 구분한 새 D1 문구, 6개월 검토 gate와 실제 시험 결과의 구분도 유지한다. The Sealed Kilometer의 검출 기준·열적 허용치·시험조건 및 Yesterday it was fine의 참조 문제는 제6절의 후속 과제로 남긴다. 후속 도입부의 실제 PDF를 이번에 다시 읽거나 문장을 수정하지 않았다.
+
+[이번에 수행하지 않은 확인과 작업]
+원래 H01 TXT 파일 전체 바이트 동일성: NOT VERIFIED — 원래 바이너리 미제공
+기존에 전달된 해당 Scene H02 전체 파일 대조: NOT VERIFIED — 원파일 미확보
+역사적 원문 PDF 독해·페이지 렌더 재수행: NOT PERFORMED AT H02 ISSUANCE
+기초 논문·전권 Canon·전역 protected-assets 재감사: NOT PERFORMED
+제7절 외부 자료의 새 조회·실험 원자료·검출력·제어 지연 실측·납기 검증: NOT PERFORMED
+실제 Scene/Chapter/Reader UUID·경로·현재 본문·현재 매핑·현재 해시 조회: NOT PERFORMED
+Supabase·Reader 조회/변경·ROLLBACK/COMMIT 시험·독립 DB 재조회: NOT PERFORMED
+localhost 브라우저 확인·사용자 최종 정독 확인: NOT PERFORMED
+Notion·Git·deployment·권한·스키마 변경: NOT PERFORMED
+
+위 NOT PERFORMED는 이번 파일 발행 단계의 수행 범위다. 이전 기술담당의 실제 미수행을 단정하지 않는다. 기존 전달·적용·검수 상태는 별도 증적으로 확인한다. H01의 과거 독해 기록과 이번 직접 검증 결과를 합쳐 하나의 새 완료 기록으로 만들지 않는다.
+
+12. 마커 추출·파일 검증 기준
+
+아래 독립된 BEGIN MANUSCRIPT 행의 LF 바로 다음 바이트부터 독립된 END MANUSCRIPT 행 직전 바이트까지가 저장할 영문 본문이다. 각 마커는 독립된 행으로 한 번씩만 존재한다. 설명문 안의 같은 문자열을 시작·끝으로 사용하지 않는다. 시작 마커 다음에 빈 줄을 추가하거나 종료 마커 앞의 본문 마지막 LF를 제거하지 않는다.
+
+인코딩 UTF-8 / BOM 없음 / CR 없음 / LF / 콘텐츠 블록 사이 LF LF / 본문 끝 LF 1개.
+242개 블록 / 2,627단어·전체 공백 토큰 / 17,226 bytes / 독립 수식 0개 / 대문자 독립 표제 31개.
+본문 SHA-256:
+31ef02bab5df8f4ad37c745dc4a8ff90b1eef9d27f0b5df3fb0ff9be54eb9b09
+
+검증값은 이 파일과 별도로 저장한 수신 D1을 대조한 결과다. 실제 DB 적용 성공이나 사용자 최종 수용의 증거는 아니다. 저장한 포함 블록을 순서대로 LF LF로 연결하고 마지막 LF 1개를 붙인 결과가 이 마커 구간과 정확히 같아야 한다. 비교 전 trim·Unicode·철자·따옴표·dash·공백 정규화를 하지 않는다.
+
+전체 전달서 SHA-256은 본문 해시와 다르며 파일 밖의 검증 결과에 기록한다. 파일 자신의 전체 해시를 내부에 자기참조 방식으로 삽입하지 않는다. 원래 H01, 대화 수신 전사본, 제1–8절 보존 구간, 이번 H02 전체, 영문 본문은 각각 다른 해시 범위다.
+
+제목·출처·외부 URL·승인문·해설·통계·본문 밖 표제 목록은 Reader 본문이 아니다. 아래 영문을 새로 번역·윤문·분할·병합하지 않는다. 소설 안 Vance의 phase-one 지원 승인은 허구적 사건이며, 실제 문안 승인·사이트 적용·자금 거래의 증거가 아니다.
+
+BEGIN MANUSCRIPT
+At 08:00 the next morning, Marcus Vance wrote one word on the conference-room wall.
+
+APOCALYPSE
+
+"No," Ian said.
+
+Vance turned. "No?"
+
+"That is not what the model says."
+
+"Good." He handed Ian the marker. "Fix it."
+
+Ian erased the word. Sarah waited beside her open laptop. At the far end of the table, Aris turned a section of superconducting cable between his hands.
+
+CONDITIONAL NONLINEAR GEOMETRIC HAZARD
+
+"Terrifying," Aris said.
+
+"It's accurate."
+
+"It's anaesthetic."
+
+Ian put three columns below it.
+
+OBSERVED
+
+MODEL-INFERRED
+
+UNKNOWN
+
+He began with the measured optical and timing residuals at Geneva. Their growth had stopped after counter-field activation; a finite residual remained. The leading divergence belonged to the model used to describe the growth, not an infinity a detector had measured.
+
+"Cause?" Vance asked.
+
+"Open. The local intervention changed the recorded response. That doesn't establish what produced the anomaly."
+
+He added the later optical displacements and the PTA residual. Their broad directional and temporal compatibility belonged with the tested comparisons. The reconstructed transport structure and selected mode ratios needed their model assumptions; the PTA supplied no second spatial loop.
+
+"Probability they're unrelated?"
+
+"Depends on the null family."
+
+"Your best number."
+
+"Give him the defensible answer, not the impressive one," Sarah said.
+
+"The correspondence is difficult to reproduce under the tested nulls. I can't turn that into a universal probability of common origin."
+
+Vance waited while Ian wrote the limitation. He did not ask for fewer words.
+
+Under MODEL-INFERRED, Ian placed the conditional distance of about three light-years and a pattern-speed scale around 0.23c. Under UNKNOWN he put radial motion toward Earth, the existence of a front, its destructive state, and Geneva's causal role.
+
+"The bad case?"
+
+"An inward nonlinear branch. What we're seeing could be a low-amplitude precursor."
+
+"How long?"
+
+"No measured intercept date. The calculation needs a launch history, a path, and a front-speed law. The pattern speed doesn't supply all three."
+
+"Earlier than your illustrative case? Later?"
+
+"Either. Or no intersection."
+
+Vance looked at the empty space after the question. Ian kept the marker away from it. Giving him a date would make the rest of the meeting easier. It would also give every schedule in the room a false starting point.
+
+Vance wrote:
+
+IF WRONG
+
+MONEY LOST
+
+"And people hurt if we run an unsafe experiment," Sarah said.
+
+"That isn't an acceptable way to buy information. Put safety in the gate."
+
+He wrote:
+
+IF RIGHT
+
+Then he waited for them to supply the consequence.
+
+"If the high-amplitude branch behaves as the equations allow, extended structures could experience differential loading they can't sustain," Sarah said.
+
+"Buildings? Vehicles? People?"
+
+"Potentially. We don't know the gradient scale," Ian said.
+
+"Atmosphere? Oceans? An uninhabitable planet?"
+
+"Unknown."
+
+CONSEQUENCE POTENTIALLY EXTREME
+
+MAGNITUDE UNRESOLVED
+
+"You sound pleased," Ian said.
+
+"Because uncertainty is cheaper than false precision. This is enough to ask what waiting costs. Not enough to build a shield."
+
+Vance opened the project timeline.
+
+TODAY
+
++6 MONTHS
+
++18 MONTHS
+
++36 MONTHS
+
++60 MONTHS
+
+Separate bars ran beneath it.
+
+PHYSICS VALIDATION
+
+CONDUCTOR QUALIFICATION
+
+CRYOGENICS
+
+POWER ELECTRONICS
+
+CONTROL ARCHITECTURE
+
+TOOLING
+
+SECOND-SOURCE DEVELOPMENT
+
+MANUFACTURING SCALE
+
+"Before I arrived?" Ian asked.
+
+"Lead-time planning. Not a completed requirements schedule. Eighteen includes yesterday's correction. The later dates still need their dependencies checked."
+
+Aris described months for lab-scale strand, longer for qualification. Cabling, jacketing, reaction, joints, and cryogenic integration could take years if they designed the architecture while ordering it. A second source would need qualification too.
+
+"You're still reserving Nb3Sn capacity before down-select," Ian said. "We could choose high-temperature superconductors."
+
+"Then some of the reservation is wasted," Vance said.
+
+"You're comparing money with a hypothetical catastrophe."
+
+"I'm comparing a loss we can limit with time we can't recover."
+
+He displayed two lists. The first heading was REVERSIBLE.
+
+reserve furnace slots
+
+buy raw conductor inventory
+
+fund alternate supplier qualification
+
+reserve cryogenic engineering capacity
+
+build generic high-current test stands
+
+procure metrology hardware
+
+hire scarce specialists
+
+"You don't get the money back because another project can use the equipment," Ian said.
+
+Vance replaced the heading.
+
+REUSABLE CAPACITY / LIMITED COMMITMENT
+
+"No. We still need costs and exit terms."
+
+The second list remained:
+
+LESS REVERSIBLE
+
+dedicated factory
+
+architecture-specific tooling
+
+full-rate production contracts
+
+site construction
+
+regulatory commitments
+
+orbital deployment infrastructure
+
+"First list, selectively," Vance said. "Second list, not yet."
+
+Ian had expected to argue him down from a planetary system. It was absent even from the request. The smaller list was harder to refuse without deciding which parts of his own experiment he was willing to delay.
+
+He marked the metrology hardware, then stopped at the furnace slots. One purchase could serve several investigations. The other might wait for a conductor they never chose. He asked Vance to leave them as separate decisions. Vance drew a line between them. Ian had not approved either purchase, but his objection now had a place in the plan.
+
+Sarah turned her laptop toward them.
+
+"He isn't the only one with latency. Fifty kilohertz: twenty microseconds between samples. An event just after one waits almost a full period."
+
+"Then eighteen in the bench path," Ian said.
+
+"From sampled input to drive command. Roughly thirty-eight including that sampling wait. Not a worst-case bound on the entire machine. Anything outside the measured path still counts."
+
+"Power stage, current rise, useful field response," Aris said. "Those don't happen because the command arrived."
+
+Sarah kept them separate on the diagram.
+
+"Control latency and industrial latency aren't the same problem," Ian said.
+
+"No," Vance said. "The analogy doesn't give me a transfer function. It tells me to ask what arrives too late."
+
+"Usually the part you needed," Aris said.
+
+Vance returned to the six-month mark.
+
+"What do we gain by waiting?"
+
+"Potentially better discrimination between the inward branch and an expanding shell. Better spatial reconstruction. A revised speed scale. The inward model could die."
+
+"Good. What happens to conductor qualification meanwhile?"
+
+"Nothing unless we start," Aris said.
+
+Sarah could develop generic control and power modules without fixing the final topology. Much of the cryogenic test capacity could serve several candidates. Improved metrology would remain useful even without an Earth-intercept model.
+
+"Six months building the wrong hardware isn't free either," Ian said.
+
+"Correct. Which pieces serve both outcomes?"
+
+He returned to the first list. The collider-independent experiment remained worth doing if the inward branch failed. A result on one local apparatus would not establish planetary protection, but it could determine whether that apparatus deserved another test.
+
+Aris set down the cable.
+
+"We also need hardware data before you can specify the factory. Reaction changes residual strain. Cooldown changes dimensions. Joints add resistance. Local current sharing can begin before the average model warns you."
+
+"I can model those."
+
+"With values we have to measure. Which tests give you them?"
+
+Ian opened yesterday's clamp sketch. He still owed Aris a load case. Manufacturing was not a later inconvenience he could keep outside the proposal until the physics was finished.
+
+"When can we start?" Vance asked.
+
+"If we settle the optical protocol this week, baseline characterization starts in days," Sarah said. "Phase-control integration follows."
+
+"The new high-field cryogenic prototype isn't the first test's gating item," Aris said.
+
+"Lower field," Ian said. "A delay measurement, not a shield."
+
+"What can it falsify?"
+
+"A specified low-field implementation, if we establish sensitivity to the response it claims and don't find it. Thermal, refractive-index, magnetic, vibration, electronics, and timing-reference effects have to be bounded."
+
+"And if it predicts no minimum we can resolve?"
+
+Ian looked at the unfinished protocol.
+
+"Then non-detection can't rule out the whole theory. It can still fail the funding gate."
+
+Sarah nodded. "We need a scientific conclusion and a spending decision. They don't have to be the same sentence."
+
+"Would you stop?" Vance asked her.
+
+"If the agreed criterion fails, no scaling of that architecture. We report what sensitivity we achieved and what it excludes."
+
+"What if it's just below threshold?"
+
+"Then it's below threshold."
+
+"And Ian predicts something smaller afterward?"
+
+"New experiment. The old result stays."
+
+Ian had accepted stopping rules before. This one would close work other people had begun for him. He left the condition in the proposal.
+
+"You like gates," he said.
+
+"Because they prevent sunk cost from becoming theology."
+
+Vance drew a line at +6 MONTHS.
+
+DECISION GATE ONE
+
+REQUIRED BY GATE
+
+reproducible collider-independent response in a specified observable
+
+masked artifact tests with a declared uncertainty budget
+
+controlled cancellation in a declared local observable under measured conditions
+
+quantified hardware failure envelope
+
+credible path to higher field without immediate materials failure
+
+"Define credible," he told Aris.
+
+"Enough pulse cycles on at least one conductor and cooling architecture to characterize its degradation. A next load case we can defend. Not proof the next machine survives."
+
+"One successful shot isn't enough," Ian said.
+
+"Put the cycle requirement in before we run it."
+
+Sarah added two lines.
+
+safe shutdown under specified sensor-dropout and single-actuator-fault tests
+
+internal replication with a separately built measurement chain
+
+"Separate construction doesn't remove shared calibration," she said. "We record that too."
+
+Ian read the cancellation line again. "First establish a response. Then show the control changes it, rather than the readout."
+
+Sarah put the measurement requirement beside it. "That is part of the test, not a result we already have."
+
+The detail was not finished. The gate now named the evidence they had to specify, rather than guaranteeing they could obtain it by drawing a line through a calendar.
+
+"If we pass?" Ian asked.
+
+"We consider the next spend. Maybe pilot tooling. Not orbit."
+
+"Why not?"
+
+"Because you haven't earned orbit. I'm limiting the loss while preserving a useful next choice. A factory does neither until you know what it must make."
+
+Vance was not buying Ian's conclusion.
+
+He was buying time against it.
+
+Sarah looked at him. "What probability are you using internally?"
+
+"None I can defend as the hazard probability."
+
+"Then how do you allocate capital?" Ian asked.
+
+"By regret. What do I wish I hadn't bought if this hazard model is wrong? Some conductor capacity. The metrology and people may still have work. Then the opposite case: we're right, but waited two years. What can't I buy back?"
+
+"Time," Ian said.
+
+"That isn't a calculation that justifies any amount. It is why I want a limited first phase."
+
+Aris said, "You can't refinance time."
+
+Sarah looked at Vance. "You've used that line before."
+
+"Many industries make the same mistake," Vance said.
+
+Aris took his coffee downstairs.
+
+Ian went to the window. Below, technicians mapped temperature sensors along the fiber enclosure. Another team worked on the reference path; a third fitted vibration monitors. The assembly was still being prepared for installation. Nothing below required them to settle the origin of the sky anomaly before checking a connection.
+
+Vance joined him.
+
+"You dislike people acting before the science is complete."
+
+"Action creates incentives. To prove the decision justified."
+
+"So does waiting. After three years, the people who chose to wait may prefer evidence that says they were right."
+
+"Then how do you keep the purchases out of the verdict?"
+
+"The people holding manufacturing reservations don't approve the science gate."
+
+"Independent technical review," Sarah said from the table.
+
+"Sterling's people. Kovacs. Marovic," Vance said.
+
+"They already know our results. Some helped produce them," Ian said.
+
+"Then disclose their roles and bring in people who didn't. No one gets to validate his own work by changing seats."
+
+"And if the review kills it?"
+
+"We stop the relevant spend. I'll argue whether the test was good. Not that the money already spent makes it good."
+
+Ian turned from the glass.
+
+Vance said, "If I cannot kill a program because I spent money on it, I shouldn't run programs."
+
+Ian had no reply ready. He wrote the sentence in the margin beside the gate. Vance could be held to it later; believing it now was not the same thing as seeing him do it.
+
+Aris returned through the side door.
+
+"The baseline team needs the thermal envelope."
+
+Ian gave his provisional tolerance.
+
+"Too loose. A kilometer gives temperature and index changes plenty of glass to work on."
+
+"We need environmental residuals comfortably below the acceptance threshold," Sarah said. "Not merely below the signal we'd like."
+
+"Sixty picoseconds was an interesting scale," Ian said. "Not a guaranteed prediction."
+
+"Then define what we have to beat," Aris said.
+
+"A threshold set from the measured baseline and uncertainty budget before we expose the test outcome. Not sixty divided until we like the answer."
+
+"And the thermal system?"
+
+"Has to meet the resulting budget. I haven't given you that number yet."
+
+Aris remained beside his chair. Ian brought the protocol onto the screen rather than offer another tolerance. Temperature gradients, thermo-optic response, expansion, reference-arm matching, pressure, connectors, and clock stability all had places to fill. A separately measured chain would need its own characterization.
+
+No final threshold was entered. The discussion had left the hypothetical front and reached a question the people downstairs actually needed answered. Vance had stopped speaking. Aris did not move until Ian marked which inputs he still needed from the baseline team.
+
+At 11:26, Vance ended the meeting because another team needed the room.
+
+Through the glass, Ian saw people waiting with drawings. He had been about to ask for another hour. Vance closed the project timeline instead of sending them away. The columns stayed on the writing wall.
+
+"We haven't decided funding," Ian said.
+
+Vance handed Sarah a tablet. She read it.
+
+"Phase one approved."
+
+"How much?"
+
+"Six months," Vance said.
+
+"That isn't an amount."
+
+"The authorization covers the scope. Six months is the review point, not permission to spend whatever it takes."
+
+He listed the optical test, local controls, two conductor-development paths, cryogenic test capacity, a separate metrology chain, and supplier-qualification reservations.
+
+"Factory? Orbital program?" Ian asked.
+
+"Neither."
+
+"Planetary shield?"
+
+"You haven't earned a meter of shield."
+
+Ian looked down at his protocol. It was still incomplete. The approval had not made its blank fields easier to fill; it had made people available to help fill them. He gathered the pages in their original order.
+
+While Sarah and Aris gathered their things, he stayed by the wall. APOCALYPSE remained faintly visible under the newer writing.
+
+"You're still angry," Vance said.
+
+"It contaminates the discussion."
+
+"I wanted to see how you'd behave around the word. You corrected me. You could have used fear to get money."
+
+"Did I pass?"
+
+"This morning."
+
+Ian kept his hand on the back of the chair. Being tested without warning did not become agreeable because Vance liked the result.
+
+At the door, Vance stopped.
+
+"If you ever become more certain in front of investors than you are in front of Sarah, I stop funding you."
+
+Ian looked up.
+
+"If you tell the scientists 'unknown' and tell the capital committee 'probable,' you're done."
+
+After Vance left, Ian copied the three headings before yielding the room.
+
+OBSERVED
+
+MODEL-INFERRED
+
+UNKNOWN
+
+Nothing had moved between them because the first phase had been funded. Below them he wrote:
+
+LATENCY
+
+Physics latency: time required for evidence to reduce uncertainty.
+
+Control latency: time required for a machine to detect and respond.
+
+Industrial latency: time required for society to create the machine.
+
+The three delays did not obey one equation. Each could outlast the decision it was meant to serve.
+
+Waiting is also a control decision.
+
+He left a space beneath it.
+
+But acting early does not make the model more true.
+
+Below the conference room, the optical team closed the environmental enclosure. Commercial glass, polymer coating, steel support, sensors, and a reference path. The next test would begin there, not around a planet.
+
+Ian watched until the last panel was secured. He wanted the experiment to be allowed to fail.
+
+And somewhere beneath that discipline, deeper and less respectable, another part of him was already calculating what came after success.
+END MANUSCRIPT

@@ -1,0 +1,1831 @@
+{
+  "next_scene": {
+    "id": "039dff61",
+    "title": "[Scene 1: Bureaucratic Suppression]",
+    "number": 1,
+    "paragraphs": [
+      {
+        "id": "53cf67d4",
+        "versions": {
+          "v_en": {
+            "author": "Kwang Yong Yoo",
+            "content": "Sarah Hayes did not open the equipment case.\n\nNot immediately.\n\nShe placed it on the central workbench beneath the observatory's old brass transit instrument and looked around Ian's laboratory as though inspecting a system that had failed certification.\n\nSix GPU racks.\n\nTwo FPGA cabinets.\n\nIndependent clock distribution.\n\nLocal storage.\n\nCryogenic test equipment.\n\nSeparate network staging.\n\nEvery cable labeled.\n\nEvery dependency visible.\n\nNo redundancy Ian had not personally chosen.\n\nSarah took off her wet coat.\n\n\"You've been busy.\"\n\nIan looked at the case.\n\n\"Define the test.\"\n\n\"Coffee first.\"\n\n\"The data won't improve.\"\n\n\"No. I will.\"\n\nSarah found the kettle without asking.\n\nIan watched her fill it.\n\n\"You remember where everything is.\"\n\n\"You have rearranged almost nothing.\"\n\n\"I rebuilt half the laboratory.\"\n\n\"You put faster machines where the slower machines used to be.\"\n\nShe switched on the kettle.\n\n\"Psychologically, this room is unchanged.\"\n\nIan ignored that.\n\n\"Pulsars.\"\n\nSarah leaned against the workbench.\n\n\"We are not touching the pulsars until you understand why I brought them here instead of sending you a file.\"\n\n\"Security?\"\n\n\"No.\"\n\n\"Chain of custody?\"\n\n\"Partly.\"\n\n\"Institutional restriction.\"\n\nSarah looked at him.\n\n\"Closer.\"\n\nThe kettle clicked.\n\nShe poured water into two mugs.\n\nIan took his without thanking her.\n\nSarah opened hers.\n\n\"You submitted the astrometry preprint three weeks ago.\"\n\n\"Yes.\"\n\n\"Two weeks ago, one of the timing groups I work with asked whether I knew you.\"\n\n\"Why?\"\n\n\"Because they had seen a residual structure in several archival pulsars.\"\n\nIan's eyes sharpened.\n\nSarah raised one finger.\n\n\"No direction.\"\n\nHe stopped.\n\n\"They had already detected it?\"\n\n\"They had detected something.\"\n\n\"Before my paper?\"\n\n\"Before publication. After the preprint circulated internally.\"\n\n\"So they may have been contaminated.\"\n\n\"Exactly.\"\n\nIan looked at her more carefully.\n\nSarah continued.\n\n\"The timing consortium had an automated residual-search project running against historical releases. Not for spacetime anomalies. They were testing low-frequency common processes, clock errors, ephemeris mismodeling, gravitational-wave backgrounds, and pipeline stability.\"\n\n\"How many pulsars?\"\n\n\"I'm not telling you yet.\"\n\nIan's jaw tightened.\n\n\"Good.\"\n\nSarah almost smiled.\n\n\"They found a weak directional component that did not fit the preferred isotropic noise model.\"\n\n\"When?\"\n\n\"The first automated flag appeared eight months ago.\"\n\nIan stopped.\n\n\"Before I found A-173.\"\n\n\"Yes.\"\n\nThat mattered.\n\nA lot.\n\n\"Why wasn't it published?\"\n\n\"Because weak directional structures appear in PTA residuals all the time.\"\n\n\"Solar-system ephemeris errors.\"\n\n\"Possible.\"\n\n\"Clock error.\"\n\n\"Possible.\"\n\n\"Interstellar dispersion.\"\n\n\"Modeled.\"\n\n\"Red-noise mismatch.\"\n\n\"Possible.\"\n\n\"Backend transition?\"\n\n\"Tested.\"\n\n\"Gravitational-wave source?\"\n\n\"Also possible.\"\n\nIan looked toward the whiteboard.\n\n\"And then they saw the astrometry.\"\n\n\"One analyst did.\"\n\n\"Who?\"\n\n\"Not important yet.\"\n\n\"It is if they changed the model after seeing my direction.\"\n\nSarah nodded.\n\n\"Which is why I did not bring their final directional fit.\"\n\nIan looked at the equipment case again.\n\n\"What did you bring?\"\n\n\"Frozen inputs.\"\n\nHe waited.\n\nSarah continued.\n\n\"Publicly releasable pulse times of arrival. Noise-model files. Solar-system ephemerides. Clock corrections. Backend metadata. Timing-model parameters. Everything needed to reconstruct the residuals from the existing archive without using the consortium's anomaly solution.\"\n\n\"Format?\"\n\n\"TEMPO2-compatible. I converted several release packages into a local HDF5 container for transport, but the source representation is preserved.\"\n\nIan nodded.\n\n\"HDF5 is packaging.\"\n\n\"Exactly.\"\n\n\"Not provenance.\"\n\n\"Exactly.\"\n\nSarah took a sip.\n\n\"You've become marginally less irritating.\"\n\nIan ignored that too.\n\nShe opened the equipment case.\n\nInside was not exotic instrumentation.\n\nThree hardened solid-state drives.\n\nOne compact optical-clock transfer module.\n\nA timing receiver.\n\nA small FPGA board.\n\nIan looked disappointed.\n\nSarah noticed.\n\n\"What were you expecting?\"\n\n\"A cesium fountain.\"\n\n\"On the train?\"\n\n\"No.\"\n\n\"Good.\"\n\nShe removed the first drive.\n\n\"This is the frozen archive.\"\n\nSecond.\n\n\"Independent checksum mirror.\"\n\nThird.\n\n\"My local reconstruction.\"\n\nIan reached for the third.\n\nSarah slapped his hand away.\n\n\"No.\"\n\nHe looked at her.\n\n\"You get the first.\"\n\n\"Then why bring the third?\"\n\n\"To see whether you can reproduce what I saw without knowing what I saw.\"\n\nIan withdrew his hand.\n\nSarah placed the first drive beside the staging machine.\n\n\"Before we load anything, you define the test.\"\n\nIan turned toward the whiteboard.\n\nThe astrometric result remained there.\n\nPi = 1.080 ± 0.004 arcsec\n\n$$ \\Pi = 1.080 \\pm 0.004\\ \\mathrm{arcsec} $$\n\nd = 3.020 ± 0.010 ly\n\n$$ d = 3.020 \\pm 0.010\\ \\mathrm{ly} $$\n\nf = (1.20 ± 0.03) x 10^-7 Hz\n\n$$ f = (1.20 \\pm 0.03) \\times 10^{-7},\\mathrm{Hz} $$\n\nSarah looked at them.\n\n\"Cover the sky direction.\"\n\nIan frowned.\n\n\"You already know it.\"\n\n\"I do.\"\n\n\"So covering it changes nothing for you.\"\n\n\"It changes what you can accuse me of later.\"\n\nHe considered that.\n\nThen erased the line-of-sight notation from the adjacent board and closed the astrometry visualization window on his terminal.\n\nSarah continued.\n\n\"Now define the nulls.\"\n\nIan wrote.\n\nNULL 1: independent pulsar red noise\n\nNULL 2: terrestrial clock error\n\nNULL 3: solar-system ephemeris error\n\nNULL 4: dispersion-measure variations\n\nNULL 5: backend/systematic transition\n\nThen:\n\nALTERNATIVE: spatially correlated directional timing residual\n\nSarah nodded.\n\n\"Good.\"\n\nIan added:\n\nNo use of optical anomaly direction during PTA reduction.\n\nThen:\n\nNo frequency prior from astrometry during initial PTA search.\n\nSarah pointed at it.\n\n\"Important.\"\n\nIan wrote:\n\nDirectional fit only after residual model frozen.\n\nSarah nodded again.\n\nThen he stopped.\n\n\"What statistic?\"\n\n\"Your choice.\"\n\nIan thought.\n\nA gravitational-wave background search often relied on characteristic spatial correlation patterns between pulsars.\n\nBut this anomaly, if real, might not follow the standard Hellings-Downs form.\n\nUsing an MSV-specific pattern would contaminate the test with his theory.\n\nHe wrote:\n\nStage 1: model-independent common low-frequency residual search.\n\nThen:\n\nStage 2: fit dipolar / quadrupolar / localized directional bases without MSV prior.\n\nSarah looked at him.\n\n\"Better.\"\n\n\"And only after that—\"\n\n\"Compare to optical.\"\n\nIan finished:\n\nStage 3: compare independently inferred sky direction, phase evolution, and characteristic frequency against astrometric anomaly.\n\nSarah folded her arms.\n\n\"Now we can open the archive.\"\n\nThe transfer took twenty-eight minutes.\n\nSarah spent most of them examining the observatory.\n\nShe stopped beside the cryogenic test stand.\n\n\"What's this?\"\n\n\"Nothing relevant.\"\n\n\"That answer means relevant.\"\n\nIan remained at the terminal.\n\n\"Phase-control test hardware.\"\n\n\"For Geneva?\"\n\n\"For the mathematics.\"\n\n\"Those are not different things to you.\"\n\n\"They are.\"\n\nSarah looked at the coil assembly.\n\n\"How cold?\"\n\n\"Four point five kelvin during operation.\"\n\n\"Niobium-tin?\"\n\n\"Experimental segment.\"\n\n\"Current?\"\n\n\"Insufficient.\"\n\n\"For what?\"\n\nIan did not answer.\n\nSarah looked at him.\n\n\"You're already trying to build it.\"\n\n\"Build what?\"\n\n\"The counter-field outside a collider.\"\n\nIan turned from the terminal.\n\n\"Geneva demonstrated a local control law.\"\n\n\"Geneva demonstrated that an emergency local control law stabilized one anomalous event.\"\n\n\"Yes.\"\n\n\"That is not the same statement.\"\n\n\"I know.\"\n\n\"Do you?\"\n\nIan did not answer.\n\nSarah returned to the workbench.\n\n\"You have not changed as much as your notebook suggests.\"\n\n\"What notebook?\"\n\n\"The one where you finally learned to write 'unknown.'\"\n\nIan looked at her.\n\n\"How do you know about that?\"\n\n\"You left a photograph of the whiteboard in the supplemental files.\"\n\nHe looked irritated.\n\nSarah smiled.\n\n\"Metadata discipline, Dr. Yoo.\"\n\nThe archive mounted.\n\nIan read the directory structure.\n\nTiming files.\n\nParameter files.\n\nNoise models.\n\nObservatory metadata.\n\nClock corrections.\n\nEphemerides.\n\nBackend transition tables.\n\nInterstellar dispersion records.\n\nYears of observations compressed into files small enough to fit in one hand.\n\nPulsars did not measure spacetime continuously.\n\nThey measured arrival times.\n\nA rotating neutron star hundreds or thousands of light-years away emitted pulses with extraordinary regularity. After correcting for observatory motion, interstellar propagation, relativistic effects, and the pulsar's own spin evolution, the remaining difference between expected and observed arrival time became a residual.\n\n$$ R_a(t) = t_{\\mathrm{observed},a} - t_{\\mathrm{model},a} $$\n\nFor one pulsar, a residual could mean almost anything.\n\nFor many pulsars distributed across the sky, correlated residuals could expose something larger.\n\nA clock error would affect them one way.\n\nAn ephemeris error another.\n\nA gravitational-wave field another.\n\nA directional geometric disturbance might leave its own pattern.\n\nIan began with nothing more ambitious than reconstructing the published timing solutions.\n\nIf he could not reproduce the ordinary residuals, the anomaly did not matter.\n\nSix hours later, he had rejected his own first pipeline.\n\nSarah sat on the floor beside Rack Three eating an energy bar.\n\n\"What broke?\"\n\nIan did not look away.\n\n\"Ephemeris conversion.\"\n\n\"You used which one?\"\n\n\"Wrong internal frame.\"\n\n\"Good.\"\n\nHe turned.\n\n\"Good?\"\n\n\"You found it.\"\n\n\"I lost three hours.\"\n\n\"You lost three hours before claiming spacetime broke.\"\n\nShe took another bite.\n\n\"Efficient.\"\n\nIan corrected the transformation.\n\nRe-ran.\n\nThe residuals converged toward the consortium's published validation plots.\n\nOne pulsar remained wrong.\n\nHe traced it to a backend transition.\n\nAnother carried a dispersion-measure reconstruction mismatch.\n\nFixed.\n\nAt 19:21, the baseline reconstruction passed.\n\nIan wrote:\n\nPUBLIC TIMING SOLUTIONS REPRODUCED WITHIN RELEASE TOLERANCE.\n\nOnly then did he begin the blind residual search.\n\nThe first low-frequency common process was obvious.\n\nToo obvious.\n\nA monopolar component affected nearly every pulsar.\n\nIan stared at it.\n\nSarah did not.\n\n\"Clock.\"\n\n\"Probably.\"\n\n\"Prove it.\"\n\nIan separated the residuals by observatory.\n\nThe component tracked a known historical terrestrial time-standard correction.\n\nRemoved.\n\nThe second structure appeared dipolar.\n\nSolar-system ephemeris.\n\nHe switched between independent ephemeris realizations.\n\nThe amplitude moved.\n\nStrongly.\n\nNot the anomaly.\n\nThe third appeared only below a specific observing frequency.\n\nDispersion.\n\nRejected.\n\nThe fourth existed mostly in one instrument generation.\n\nBackend.\n\nRejected.\n\nHours passed.\n\nThe room became darker around them.\n\nSarah turned on no additional lights.\n\nIan eventually did.\n\nAt 23:46, a residual survived.\n\nWeak.\n\nDistributed.\n\nNot present in every pulsar.\n\nNot centered on one observatory.\n\nNot strongly chromatic.\n\nNot removed by reasonable ephemeris variation.\n\nIan said nothing.\n\nSarah watched him.\n\n\"Found something?\"\n\n\"Maybe.\"\n\n\"Good answer.\"\n\nHe opened the spatial-correlation basis.\n\nNo MSV prior.\n\nNo optical direction.\n\nThe fit preferred a localized directional term over pure monopole or dipole models.\n\nNot overwhelmingly.\n\nEnough to continue.\n\nIan froze the noise model.\n\nSaved the version.\n\nGenerated a cryptographic hash.\n\nPrinted the configuration.\n\nThen he finally allowed the sky direction to solve.\n\nThe optimizer ran.\n\nA broad uncertainty region appeared.\n\nIan looked at Sarah.\n\n\"Do you know the answer?\"\n\n\"Yes.\"\n\n\"Don't react.\"\n\n\"I wasn't planning to.\"\n\nThe best-fit direction settled.\n\nPerseus.\n\nNot exactly his optical centroid.\n\nClose.\n\nIan felt the room change.\n\nHe did not zoom.\n\nHe did not overlay the astrometry yet.\n\nHe wrote the numerical coordinates down.\n\nThen the covariance region.\n\nOnly then did he reopen the optical fit.\n\nThe two sky regions appeared on separate screens.\n\nThey overlapped.\n\nNot perfectly.\n\nEnough.\n\nIan calculated the angular separation between best-fit directions.\n\nThen propagated both covariance ellipses.\n\nThe result showed compatibility within the combined uncertainty.\n\nSarah said nothing.\n\nIan looked at her.\n\n\"How close was your solution?\"\n\nShe opened the third drive.\n\nHer reconstruction appeared.\n\nSame broad region.\n\nDifferent best-fit point.\n\nCompatible.\n\nIan felt the first real chill of the day.\n\n\"This is independent.\"\n\n\"More independent than the astrometry pipelines.\"\n\n\"Same physical phenomenon?\"\n\nSarah shook her head immediately.\n\n\"Don't.\"\n\nIan stopped.\n\nShe pointed at the screens.\n\n\"What do we know?\"\n\nHe looked at the optical map.\n\nThen the timing map.\n\n\"Two independent observational architectures identify low-frequency anomalies consistent with the same broad sky direction.\"\n\n\"Good.\"\n\n\"One measures apparent angular displacement.\"\n\n\"Yes.\"\n\n\"One measures pulse-arrival residuals.\"\n\n\"Yes.\"\n\n\"The timing anomaly predates my astrometric search.\"\n\n\"Yes.\"\n\n\"That reduces post-selection contamination.\"\n\n\"Yes.\"\n\nIan looked at her.\n\n\"And the characteristic frequency?\"\n\n\"Not yet.\"\n\nHe nodded.\n\nThe PTA frequency search was harder.\n\nThe timing archive spanned years.\n\nThe anomaly did not appear as a simple clean sinusoid.\n\nIt emerged as a low-frequency component whose phase evolution changed slowly across the archival baseline.\n\nIan fit the residual without using the optical 96.5-day period.\n\nThe posterior was broad.\n\nSeveral peaks.\n\nAliasing.\n\nNoise leakage.\n\nIrregular sampling.\n\nSarah leaned over his shoulder.\n\n\"Don't pick the peak you like.\"\n\n\"I know.\"\n\n\"That one.\"\n\n\"I know.\"\n\nShe pointed.\n\n\"You're looking at it.\"\n\n\"I'm looking at all of them.\"\n\n\"Your pupils disagree.\"\n\nIan minimized the spectrum.\n\nHe switched to a model comparison across the full frequency range.\n\nThen performed injection-and-recovery tests against each pulsar's actual cadence and noise model.\n\nTwo peaks collapsed as sampling artifacts.\n\nAnother correlated with annual ephemeris structure.\n\nOne remained.\n\n$$ f_{\\mathrm{PTA}} \\approx (1.1 \\pm 0.2) \\times 10^{-7},\\mathrm{Hz} $$\n\nIan stared.\n\nThe uncertainty was much larger than the optical measurement.\n\nBut it included:\n\n$$ f_{\\mathrm{astro}} = (1.20 \\pm 0.03) \\times 10^{-7},\\mathrm{Hz} $$\n\nSarah exhaled slowly.\n\n\"Now compare.\"\n\nIan overlaid the posterior distributions.\n\nCompatible.\n\nHe did not smile.\n\nHe looked unsettled.\n\nSarah noticed.\n\n\"What's wrong?\"\n\n\"Nothing.\"\n\n\"You're lying.\"\n\nIan looked at the two results.\n\n\"Optical displacement can still be calibration.\"\n\n\"Yes.\"\n\n\"PTA can still be timing-model structure.\"\n\n\"Yes.\"\n\n\"But for both to independently choose the same sky region and compatible low-frequency band—\"\n\n\"Becomes harder.\"\n\nIan nodded.\n\nSarah finished:\n\n\"Not impossible.\"\n\n\"No.\"\n\nShe looked at him.\n\n\"Good.\"\n\nThe next morning they took the result to the institution.\n\nNot physically.\n\nThrough a secure video conference with the European timing consortium's review committee.\n\nSarah had arranged it before arriving in Scotland.\n\nIan objected when he learned that.\n\n\"You scheduled a review before we had a result.\"\n\n\"I scheduled a review for either result.\"\n\n\"If there was nothing?\"\n\n\"We would tell them there was nothing.\"\n\nIan disliked the efficiency because it was good.\n\nAt 09:00, four faces appeared on the conference screen.\n\nDr. Miriam Kovacs, consortium science director.\n\nProfessor Laurent Besson, pulsar-timing specialist.\n\nDr. Aisha Rahman, astrometric calibration lead invited because of Ian's preprint.\n\nAnd Dr. Thomas Reeve, systems integrity officer.\n\nNo politicians.\n\nNo lawyers.\n\nNo Sterling.\n\nThat disappointed the part of Ian that preferred obvious antagonists.\n\nKovacs began.\n\n\"Dr. Hayes tells me you reproduced the public timing solutions independently.\"\n\n\"Yes.\"\n\n\"And performed the directional search blind to the astrometric location.\"\n\n\"Yes.\"\n\n\"Documentation?\"\n\nSarah uploaded the frozen configuration.\n\nKovacs scanned it.\n\n\"Good.\"\n\nBesson spoke.\n\n\"Your low-frequency component is weak.\"\n\n\"Yes.\"\n\n\"Bayes factor against the consortium's preferred red-noise model?\"\n\nIan gave the value.\n\nBesson did not look impressed.\n\n\"Interesting. Not extraordinary.\"\n\n\"I agree.\"\n\nThat answer surprised him.\n\nRahman leaned forward.\n\n\"Your astrometric parallax-like distance concerns me more.\"\n\n\"It should.\"\n\n\"One point zero eight arcseconds is enormous.\"\n\n\"Under the phenomenological model.\"\n\n\"The phrase 'under the model' is carrying a great deal of weight.\"\n\n\"Yes.\"\n\n\"JWST and HST do not share identical PSFs.\"\n\n\"We do not compare PSF morphology.\"\n\n\"Reference catalog?\"\n\nIan answered.\n\n\"Color terms?\"\n\nAnswered.\n\n\"Observer ephemerides?\"\n\nAnswered.\n\n\"Look-elsewhere correction?\"\n\nAnswered.\n\nReeve interrupted.\n\n\"Do your Coats pipelines depend on proprietary calibration code?\"\n\n\"No.\"\n\n\"Can we reproduce them?\"\n\n\"Yes.\"\n\n\"Then provide the container.\"\n\nIan hesitated.\n\nSarah looked at him.\n\nHe knew what she was thinking.\n\nIsolation is not independence.\n\nIan answered:\n\n\"Yes.\"\n\nKovacs folded her hands.\n\n\"Now the problem.\"\n\nShe brought up the PTA sky map.\n\nThen the astrometric map.\n\nThey overlapped.\n\n\"The correspondence is compelling enough to investigate.\"\n\nIan waited.\n\n\"Not compelling enough to interpret as spacetime physics.\"\n\n\"I didn't claim that.\"\n\n\"Your preprint discussion section comes close.\"\n\n\"It lists possibilities.\"\n\n\"It lists one possibility with considerably more enthusiasm than the others.\"\n\nSarah looked at Ian.\n\nHe said nothing.\n\nKovacs continued.\n\n\"We have not excluded a common reference-frame pathology.\"\n\nIan frowned.\n\n\"Across optical and pulsar timing?\"\n\n\"Not one software bug. A shared ephemeris or barycentric modeling issue could contaminate both.\"\n\nIan considered it.\n\nPossible.\n\nRahman added:\n\n\"Especially because both analyses transform observations into solar-system barycentric frames.\"\n\nThat was a real vulnerability.\n\nIan did not like it.\n\nTherefore it mattered.\n\n\"What test?\"\n\nRahman answered immediately.\n\n\"Re-run the astrometry under independent barycentric ephemeris realizations.\"\n\nBesson added:\n\n\"And the PTA timing solutions.\"\n\n\"Already varied in the PTA.\"\n\n\"Not against a jointly designed cross-domain null.\"\n\nSarah wrote it down.\n\nKovacs continued.\n\n\"Second: clock independence.\"\n\nIan gestured toward the PTA.\n\n\"Pulsar timing uses independent observatories.\"\n\n\"Which still ultimately inherit terrestrial time standards in the reduction.\"\n\nSarah nodded.\n\n\"She's right.\"\n\nIan glanced at her.\n\nKovacs continued.\n\n\"Third: selection.\"\n\nShe looked at Ian.\n\n\"You searched thousands of fields before finding A-173.\"\n\n\"I corrected for that.\"\n\n\"Within your pipeline.\"\n\n\"Yes.\"\n\n\"We want an independently constructed null ensemble.\"\n\nIan felt irritation rise.\n\n\"At what point does independent become infinite regress?\"\n\nKovacs did not react.\n\n\"When the evidence is strong enough that reasonable alternative systematics become less probable than the anomaly.\"\n\nIan stared at her.\n\nSterling could have said it.\n\nThat made the answer harder to dismiss.\n\nBesson spoke next.\n\n\"There is another issue.\"\n\nHe displayed the pulsar set.\n\n\"Your localized directional basis has broad support because only a subset of pulsars contributes strongly.\"\n\n\"Geometry.\"\n\n\"Maybe.\"\n\n\"Noise?\"\n\n\"Maybe.\"\n\n\"Then increase the array.\"\n\n\"We don't have enough high-quality pulsars in that direction.\"\n\nIan said:\n\n\"Use longer archival baseline.\"\n\n\"That increases low-frequency sensitivity but also red-noise modeling risk.\"\n\n\"Then both.\"\n\nBesson smiled faintly.\n\n\"You have been away from institutions too long.\"\n\nIan did not smile back.\n\n\"Meaning?\"\n\n\"Meaning telescope time and timing quality are not generated by algebra.\"\n\nSarah looked away to hide a reaction.\n\nKovacs intervened.\n\n\"We will authorize an internal cross-validation effort.\"\n\nIan leaned forward.\n\n\"Internal.\"\n\n\"Initially.\"\n\n\"Why not release the anomaly map?\"\n\n\"Because the timing result is not yet robust enough.\"\n\n\"The raw data are public.\"\n\n\"Much of it is.\"\n\n\"The analysis can be reproduced.\"\n\n\"Yes.\"\n\n\"Then what are you withholding?\"\n\n\"The interpretation.\"\n\nIan went still.\n\nThere it was again.\n\nDifferent institution.\n\nSame word.\n\nInterpretation.\n\nKovacs saw the change.\n\n\"Dr. Yoo.\"\n\nHe said nothing.\n\n\"We are not deleting anything.\"\n\n\"I know.\"\n\n\"We are not restricting the public timing releases.\"\n\n\"I know.\"\n\n\"We are not preventing you from publishing your own analysis.\"\n\n\"Then what are you doing?\"\n\n\"Refusing to attach the consortium's institutional endorsement to a claim we have not independently verified.\"\n\nIan stared at her.\n\nThat answer was defensible.\n\nHe hated that more.\n\nKovacs continued.\n\n\"The high-level internal anomaly product will remain restricted until the joint systematics review is complete. Raw observations remain where they are. Your analysis remains yours.\"\n\n\"How long?\"\n\n\"Six weeks for the first review.\"\n\n\"Too long.\"\n\n\"For what?\"\n\nIan almost answered.\n\nFor the wave.\n\nFor Geneva.\n\nFor whatever had crossed three light-years of inference and returned in two independent clocks.\n\nBut he had not shown them Geneva.\n\nNot yet.\n\nSarah spoke before he could.\n\n\"Six weeks.\"\n\nIan looked at her.\n\nShe did not look back.\n\nAfter the call ended, Ian closed the conference window harder than necessary.\n\nSarah remained seated.\n\n\"They are doing exactly what Sterling did.\"\n\n\"No.\"\n\n\"They found an anomaly and restricted the product.\"\n\n\"They preserved the raw data.\"\n\n\"So did Sterling.\"\n\n\"They authorized independent cross-validation.\"\n\n\"Sterling authorized review.\"\n\n\"They are not revoking your access.\"\n\n\"Because they can't.\"\n\nSarah turned toward him.\n\n\"This is not Geneva.\"\n\nIan stood.\n\n\"The vocabulary is identical.\"\n\n\"Because some of the vocabulary describes responsible science.\"\n\nHe looked at her.\n\n\"Restrict.\"\n\n\"Context matters.\"\n\n\"Internal.\"\n\n\"Context.\"\n\n\"Unverified interpretation.\"\n\n\"Context.\"\n\nIan turned away.\n\nSarah's voice hardened.\n\n\"You are pattern-matching institutions now.\"\n\nHe stopped.\n\n\"Don't.\"\n\nShe continued.\n\n\"You spent six months building a method to prevent yourself from pattern-matching the sky. Use it on people.\"\n\nIan looked back.\n\nFor several seconds neither spoke.\n\nSarah pointed toward the dark conference screen.\n\n\"Kovacs gave us three falsifiable failure modes.\"\n\n\"Reference-frame pathology.\"\n\n\"Yes.\"\n\n\"Clock inheritance.\"\n\n\"Yes.\"\n\n\"Selection bias.\"\n\n\"Yes.\"\n\n\"All testable.\"\n\n\"Exactly.\"\n\nIan looked toward the observatory wall.\n\nHe wanted the institution to be wrong.\n\nThat was a problem.\n\nHe recognized it.\n\nSlowly.\n\nHe picked up a marker.\n\nOn the whiteboard beneath the PTA result, he wrote:\n\nINSTITUTIONAL OBJECTION 1: SHARED BARYCENTRIC REFERENCE\n\nThen:\n\n2: TERRESTRIAL CLOCK INHERITANCE\n\nThen:\n\n3: INDEPENDENT NULL CONSTRUCTION\n\nSarah watched.\n\n\"Better.\"\n\nIan capped the marker.\n\n\"If they all fail?\"\n\n\"Then the wall gets smaller.\"\n\n\"And if they don't?\"\n\n\"Then we were wrong.\"\n\nIan looked at her.\n\nShe held his gaze.\n\n\"That is still allowed.\"\n\nSix weeks later, the wall did get smaller.\n\nNot disappear.\n\nIndependent astrometric analysts reconstructed the anomaly under two alternative barycentric ephemeris solutions.\n\nThe central displacement changed slightly.\n\nThe directional structure remained.\n\nPTA analysts repeated the timing fit under independent ephemerides.\n\nThe localized component weakened under one realization.\n\nStrengthened under another.\n\nIt survived both.\n\nA separate group built the null ensemble from scratch without Ian's field-selection history.\n\nThe false-alignment rate increased.\n\nThen dropped again when predictive epochs were included.\n\nNo single test converted the anomaly into certainty.\n\nThat was not how evidence accumulated.\n\nAlternatives died one at a time.\n\nThe consortium released a technical note.\n\nThe language was cautious.\n\nA low-significance, directionally localized timing residual has been identified in archival PTA data. The residual is statistically compatible with an independently reported astrometric anomaly. Shared solar-system reference-frame systematics investigated to date do not fully account for the correspondence. No physical interpretation is presently endorsed.\n\nIan read the final sentence three times.\n\nNo physical interpretation is presently endorsed.\n\nThree years earlier, he would have read only the refusal.\n\nNow he read the sentence before it.\n\ndo not fully account for\n\nA negative result.\n\nA useful one.\n\nSarah stood beside him.\n\n\"They didn't suppress it.\"\n\n\"They delayed it.\"\n\n\"To test it.\"\n\n\"Yes.\"\n\nShe looked at him.\n\n\"You sound disappointed.\"\n\n\"I'm updating the model.\"\n\n\"Of the anomaly?\"\n\nIan looked at the note.\n\n\"Of institutions.\"\n\nSarah smiled.\n\n\"Careful. Small sample.\"\n\nIan almost smiled back.\n\nThen the notification arrived.\n\nA new file had appeared in the secure review channel.\n\nNot from the timing consortium.\n\nFrom Geneva.\n\nNGC INCIDENT ARCHIVE — LIMITED CROSS-REFERENCE REQUEST APPROVED\n\nIan's expression changed.\n\nSarah saw it.\n\n\"What did you ask them for?\"\n\n\"Nothing.\"\n\nShe stepped closer.\n\nIan opened the message.\n\nThe sender was Arthur Sterling.\n\nOne line.\n\nIf your sky has a clock, Dr. Yoo, compare it against the machine that first taught you to distrust one.\n\nAttached was not the NGC raw archive.\n\nOnly a limited release.\n\nSector Four final central metrology summary.\n\nReference timing reconstruction.\n\nActuator-state chronology.\n\nEnough to compare Ian's local cartridge against the institutional record.\n\nNot enough to answer causation.\n\nSarah read the message.\n\n\"That doesn't look like suppression.\"\n\nIan said nothing.\n\nFor three years, Sterling had been easier to understand as a wall.\n\nWalls were simple.\n\nThey divided.\n\nThis was harder.\n\nSterling had opened a door.\n\nOnly a narrow one.\n\nBut enough for another test.",
+            "version": "v_en",
+            "createdAt": "2026-08-28 12:00"
+          }
+        },
+        "activeVersion": "v_en"
+      }
+    ]
+  },
+  "matrices_hash": "d0e07891a5c201ccfd7f70c9414f1fb5",
+  "previous_scene": {
+    "id": "74eb2b3c",
+    "title": "[Scene 1: The Calculus of Isolation]",
+    "number": 1,
+    "paragraphs": [
+      {
+        "id": "ca4790b0-04c8-5ae4-88b9-b797160f55d9",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Three years after Geneva, Ian Yoo had reduced his life to systems that could fail independently.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "d99df315-2575-5859-98fd-02c9ee49c465"
+      },
+      {
+        "id": "7932d136-1379-5ad2-99f2-e528c65daea0",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "At Coats Observatory, Atlantic weather passed over Paisley in layers of cloud, rain, and brief clear intervals. The old dome still dominated the building. Ian rarely opened it. Most of the sky he studied arrived on removable storage.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "89050586-fc1b-4890-968d-1afa1ce88c35"
+      },
+      {
+        "id": "38edbd98-7511-5e19-b529-05fb5512770a",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "In the former instrument workshop, two second-hand GPU racks had become six. FPGA boards occupied a shielded cabinet; storage arrays filled a frame bolted to the masonry. Behind a safety partition stood the compact cryogenic test rig. He had rebuilt the power conditioning, clock distribution, and environmental monitoring twice.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "de9f4689-3ef6-40dd-b3be-fe41ddd09c4c"
+      },
+      {
+        "id": "ced9a735-09e3-5ab8-8016-727d2224f40a",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The network terminal remained downstairs in the old public office. Downloads passed through checksums, removable media, and an isolated staging machine before entering the laboratory. No cloud compute, remote administration, or automatic updates. No license server that could end a calculation when somebody else's contract expired.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "dc874096-f375-441c-8f13-6788f824069e"
+      },
+      {
+        "id": "741e1671-d80c-5c52-945e-686e7159e48a",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Ian called it independence.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "3cbebffb-0303-4274-bb8d-b632a377dcaa"
+      },
+      {
+        "id": "d1280c4a-6cc5-5a52-a24e-19ecf0317238",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Sarah Hayes had sent two messages during the first year. In the first she wrote:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "203ddafd-3b76-4e2e-9a91-515181e05aff"
+      },
+      {
+        "id": "087c890b-029d-5312-bbbf-4d071cd3c2fc",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "You have built a bunker with a telescope on the roof.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "64b92535-b93b-5cfb-b8c2-90ca1656430f"
+      },
+      {
+        "id": "f44822f8-547c-5f6b-84e4-b4357e85d87c",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Six months later:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "8d548223-96ce-4d69-b80b-fa4563d74711"
+      },
+      {
+        "id": "da8cb635-d24a-5694-9023-b09c58e38748",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Isolation is not the same thing as independence. Eventually you will need another instrument.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "1420d79e-4bd4-5dce-be48-d1a059cb62d5"
+      },
+      {
+        "id": "7ea81875-dd22-579f-8c36-1a6544b86e9f",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He had answered neither. Both remained in his correspondence archive. Keeping them had been easier than deciding what he would say. A failed calculation could be run again with one assumption changed. He had no equivalent procedure for reopening a conversation.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "f43aa95b-cc8c-47c0-ad71-030775ff1ee0"
+      },
+      {
+        "id": "883fabb6-6a14-5f5f-99fe-f103790a620d",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "At 02:14 local time, the cluster completed another pass through fourteen months of archival astrometric data.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "08cb09a7-2cf3-43ff-9729-961cc4025273"
+      },
+      {
+        "id": "64df718e-fffb-521c-8a2a-d51e74ce3fa4",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "CANDIDATE RESIDUALS: 18,441",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "2de569ee-feb7-53a3-b913-3eb2a6137080"
+      },
+      {
+        "id": "a26bd395-ae6d-5ae9-8020-d1f5d35e0c73",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Ian drank cold coffee. Rain tapped the western windows; a stronger gust worked through the building as small sounds of timber and metal. He kept reading.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "979e8e31-ae77-45c0-86c0-05902dd79230"
+      },
+      {
+        "id": "ebc88076-7c60-57bd-8614-5cb9bb9371ea",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Most candidates would disappear under detector artifacts, cosmic-ray contamination, persistence, point-spread-function mismatch, or failed registration. Others would resolve into proper motion, parallax, extended source structure, or uncertainty the model had understated.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "521cc003-2d41-49ab-a1f4-30d167878ef8"
+      },
+      {
+        "id": "7bf9b8e9-d760-5755-bb52-b05a2a73fac4",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The remaining hazard was his own recognition of a pattern.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "490d79b4-6ca9-45d5-a2dc-ad7993918679"
+      },
+      {
+        "id": "20571bb7-2288-506b-a7bd-e806ec05bc47",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He had built the pipeline to distrust him.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "8c70d898-86fc-5f1e-8a2e-059a96a3e203"
+      },
+      {
+        "id": "cf0dcc1f-53a2-5c1f-ac19-3ba00a7a9fd3",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Catalog positions and observatory metadata supplied the expected apparent motion across imaging epochs. Measured source centroids were compared with a forward model for each instrument. He was not trying to make a JWST image look like an HST image. Their apertures, wavelength responses, detectors, and distortion models differed.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "be603e7f-0c94-4743-8c02-6acba4de6c04"
+      },
+      {
+        "id": "2b40b47c-72c9-514d-b42e-b6b51ea5c4d4",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Each solution retained the source identity, observation time, observer's barycentric position, centroid vector, covariance, wavelength band, and calibration state. The difference he wanted was simple to write:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "2f9d3f3b-70e9-477d-b5c5-860b82682166"
+      },
+      {
+        "id": "0edd2cf7-e305-5248-88aa-fd2fd8ceae2a",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "$$ \\Delta\\theta_i = \\theta_{\\mathrm{observed},i} - \\theta_{\\mathrm{model},i} $$",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "32807647-0ff5-43c5-86ed-68471f62b5ae"
+      },
+      {
+        "id": "05e1362e-1902-57cb-a9f9-7b8d5d9f31ed",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Everything difficult was hidden inside the word model.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "921db401-8348-5132-b1d7-9efa0e7b75d5"
+      },
+      {
+        "id": "13176180-6ccf-5c03-b604-c3c8690793fa",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "By 02:47, the screening had reduced the list to 312. Detector-position correlations cut it to 147; persistence flags to 81; extended morphology to 43. Catalog uncertainty absorbed another twenty-four. Removing known binaries left twelve.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "79d6f6e4-52f7-4c17-b81f-ab054593c486"
+      },
+      {
+        "id": "860db55e-e919-5991-8573-57c18e2fd84b",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He opened the first survivor. A compact quasar field, two JWST epochs, an apparent displacement that resolved into residual distortion near the detector edge. He recorded the rejection. The next failed under a color-dependent centroid shift, the third under guide-star reconstruction. The fourth was not the same source in both epochs.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "8b165587-c79f-4e2f-af09-14537243cc9b"
+      },
+      {
+        "id": "2a4400fd-31c3-55f4-8f72-e616c9c46c15",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The rejected entries stayed in the run history with their reasons. He removed them from the active list, not from the record of what the search had tried.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "769eee51-6c2e-40ea-ad80-9899b684d388"
+      },
+      {
+        "id": "c195a6c0-e2e7-5de9-b0e0-7375c1ccf2aa",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He worked through the list. By 03:31, four candidates remained. One was a sparse extragalactic field projected toward Perseus, archived by a team studying a distant galaxy population. Ian had selected it for its compact background references, not for anything expected to happen there.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "3594df8c-8425-498f-8843-98472b914969"
+      },
+      {
+        "id": "f754df8b-7372-5c04-9062-6e5f077901c6",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The two JWST epochs were separated by one hundred and seventy-nine days.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "7d3c6e0c-3597-46b4-a7f6-b852c1d07956"
+      },
+      {
+        "id": "14e7c883-0ce2-5ef5-aad7-d8f935b0b7f6",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The barycentric correction and observer ephemeris checked out. The distortion solution was current; the guide-star state was nominal. One compact source had an offset. So did a second and a third.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "28c0364e-d644-441f-9acf-4fccedad3770"
+      },
+      {
+        "id": "1d1507d9-c0ef-5b52-a9d9-91806148e46f",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Ian sat straighter but left the vector scale unchanged. He printed the numerical table beside the plot. The sources occupied different detector positions and had different brightnesses. Their displacement directions agreed within the stated covariance.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "ec223458-daba-457a-9f50-d9be72897691"
+      },
+      {
+        "id": "62f72f19-d57b-50fa-b472-0db439b45443",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Three sources were not three independent instruments. All had passed through the same telescope and reduction family.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "05a9c9c2-6a3e-43ca-a3fa-9b60c03d7234"
+      },
+      {
+        "id": "cf30fd21-8523-5360-929b-7d4e34a442b4",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He checked for a common detector axis and solar-elongation dependence. Neither gave an obvious explanation. Aberration and parallax were included in the forward model; ordinary proper motion of these extragalactic references was negligible at the working precision.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "d1b5a1da-69e2-4709-ae67-6c6cfe80c4d6"
+      },
+      {
+        "id": "16f40bca-4212-5172-b049-71a723cc098b",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "In the calibrated exposures he found no obvious corruption, cosmic-ray event, persistence trail, or saturation. That inspection did not establish that the calibration was right. It left him without a visible reason to reject the result.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "305451a8-2272-40e0-968f-7832e3d0a349"
+      },
+      {
+        "id": "be3ea4e5-2e92-50d6-ad4c-42355969f2db",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The displacement was small enough to disappear into an accommodating calibration model. He wrote beneath the candidate ID:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "5051c29d-b114-427c-adfb-bf7860255c80"
+      },
+      {
+        "id": "ca2cad6f-b8ff-5a8e-8f78-400f1b16346a",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "DO NOT INTERPRET.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "27e59297-d50b-5a6d-a78c-43ba2e0951fd"
+      },
+      {
+        "id": "eb8ce299-1537-57f2-acc1-9ad0d5acffc1",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "An earlier distortion calibration weakened the residual; a later one strengthened it slightly. Removing one source left the directional solution. Removing another widened the uncertainty. He kept the less convenient reductions beside the first.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "a07e7edf-8586-47c3-8168-9a558f491710"
+      },
+      {
+        "id": "5ac34ffb-9288-5ae0-8f54-cf5e8f09ac0c",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Across the room, the Sector Four cartridge remained in its case.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "b448673a-ef2f-466b-b71c-3a9b799e1d74"
+      },
+      {
+        "id": "32991462-0a48-5e07-afe9-d97d82469c9c",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He knew the trace it contained. If he used it now, every later choice of calibration, reference, and fitting window could become an attempt to recover a resemblance he already wanted. Leaving the cartridge closed could not erase his memory. It could keep that memory out of the next fit.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "4fc2b807-2b67-4e2a-8864-101b05bcae99"
+      },
+      {
+        "id": "4f3c208c-49f1-5d30-9372-4ac0b914c63f",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He went to the whiteboard.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "0ad094bf-87bd-48b1-8190-221d38add759"
+      },
+      {
+        "id": "b64e7c81-a7b5-503f-8c66-076150bc3016",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "ASTROMETRIC CANDIDATE A-173",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "23d38815-f0df-5779-a686-b11b8e5dee9c"
+      },
+      {
+        "id": "4ef3fee1-93f9-5c74-9fc2-6d8079a048b1",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Independent of Geneva analysis until external replication.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "e130900d-4bfa-5046-b41f-47296ad01e21"
+      },
+      {
+        "id": "1c7e1d60-91ea-5b70-b499-c6aa8818b1ad",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He underlined external. So far he had one telescope, one reduction family, and one field.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "67622a16-c2ef-42f9-86c4-23b8375120df"
+      },
+      {
+        "id": "91c162a4-ebc9-5318-b564-66aa24611b2c",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "At 04:06, he went downstairs to search for the same field at another observatory and an earlier epoch. The public office was colder than the lab. He pulled his sleeves over his hands while the archive returned its matches.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "a1c1df62-d59b-474e-bbbb-8472e4462506"
+      },
+      {
+        "id": "08ff81a2-d1e2-5af9-80ef-c0f1177e5911",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Hubble had observed a partly overlapping region eleven years earlier. Different filters, resolution, and pointing geometry; several references remained visible.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "34123805-d046-4ecf-80de-f0634ba9ece9"
+      },
+      {
+        "id": "9162989d-ee05-5472-a7ac-dcc0efa9c537",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The download estimate was twenty-three minutes. Ian went upstairs rather than watch it. He washed the coffee mug, attended to Rack Four's coolant-filter warning, and checked the cryogenic stand. When he returned, the files had arrived.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "18a812a1-1917-4308-a48a-6ad9fe53ad02"
+      },
+      {
+        "id": "d9fb1a2f-b187-5c8c-955e-89639bff1656",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Checksums, removable storage, staging. He carried the data up through the building instead of connecting the machines. The procedure added delay. At least he could account for where that delay came from.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "b1c0c8a7-1de8-46c1-980d-ac13430f196f"
+      },
+      {
+        "id": "5af07850-98d1-5953-83dd-4d73b1c27951",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "By 05:02, the HST field was reconstructed in its native astrometric frame. He modeled the instruments separately and brought the resulting positions and uncertainties into a common reference frame, keeping their calibration assumptions visible.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "2c994be0-a236-434e-9bcc-c4d53c8b4961"
+      },
+      {
+        "id": "079fb0a3-4139-5889-8b1a-36a63f0eac42",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The older sources were faint. One was unusable; two survived with wider covariance. The first JWST epoch remained compatible with their long-baseline positions under ordinary motion and parallax. The second did not. Changing the weighting and removing a reference preserved the sign of the discrepancy.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "dd97945e-ed71-424b-920c-49a0875e97b8"
+      },
+      {
+        "id": "9a768517-7bdd-510d-a805-1505f6724205",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "At 05:41, he wrote:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "c1f0ccf9-06fc-41ea-9a07-371e0f02c2dd"
+      },
+      {
+        "id": "7967e6b6-80bf-5771-aa00-ae976596c527",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "HST archival baseline: compatible with JWST epoch 1.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "049c0c51-155c-51d9-9583-edcccf0518cf"
+      },
+      {
+        "id": "d882dabe-01ba-5330-9fc5-edfa61a3d56c",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "JWST epoch 2: coherent residual across multiple compact sources.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "3bc52220-3a22-566f-881a-0d2529422652"
+      },
+      {
+        "id": "c7a50910-c7d3-500f-b35b-ff281f45d8fb",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Instrument-independent confirmation: NOT YET.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "a4e811e2-9687-5c70-8b2e-229bbdd71c53"
+      },
+      {
+        "id": "406352da-0d86-5462-bdf8-68143b1c954b",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "HST supplied a history. It had not observed the recent deviation. The absence of that displacement in an older exposure did not tell him when, or why, anything had changed.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "328c5816-16fa-4f84-8d44-3435547127b8"
+      },
+      {
+        "id": "93684656-dab4-56a4-95e1-af102b49b5ad",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "At 06:03, he searched radio astrometry. Most optical references were unsuitable for very long baseline interferometry. Expanding the search found one compact radio source nearby on the sky, observed repeatedly for geodetic calibration. It was not one of his three optical sources.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "3d3b2847-b07b-4240-a70b-9a814da68c3a"
+      },
+      {
+        "id": "f7f3068a-f1c8-5fed-97e3-14d048e41a89",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The public metadata showed three useful epochs: one before the JWST deviation, two after.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "ffcb52e2-60b6-4363-a7a3-fbcc1de5d23a"
+      },
+      {
+        "id": "399a483e-b2e2-512f-a91a-573cc46caf5f",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Radio telescopes on continental baselines offered different receivers, signal paths, and calibration problems. A compatible radio result would make an explanation confined to JWST optics less persuasive. It would not make the two sources identical, or turn every error into an independent one.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "a658398c-0c57-44c6-8aae-661479ab138c"
+      },
+      {
+        "id": "6ecd417c-9e24-508a-9571-f895e2a7cc62",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Ian felt his pulse quicken. He took his hand off the download control and opened the notebook.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "63af783a-b314-4a91-8a02-484a0fbe401f"
+      },
+      {
+        "id": "5ad02571-e134-5481-a146-bf10f4409bc2",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Excitement changes thresholds. Freeze analysis criteria before opening values.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "b15c277d-d4a2-50e6-be31-e2dcf9114b77"
+      },
+      {
+        "id": "bc8ffd5f-8611-5a55-ba1d-8de3e3989217",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He wrote the test:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "6160a42c-49e8-45b8-9d3c-9e91e3042893"
+      },
+      {
+        "id": "454633d9-3260-5807-9da6-187d447ce456",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Fit the VLBI source under its established proper-motion/parallax model.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "d036008f-7b9b-570c-973b-02edf4194d4d"
+      },
+      {
+        "id": "6b86b1b2-55cc-5991-938d-2151082049b6",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Compute post-fit residual vectors.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "a803dd31-6182-50ba-8a25-135fa09c1c2a"
+      },
+      {
+        "id": "1fb14819-6135-5d8f-bc04-41c47db8e077",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Do not rotate or rescale to match optical data.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "0136fe86-fa5e-51bf-a395-4f4f08e3b4b2"
+      },
+      {
+        "id": "5d986dfc-90db-5059-a3f3-b6cf9accced5",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Test whether the later residual direction is statistically compatible with the optical anomaly direction within combined covariance.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "88713794-f0c5-5083-92d0-620094e48fee"
+      },
+      {
+        "id": "2678da17-d6be-56cc-aa44-e71383cb83af",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Record failure if not.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "4ed27c93-e755-59d3-8c86-1e9d0bb0d9eb"
+      },
+      {
+        "id": "0b2f5900-ad37-51f8-8cc7-146f42b7898f",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He saved and timestamped the criteria before opening the solutions.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "e6766a1e-5ffb-4804-a14d-d6711522a183"
+      },
+      {
+        "id": "0bae100a-f631-528f-96f4-f2e739628558",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The first epoch was nominal. The second showed an offset. The third showed another in the same quadrant. Their amplitudes differed from the optical values, but the later directions remained compatible within the combined uncertainty.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "5c68e9ee-af25-4042-8f73-40e24fdb42f4"
+      },
+      {
+        "id": "65bc4962-0170-5b08-ae72-e8a52f535ee3",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He had not tested identical amplitude, equal phase, or a common cause. A neighboring source with a compatible direction was support for another investigation, not a duplicate measurement of the same event.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "16adbc12-8335-4462-9db0-d9654cb91fba"
+      },
+      {
+        "id": "0e9803d3-1e94-5e37-b06b-0526dc6569cc",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "At 06:47, the heating came on. A pipe clicked behind the whiteboard. Ian flinched, then looked at the three names he had written there: JWST, HST, VLBI.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "0dc78433-64d7-4996-bc3e-19a3ed2227b1"
+      },
+      {
+        "id": "9cf8d9ab-5c78-58b1-bfcf-1882950fc2e2",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He could already arrange them into a persuasive sentence. He opened a new file instead.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "edd49f39-da9a-4fcc-a82e-b70e8c5dffd1"
+      },
+      {
+        "id": "7c09a6bb-4417-57f4-b93d-b74c401a57d8",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "NULL ENSEMBLE.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "31a2cf32-3fb4-5c72-9754-71e6e4b4d33b"
+      },
+      {
+        "id": "8d26ebe2-84b4-54c2-b3aa-5d416aafc473",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The search had begun with thousands of candidates. He needed to know how often a search that extensive could find an alignment at least as convincing under ordinary residuals. Testing only the final field would forget how many opportunities he had given himself to find it.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "0ad3036c-4abc-43dd-9b8e-6ba376ac4d40"
+      },
+      {
+        "id": "0ae49ef6-baf2-540d-aff2-d09fcb617226",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He built controls matched in source density, astrometric uncertainty, epoch spacing, and detector-position distribution. The selection procedure had to search those controls too.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "166157d5-e6f2-4b8c-8f45-620afc7e28b8"
+      },
+      {
+        "id": "d042434f-55d4-5ae8-8e44-b269e99b52ad",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The computation would take hours. He tried to stay awake for it.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "51365405-398f-4316-9061-02edee56228f"
+      },
+      {
+        "id": "caf092fe-e8a7-575a-9e33-f3ef018818b0",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "At 08:12, he woke with his head on the desk and a painful neck. The cluster was still running. For several seconds he could not remember why the monitors held covariance matrices. Then the reason returned, followed by the excitement.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "4f9bd2a5-9bf3-4c77-9763-20c43db36a24"
+      },
+      {
+        "id": "39ba9616-eb32-5cd4-bdd5-e5c18534af6c",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Rack Four reported a temperature warning. He dealt with that before sitting down again.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "9357480d-b562-4826-b63e-431c508c7bfc"
+      },
+      {
+        "id": "3abd1e79-ab98-59d5-8570-224b44bc70ee",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "At 09:26, the ensemble completed.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "9598b9d0-667f-441b-a9b2-8deb0ee02bc8"
+      },
+      {
+        "id": "fd3e6de4-4b65-5c06-9e1f-c8cb9bfc0ac3",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "CONTROL REALIZATIONS: 100,000",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "dfa2258f-abdd-5826-b88f-ea0dcac80f8e"
+      },
+      {
+        "id": "01fe10e8-e086-52e0-b894-41534bc61f0d",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "ALIGNMENTS >= CANDIDATE A-173: 417",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "78f7e494-ad20-5964-bcca-1a1dd4501a76"
+      },
+      {
+        "id": "3405f203-04c3-5f36-8835-cc582af2551f",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "About four cases in a thousand, under the selection model he had constructed. Not the probability that A-173 was an illusion, and not the probability that his preferred explanation was true. Errors missing from the controls were missing from the answer.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "d9d4d761-8834-4aea-855b-70d1d1376431"
+      },
+      {
+        "id": "e487be6e-dd53-54f0-a119-e36a9dfc7e77",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He felt relief before disappointment. A result this qualified did not yet require him to bring Geneva out of its cabinet. The damaged machine, the restricted archive, the reason he was here could remain a separate problem a little longer.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "63ab72b0-e1a6-4883-8ad3-75861bbb3c9a"
+      },
+      {
+        "id": "c8b2382d-99c9-519f-a2be-4249d712d203",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He saved the output and wrote:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "baaeb144-b9f0-40d1-a2d5-96a5bf0758ec"
+      },
+      {
+        "id": "1face709-26a6-5887-9192-000203c7de01",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "False-alignment rate ~4.2 x 10^-3 under current selection model.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "8bd14737-ca1f-59f2-8486-3187c6e3bfba"
+      },
+      {
+        "id": "456cf8f7-8255-586c-a827-597875132312",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "$$ p_{\\mathrm{null}} \\approx 4.2\\times10^{-3} $$",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "79bd7a66-ccc1-4934-9e54-a65da2201e20"
+      },
+      {
+        "id": "076df531-6768-5405-bed6-824a97d64b7e",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "NOT DISCOVERY.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "1ab3b2d4-d61a-51df-b7e7-97515e37a45d"
+      },
+      {
+        "id": "86c4ad17-3ba2-57bb-bdc1-e1434bf0cbef",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Three weeks passed. He reprocessed lower-level calibrated products, changed centroid estimators and reference catalogs, excluded detector regions, modeled chromatic terms, and injected synthetic shifts to check recovery bias.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "10f0f8b7-eb1a-445c-8af2-2d674801815d"
+      },
+      {
+        "id": "31b95a13-add8-5f77-b0f8-f4b6c5882e35",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "One implementation bug briefly doubled the apparent significance. Correcting it weakened the result without removing it. He kept the failed implementation's output with the correction note. The more attractive number no longer belonged in his summary. He changed the whiteboard before making coffee. Leaving the stronger result visible for another hour would make it no more defensible, but he knew how easily a number became familiar.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "16519028-1742-4a80-9c85-cec6e2e25ded"
+      },
+      {
+        "id": "a869d253-96dd-543e-8046-65002d00ab08",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Meanwhile he searched for future observations. The field's position relative to the Sun restricted JWST's access; he could not order continuous monitoring. HST might supply some epochs, VLBI others. Comparing nonsimultaneous measurements would depend on how slowly the residual evolved.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "f1565374-d6fe-45cc-b722-5fe02d63745f"
+      },
+      {
+        "id": "4a3c7022-5d24-584f-bbbd-3ffe4e32bcff",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He saved a trajectory from the simplest phenomenological fit. At the next accessible optical epoch, it predicted a larger displacement along the same projected direction. A return to baseline would fail that prediction, not erase every earlier measurement.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "92b2f21e-f3b4-4031-9576-e87697d5af2d"
+      },
+      {
+        "id": "b60defee-5600-549c-bc03-9a5eb045e5c6",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "One observing request was rejected, another queued, a third unanswered. He submitted again without Geneva or spacetime in the description:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "801b32b9-baec-470b-9788-92eef3435c17"
+      },
+      {
+        "id": "42a3035d-db04-5ecc-9883-31f47475350d",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Unexpected coherent astrometric residual across compact background references; independent epoch requested for calibration discrimination.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "fa9f209a-cb77-5605-aef3-a5e0fb2c184f"
+      },
+      {
+        "id": "7e8e7336-0184-5dac-9295-0f14bac1ea64",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "It described the work he could defend. He disliked how much easier it was to send once he had removed why it mattered to him.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "9bd5e6be-e9ba-4b34-b28b-dc047128bb81"
+      },
+      {
+        "id": "dbf41d54-d939-52ea-a7be-7a814b3f9c7d",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Two months after A-173 survived the first screening, an email arrived from Dr. Elena Marovic, an astrometrist in Leiden.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "251d16aa-a4b8-4b3f-a3b8-f59fdf5c727e"
+      },
+      {
+        "id": "1be3a57f-ac85-515c-bcad-461891886caf",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Dr. Yoo,",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "5ccff340-4ae8-54ec-8e48-a3ff06b45cdb"
+      },
+      {
+        "id": "28bc613d-6d18-5aad-8861-1002bd783bac",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Your reduction notes are irritatingly thorough.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "23bbecf0-33f9-5ddb-b82b-4d0eca29ee5d"
+      },
+      {
+        "id": "8cd657d4-8753-5818-9f8f-1a1b3726d5ed",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He read on.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "25558c70-ead3-43c6-b8f2-0aeeb750d813"
+      },
+      {
+        "id": "7d257b3e-4e34-5b75-972f-d2dea1872d96",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "We repeated the centroid extraction from the publicly available frames without using your residual vectors as priors. We see something in the same direction, but our significance is lower. Before you become excited: I still think this is probably calibration.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "9f32f50a-eed6-5ef6-acb1-0d663da7d4d5"
+      },
+      {
+        "id": "930373ea-5907-5321-a645-a5488106eb57",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Her software, reference selection, and centroid method differed. The sign survived with larger uncertainty. These were still the same archived exposures, not another observation. She had tested his reduction without inheriting its answer.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "cc9d0361-9691-4514-ad01-83553fc5ff82"
+      },
+      {
+        "id": "0848c794-9c53-5ec2-bec8-c216f4f291fe",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He wanted to send the trajectory. Instead he replied:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "50821259-58fb-40d9-bca1-69e775e9e1dd"
+      },
+      {
+        "id": "08c36a01-fba8-5449-9c6d-c148b8d16053",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Please do not compare against my modeled trajectory yet. Send only your centroid vectors, timestamps, covariance matrices, and calibration exclusions.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "2a29fee3-ca85-5f59-b4a4-8e80da47d84b"
+      },
+      {
+        "id": "d6a72975-8fc9-54fb-8f49-b5840d64b943",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Three minutes later:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "b13fd875-f200-523e-b560-9ffc7474d22d"
+      },
+      {
+        "id": "99e60525-f18a-50ea-aecb-d21beb753f0b",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "That was already my plan.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "124c4e0a-b0dd-5dca-a7a5-301fea0ae2da"
+      },
+      {
+        "id": "45f597b4-adcc-5eb0-9232-5359ae3e7966",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Ian almost smiled. Her disagreement had arrived with data he could use. He reread the last sentence of her first message. Probably calibration. He wanted her to be wrong, but she had attached the work that could let him find out. He left her wording intact beside the result.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "1e13c802-b12a-4f12-8740-e43a6ed46c5c"
+      },
+      {
+        "id": "d515785e-bc14-5fc0-a99b-5d6a5d5f2404",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "That afternoon he added to the whiteboard:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "63842d9e-ee05-4f16-bb3d-d61add977325"
+      },
+      {
+        "id": "cfce0150-0365-500a-9599-717084d50252",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "FIRST EXTERNAL REDUCTION",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "18b60fd1-8251-5c85-bc09-135db909fc9e"
+      },
+      {
+        "id": "12666129-994e-5bc9-b7e2-449d6694cce7",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Compatible. Not decisive.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "02914f54-98e4-5c37-b4d6-22a2673b1f7a"
+      },
+      {
+        "id": "079451da-8b7c-5e6b-afcd-daadaa948ba7",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Next requirement: temporal evolution.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "becbe630-431e-513c-8bf8-2770b2411313"
+      },
+      {
+        "id": "0ab2444a-f818-5418-9b68-ce9ba442b026",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Four months after identifying A-173, another JWST observing opportunity opened. One visit was delayed; another executed. Part of the data remained under the observing team's exclusive access.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "fda0163d-0cac-4d05-be97-b046f8c573f0"
+      },
+      {
+        "id": "5309036e-0c7b-5046-b2fa-498228303a00",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Ian requested access and received no answer. He contacted Marovic. She knew someone on the program who could reach the principal investigator. Messages passed through people whose schedules did not match the timetable on his wall. A week passed without the packet he needed.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "9e249c97-73a4-4b49-824a-beb1a237f3ef"
+      },
+      {
+        "id": "99b3a2f7-b680-5d82-b099-9cd69558e948",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "His laboratory could finish a calculation while a request remained unread. None of the equipment he had installed could turn that calculation into another exposure.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "c29e1946-bc85-4469-9501-1ae9590d4101"
+      },
+      {
+        "id": "c7ec3b7a-7b18-58cd-83bf-869a2a4c6179",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He could build compute and control electronics. He could preserve what entered the room. He could not build another JWST.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "0ac94755-ab3f-4a13-b08d-c433f0044c4b"
+      },
+      {
+        "id": "4ed0b23b-2451-576b-88d7-4cbbd74253fd",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Sarah's message was still downstairs.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "cc3e7559-6538-4da6-90ac-ad04904f644d"
+      },
+      {
+        "id": "1a8f366c-d5b6-5d6f-aa94-9fd5154fdf76",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Eventually you will need another instrument.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "6533f264-2156-48c3-8c29-b4434da3b224"
+      },
+      {
+        "id": "4a3f24d9-d191-5aab-82d0-5b792e24a1db",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He left the request open rather than withdraw it. There was no alternative instrument waiting behind his refusal.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "ba5b4114-fea7-45d3-893b-6ee9e0cdd29a"
+      },
+      {
+        "id": "fb60b6af-7878-5fab-a3ae-e6dccf1f5406",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "On the one hundred and seventy-sixth day after he first identified A-173, Marovic sent the agreed packet: centroid vectors, observation epochs, covariance, and calibration exclusions. No causal interpretation.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "7f19b9c4-2796-43b4-ab35-0f16f18275cc"
+      },
+      {
+        "id": "5fa729d8-fbcb-52e3-8929-708536a63110",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Ian brought it through staging. He kept the earlier predicted curve closed while processing the new positions. He remembered its direction; this was not blindness. The saved prediction could at least prevent him from quietly changing what he had asked the next epoch to do.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "713d2270-acb8-49ed-8a52-c25307b3c2ba"
+      },
+      {
+        "id": "ac3e12c2-0479-56ba-92c4-b91cb5851a93",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The three optical references showed offsets. Their combined uncertainty narrowed, and the displacement had increased along the direction suggested by the earlier epochs.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "ac62bc8f-5f20-4dff-a57c-bcfb99f424a2"
+      },
+      {
+        "id": "0991d4ac-bdb1-549d-bffb-48a774d8aa27",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He opened the saved prediction. The new result lay close to it, not exactly on it. He kept the difference in the fit.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "95a02575-c31b-4648-a823-a4b42805dadb"
+      },
+      {
+        "id": "735af575-96ff-5234-b91c-f710a5435579",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Across the accumulated epochs, a periodic component was now supported under the fitted time-series model:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "7237eaae-3350-4b8d-92d5-9fd87c2fbc28"
+      },
+      {
+        "id": "5ab0f75a-3607-5a87-8a2e-deb7482298cf",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "$$ f \\approx 1.2\\times10^{-7}\\,\\mathrm{Hz} $$",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "43ca98a4-582d-4811-b1d7-2b85215aa178"
+      },
+      {
+        "id": "727d666d-2109-54a0-b454-c8166dcc92eb",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "The corresponding period was approximately:",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "b27f2fe8-e0dc-454f-a977-2f335ec15865"
+      },
+      {
+        "id": "728af401-6ad8-5a00-a6c1-920faf832d87",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "$$ T \\approx 9.6\\times10^{1}\\,\\mathrm{days} $$",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "44a11b1f-494c-4e58-abe3-c52ab8514dfe"
+      },
+      {
+        "id": "1f0cf158-8f0a-5956-bf7d-05d18a8a5b03",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Roughly ninety-six days. A timescale inferred from sparse samples, not a clock he had watched complete uninterrupted cycles.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "eace64c8-7fb8-4622-8bb1-5536def91e7b"
+      },
+      {
+        "id": "03b0b2f1-2af1-51a8-b33b-a02cbf14730e",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Something in the fitted structure reminded him of Sector Four. It was not the same raw frequency; the local machine record and the astronomical data occupied radically different timescales. Recognition gave him a question. It could not supply the comparison.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "2e85ff88-0f8e-4c1e-b86d-09486567decf"
+      },
+      {
+        "id": "30eb2d92-e074-5290-86f6-debd1afbfd81",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "For nearly six months he had kept the Geneva trace out of the astronomical reduction. A-173 now had several optical epochs, an older HST baseline, neighboring radio support, an external reduction, and a temporal fit. Each had a different limitation. Together they justified the next test, not its outcome.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "63ddc442-da44-4431-877c-8d1b248c4a1e"
+      },
+      {
+        "id": "7e84edbf-097c-5a4a-bf8a-b68116772809",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He crossed to the cabinet and lifted out the cartridge. Dust marked one edge of the case. He wiped it with his thumb and set it beside the isolated reader.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "a33fc380-ffb6-423d-8607-a98d554cd87f"
+      },
+      {
+        "id": "8d5149f0-462a-5c92-bd2c-af8d5f24e457",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He knew the directory he would find.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "3e7e05c1-0012-44aa-8f4b-29138221e80c"
+      },
+      {
+        "id": "0fe4b766-1cdc-51db-83f7-decc05bb610b",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "ACTUATOR COMMAND STREAM",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "dd68781f-0094-5564-b8b0-4deedb531c74"
+      },
+      {
+        "id": "6c0396f1-d638-5405-938d-7eca9e3653a4",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "LOCAL PHASE METROLOGY",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "1a7df051-765f-5e7c-aaea-044cc7b851b0"
+      },
+      {
+        "id": "98d6d374-da72-56c1-95c0-df84a52f58f4",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "PROTECTION TELEMETRY",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "2ebe3278-3bbf-5822-b139-c4c9e00deae2"
+      },
+      {
+        "id": "596cb597-1ff0-5eea-a5e1-27fd38831288",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "FINAL LOCAL RING BUFFER",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "9f4a4d7d-094e-52cb-a620-2bc39b1b697a"
+      },
+      {
+        "id": "f08f086f-fe0a-540f-885e-3272af525b70",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Local machine memory. No complete NGC event archive, no independent explanation waiting to be extracted from it.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "dede4134-77b6-447b-af18-4c3de2b28a67"
+      },
+      {
+        "id": "429842da-628e-56ef-99b7-4cc87d41e82a",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He reached for the connector, then opened his notebook instead.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "1f5a1f2b-006d-4297-9988-be714c1bfaf4"
+      },
+      {
+        "id": "bcb11406-b09e-5694-a18e-c66114d36857",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "PREDICTION BEFORE COMPARISON",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "de3bcc89-66ab-5f36-951d-d11b9aabc5d9"
+      },
+      {
+        "id": "a23ccd3b-34db-5ff8-9b1b-f4f7a662ec87",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "If the astronomical residual and Sector Four share a common dynamical structure, an independently measured frequency ratio and phase relation should survive a single locked global scaling transform.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "1a86d12b-bd59-525f-a6ab-cf4329591e54"
+      },
+      {
+        "id": "e9ce0a2b-34b4-539d-b617-86fb03583787",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "No free time warping.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "d1e1988c-5ea1-5cad-8658-bebbbd3a54a7"
+      },
+      {
+        "id": "eaafcba9-9174-551c-95d7-afa5eff1c21b",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "No local frequency tuning.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "3aa210b6-7e13-5645-b677-759f5d8077ca"
+      },
+      {
+        "id": "930b3ee9-a8a5-5e5d-856b-51f9db022e2a",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Amplitude and constant phase offset only after global scale is fixed.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "c931effc-4208-564a-9de1-8fa611eb0acb"
+      },
+      {
+        "id": "db03dcb1-2b00-5d83-8b72-7c8dc0158554",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "Since London, he had wanted enough information to leave no competing account. Tonight he had written conditions under which another account could survive his own. He still intended to reduce those alternatives until only one remained. A test allowed to refuse him was the strongest route he knew toward that end.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "389b39a9-2efb-4af8-8be7-d4dd8f90f3d5"
+      },
+      {
+        "id": "ca2e9cd8-45b5-533a-b183-efb94882fc48",
+        "versions": {
+          "A1-CH1-SC1-RESTART-D1": {
+            "note": "A1-CH1-SC1-RESTART-D1",
+            "content": "He signed the page, dated it, and left the cartridge disconnected.",
+            "version": "A1-CH1-SC1-RESTART-D1",
+            "createdAt": "2026-09-09T06:20:01.874149+00:00"
+          }
+        },
+        "activeVersion": "A1-CH1-SC1-RESTART-D1",
+        "revisionVersionId": "f6e1dd47-dbac-4a06-8939-1c1135f2b0a3"
+      }
+    ],
+    "publication": {
+      "applied_at": "2026-09-09T06:20:01.874149+00:00",
+      "checkpoint_id": "a4e1f9c3-26e7-4d09-b96f-35d3bc88a85f",
+      "approved_sha256": "0d4ff84977f54e56ccc1eda7f86ae24ea886b3ea67ee1d3a86bbdfa876e888f3",
+      "editorial_version": "A1-CH1-SC1-RESTART-D1",
+      "working_snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710"
+    },
+    "publicationHistory": [
+      {
+        "scene": {
+          "id": "74eb2b3c",
+          "title": "[Scene 1: The Calculus of Isolation]",
+          "number": 1,
+          "paragraphs": [
+            {
+              "id": "bb9de700",
+              "versions": {
+                "v_en": {
+                  "author": "Kwang Yong Yoo",
+                  "content": "Three years after Geneva, Ian Yoo had reduced his life to systems that could fail independently.\n\nThe observatory had helped.\n\nCoats Observatory stood above Paisley beneath a sky that seemed designed to frustrate astronomy. Atlantic weather arrived in layers: low cloud, rain, wind-driven mist, brief clear intervals, then cloud again. The nineteenth-century dome still dominated the building, but Ian rarely opened it.\n\nHe did not need the telescope.\n\nHe needed the isolation.\n\nThe former instrument workshop had evolved slowly from the improvised laboratory he had built after leaving the NGC. Two second-hand GPU racks had become six. Custom FPGA boards occupied a shielded cabinet beside the original workbench. Local storage arrays filled a steel frame bolted to the masonry wall. A compact cryogenic test rig sat behind a transparent safety partition. Power conditioning, clock distribution, and environmental monitoring had been rebuilt twice.\n\nNothing connected automatically to the outside world.\n\nInternet access existed through a physically separate terminal in the old public office downstairs. Data entered the laboratory only after being downloaded, checksummed, copied to removable storage, and passed through an isolated staging machine.\n\nNo cloud compute.\n\nNo remote administration.\n\nNo automatic software updates.\n\nNo external license server capable of deciding that his analysis should stop because someone else's contract had expired.\n\nIan called the arrangement independence.\n\nSarah Hayes, in the two messages she had sent him during the first year, had called it something else.\n\nThe first:\n\nYou have built a bunker with a telescope on the roof.\n\nThe second, six months later:\n\nIsolation is not the same thing as independence. Eventually you will need another instrument.\n\nIan had not answered either message.\n\nHe had preserved them.\n\nThat distinction mattered to him.\n\nAt 02:14 local time, the observatory's analysis cluster completed another blind pass through fourteen months of archival astrometric data.\n\nIan was awake.\n\nHe was usually awake when the cluster finished.\n\nThe room was illuminated only by the low white strips beneath the equipment racks and the primary monitor on the central desk. Rain tapped irregularly against the western windows. The old building responded to stronger gusts with small sounds of expansion and strain: timber, metal, stone.\n\nIan ignored them.\n\nOn the screen, the pipeline displayed the result.\n\nCANDIDATE RESIDUALS: 18,441\n\nHe drank cold coffee.\n\nThe number meant nothing.\n\nMost candidates would disappear.\n\nDetector artifacts.\n\nCosmic-ray contamination.\n\nPoint-spread-function mismatch.\n\nUnmodeled proper motion.\n\nParallax.\n\nImage-registration failure.\n\nPersistence.\n\nBackground galaxy morphology.\n\nBad covariance.\n\nHuman pattern recognition pretending noise had structure.\n\nIan trusted none of them.\n\nEspecially the last.\n\nHe had built the pipeline to distrust him.\n\nThe first pass used catalog positions and observatory metadata to predict the expected apparent motion of compact sources across repeated imaging epochs. The software then compared measured centroids against the forward model appropriate to each instrument.\n\nIt did not compare images directly.\n\nA JWST image was not an HST image.\n\nDifferent aperture.\n\nDifferent wavelength response.\n\nDifferent detector.\n\nDifferent point-spread function.\n\nDifferent distortion model.\n\nTrying to make the images look alike would manufacture agreement.\n\nSo Ian reduced each observation to quantities that could survive the instrument change:\n\nsource identity.\n\nobservation time.\n\nbarycentric observer position.\n\ncentroid vector.\n\ncovariance.\n\nwavelength band.\n\ncalibration state.\n\nThe basic residual was simple.\n\n$$ \\Delta\\boldsymbol{\\theta}i = \\boldsymbol{\\theta}{\\mathrm{observed},i} - \\boldsymbol{\\theta}_{\\mathrm{model},i} $$\n\nEverything difficult was hidden inside the word model.\n\nIan began eliminating candidates.\n\nBy 02:47, eighteen thousand had become three hundred and twelve.\n\nHe removed sources whose residuals correlated with detector position.\n\nDown to one hundred and forty-seven.\n\nHe removed epochs affected by known persistence flags.\n\nEighty-one.\n\nSources with extended morphology.\n\nForty-three.\n\nObjects with catalog uncertainty large enough to absorb the apparent displacement.\n\nNineteen.\n\nKnown binaries.\n\nTwelve.\n\nHe looked at the remaining list.\n\nTwelve was still too many.\n\nIan opened the first.\n\nA compact quasar field observed twice by JWST.\n\nThe apparent displacement was real enough.\n\nSo was the explanation.\n\nA residual distortion term near the detector edge.\n\nRejected.\n\nThe second died under color-dependent centroid shift.\n\nThe third under guide-star reconstruction.\n\nThe fourth was not the same source in both epochs.\n\nIan deleted it without irritation.\n\nA failed candidate was useful.\n\nIt reduced the space.\n\nAt 03:31, four remained.\n\nThe fifth had already survived longer than it deserved.\n\nIan opened it.\n\nA sparse extragalactic field projected toward Perseus.\n\nNothing about the target itself was unusual. The primary observation program had not been designed to study spacetime, lensing, or astrometry. The field existed in the archive because another team had been studying a distant galaxy population.\n\nIan had selected it only because several compact background sources provided clean centroid references.\n\nEpoch one.\n\nEpoch two.\n\nSeparated by one hundred and seventy-nine days.\n\nHe checked the barycentric correction.\n\nCorrect.\n\nObserver ephemeris.\n\nCorrect.\n\nInstrument distortion solution.\n\nCurrent.\n\nGuide-star state.\n\nNominal.\n\nOne compact source showed an offset.\n\nSo did another.\n\nThen a third.\n\nNot identical offsets.\n\nA pattern.\n\nIan sat straighter.\n\nHe did not enlarge the vectors.\n\nHe had learned long ago that magnification could turn nothing into a discovery.\n\nInstead he printed the residual table numerically.\n\nThree compact sources.\n\nDifferent detector positions.\n\nDifferent brightness.\n\nSimilar displacement direction within covariance.\n\nHe checked for a common instrumental axis.\n\nNo.\n\nSolar elongation dependence.\n\nNo obvious correlation.\n\nParallax model.\n\nAlready included.\n\nAberration.\n\nIncluded.\n\nProper motion.\n\nNegligible at the measured level for the selected extragalactic references.\n\nIan opened the raw calibrated exposures.\n\nNot because he trusted his eyes.\n\nBecause he did not trust the pipeline.\n\nThe sources were there.\n\nNo visible corruption.\n\nNo obvious cosmic-ray event.\n\nNo persistence trail.\n\nNo saturation.\n\nHe returned to the centroid solution.\n\nThe residual amplitude was small.\n\nSmall enough that a careless analyst could have absorbed it into calibration.\n\nLarge enough that three independent compact sources moving in a related direction demanded explanation.\n\nIan wrote the candidate ID in his notebook.\n\nThen beneath it:\n\nDO NOT INTERPRET.\n\nHe reran the reduction using an earlier distortion calibration.\n\nThe anomaly weakened.\n\nNot vanished.\n\nHe reran it with a later calibration.\n\nThe anomaly strengthened slightly.\n\nHe removed one source.\n\nThe directional solution survived.\n\nRemoved another.\n\nUncertainty widened.\n\nDirection remained.\n\nIan looked toward the sealed case containing the Sector Four cartridge.\n\nThree years earlier, he would already have opened it.\n\nHe did not.\n\nThe Geneva data was a contaminant now.\n\nNot physically.\n\nCognitively.\n\nIf he compared the new anomaly against Sector Four before establishing the astronomical result independently, every subsequent choice in the pipeline would be vulnerable to expectation.\n\nHe knew what pattern he wanted.\n\nTherefore he was not allowed to look for it yet.\n\nIan stood and crossed the laboratory.\n\nA whiteboard occupied the far wall.\n\nAt the top he wrote:\n\nASTROMETRIC CANDIDATE A-173\n\nBelow:\n\nIndependent of Geneva analysis until external replication.\n\nHe underlined external.\n\nThat was the problem.\n\nThere was only one instrument so far.\n\nOne telescope.\n\nOne reduction family.\n\nOne sky field.\n\nNot evidence enough.\n\nAt 04:06, he opened the separate network terminal downstairs.\n\nThe old public office was colder than the laboratory. Ian kept no permanent heat running there because there was no sensitive equipment worth protecting.\n\nHe logged into the public archive interface.\n\nSearch:\n\nsame field.\n\ndifferent observatory.\n\nearlier epochs.\n\nHubble had observed a partially overlapping region eleven years earlier.\n\nThe filter bands were not identical.\n\nThe resolution was different.\n\nThe pointing geometry was imperfect.\n\nBut several of the compact reference sources remained visible.\n\nIan requested the datasets.\n\nDownload estimate: twenty-three minutes.\n\nHe waited.\n\nNot in front of the screen.\n\nThat was another habit he had imposed on himself.\n\nWaiting did not accelerate data transfer.\n\nHe went upstairs and washed the coffee mug.\n\nThe action required ninety seconds.\n\nHe cleaned a coolant-filter warning on Rack Four.\n\nFour minutes.\n\nHe checked the cryogenic test stand.\n\nNominal.\n\nRain intensified.\n\nWhen he returned downstairs, the download had completed.\n\nHe checked the file hashes.\n\nCopied the data to removable storage.\n\nDisconnected it.\n\nMoved upstairs.\n\nInserted it into the staging machine.\n\nOnly after the scan completed did the HST data enter the isolated analysis environment.\n\nThe entire process took eleven minutes more than transferring directly over a network would have.\n\nIan preferred the delay.\n\nLatency was visible.\n\nDependency was not.\n\nBy 05:02, the HST field had been reconstructed into its native astrometric frame.\n\nIan did not warp it into the JWST image.\n\nHe forward-modeled each instrument separately, solved the centroids independently, and transformed only the resulting astrometric quantities into a common barycentric reference frame.\n\nThe overlapping sources were faint.\n\nCovariance widened.\n\nOne was unusable.\n\nTwo survived.\n\nThe old HST epoch did not show the same displacement.\n\nIt could not.\n\nThe anomaly, if real, had developed later.\n\nBut the HST data gave him something more important.\n\nA baseline.\n\nIan fitted the source positions under ordinary proper motion and parallax.\n\nFor extragalactic objects, both were effectively negligible at this precision after calibration.\n\nThe JWST epoch-one positions remained compatible with the long-baseline HST solution.\n\nEpoch two did not.\n\nHe reran the fit.\n\nSame result.\n\nRemoved one reference source.\n\nSame direction.\n\nChanged weighting.\n\nSame sign.\n\nA candidate anomaly had acquired a history.\n\nIan looked at the clock.\n\n05:41.\n\nThe first gray light of morning had begun to dilute the darkness outside.\n\nHe wrote on the whiteboard:\n\nHST archival baseline: compatible with JWST epoch 1.\n\nThen:\n\nJWST epoch 2: coherent residual across multiple compact sources.\n\nThen, beneath both:\n\nInstrument-independent confirmation: NOT YET.\n\nHST supplied historical geometry.\n\nIt did not observe the anomaly contemporaneously.\n\nThat distinction prevented him from calling it replication.\n\nHe needed another instrument at the same phase of the event.\n\nAt 06:03, Ian searched radio astrometry archives.\n\nMost of the optical sources were useless for VLBI.\n\nWrong radio flux.\n\nWrong catalog.\n\nWrong field.\n\nHe expanded the search radius.\n\nOne compact radio reference source lay close enough to the optical anomaly field to matter.\n\nNot coincident.\n\nNearby on the sky.\n\nObserved repeatedly as part of a geodetic calibration program.\n\nIan stopped.\n\nThis was better than he had expected.\n\nVLBI measured position through an entirely different physical architecture.\n\nRadio telescopes separated across continents.\n\nIndependent clocks.\n\nIndependent atmosphere.\n\nIndependent detectors.\n\nIndependent calibration system.\n\nA shared sky.\n\nIf the same spatial anomaly affected that source, it would be difficult to blame JWST optics.\n\nHe downloaded the public metadata first.\n\nNot the full dataset.\n\nObservation dates.\n\nThe source had been measured during the relevant interval.\n\nThree epochs.\n\nOne before the JWST deviation.\n\nTwo after.\n\nIan felt his heart accelerate.\n\nHe stopped.\n\nPhysiological excitement was not evidence.\n\nHe wrote the sentence in the notebook because his father would have hated the fact that he needed to.\n\nExcitement changes thresholds. Freeze analysis criteria before opening values.\n\nHe defined the test before downloading the astrometric solution.\n\nThe predicted criterion was not:\n\nDoes VLBI look like JWST?\n\nToo vague.\n\nInstead:\n\nFit the VLBI source under its established proper-motion/parallax model.\n\nCompute post-fit residual vectors.\n\nDo not rotate or rescale to match optical data.\n\nTest whether the later residual direction is statistically compatible with the optical anomaly direction within combined covariance.\n\nRecord failure if not.\n\nIan saved the criteria.\n\nTimestamped the file locally.\n\nThen opened the radio astrometry.\n\nEpoch one.\n\nNominal.\n\nEpoch two.\n\nOffset.\n\nHe did not react.\n\nEpoch three.\n\nOffset again.\n\nSame quadrant.\n\nIan stared at the values.\n\nNot the same amplitude.\n\nThey should not necessarily have been.\n\nThe angular position relative to the inferred disturbance was different.\n\nWhat mattered was direction and phase structure.\n\nHe ran the covariance test.\n\nThe system returned:\n\nCOMPATIBILITY WITH OPTICAL RESIDUAL DIRECTION: 2.1 sigma\n\nIan leaned back.\n\nWeak.\n\nInteresting.\n\nNot enough.\n\nThe third epoch improved it.\n\nJOINT DIRECTIONAL COMPATIBILITY: 3.4 sigma\n\nStill not enough.\n\nA paper could be written about 3.4 sigma.\n\nIan was not interested in a paper.\n\nHe was interested in whether the sky had moved.\n\nAt 06:47, the old building's heating system activated.\n\nPipes clicked inside the walls.\n\nIan flinched at the sound.\n\nHe looked toward the whiteboard.\n\nJWST.\n\nHST.\n\nVLBI.\n\nThe architecture was emerging.\n\nBut architecture was not proof.\n\nHe opened a new file.\n\nNULL ENSEMBLE.\n\nIf he tested enough sky fields, eventually unrelated residuals would align by chance.\n\nThe pipeline had begun with thousands of candidates.\n\nSelection itself carried statistical cost.\n\nIan constructed a control population from comparable archival fields:\n\nsimilar source density.\n\nsimilar astrometric uncertainty.\n\nsimilar epoch spacing.\n\nsimilar detector position distribution.\n\nThe system would ask a different question.\n\nNot:\n\nHow unlikely is this residual under one model?\n\nBut:\n\nHow often would a pipeline searching this much data discover an alignment at least this convincing by accident?\n\nThe computation began.\n\nEstimated completion:\n\n03:48:21.\n\nIan looked at the time.\n\nAlmost seven in the morning.\n\nHe could not wait four hours without sleep.\n\nHe tried anyway.\n\nAt 08:12, Ian woke with his head on the desk.\n\nThe cluster was still running.\n\nRain had stopped.\n\nHis neck hurt.\n\nHe stood slowly.\n\nThe laboratory smelled of electronics and stale coffee.\n\nFor several seconds he did not remember why three monitors were filled with astrometric covariance matrices.\n\nThen he did.\n\nThe excitement returned.\n\nHe suppressed it.\n\nRack Four reported a temperature warning.\n\nHe fixed that first.\n\nAt 09:26, the null ensemble completed.\n\nIan sat.\n\nThe result appeared.\n\nCONTROL REALIZATIONS: 100,000\n\nALIGNMENTS >= CANDIDATE A-173: 417\n\nHe stared.\n\nApproximately four cases in a thousand.\n\nInteresting.\n\nNowhere near discovery.\n\nHe felt relief.\n\nThat surprised him.\n\nPart of him had wanted the anomaly to disappear.\n\nBecause if it disappeared, Geneva could remain beneath Switzerland.\n\nThe failed experiment.\n\nThe damaged machine.\n\nSterling's restricted archive.\n\nHis exile.\n\nLocal.\n\nContained.\n\nIan saved the result.\n\nOn the whiteboard:\n\nFalse-alignment rate ~4.2 x 10^-3 under current selection model.\n\n$$ p_{\\mathrm{null}} \\approx 4.2 \\times 10^{-3} $$\n\nThen:\n\nNOT DISCOVERY.\n\nHe underlined it twice.\n\nThree weeks passed.\n\nCandidate A-173 remained.\n\nIan tried to kill it every day.\n\nHe expanded the null ensemble.\n\nReprocessed the JWST exposures from lower-level calibrated products.\n\nUsed alternative centroid estimators.\n\nExcluded entire detector regions.\n\nChanged reference catalogs.\n\nModeled chromatic terms.\n\nInjected synthetic source shifts to test recovery bias.\n\nOne implementation bug briefly doubled the apparent significance.\n\nHe found it.\n\nFixed it.\n\nThe anomaly weakened.\n\nIt did not vanish.\n\nThat was better.\n\nHe began searching for future observations.\n\nThe geometry of the field relative to the Sun limited when JWST could observe it. Continuous six-month monitoring was impossible. The target entered and left practical visibility windows.\n\nHST could fill some epochs.\n\nGround-based VLBI could supply others.\n\nThe measurements would not be simultaneous.\n\nThey did not need to be if the anomaly evolved slowly enough.\n\nIan generated a predicted astrometric trajectory under the simplest phenomenological fit.\n\nHe did not yet assign a physical cause.\n\nOnly a curve.\n\nIf the effect was real, the next accessible optical epoch should shift farther along the same projected direction.\n\nIf it returned to baseline, the model failed.\n\nHe submitted observing requests.\n\nOne was rejected.\n\nOne entered a queue.\n\nOne received no response.\n\nIan submitted again with less speculative language.\n\nHe did not mention Geneva.\n\nHe did not mention spacetime.\n\nHe wrote:\n\nUnexpected coherent astrometric residual across compact background references; independent epoch requested for calibration discrimination.\n\nThat was true.\n\nIt was also more likely to get telescope time.\n\nTwo months after the first candidate survived, Ian received an email from an astronomer he had never met.\n\nDr. Yoo,\n\nYour reduction notes are irritatingly thorough.\n\nIan read the sentence twice.\n\nBelow it:\n\nWe repeated the centroid extraction from the publicly available frames without using your residual vectors as priors. We see something in the same direction, but our significance is lower. Before you become excited: I still think this is probably calibration.\n\nThe sender was Dr. Elena Marovic, an astrometrist working in Leiden.\n\nAttached:\n\nher reduction summary.\n\nIan opened it.\n\nDifferent software.\n\nDifferent reference selection.\n\nDifferent centroid method.\n\nSame sign.\n\nLarger uncertainty.\n\nHe felt the old urge.\n\nConnect the pattern.\n\nName it.\n\nClaim it.\n\nHe did not.\n\nHe replied:\n\nPlease do not compare against my modeled trajectory yet. Send only your centroid vectors, timestamps, covariance matrices, and calibration exclusions.\n\nThree minutes later:\n\nThat was already my plan.\n\nIan almost smiled.\n\nThat afternoon he wrote a new heading on the whiteboard.\n\nFIRST EXTERNAL REDUCTION\n\nBelow:\n\nCompatible. Not decisive.\n\nThen another:\n\nNext requirement: temporal evolution.\n\nThe anomaly had survived another observer.\n\nNow it had to survive time.\n\nFour months after Candidate A-173 first appeared, the second JWST visibility window opened.\n\nIan did not control the telescope.\n\nHe did not control the scheduling queue.\n\nHe did not control weather at supporting ground stations.\n\nHe did not control HST's competing programs.\n\nFor the first time in years, the truth he wanted depended on institutions again.\n\nHe hated that.\n\nHe waited.\n\nOne scheduled visit was delayed.\n\nAnother executed.\n\nThe data did not become public immediately.\n\nProprietary restrictions covered part of the observation.\n\nIan requested access through the team.\n\nNo response.\n\nHe contacted Marovic.\n\nShe knew someone on the program.\n\nThat person knew the principal investigator.\n\nEmails moved.\n\nPermissions moved.\n\nA week passed.\n\nIan discovered something he had spent three years trying to avoid.\n\nIsolation had a cost.\n\nHe could build compute.\n\nHe could build control electronics.\n\nHe could preserve local data.\n\nHe could not build another JWST.\n\nSarah had been right.\n\nEventually, he needed another instrument.\n\nOn the one hundred and seventy-sixth day after he first identified A-173, a new astrometric packet arrived.\n\nNot an image.\n\nMarovic sent only what they had agreed.\n\nCentroid vectors.\n\nObservation epochs.\n\nCovariance.\n\nNo interpretation.\n\nIan disconnected the network terminal.\n\nTransferred the data upstairs.\n\nLoaded it into the pipeline.\n\nHe did not open the previous predicted curve.\n\nThe analysis remained blind.\n\nThe new epoch solved.\n\nOne source.\n\nOffset.\n\nSecond.\n\nOffset.\n\nThird.\n\nOffset.\n\nThe vectors aligned.\n\nIan watched the combined covariance ellipse shrink.\n\nThe displacement had increased.\n\nNot arbitrarily.\n\nAlong the direction implied by the earlier epochs.\n\nHe opened the prediction.\n\nFor several seconds, the monitor displayed both.\n\nObserved.\n\nPredicted.\n\nClose.\n\nNot exact.\n\nClose enough that the residual now had temporal structure.\n\nIan ran the fit.\n\nThe cluster returned a periodic component.\n\nVery low frequency.\n\n$$ f \\approx 1.2 \\times 10^{-7},\\mathrm{Hz} $$\n\nEquivalent period:\n\n$$ T \\approx 9.6 \\times 10^{1},\\mathrm{days} $$\n\nRoughly ninety-six days.\n\nIan did not move.\n\nThat number meant something to him.\n\nNot because astronomy predicted it.\n\nBecause he had seen a structurally related frequency ratio once before.\n\nIn Geneva.\n\nInside a local FPGA ring buffer.\n\nHe looked toward the sealed Sector Four cartridge.\n\nFor nearly six months, he had refused to compare them.\n\nThe external anomaly now possessed:\n\nmultiple optical epochs.\n\nan archival HST baseline.\n\nradio astrometric support.\n\nan independent external reduction.\n\na temporal signature.\n\nNot proof.\n\nEnough to justify the next test.\n\nIan stood.\n\nCrossed the room.\n\nOpened the shielded cabinet.\n\nRemoved the Sector Four cartridge.\n\nDust had settled along one edge of the case.\n\nHe wiped it away with his thumb.\n\nFor three years, the device had contained the last local memory of the machine beneath Geneva.\n\nUntil that moment, Ian had treated it as evidence of a past event.\n\nNow he wondered whether it was something else.\n\nA source signature.\n\nOr an echo.\n\nHe carried the cartridge to the isolated reader.\n\nConnected it.\n\nThe directory appeared.\n\nACTUATOR COMMAND STREAM\n\nLOCAL PHASE METROLOGY\n\nPROTECTION TELEMETRY\n\nFINAL LOCAL RING BUFFER\n\nIan placed both hands flat on the desk.\n\nHe did not begin the comparison.\n\nNot yet.\n\nFirst he opened his notebook.\n\nAt the top of a clean page he wrote:\n\nPREDICTION BEFORE COMPARISON\n\nThen:\n\nIf the astronomical residual and Sector Four share a common dynamical structure, an independently measured frequency ratio and phase relation should survive a single locked global scaling transform.\n\nHe paused.\n\nAdded:\n\nNo free time warping.\n\nNo local frequency tuning.\n\nAmplitude and constant phase offset only after global scale is fixed.\n\nHe signed the page.\n\nDated it.\n\nThen he looked at the cartridge.\n\nOutside, cloud moved across Paisley.\n\nInside, two datasets separated by three light-years of inference waited on the same desk.\n\nFor seventeen years, Ian had believed uncertainty was merely a gap between reality and sufficient information.\n\nGeneva had taught him that information could survive without explanation.\n\nThe sky was about to test whether the gap had a direction.",
+                  "version": "v_en",
+                  "createdAt": "2026-08-28 12:00"
+                }
+              },
+              "activeVersion": "v_en"
+            }
+          ]
+        },
+        "preserved_at": "2026-09-09T06:20:01.874149+00:00",
+        "editorial_version": "A1-CH1-SC1-RESTART-D1"
+      }
+    ]
+  },
+  "working_map_hash": "315d4f941dbf7e9b590f31ff4d50d192",
+  "other_snapshots_hash": "954b33c7c3efb1aaccd03ee7fd6aff9b"
+}

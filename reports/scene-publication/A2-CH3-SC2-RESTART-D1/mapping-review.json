@@ -1,0 +1,33 @@
+{
+  "reviewed_at": "2026-09-12",
+  "reviewer": "primary technical agent",
+  "approved_blocks_reviewed": 230,
+  "candidate_plan_blocks_reviewed": 230,
+  "manual_adjustments": 0,
+  "conclusion": "The monotonic contextual mapping follows the source scene's event order. Exact-body reuse was retained only at the corresponding dialogue, display, or event position; rewritten and merged blocks preserve the approved text and boundaries without claiming direct literary derivation.",
+  "formula_positions": [22, 86, 137],
+  "major_sequences_checked": [
+    "07:12 field-map removal, local current-sharing boundary, and ten-part design specification",
+    "four-meter CICC sample, Tests Fifteen through Twenty-Eight, recovery limits, and operating-margin estimator",
+    "supervisory request, local phase control, local protection envelope, and 18/38 microsecond timing distinctions",
+    "Mark II, Tests Thirty-Three through Forty, request-versus-execution records, and limited gate status",
+    "nominal two-ton tungsten arrival, characterization requirement, current-sharing notebook, and Test Forty-Two boundary"
+  ],
+  "duplicate_exact_reuse_checks": [
+    {
+      "approved_position": 78,
+      "body": "\"Exactly.\"",
+      "selected_old_position": 285,
+      "reason": "Ian's Nothing happened exchange immediately after Test Fifteen"
+    },
+    {
+      "approved_position": 134,
+      "body": "\"Exactly.\"",
+      "selected_old_position": 490,
+      "reason": "confirmation that the main field is not a microsecond actuator"
+    }
+  ],
+  "low_similarity_note": "Low lexical similarity links are storage-position replacement history. They are not assertions that the approved prose was directly derived from every parent string.",
+  "cross_scene_units_used": 0,
+  "new_content_units": 0
+}

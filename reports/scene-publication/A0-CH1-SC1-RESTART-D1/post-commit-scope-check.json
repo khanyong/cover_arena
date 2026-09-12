@@ -1,0 +1,18 @@
+{
+  "queried_at": "2026-09-06T12:12:21.074306+00:00",
+  "scene_titles": [
+    "[Scene 1: The Silver Compass]",
+    "[Scene 2: The Collapse]"
+  ],
+  "chapter_titles": [
+    "Chapter 1: The Architectural Flaw",
+    "Chapter 1: The Architectural Flaw",
+    "Chapter 2: The Shadow Quarantine",
+    "Chapter 4: Escape Velocity"
+  ],
+  "new_lineage_count": 176,
+  "new_version_count": 80,
+  "document_restored_preimage_md5": "e137ae8143e42f5ca730d87b0f200697",
+  "reader_version_mapping_mismatches": 0,
+  "outside_target_within_document_unchanged": true
+}

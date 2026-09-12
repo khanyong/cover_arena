@@ -1,0 +1,129 @@
+{
+  "checked_at_utc": "2026-09-07T16:44:47.615Z",
+  "status": "PASS",
+  "artifacts": [
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/catalog-review.json",
+      "bytes": 20561,
+      "sha256": "3c84534d46a4dcb429581a05b913b354c5278343c060807f0d1424906f08df3d"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/catalog-review.sql",
+      "bytes": 4749,
+      "sha256": "3911a48391f06eae65377798cdf863dd79b5a08efa6e53049291134af95bb3bb"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/local-verification.json",
+      "bytes": 4601,
+      "sha256": "c502a2f44bf6558ced79361ba41d5ae29285ffde56299317c12bb5cccdd93ecb"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/result.md",
+      "bytes": 19695,
+      "sha256": "0caa3c5f8e7ab222aa04c28f11e8353446583d6700b4a295fbe53ef30cb869ca"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/scope-review.json",
+      "bytes": 4340,
+      "sha256": "d0b859c1b02fd1dd0b39b83161b827feae891dbb096bf4e699e6c73855a7f798"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/scope-review.sql",
+      "bytes": 2078,
+      "sha256": "c3b19c2e3773f7728f62c6920fc8e810d7687c6c9a2587724ef82e17713e3a26"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/verify-local.cjs",
+      "bytes": 7920,
+      "sha256": "dfa93dba218450860ea669e8591893202f257ab28992d285f13de3839fdf1750"
+    }
+  ],
+  "manifest_self_hash_excluded": true,
+  "baseline": {
+    "path": "supabase/migrations/20260907163153_remote_schema.sql",
+    "bytes": 293666,
+    "sha256": "9a3001929bf264ba68e783680bcc4f64846c5ee10bad11472998465b3b2b8b34"
+  },
+  "config": {
+    "path": "supabase/config.toml",
+    "bytes": 492,
+    "sha256": "036acf9475213ca71f725ab15fc2605cd17277ced6ba8d19a0aa2a9c748c7a19"
+  },
+  "existing_cli_latest": {
+    "path": "supabase/.temp/cli-latest",
+    "bytes": 8,
+    "sha256": "777fd6d651101226cf5d67775d803518c5e94912772c3f936a458353b58ec9d1"
+  },
+  "historicalPayloadArtifacts": [
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/preflight.json",
+      "bytes": 9160,
+      "sha256": "aaaa816623a0d7f5f511c516cdfe2024564a2c633e9b1efc6dc7608a3795e231",
+      "matchesHistoricalManifest": true
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/safe-link.py",
+      "bytes": 3443,
+      "sha256": "685e018118236bf5135a3e81c3dc77a136ba1c6252d7186c27a6f107bdcc3e88",
+      "matchesHistoricalManifest": true
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/post-link.json",
+      "bytes": 3867,
+      "sha256": "a6c0c0cb83fdb9e4d9d86b39954388f8dda14d8d9adf5b9b0382dc014c2bc525",
+      "matchesHistoricalManifest": true
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260907/result.md",
+      "bytes": 12271,
+      "sha256": "44e1b0daf75d098ae93f5f7f184ab3d8bac0ed512bfe1d21f293104fb80317b7",
+      "matchesHistoricalManifest": true
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/safe-pull.py",
+      "bytes": 6964,
+      "sha256": "36949e66bf7f6fb403f4ca104fddfd092e71cdc5818cf2dbbdfb850f88e58545",
+      "matchesHistoricalManifest": true
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/capture-attempt.json",
+      "bytes": 6452,
+      "sha256": "c005c1f4155b1ff79077bbe5c066e3448e2cfa0ebc58cd9ad7c90d0cb429bba1",
+      "matchesHistoricalManifest": true
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/result.md",
+      "bytes": 8670,
+      "sha256": "c91ef104d44390218c974ed789553c81fbd72adb8510101eb59ec8a2880ca337",
+      "matchesHistoricalManifest": true
+    }
+  ],
+  "prior_report_manifests_not_independently_prehashed": true,
+  "git_branch": "chore/supabase-migration-baseline",
+  "git_after": "## chore/supabase-migration-baseline...origin/chore/supabase-migration-baseline\n?? reports/scene-publication/A0-CH1-SC1-RESTART-D1/\n?? reports/scene-publication/A0-CH1-SC2-RESTART-D1/\n?? reports/scene-publication/A0-CH2-SC1-RESTART-D1/\n?? reports/scene-publication/PRO-CH2-SC1-RESTART-D1/\n?? reports/scene-publication/PRO-CH3-SC1-RESTART-D1/\n?? reports/scene-publication/PRO-CH3-SC2-RESTART-D1/\n?? reports/schema-baseline/\n?? supabase/migrations/",
+  "tracked_diff_name_status": "",
+  "staged_diff_name_status": "",
+  "migration_files": [
+    "20260907163153_remote_schema.sql"
+  ],
+  "secret_scan": {
+    "status": "NO_FINDINGS_IN_REVIEWED_SCOPE",
+    "reviewed_files": [
+      "supabase/migrations/20260907163153_remote_schema.sql",
+      "supabase/config.toml",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/catalog-review.json",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/catalog-review.sql",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/local-verification.json",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/result.md",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/scope-review.json",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/scope-review.sql",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_POST_PULL_REVIEW_20260908/verify-local.cjs"
+    ],
+    "findings": [],
+    "matched_values_output": false,
+    "limits": "Pattern scan only, not proof of absence; no credential store or remote business data inspected."
+  },
+  "remote_write_by_reviewer": false,
+  "baseline_executed_by_reviewer": false,
+  "cli_executed_by_reviewer": false
+}

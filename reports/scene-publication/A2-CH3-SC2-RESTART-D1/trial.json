@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "mode": "ROLLBACK",
+  "transaction_started_at": "2026-09-12T11:28:00.878161+00:00",
+  "temporary_checkpoint_id": "573eb46e-c883-44cb-9615-1b8259061981",
+  "new_versions": 147,
+  "reused_versions": 83,
+  "lineage_edges": 514,
+  "snapshot_during_trial": {
+    "id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "word_count": 200000,
+    "manifest_hash": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f"
+  },
+  "persistence": "none; transaction ended with ROLLBACK"
+}

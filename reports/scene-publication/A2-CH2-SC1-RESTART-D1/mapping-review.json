@@ -1,0 +1,209 @@
+{
+  "review": "All 230 approved rows and 60 reuses reviewed by primary agent and independent agent approval_verification; manual overrides applied.",
+  "overrides": {
+    "4": [
+      6,
+      7
+    ],
+    "36": [
+      80
+    ],
+    "37": [
+      76,
+      77,
+      78
+    ],
+    "38": [
+      81
+    ],
+    "39": [
+      82,
+      83,
+      84,
+      85
+    ],
+    "40": [
+      86,
+      87
+    ],
+    "51": [
+      140,
+      141,
+      142,
+      143,
+      149
+    ],
+    "57": [
+      160,
+      161,
+      162
+    ],
+    "58": [
+      164
+    ],
+    "62": [
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      202,
+      203
+    ],
+    "66": [
+      204,
+      205,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228
+    ],
+    "79": [
+      270,
+      271,
+      272,
+      273,
+      274,
+      275
+    ],
+    "97": [
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339
+    ],
+    "98": [
+      340,
+      341
+    ],
+    "101": [
+      350,
+      351,
+      360
+    ],
+    "106": [
+      381
+    ],
+    "107": [
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376
+    ],
+    "139": [
+      452,
+      453,
+      454
+    ],
+    "154": [
+      493,
+      494,
+      497,
+      501
+    ],
+    "158": [
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520
+    ],
+    "169": [
+      554
+    ],
+    "171": [
+      561,
+      562,
+      563,
+      564,
+      565,
+      566,
+      567,
+      568
+    ],
+    "188": [
+      612,
+      613,
+      614,
+      615,
+      616
+    ],
+    "209": [
+      663,
+      666
+    ],
+    "210": [
+      671,
+      675
+    ],
+    "211": [
+      672
+    ],
+    "212": [
+      673
+    ],
+    "213": [
+      679
+    ],
+    "214": [
+      680
+    ],
+    "215": [
+      683,
+      687
+    ],
+    "216": [
+      688,
+      689,
+      690,
+      691,
+      692
+    ],
+    "217": [
+      693
+    ]
+  },
+  "important_notes": [
+    "Approved 217 reuses old 693: Ian's concluding Ten, not Aris's earlier Ten at 677.",
+    "Approved 36 and 106 use explicitly qualified context-position replacement, not literary derivation.",
+    "Formulas 44 and 46 rewrite old112 and114; internal LF and approved LaTeX preserved.",
+    "The candidate generator is not the final reviewed plan; rerunning it would omit these decisions."
+  ],
+  "new_versions": 170,
+  "reused": 60,
+  "lineages": 490,
+  "excluded": 495,
+  "unreferenced_old_units": 175
+}

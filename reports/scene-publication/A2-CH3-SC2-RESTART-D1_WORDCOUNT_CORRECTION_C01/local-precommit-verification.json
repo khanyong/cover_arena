@@ -1,0 +1,23 @@
+{
+  "verified_at": "2026-09-12T12:49:17.551Z",
+  "status": "PASS",
+  "checks": {
+    "c01_approval_hash": true,
+    "h02_body_hash_bytes_blocks": true,
+    "independent_per_block_word_counts": true,
+    "working_reader_h02_per_block_hashes": true,
+    "exact_error_set_142": true,
+    "stable_set_88": true,
+    "excluded_set_585": true,
+    "S5": 13,
+    "error_stored_before": 952,
+    "error_correct_after": 2844,
+    "correction_delta": 1892,
+    "trial_apply_same_except_terminator": true,
+    "no_old_version_update_delete": true,
+    "no_schema_or_trigger_changes": true,
+    "whitespace_pattern": "[[:space:]]+",
+    "change_type": "calibration",
+    "lineage_relation_type": "rewritten_from"
+  }
+}

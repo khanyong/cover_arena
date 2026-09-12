@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "queried_at": "2026-09-12T16:21:14.161404+00:00",
+  "body": {
+    "working_bytes": 22894,
+    "reader_bytes": 22894,
+    "working_sha256": "e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8",
+    "reader_sha256": "e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8",
+    "working_tokens": 3406,
+    "reader_tokens": 3406
+  },
+  "counts": {
+    "versions_total": 50096,
+    "lineages_total": 11768,
+    "content_units_total": 45647,
+    "locked_snapshots": 32,
+    "working_maps": 45647,
+    "checkpoint_maps": 45647,
+    "old_target_versions": 942,
+    "new_versions": 169,
+    "rewrite_versions": 64,
+    "merge_versions": 105,
+    "new_lineages": 587,
+    "rewritten_from_edges": 64,
+    "merged_from_edges": 523,
+    "c01_versions": 142,
+    "c01_active_links": 142
+  },
+  "target_aggregate": {
+    "included_maps": 233,
+    "excluded_maps": 709,
+    "join_rows": 233,
+    "new_active": 169,
+    "reused_active": 64,
+    "stored_sum": 3406,
+    "raw_sum": 3406,
+    "token_mismatches": 0
+  },
+  "snapshot_aggregate": {
+    "included_maps": 33165,
+    "excluded_maps": 12482,
+    "included_null_version": 98,
+    "join_rows": 33067,
+    "distinct_joined_maps": 33067,
+    "distinct_joined_versions": 33067,
+    "missing_version_refs": 0,
+    "null_word_counts": 0,
+    "stored_sum": 201021,
+    "raw_sum": 201067
+  },
+  "outside_aggregate": {
+    "included_maps": 32932,
+    "included_null_version": 98,
+    "join_rows": 32834,
+    "stored_sum": 197615,
+    "raw_sum": 197661,
+    "mismatch_count": 7,
+    "mismatch_delta": 46
+  },
+  "snapshot": {
+    "id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "word_count": 201021,
+    "manifest_hash": "5bb112d2129f199afa8e5e7a43465b88a772cffd2285b87262d9aacd7f141456",
+    "updated_at": "2026-09-12T16:18:58.991162+00:00",
+    "state": "draft",
+    "is_canonical": true,
+    "is_primary_working": true,
+    "is_current_release": false,
+    "locked_at": null
+  },
+  "checkpoint": {
+    "id": "4eade0a2-efdb-4be3-857b-ae43c44d6326",
+    "code": "PRE_A2_CH3_SC3_RESTART_D1",
+    "state": "locked",
+    "word_count": 201892,
+    "manifest_hash": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f",
+    "mappings": 45647
+  },
+  "preservation": {
+    "checkpoint_map_normalized_hash": "e6c5a1fce6eb0f0469aed156932f655f",
+    "checkpoint_target_map_normalized_hash": "1a2aa1e8a12b64de4351b2049e8c0d07",
+    "old_target_versions_hash": "83b3f3d26b7f888ae6a0abf8658e7248",
+    "reader_history_count": 1,
+    "reader_preserved_scene_md5": "ba751d09e278fc87f0205de568b6373e",
+    "reader_restored_document_md5": "2e92af0f9c82ded6901148a9e77131a0",
+    "reader_unchanged_top_fields": true,
+    "outside_map_hash": "5e6b1739da381672721be8cf2f0ff370",
+    "content_units_hash": "8ec369ffab0b257d17d4a6f7f5d1ca43"
+  },
+  "reader": {
+    "scene_id": "7b33b295",
+    "scene_title": "[Scene 3: Test Forty-Two]",
+    "paragraphs": 233,
+    "active_revision_links": 233,
+    "editorial_active_versions": 233,
+    "revision_links_match_working": true,
+    "history_count": 1,
+    "checkpoint_id": "4eade0a2-efdb-4be3-857b-ae43c44d6326",
+    "approved_sha256": "e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8"
+  },
+  "manifest_recalculated": "5bb112d2129f199afa8e5e7a43465b88a772cffd2285b87262d9aacd7f141456",
+  "read_only_query_notes": [
+    "The first readback query ended read-only with an operator ambiguity in the Reader top-field comparison; no write was possible or performed.",
+    "After adding explicit parentheses, the query succeeded. Its initial whole-body token display counted the trailing LF as an empty element because btrim removes spaces, not all whitespace.",
+    "The saved query now trims explicit whitespace before splitting; the corrected independent result is 3,406. Per-Version target aggregation independently returned 3,406 in both successful reads."
+  ]
+}

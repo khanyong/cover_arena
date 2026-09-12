@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "workingEqualsApproved": true,
+  "readerEqualsApproved": true,
+  "active233WordCountsCorrect": true,
+  "versionLinksVerified": true,
+  "checkpointEqualsPreimage": true,
+  "readerHistoryEqualsOld": true,
+  "outsideSceneUnchanged": true,
+  "preexistingLineageUnchanged": true,
+  "otherDocumentsAndSnapshotsUnchanged": true,
+  "defaultReaderAndMatricesUnchanged": true,
+  "c01Unchanged": true,
+  "aggregatesVerified": true,
+  "manifestVerified": true,
+  "approved": {
+    "blocks": 233,
+    "bytes": 22894,
+    "sha256": "e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8",
+    "tokens": 3406,
+    "formula_positions": [
+      12,
+      14,
+      16,
+      18,
+      26,
+      118,
+      120,
+      122
+    ]
+  },
+  "versions": {
+    "reused": 64,
+    "created": 169,
+    "rewrite": 64,
+    "merge": 105,
+    "lineage_edges": 587,
+    "new_token_sum": 3130,
+    "reused_token_sum": 276
+  },
+  "maps": {
+    "included": 233,
+    "excluded": 709,
+    "total_working": 45647
+  },
+  "snapshot": {
+    "before": 201892,
+    "after": 201021,
+    "raw_after": 201067,
+    "outside_stored": 197615,
+    "outside_raw": 197661,
+    "residual_count": 7,
+    "residual_delta": 46,
+    "manifest": "5bb112d2129f199afa8e5e7a43465b88a772cffd2285b87262d9aacd7f141456"
+  },
+  "checkpoint_id": "4eade0a2-efdb-4be3-857b-ae43c44d6326"
+}

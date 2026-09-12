@@ -1,0 +1,140 @@
+{
+  "units": [
+    {
+      "id": "831251d0-62d2-5852-acb9-1cacf76f52a1",
+      "title": "ACT 1: THE RETURNING SIGNATURE",
+      "unit_type": "act",
+      "created_at": "2026-09-03T01:56:56.077618+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:4",
+      "source_path": "act-4",
+      "original_position": 4,
+      "original_parent_id": null
+    },
+    {
+      "id": "f0888557-df31-5786-bbe1-e7f39608a845",
+      "title": "Chapter 1: Atmospheric Exile",
+      "unit_type": "chapter",
+      "created_at": "2026-09-03T01:56:56.077618+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:4:ch:1",
+      "source_path": "act-4/ch-1",
+      "original_position": 1,
+      "original_parent_id": "831251d0-62d2-5852-acb9-1cacf76f52a1"
+    },
+    {
+      "id": "981c9fd1-0e36-539b-b48c-078f16870729",
+      "title": "[Scene 2: The Six-Month Correlation]",
+      "unit_type": "scene",
+      "created_at": "2026-09-03T01:56:56.245582+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:4:ch:1:sc:2",
+      "source_path": "act-4/ch-1/sc-2",
+      "original_position": 2,
+      "original_parent_id": "f0888557-df31-5786-bbe1-e7f39608a845"
+    },
+    {
+      "id": "ae93c354-6b25-5549-a266-51d7cd9da5cd",
+      "title": "[Scene 1: Bureaucratic Suppression]",
+      "unit_type": "scene",
+      "created_at": "2026-09-03T01:56:56.346645+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:4:ch:2:sc:1",
+      "source_path": "act-4/ch-2/sc-1",
+      "original_position": 1,
+      "original_parent_id": "bf852d34-03cd-5d0d-9d14-2d044571acf0"
+    }
+  ],
+  "reader_scenes": [
+    {
+      "id": "74eb2b3c",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 1: The Calculus of Isolation]",
+      "chapter": "Chapter 1: Atmospheric Exile",
+      "scene_index": 0,
+      "chapter_index": 0
+    },
+    {
+      "id": "e1ea29cd",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 2: The Six-Month Correlation]",
+      "chapter": "Chapter 1: Atmospheric Exile",
+      "scene_index": 1,
+      "chapter_index": 0
+    },
+    {
+      "id": "039dff61",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 1: Bureaucratic Suppression]",
+      "chapter": "Chapter 2: The Epistemological Wall",
+      "scene_index": 0,
+      "chapter_index": 1
+    },
+    {
+      "id": "f18137d0",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 2: Arrival and the Hidden Node]",
+      "chapter": "Chapter 2: The Epistemological Wall",
+      "scene_index": 1,
+      "chapter_index": 1
+    },
+    {
+      "id": "b8ced2bc",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 1: Verification and Decimation]",
+      "chapter": "Chapter 3: Two Clocks",
+      "scene_index": 0,
+      "chapter_index": 2
+    },
+    {
+      "id": "43676a32",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 2: The Second Clock]",
+      "chapter": "Chapter 3: Two Clocks",
+      "scene_index": 1,
+      "chapter_index": 2
+    },
+    {
+      "id": "2a1a4b0d",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 3: The Third Clock and Decomposition]",
+      "chapter": "Chapter 3: Two Clocks",
+      "scene_index": 2,
+      "chapter_index": 2
+    },
+    {
+      "id": "e858f9a3",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 1: Topological Invariants Match]",
+      "chapter": "Chapter 4: The Rupture Front",
+      "scene_index": 0,
+      "chapter_index": 3
+    },
+    {
+      "id": "b3d54f9e",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 2: The Calculus of Rupture]",
+      "chapter": "Chapter 4: The Rupture Front",
+      "scene_index": 1,
+      "chapter_index": 3
+    },
+    {
+      "id": "52902ef2",
+      "act": "ACT 1: THE RETURNING SIGNATURE",
+      "doc": "quantum-vibration-novel-en-act-4",
+      "scene": "[Scene 3: The Causal Limit]",
+      "chapter": "Chapter 4: The Rupture Front",
+      "scene_index": 2,
+      "chapter_index": 3
+    }
+  ]
+}

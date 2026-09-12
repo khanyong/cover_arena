@@ -1,0 +1,14 @@
+{
+  "queried_at_active": null,
+  "queried_at_reader_and_history": "2026-09-12T12:45:26.019189+00:00",
+  "active_fingerprint": "217f029a9756ce4fd577ced07852f05d",
+  "error_fingerprint": "c8a03686e2c32769e60e1b69e713c9d1",
+  "stable_fingerprint": "b1c8d4e083ab7f614e26daddf3e143e0",
+  "excluded_fingerprint": "1a4ffd3f81df38c46ededd7666a9b0b4",
+  "reader_fingerprint": "af1dc2bfffbad73d52e8c217611fb47f",
+  "reader_scene_md5": "9d8685b330cb9355532803d79d6d622a",
+  "original_d1_versions_count": 147,
+  "original_d1_versions_hash": "88712a3ba02f761d31416ada1674304f",
+  "original_d1_lineage_count": 514,
+  "original_d1_lineage_hash": "58b820ece1ad77b816530438d3a69034"
+}

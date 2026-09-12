@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-09-08T02:02:38.975Z",
+  "files": [
+    {
+      "file": "apply.sql",
+      "bytes": 1180531,
+      "sha256": "4be93349bac0489933a8e571ffc2999a958320b10375765b222054da8dfd113c"
+    },
+    {
+      "file": "approved.md",
+      "bytes": 28100,
+      "sha256": "732b333cce7554d36188ddb85c83a0cf3918d78710196b3e4b6d3d21778eaf57"
+    },
+    {
+      "file": "db-readback.json",
+      "bytes": 2417298,
+      "sha256": "e480a34fd937b7697b97102f6b10bbda2a00d66ec71cac8009687ee79323657f"
+    },
+    {
+      "file": "db-reader-readback.md",
+      "bytes": 28100,
+      "sha256": "732b333cce7554d36188ddb85c83a0cf3918d78710196b3e4b6d3d21778eaf57"
+    },
+    {
+      "file": "db-working-readback.md",
+      "bytes": 28100,
+      "sha256": "732b333cce7554d36188ddb85c83a0cf3918d78710196b3e4b6d3d21778eaf57"
+    },
+    {
+      "file": "identity-preflight.json",
+      "bytes": 4126,
+      "sha256": "ebf49921ad3dae80c96c88bb432c2a0a4298bfa88bbf5bdc8111d7c2dffc0720"
+    },
+    {
+      "file": "local-verification.json",
+      "bytes": 466,
+      "sha256": "e5377cf22a8ca88206225f817d42a11ab66b2924791d2962881ba2ae2d2aa880"
+    },
+    {
+      "file": "plan.json",
+      "bytes": 220038,
+      "sha256": "850adc78bb932cce1259fcfbb75aee03fb2ce9e7104550c29ddbebd7bf9862c1"
+    },
+    {
+      "file": "post-commit-scope-check.json",
+      "bytes": 840,
+      "sha256": "05a2e03cd9be4405ac6b55ff0a724b9f7da1c4d50215bbcb8319d979e09ed198"
+    },
+    {
+      "file": "post-commit-scope-check.sql",
+      "bytes": 1483,
+      "sha256": "5b1f8ab63b5c13bcd1bc3ff97b4e685def8d5f9f75784c5dbada87eee5899621"
+    },
+    {
+      "file": "preflight.json",
+      "bytes": 1227213,
+      "sha256": "bcb57419e9283b798f805d49402d7b86d1580cb64f432eef8e0264317b7d95fc"
+    },
+    {
+      "file": "preflight.sql",
+      "bytes": 3180,
+      "sha256": "23220dde34900e092e92e6241d4f719491dc474e5a80667725c576a2c5204d67"
+    },
+    {
+      "file": "prepare-plan.py",
+      "bytes": 3946,
+      "sha256": "d82994cfc8900d4c3bc61f8203ddef86ca67760c09f879a574d3e04dd65ea6ff"
+    },
+    {
+      "file": "readback.sql",
+      "bytes": 3423,
+      "sha256": "e1960fa2b3bfbfd4f5f0f77ade9ab830dd2e33352889878edd6c4a4b903ace37"
+    },
+    {
+      "file": "result.md",
+      "bytes": 12088,
+      "sha256": "5ee46f4c4ea8ed0feea5f195b8c89b3b346c55babab4a55af593f71b75fae1c6"
+    },
+    {
+      "file": "rollback-check.json",
+      "bytes": 34746,
+      "sha256": "70cb2707f6d132316a6cc7b9eddcc04709f073f8bfb6adb92069dc0e52ce1f29"
+    },
+    {
+      "file": "source-comparison.json",
+      "bytes": 11159,
+      "sha256": "4b74a0e2ee02fd8eec0fe6e933195577003b6fa102f04cc4aee7fbd021d4a17b"
+    },
+    {
+      "file": "source-handoff.txt",
+      "bytes": 54710,
+      "sha256": "b6951c92479f1adb979b71c399ce26fff82ecaea8dabf67286935d43e96571e6"
+    },
+    {
+      "file": "ui-check.json",
+      "bytes": 1144,
+      "sha256": "2724b287a4123c66a340825b241a7879026d9bda1636adc54d239ecd7d7d2b6c"
+    },
+    {
+      "file": "verify-local.cjs",
+      "bytes": 5596,
+      "sha256": "c1381b6343617f6ccf8f9961da4a6ac3695018a7c62a392d72d4263104802bf1"
+    }
+  ]
+}

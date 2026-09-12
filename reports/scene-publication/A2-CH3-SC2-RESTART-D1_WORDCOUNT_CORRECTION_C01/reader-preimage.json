@@ -1,0 +1,3034 @@
+{
+  "scene": {
+    "id": "ec639075",
+    "title": "[Scene 2: The Current-Sharing Boundary]",
+    "number": 2,
+    "paragraphs": [
+      {
+        "id": "5e786a02-a5d5-5cbe-9502-dad3ffd7da68",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Aris erased Ian's field map.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "a6ec29f6-b67c-5037-920b-15cc1a71ed4e"
+      },
+      {
+        "id": "1a365a11-8759-5ee7-bdef-e4d267f37357",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Not metaphorically.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "bfd7de39-91b0-5900-bfcb-f20c3edbf9d9"
+      },
+      {
+        "id": "a394c841-9b46-52ea-9a4f-d4377a869ec9",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "At 07:12 the morning after the Test Fourteen review, Ian entered the magnet-design room and found half the whiteboard empty. His phase-control geometry, current-density contours, and field-uniformity map were gone. Only the coordinate axes remained.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "fc3bfefb-3dca-4588-bede-983ab9747e41"
+      },
+      {
+        "id": "2dad5de7-1da0-5bb5-9337-078afb727452",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Where is it?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "dd7025cb-2741-51b9-b29f-2e44d99c1988"
+      },
+      {
+        "id": "099bc93d-fbc3-5fc9-a23e-6b5b810f228e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Aris had a cable cross-section open on his screen. \"Archived. I needed the board.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "5fce6da8-7eda-4a8e-8bb0-cec36d85c9cb"
+      },
+      {
+        "id": "a6454b13-9db9-52e4-9fe0-3d1063ee254e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"There were three other boards.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "db82526a-f39e-5eed-9632-b0fad54adf8f"
+      },
+      {
+        "id": "3e49e3dd-d57f-5128-b30c-b4d05b96ff0f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Those have useful things on them.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c6317303-c4f3-58ea-bcd3-0bc0da4e9088"
+      },
+      {
+        "id": "7f2663ce-07a3-587e-ad1c-3f6f729ba928",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Sarah sat behind two timing displays. She had known he was doing it. Ian looked from her to the surviving axes. Yesterday he had retired the winding. He had not expected its replacement to begin by removing his work from the wall.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "2109d5ae-a291-496e-92d7-71abdaa36295"
+      },
+      {
+        "id": "86df8771-4220-5b37-9b9f-5c32aabff5c0",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"What are you designing without the field?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "a68d5262-c834-43ec-a97f-c943b15a9417"
+      },
+      {
+        "id": "c5a9d8e4-0fae-5f60-b9db-c9864c385e51",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The thing that has to survive long enough to make one.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "05e77258-9c74-5102-b1fe-12627e11c635"
+      },
+      {
+        "id": "0f851c6a-f2de-5676-87df-afeada23a633",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Aris drew two concentric circles and marked a small region inside them.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "2fae598e-cc94-44c1-ae28-4e925065b711"
+      },
+      {
+        "id": "dc781e0b-4acc-50c4-84ad-2693c0c22ad0",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Fourteen's damage was here. The whole winding didn't have to get hot. An acceptable average didn't protect this part.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "ae0ce82b-f751-49c4-9776-6e12639a155e"
+      },
+      {
+        "id": "a6adaebf-5c03-50d3-86de-29422070e46c",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The protection sequence ran.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "79f48c0f-f767-49ca-8ee6-f9bedcde479f"
+      },
+      {
+        "id": "94475472-5cff-5066-97e6-3408e678432e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"It ran as designed. That wasn't enough to save the conductor. Stop designing to averages.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "1add2bb5-479a-460c-a713-685fd02308eb"
+      },
+      {
+        "id": "e5734588-769f-5e91-a986-e24521107e9b",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The model resolves current density spatially.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c530057f-852a-5c63-9fb1-2377a361103d"
+      },
+      {
+        "id": "c7aab2ae-354d-5593-b27f-d2d88435daa8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"In an idealized conductor volume. Your perturbations weren't enough.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "9218a471-1ee6-47f7-a8c4-570da221ecfd"
+      },
+      {
+        "id": "7e6f6cf8-2930-5c38-b3cd-8890823c5727",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "He added strands, contacts, copper stabilizer, insulation, and structure. \"Somewhere in here, a few cubic millimeters can become the entire experiment.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "962dccf6-d411-42dd-9727-468b2219f57c"
+      },
+      {
+        "id": "c7cc16f1-434d-5980-b401-aff8d6d478d1",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Hotspot.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "8facb475-fc9f-5434-86d0-839f72f30bda"
+      },
+      {
+        "id": "2ae5fa34-9f55-5b44-860b-f199c7edfe42",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Eventually.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "5ac0e799-8bbf-5354-8f03-258ce2797a79"
+      },
+      {
+        "id": "109b2ad0-935f-5428-86ca-f657a57619af",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Before that, current sharing.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "e7e3a807-8f21-54e9-bf4b-967b71acf0a5"
+      },
+      {
+        "id": "90ea3563-93f8-50fd-a44a-b9a0bfb2da17",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The superconducting paths could cease to carry all the transport current while the measured resistive signal was still small. Copper took a share; heating could reduce the local critical current further. The redistribution might remain recoverable. Fourteen had not. Aris wrote the partition for the same conductor section:",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "f343be1c-a73c-4544-ad8e-38def8b78ea8"
+      },
+      {
+        "id": "1c00f64e-c805-5533-ad57-cccfa29a69a5",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "$$\nI_{\\mathrm{transport}} = I_{\\mathrm{sc}} + I_{\\mathrm{Cu}}\n$$",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0a469615-ec6d-4e0d-9562-8deb30969fda"
+      },
+      {
+        "id": "3585a314-f121-5adf-b9cb-91382d272387",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "current-sharing margin = local, not average",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "90047c35-7fc7-5e52-8434-e67f93e0d3ca"
+      },
+      {
+        "id": "43c6a071-3990-577c-b8bc-92cf6bec53bb",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "He handed Ian the marker. \"Design around it.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0e04b515-7f3a-40a3-8a83-a48dd110d508"
+      },
+      {
+        "id": "cd246eac-c793-5bfb-a5f9-62389509ba18",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian began with the field requirement.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "85142407-452b-4ab9-acc8-4af2aa73a1db"
+      },
+      {
+        "id": "7ac0da19-b64a-52a8-8f5d-1b2186cbda3a",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Thermal boundary first.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "f836326e-12e3-5f1a-98d3-747c3eb8e5e5"
+      },
+      {
+        "id": "483e7042-aa0f-5b3f-94a2-8a8476adc875",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"That reverses the problem.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "9f92fbd0-48e9-58db-9fbc-b38e51cee917"
+      },
+      {
+        "id": "d7bebb73-ffd0-5841-8560-69f601c44574",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Exactly. Your model allows a family of fields. You keep giving me one.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "973f861a-5760-459f-bcbb-9f613c317c62"
+      },
+      {
+        "id": "8bdee1f1-59fc-5d32-b3f2-7649e3473fb8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The optimized one.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "a769f9bc-ae30-5898-98fc-e134b922d067"
+      },
+      {
+        "id": "d8b221ac-ee9c-5fad-916e-cd38fc2fc67f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"For geometric efficiency.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "e0eff2a4-ae45-4bb1-b03a-daf0e9c24146"
+      },
+      {
+        "id": "cc802902-7984-5e7c-9e32-7d72b4fc9242",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian looked at the archived solution on his laptop. Phase fold per ampere, per stored energy, spatial error. Those terms mattered. They had not kept the winding usable. He opened a new specification beside the old one.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "171f273d-67fe-4100-bdbb-bc742ce1ce1e"
+      },
+      {
+        "id": "ab7fd72b-9225-5f01-93d9-e4c83b52f7b2",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The old objective was still legible on the screen. Adding a safety factor beneath it would have let him preserve the same ordering: first his field, then everyone else's corrections. He put the new file on the larger display instead. Aris brought his chair to the table.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "44c88542-b96d-474e-9116-830698e96de7"
+      },
+      {
+        "id": "86a18c6d-6a71-5689-88bd-3134fb739d01",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The list grew:",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "f563c631-ea61-4c37-a3ef-474cccfbc14d"
+      },
+      {
+        "id": "c32bab92-424c-592e-bdcc-9e515394f7e4",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "geometric response",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "fa107ad3-19a4-5512-8982-5e4e8c29a1e1"
+      },
+      {
+        "id": "d54997cf-8458-5de8-8789-8d120f00f7ee",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "field error",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "564ca835-b9fb-5215-a2d2-e65eea02a7cd"
+      },
+      {
+        "id": "8880a71f-ea63-5bcf-8453-4a2ba75c9c94",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "peak B",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "37e9300d-e782-59aa-aca6-b10961d226a9"
+      },
+      {
+        "id": "df10fa1c-9c47-5bc6-b096-12742640c2af",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "dB/dt",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d4743744-3a91-549b-bd8b-af93f50aabf6"
+      },
+      {
+        "id": "9d5d8676-ca84-5f22-b4cf-51ac41ff50f0",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "conductor strain",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "dbd69619-9ac7-558e-9c39-868db830bf6a"
+      },
+      {
+        "id": "5ea2a075-92a7-5f94-9724-6e31b6d9e8a9",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "estimated coupling loss",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "18b916fb-6fe0-55e2-a606-bc9b9599020f"
+      },
+      {
+        "id": "72cfeddc-1c32-5f9b-b86c-b409858cb8de",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "coolant pressure drop",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "b75686ac-5312-5596-938c-e7dfbb9830d5"
+      },
+      {
+        "id": "fbc76f72-d5a2-5e3e-8de0-2d2f00053c63",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "local enthalpy margin",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "8e19fe95-8002-5b3c-a65f-d107187046bb"
+      },
+      {
+        "id": "1dce2f2f-00f0-58e6-873c-b52e8c03e18b",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "actuator bandwidth",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "dec3a714-8b4c-5817-ad2f-ba3b4f3855a4"
+      },
+      {
+        "id": "090f8759-caeb-5b8c-b142-7405b67b4606",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"This is ugly.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "627a9377-b918-5294-9b9a-edb5d2987c72"
+      },
+      {
+        "id": "c7dbb11b-7f52-57b6-81c1-4ba0463e5c7f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Physical,\" Aris said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "18b84062-6f20-4504-a8d0-47e2eb442a4a"
+      },
+      {
+        "id": "6db684af-c313-5014-a258-dc9f62b09720",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Too many competing minima.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d5e081cd-52ba-4b99-a728-61966b8aee5f"
+      },
+      {
+        "id": "dc8d1329-8e34-54d4-ad74-e0246c0acb27",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"And limits you don't get to trade away for a better optical result,\" Sarah said. \"You also forgot observability. I need to see a local problem before it becomes an average-voltage problem.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "2a81a2a3-1e29-4cac-bc87-6cf4b7ac48cb"
+      },
+      {
+        "id": "a38550fa-7386-5f3f-9d75-3c743dd5ca90",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"More sensors.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4ef67641-620a-5128-9b3a-17fff7ddabab"
+      },
+      {
+        "id": "22bfc759-2d7a-5dd0-945e-d4ec1b88ba20",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Better placement. Thermal channels are late. Section voltages help, but they don't explain themselves. Strain may help. Acoustic channels can reveal mechanical events; they aren't enough for primary protection.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "3cca6594-56e2-40b6-a5e1-7dbf7baadc02"
+      },
+      {
+        "id": "0562d5e5-2687-5561-a944-713a1d2973ce",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "She added a tenth entry.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0ac96a03-284d-4793-821a-c80be28c3bc8"
+      },
+      {
+        "id": "5b876660-0d0f-51c0-b6a8-597374ea9391",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "distributed quench observability",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "69321958-7ffb-5697-b6ad-f2d3c3518cd9"
+      },
+      {
+        "id": "59bddd34-cc5f-5621-b6cf-8282415b47f4",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian left it in place. Aris was waiting for a cable requirement, Sarah for a state she could detect. Neither could build the missing terms from his field map.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "cd785da4-2d3a-4da9-95ae-8dc1d99ad2ad"
+      },
+      {
+        "id": "a1137c52-f932-5b00-b9ad-1e3c7d4bd5f0",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The old impregnated Nb3Sn pack had given him precision: rigid support, little movement, a geometry he could calculate. But the same construction restricted heat removal from the region that failed.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "fdae4825-11cc-4495-91c6-8c2c4c96ead9"
+      },
+      {
+        "id": "d9fb7011-87f3-5769-84ef-bb0d056b7eeb",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Rigid isn't the same as stable,\" Aris said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0846e54f-0a67-5257-bc34-853fbcf430c7"
+      },
+      {
+        "id": "0be2791f-ccb8-5f8b-98e6-0f8d52d481a6",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"It reduces motion and field error.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d54ab264-533e-44eb-97b2-fa2d6dd0e312"
+      },
+      {
+        "id": "34ff2299-c54c-5bd4-b09d-89434b7e4ccb",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Useful. Not enough for this pulse family. Your heat has to get out.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "adec8d78-95b6-4eaa-8d8d-d83164a49d1f"
+      },
+      {
+        "id": "221369ad-89ce-52ae-818b-ec394594ab4a",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The CICC cross-section replaced the damage image. Twisted superconducting and copper strands, successive sub-bundles, a steel conduit, coolant space within the cable. Ian had handled the candidate sample before they built Fourteen. Now Aris needed a design, not his recognition of it.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "14144ad8-2aac-4f4e-987c-5dc5200c04f8"
+      },
+      {
+        "id": "b0413f33-9e1b-5498-b8f8-ea520d2ff862",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Field quality. Current distribution. Coupling loss,\" Ian said. \"We gain cooling and inherit all three.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "a627cdbe-b8e2-4a0f-8dda-f156df705927"
+      },
+      {
+        "id": "c8832b40-4632-58d5-bf7c-3f9a9f0868b5",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"And joints, pressure drop, manufacturing variation.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "ab633593-1118-4e4e-9fa8-a2d638c6649b"
+      },
+      {
+        "id": "704eaff2-72db-54d0-bf38-7e65dff5920c",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"This is your solution?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d9ab4e02-80d6-49c0-a811-995376783a38"
+      },
+      {
+        "id": "4280cc95-763c-56dd-99dc-a717c212f887",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Aris pointed to the damaged conductor. \"That was my old solution.\" Then the screen. \"This is the next argument.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "9ef46cd4-f79b-4860-8e3d-03283d157a6e"
+      },
+      {
+        "id": "e8776103-23ff-5a90-92eb-42915bf7728a",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian enlarged the voids between the strands. The coolant needed those spaces. They also left him an internal geometry he could not simply read from the outside. He could not ask Aris to fill those spaces and still claim their cooling in the model.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "16c1f5f2-d443-42a0-b8a6-e3e01af1a754"
+      },
+      {
+        "id": "90ff62bd-ba1e-567b-bd19-603e832cb1c0",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The first prototype was not a magnet. It was four meters of cable.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "a4cadb44-c656-4487-bbc3-96e79daa69c5"
+      },
+      {
+        "id": "1b46bd2d-f3e0-5dba-a8dc-1c999ccf5e79",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Vance secured a qualification window on an existing Nb3Sn cabling line after another program slipped. Aris refused to call it luck.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "91fecc43-777d-4fa0-88bd-938d70e94889"
+      },
+      {
+        "id": "bcf0df18-d472-58ca-ae1e-26eab6416e5e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Luck is when the slot exists. This is someone finding out before anyone else.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "46fb3da9-f2b7-475b-a962-ba5c3716e2e3"
+      },
+      {
+        "id": "0fc9b491-76fe-5fde-962c-5babe931b0e2",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The other customer was six weeks late,\" Vance said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "ee899d47-71a9-48f5-8c0d-653934fcce6b"
+      },
+      {
+        "id": "20af4e1c-95fb-58d1-8dd2-b3381a2d7cdc",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"And now they're behind us?\" Ian asked.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4c226f2a-74ea-4c33-b139-6169901685b6"
+      },
+      {
+        "id": "28b4a4e7-c477-5688-a8ac-3df60947c2f8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"They kept their slot. We bought the maintenance gap.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0a6da77e-d570-5a36-8323-46984aaf4914"
+      },
+      {
+        "id": "e3cfafc2-699c-54bd-a356-b39f2d6423f8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Predator,\" Aris said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "b9396165-675d-4f48-9c07-773405fa5711"
+      },
+      {
+        "id": "ae22dd70-4635-5b89-9c39-e35cfa8bb929",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The sample arrived in Denver eleven days later. No winding. Ian followed the crate into the conductor laboratory instead of the optical bay.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "60766be6-3cda-424b-88db-15e208d37f46"
+      },
+      {
+        "id": "1ae1c86a-2e10-5f87-ad6d-da6d71e776cd",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Four meters occupied very little of the fixture. He had imagined something closer to the shape they would eventually energize. Aris checked the end connections before looking at the cable itself. An answer here could discard a design before anyone spent months forming it into a magnet.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c99f23ae-1a7c-43aa-8fc4-ebb92a52cbdf"
+      },
+      {
+        "id": "608fc8dd-2aad-527d-843f-41ffd587b073",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "In its fixture, controlled-pressure helium entered one end of the conduit and left the other. The test required dense single-phase flow. Inlet and outlet temperatures, pressure drop, and segmented voltage taps described parts of the sample's state. They did not reveal every internal temperature. Transverse background and pulsed-field coils supplied the conditions chosen to represent the proposed modulation.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c24d810d-cccf-4710-b424-2a2132ed619a"
+      },
+      {
+        "id": "a5283950-aaee-56ec-8116-ab31a5795793",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Sarah read the procedure. \"No geometric experiment.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "6fab4e9e-f40a-4ea8-a1ad-03b5d7feb64a"
+      },
+      {
+        "id": "34a4d5c1-57aa-5944-b467-99ff3bf54031",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"We could put an optical path through it,\" Ian said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "8032f76d-367d-46e4-a820-2f6816a26958"
+      },
+      {
+        "id": "d8fd2930-9438-5579-a76f-55b3b8a247e8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"No. Because if something changes, you'll want to keep the cable. This test is designed to damage it.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "2995c848-0747-4b87-af4d-6c06a60e4390"
+      },
+      {
+        "id": "1b143220-c1a3-542d-956c-7368f3f2120b",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Aris tapped the specimen designation, not the protection settings. Ian closed the optical layout. Fourteen remained retired; this article existed to establish what the replacement could withstand.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "75ec6dd9-bf39-41c3-b977-aebd8d4c98cc"
+      },
+      {
+        "id": "5bdc88db-ae57-5d49-be74-bf5e3e2b2726",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Test Fifteen raised current below the full target and characterized baseline loss. The inlet stayed stable, the outlet warmed slightly, pressure drop agreed with the model. Transverse modulation increased the loss without a local voltage anomaly.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "b2b2e250-3a1f-4bf9-ac7d-c05816faca3f"
+      },
+      {
+        "id": "ac0ae043-3ab6-5e15-9fc1-d5680c60f8c2",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Nothing happened,\" Ian said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "64dd35c1-e8a6-4d16-ad16-b90b3d5f78e7"
+      },
+      {
+        "id": "a2c53bee-c189-5364-b0c4-9384b06e1f47",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Exactly.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "f3800c64-6ef4-5508-9897-ef2cee757a4f"
+      },
+      {
+        "id": "c111bd4e-3e04-5f9f-a4a4-9826a9923778",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Sixteen increased modulation frequency. Seventeen increased amplitude. Eighteen changed helium mass flow. Nineteen reduced flow until the thermal margin narrowed.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "f3e5e93d-e7fb-45d7-abda-0366bc91fcfb"
+      },
+      {
+        "id": "9a5cd439-7b49-51fc-b460-97872792bae1",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "A small voltage signature consistent with current sharing appeared. When the pulse ended, the resistive component fell below detection. No quench developed. They repeated the test, then repeated it again. Onset occupied a narrow range, not one fixed current.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "ad25cf7d-ea61-491c-8694-4f215c203d24"
+      },
+      {
+        "id": "9bf90ccd-1cde-5056-b4df-1814083397f3",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Aris highlighted flow, field, temperature, and pulse history.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "9cea4cc0-0f3b-4fdb-a944-84c68bba221f"
+      },
+      {
+        "id": "657a3ef8-caa3-5233-808c-12e1131ea933",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Current sharing isn't a switch. It's a surface.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "dda20f8c-cea8-524c-8daa-d66ed1afc05a"
+      },
+      {
+        "id": "66772728-af98-582e-8a9e-64891abb1dc4",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"In state space.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "00f9ebc5-822f-596c-a9d8-22a4a24b6d8c"
+      },
+      {
+        "id": "deb1bb91-c668-5074-804e-ca68092a2c89",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Your language. Use it.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "a8e7dddc-b27c-4421-b6a9-ff3641cbb582"
+      },
+      {
+        "id": "98f7f0ee-6d5d-5640-a063-d4a45c67550d",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian wrote:",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "f4bdf66d-7d0a-547f-94f5-56fdf5b7bc13"
+      },
+      {
+        "id": "0419445d-5199-5c8d-b744-60e14b9feee9",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "$$\nM_{\\mathrm{cs}} = I_c(B,T,\\varepsilon) - I_{\\mathrm{transport}}\n$$",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "8031b258-3b87-4872-8d56-d35f5bdbb826"
+      },
+      {
+        "id": "3d5fcff2-b2d6-5e59-b959-df015c69616e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "A positive value represented remaining current margin under the chosen critical-current criterion. Capacity and transport current had to describe the same electrical scale; the cable total could conceal an overloaded strand. Aris wrote beneath it:",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "df5299c1-fd17-4fac-9731-90e097a320ab"
+      },
+      {
+        "id": "5f13d7be-a97d-5e4c-9e6b-0e62c13e722f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "local",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "f4f6daee-1df7-5136-b43e-8ebadde2f5e2"
+      },
+      {
+        "id": "e9765eee-96a2-5274-ad2c-77d79872fbb0",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "history-dependent",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "3d691d26-a031-579f-b764-e65b4683f8aa"
+      },
+      {
+        "id": "ed9b0c05-a518-57b2-b79d-22a15d99a293",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Sarah added:",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "3205c1c0-a4f6-5dfc-aaba-3407d3c09b8a"
+      },
+      {
+        "id": "5256bb82-b78e-58f5-9d0c-6123500646ce",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "observable with delay",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "02f145a1-a883-5722-b87d-47e807f9fd95"
+      },
+      {
+        "id": "6dee948f-03f1-5f5b-8088-eaa2dbd73c1d",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"This is becoming graffiti.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0fa31297-55af-53d6-96a5-59820d4a858d"
+      },
+      {
+        "id": "f3a7dd7b-dcce-58a5-a9c5-d2dd906115b3",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"It's becoming a machine.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c4f2f508-93e4-4238-9992-00882794b0b1"
+      },
+      {
+        "id": "c2b78bdd-e262-5d77-9114-2ed3a7b230b8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The next problem was recovery. At modest excursions the sample recovered after the pulse. At deeper excursions it did not. Aris kept both sets of records, including the runs that made the candidate look worse. Ian wanted to stop once the easier transitions repeated.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "26f2f2e8-55b1-4666-9961-df2c6cbe9915"
+      },
+      {
+        "id": "af5fd83b-1f92-59c5-8b5f-de7560ec87c8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"I have the easy side,\" Aris said. \"I need the cliff.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "ed0f0e74-33a4-459c-9ad8-0b652c0b28a4"
+      },
+      {
+        "id": "ff0372e9-e6cb-5be9-abeb-eabb05e5f922",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"You don't design at the cliff. You design away from it.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "53e3ec4d-699f-4ade-8a72-fd86051de0ef"
+      },
+      {
+        "id": "abda31b7-5e42-5bc7-b5c0-3c959f4917b9",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"How far?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d7aafc07-21f8-5a1a-97cb-81c848b7da46"
+      },
+      {
+        "id": "5fb73f2e-e1c0-585a-b815-9a0efa10ab90",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian moved his proposed operating line away from the last data point. He could not yet say how far was enough.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "bb694948-94d6-4e4a-b03a-fbd8135c7f93"
+      },
+      {
+        "id": "9754af1b-1435-5fdb-a414-2ad449d68f0b",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Test Twenty-Three entered a short resistive state. Local voltage rose; outlet temperature followed. The automatic system ended the pulse, and transport current was reduced. The voltage persisted before it peaked and fell. This time cooling and reduced current allowed recovery without a destructive quench.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4e16fe52-7c69-4ba1-8965-27a5fcd43342"
+      },
+      {
+        "id": "83b08d16-86d8-5597-8e64-1dd377b609d4",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Protection alone didn't save it,\" Sarah said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c8bcd7b9-62bb-428b-a14d-a6294827168f"
+      },
+      {
+        "id": "15a69883-dacd-52f9-9618-abe933e9edf3",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Cooling plus reduced current,\" Aris said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "8a87d43d-24ca-47ba-a787-a4ea9ec4e662"
+      },
+      {
+        "id": "de2fba10-ffef-5a71-be77-32ed4d774b00",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The command had changed the conditions. It had not removed the heat by itself.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "2dd8c0fd-9ec8-4972-a622-3d34eacd7dfc"
+      },
+      {
+        "id": "deca6e91-d10f-5aaa-8aba-5835a5c5915b",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"So CICC solves it.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "9658d4c4-f38a-56ce-a450-6009382a155a"
+      },
+      {
+        "id": "1de171f3-d913-54eb-bf35-4b6487241eb3",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"This four-meter sample recovered.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "92e90e2d-ac8e-5357-9bcf-d206066a921d"
+      },
+      {
+        "id": "75b866c3-9594-5a6e-b567-60b2a1d32605",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"At representative current density and field.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d7ed5049-21de-4f21-ad04-a4dddc0fa7bb"
+      },
+      {
+        "id": "a061f118-6e10-5372-9ac1-6df0cb5d2f52",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"One current density. One field orientation. One spectrum.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "5a0833bd-5eed-42c4-8cd7-4ec933226cf4"
+      },
+      {
+        "id": "16ae6f3c-e8a0-5ea0-9884-dd5faeef3a97",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian looked again at the conditions attached to the trace. He had begun writing the next winding requirement in the margin. Now he moved it to another page, leaving the sample's field orientation and pulse spectrum with the result.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "7205c008-0a0c-4611-852b-4db50988c502"
+      },
+      {
+        "id": "8ad99885-2c23-5ed0-8727-bcd8f7ae18d9",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Congratulations,\" Aris said. \"You're learning to hate evidence.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "e59621e9-19fe-4fb7-8988-031a7675fcb0"
+      },
+      {
+        "id": "36d4783d-0989-56af-81e7-61148fc19d48",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "They compared three cable variants, changing twist pitch and examining coupling loss alongside redistribution. The lowest measured coupling loss did not give the best recovery. The likely compromise was the middle variant, not because the middle was a principle but because the other measurements mattered too.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "f9e2983a-3112-43bd-bdd5-293f89584cda"
+      },
+      {
+        "id": "e9e69240-5e29-5f58-9e71-b1a5419523ac",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Current had to travel through the superconducting paths, redistribute when they lost margin, and reach the stabilizer without outrunning cooling and protection. Ian kept the loss plot beside the recovery plot. One no longer ranked the samples for him.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "2b07d47f-3ef5-4725-b738-b28b6117fc66"
+      },
+      {
+        "id": "ba2b4cfd-781f-50b0-b201-7f0abe647c13",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Sarah changed the controller in parallel. It already had authority to abort. Now the hardware envelope would shape an otherwise permitted pulse before an abort became necessary.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "811322c0-05a9-480f-a6f6-b8e290a3dbb7"
+      },
+      {
+        "id": "7beeefbf-e17d-5327-8e98-7cff3ce7c6c7",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Protection shouldn't alter normal operation.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "cb2dd59e-28a2-5e83-aa5e-eb7ca5adf8a3"
+      },
+      {
+        "id": "f341f705-d44d-501e-92e8-9c090f1c4ee3",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Not unless the state approaches the envelope.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0a30024c-71ea-4a39-8f08-ec9021596eb3"
+      },
+      {
+        "id": "6c30fbdd-d34b-5ba7-9bd1-05217c1e2a88",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Then my requested geometry isn't what gets executed.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "3440cdbd-362c-4ae0-b206-7ba6d1c8227a"
+      },
+      {
+        "id": "fb9dd21c-8285-5c17-bcc3-8f3ae533d2de",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The request never described the whole hardware state.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "44a23ee5-972b-49dc-a5dd-0fa38438562d"
+      },
+      {
+        "id": "6fdff091-c6cc-5ab7-828c-c0e60fc795ba",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"And recording the state makes it repeatable?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "e56825e9-ee72-47a3-8854-f64a61ccd382"
+      },
+      {
+        "id": "f02cb130-bd65-55e2-83a8-fea90a229ca4",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"It lets us test repeatability under comparable conditions. It doesn't make two different waveforms identical.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "5fec7f1e-aae3-47be-ad4b-4b66f23e2c52"
+      },
+      {
+        "id": "c4f05082-5bdc-53f2-901d-622f40f35a8c",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Her diagram had three layers.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "154b73af-69ae-43f0-bdc3-de221616c0de"
+      },
+      {
+        "id": "3a2f7774-ca03-57c0-9cbf-5bd68fd4970e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "SUPERVISORY REQUEST",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4bd82ca8-f76f-5543-98e3-0cb99db0d8a1"
+      },
+      {
+        "id": "726d9732-6a9f-5f74-8c5d-faae8a0e40f2",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "LOCAL PHASE CONTROL",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "27f55db5-9855-55e7-8da6-ee9518570fd6"
+      },
+      {
+        "id": "6c5ba879-42f1-5e1b-99ac-bb3db2125917",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "LOCAL PROTECTION ENVELOPE",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "72f666d5-6334-5780-bda9-0f8be807a718"
+      },
+      {
+        "id": "04c86fe5-8680-532f-8dc9-8b9bf10f8d60",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The supervisor requested a state. Local phase control generated a permitted actuator pattern. The protection envelope could reduce or terminate it using the available hardware measurements. Ian followed the new connection into the phase controller. The veto was no longer only the end of his experiment; it could change the result while the experiment continued.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c5d43211-648a-481a-bb8c-d294a6d55373"
+      },
+      {
+        "id": "d0a5240f-987e-59e7-8e20-682db6eb263d",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Sampling remained fifty kilohertz: twenty microseconds between samples. Ian proposed one hundred kilohertz.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "1c16a965-b4ec-44ec-9e49-a5174b3139c7"
+      },
+      {
+        "id": "f74c3366-83f7-5c23-b3e8-dd499971fee8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Faster sampling doesn't make every sensor faster,\" Sarah said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4b834014-03bf-4855-9ef4-ab41a408484c"
+      },
+      {
+        "id": "064cab8b-f2c4-5ee6-b445-6134048493b6",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The electrical channels?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "1848f2dc-5369-4ff5-a791-7e7d8eff6f9b"
+      },
+      {
+        "id": "daaad507-e2d3-5f74-a899-6cb15d67598d",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Some. Not the whole chain. Acquisition, filtering, cross-channel validation, decision, actuator path. The sample interval is not our only latency.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "5009b585-d62b-4a32-960b-3a0982d1bafc"
+      },
+      {
+        "id": "15df5317-5844-52d2-be87-7544ee3549a2",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Less filtering. More parallel work.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "a68e286b-c2f5-4033-973d-e588996238bb"
+      },
+      {
+        "id": "712a18b3-4c74-528f-a812-e8f209b7976c",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Noise trips matter. We're already parallel. A faster FPGA isn't the missing part.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0371ecc8-f879-4c84-8f08-2747efaee651"
+      },
+      {
+        "id": "ebefaa57-a229-5358-bc8c-aba574acb26f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"What is?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "b8bc094f-74d9-5c76-a902-e0556f8cdc37"
+      },
+      {
+        "id": "4f0cfa87-6bea-5085-9a3b-3164b920dd68",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The part where reality takes time.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d5d3c83e-9ce2-571c-a44c-97e0fdfc6f31"
+      },
+      {
+        "id": "a178af72-141a-53ff-93b4-211a6a91fb9a",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "She separated fast electrical channels from slower thermal and mechanical measurements. Low-inductance auxiliary windings and RF/optical phase actuators could change the fast pattern. The energy-rich CICC bias winding required a different response.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "48b61bc5-0974-4338-9beb-2e8c80dece0e"
+      },
+      {
+        "id": "a80694d7-600f-5d55-9539-cd498019c125",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Eighteen microseconds nominal, sampled input to drive command,\" she said. \"Add almost twenty waiting for the next sample: about thirty-eight for those two stages. Not from hidden heating to a completed field response. Anything outside that measured path remains outside the number.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "e16d99ee-2f65-4eab-bb54-9cd3715e5bdc"
+      },
+      {
+        "id": "a4e9e291-6c0f-5929-976b-ac8d40c0220d",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The main field isn't a microsecond actuator.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c61e55b7-6066-5427-890f-1c5a3cb8a06d"
+      },
+      {
+        "id": "60e3ff0c-b067-57c5-b222-2dd7cb8bdee5",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Exactly.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "5ba0eb57-82f7-53ee-a46a-2d138e81c94a"
+      },
+      {
+        "id": "23469832-0c10-5f64-b318-4f4e28da2df0",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The new drawing retained protected current commutation and controlled bias decay. A zero command would not dispose of the stored energy. Ian stopped trying to put the main winding inside the fast path's timing box.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d5ab3172-ed9f-46be-8243-5af29a9d9417"
+      },
+      {
+        "id": "e9e32116-0fc5-50e1-a0fb-c5c26a69ae71",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "By Test Twenty-Eight, electrical and cryogenic measurements supported an operating-margin estimator. It was not the true local critical-current margin; part of that state remained unobserved. Sarah labeled the estimate:",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "775d3fa1-4605-4256-9ee0-8b6c2f178d67"
+      },
+      {
+        "id": "02699318-f0c1-5d25-b68f-9fac1ff41bca",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "$$\n\\widehat{M}(t) = F(I,B,V_{\\mathrm{section}},T_{\\mathrm{in}},T_{\\mathrm{out}},\\Delta P,\\varepsilon,\\mathrm{history})\n$$",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "219e29d5-9926-449a-8733-52f7dda2caec"
+      },
+      {
+        "id": "bee85ca8-a5f4-55a5-8c7c-21993ec4844f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Too many empirical terms. Hard to extrapolate.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "fe5907a7-6437-4556-ae65-41a07e6bddce"
+      },
+      {
+        "id": "61532eb5-1fb6-5067-8c28-eff1202d9047",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Then we limit where we use it.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "375514e3-f357-468b-b115-32ff8c8fee87"
+      },
+      {
+        "id": "183569b6-18f2-5b7e-a32a-39287c875d63",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Three zones governed requests within the qualified test envelope.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "9074ef98-e221-4ab6-912b-9b90f25f0106"
+      },
+      {
+        "id": "ca7506db-0185-589f-ae8f-b8ab1c8e0c2f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "GREEN — full requested modulation permitted",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "2a245e72-f167-515b-986b-2c93c1545a7a"
+      },
+      {
+        "id": "98b9839d-5204-5a1a-a69f-2503684b55ae",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "AMBER — modulation envelope reduced",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "9282cad8-c6c4-5309-b5c9-06e89794e2f5"
+      },
+      {
+        "id": "0a41c552-dd6d-56e7-b845-658bfa3c1036",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "RED — auxiliary abort / main protection transition",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "6363dfc6-9eed-5a9f-8edd-817a6c9f093f"
+      },
+      {
+        "id": "dd454400-3d6a-52b5-aca1-09a885e96ef3",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Amber was a control condition, not a claim that current sharing had already begun. Its reduction depended on estimated state. Ian opened the trial record and made space for the request, the executed waveform, and the conditions that separated them.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "ffc52aa9-4b93-4abc-b2d3-050aa7f17be6"
+      },
+      {
+        "id": "c7c8dbd8-0611-51a4-ada8-c668c9f71834",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "A reduced pulse would not pass the original request by acquiring a new label. It would remain a different execution to analyze.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "079b821b-d3f5-4d87-819f-ac35bbf6f71f"
+      },
+      {
+        "id": "54226c52-4d10-5ae0-9f1c-2d2394540611",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "He had made room for failure in the log. This required room for a result he had not requested but could still use. He widened the columns until both waveforms fitted without one obscuring the other.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "275ee005-b708-4e8b-864f-cc0273f67fa6"
+      },
+      {
+        "id": "0d1da83b-784f-5b02-9da5-5a674ac02b4d",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The first full-length prototype came after Test Thirty. It was a CICC bias winding for the Denver optical geometry, within the existing power and cryogenic infrastructure. More plumbing, joints, and instrumentation than the old coil. Aris called it Mark II. Ian called it temporary. Sarah used the asset number.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "7e1f0fd5-ad4b-45f4-a472-399c5063650b"
+      },
+      {
+        "id": "55cb8629-ce62-5e52-8aec-cf2188134d7d",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The first energization took three hours. Ian complained once. Helium flow and pressure had to stabilize before current rose through conservative plateaus. At each plateau they compared measured strain with the structural model.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "ea1d57d0-160f-4d44-874c-5777de08657d"
+      },
+      {
+        "id": "cee29b94-f803-5f26-a03e-b686b0d545c0",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The winding moved outward under Lorentz loading. Expected in direction; different enough in shape to disturb the target field.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "10c2a460-be04-4a82-9652-eb9b566fe837"
+      },
+      {
+        "id": "f3c7cbba-4182-56be-8704-72b03394c6d2",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Position error,\" Ian said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "619fb597-9a0a-4b0a-8b9e-f3ff29f0c4d8"
+      },
+      {
+        "id": "48d5a36c-eaae-59ca-b616-8b1e0aa112c8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Elastic deformation.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d1163e77-9166-5c1f-877b-ff7bc3c83ddc"
+      },
+      {
+        "id": "3c0e94ff-411a-52a7-8f34-c648186405c0",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Same consequence.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "db6b0990-6458-5d4f-83c9-0a6a076cce71"
+      },
+      {
+        "id": "3791cb30-2eb3-5267-94c8-7244337fcfb8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Different cause.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "afabd4d6-9466-5d6d-b654-b023b0d802e5"
+      },
+      {
+        "id": "b538f720-1375-513c-8f50-3148420825de",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian calculated the auxiliary correction. It consumed eight percent of the auxiliary phase budget before the intended modulation began.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "2535d7df-4792-49ce-a72e-11542f20d191"
+      },
+      {
+        "id": "f226a5c7-fa42-5224-a795-71ded9fab45c",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Metal,\" Aris said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "fbfac960-3759-4ca2-9f32-fd5773da29fe"
+      },
+      {
+        "id": "9700608a-4e77-56d9-be57-2d164c99bcb8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian left the consumed capacity visible. The strain channels had cost him no phase budget while they were merely instrumentation. Now their measurements occupied a part of the waveform he had intended for the experiment. A correction on the screen still required real actuator range. The solver now used measured winding deformation before generating the field request; it did not pretend the structure had returned to the drawing.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0e2dfebe-7d7d-44f9-ac66-8a496036c99b"
+      },
+      {
+        "id": "bf69e055-ce1a-571b-9463-1986cfd1714e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"At Geneva, the equation told the machine what to do.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "bdd304b3-579b-58b3-b071-f23cf1244278"
+      },
+      {
+        "id": "16b3644a-f9b6-58c8-b34c-b6d2a107a2c7",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The machine told us what it could do then too,\" Sarah said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "770da2e8-c126-4a3a-8695-4dce6586aa6b"
+      },
+      {
+        "id": "0cbdf591-781f-5ba1-8415-5be58eef4771",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Less explicitly.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "80a0493b-ab23-57f2-89de-3170cea3d0c5"
+      },
+      {
+        "id": "b2f36dc4-4392-570b-99aa-a1406e7cd253",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"We had less time.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "bf0aa0d6-fed3-409e-98cb-b303b3c13a9a"
+      },
+      {
+        "id": "9e911a92-3c26-5f63-a38e-808bbc5c7161",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Denver had given him time to read the gauges before committing the next pulse. He kept them in the input set.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "637b67bb-7b89-492b-a1f1-96876d18d2be"
+      },
+      {
+        "id": "3fbd31ed-61c7-520c-8839-253d8606ddfc",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Test Thirty-Three applied the first full phase-control pulse through Mark II. The optical line registered a propagation advance of one hundred and thirty-six picoseconds. No current-sharing signature was resolved. Outlet helium temperature rose and returned; the voltage and structural channels showed no anomaly.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "3dcf259d-37ab-4e18-ba3f-a7aec7d91ab2"
+      },
+      {
+        "id": "1b876cab-9f27-5cc8-9db1-1283fb093cd9",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Again,\" Ian said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d74409b5-6fef-4110-89ae-642fa4c3ad94"
+      },
+      {
+        "id": "1a2f5b96-bfe7-5567-afca-a6bc8c5c3a8a",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Thirty-Four reproduced the response. Thirty-Five changed pulse orientation: the optical sign reversed, while the thermal response remained nearly symmetric.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0265a24e-4d13-4d24-87c9-83d86cc7ab2c"
+      },
+      {
+        "id": "31a23765-b6ec-5fb3-9ea3-d9ba61529e6c",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Thirty-Six increased duty cycle. Before the final pulse the margin estimate entered amber, and the controller reduced modulation amplitude by six percent of the request.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "cd809740-d13e-4475-b396-391ec43b5008"
+      },
+      {
+        "id": "aa3b0a32-b2f8-5ea3-90e4-602f8c962553",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"You clipped the field.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0256e6aa-ed3f-5d8f-bb35-4c3e8ef5eeab"
+      },
+      {
+        "id": "5a979574-0403-5451-ae3d-4572c5b7f3ad",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The machine clipped the field.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "666bf020-ffdf-504e-ba3d-98987b0dfdf3"
+      },
+      {
+        "id": "2a3ef7f4-1992-5e4f-91fd-064fdb19bccb",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The commanded geometry wasn't executed.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c87f4c3d-f9c9-513b-8981-5c7ac3faeac4"
+      },
+      {
+        "id": "d26dbf2b-1fec-52a1-ae63-8318fe4cad7e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Then analyze the executed geometry.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "5711a86d-5f1d-5f6d-8119-bbc447ef58c4"
+      },
+      {
+        "id": "6eaff05a-6a1f-5bb6-aed1-bdf9e539dbca",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The optical shift was smaller, in the direction the reduced execution led him to expect. Ian kept both waveforms in view. Comparison against the executed state still needed its uncertainties; it could not turn a clipped request into an exact prediction success. Nor could a better Mark II result repair Fourteen's missed frozen range.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "6476ab3a-cdd5-45ea-93db-32a0ef7df811"
+      },
+      {
+        "id": "2b364902-4f1f-5453-a1dd-136b191649b8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Sarah waited while he separated the comparisons. She did not smile.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0b0ed16d-d16d-42dd-870d-f1bf430dbefc"
+      },
+      {
+        "id": "09d07fbd-437a-5148-909e-b23253af1c57",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "He could obtain a cleaner-looking sequence by showing only the requests. The six-percent reduction would disappear, along with the reason the last point had moved. He exported the executed trace with the optical data.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0cc8ef85-c824-409d-ae94-46271707c867"
+      },
+      {
+        "id": "c862bf7b-3e9c-5aee-8761-d455b588b2d8",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Thirty-Seven deliberately forced amber by reducing helium flow within the tested envelope. The same request produced a smaller modulation and optical response. Restoring flow restored the full response. No quench developed; no current-sharing signature was detected.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "9c474336-3ab0-4b36-84cb-5333c2b85f34"
+      },
+      {
+        "id": "6c23e784-817e-5c5a-81b3-d74ae1a5722e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The controller had kept the experiment running under a changed cooling condition.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "6500ac54-1d28-4269-9aa2-004d8025fef9"
+      },
+      {
+        "id": "fb8f2574-93b3-504d-8635-728038403946",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Closed-loop hardware constraint,\" Ian said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "00557cdc-bdd7-49f6-9999-51341b9f06b0"
+      },
+      {
+        "id": "630a8de1-0050-52e7-9ea9-ee72d26d0d56",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Your equation finally knows the cable exists,\" Aris said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "7f644789-1aa0-4437-92e0-fab32e9ce46b"
+      },
+      {
+        "id": "c02bd596-1ec3-5ef1-afc5-867b3d5d1296",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Thirty-Eight went closer to the boundary. A section voltage developed a small resistive signature consistent with current sharing. The controller reduced auxiliary modulation; local voltage fell. The transient resolved within milliseconds, without a full abort or main dump.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "dfb38c7e-b172-458b-80b0-9b7e9d77dea2"
+      },
+      {
+        "id": "59ec21fd-4dac-5ded-b016-7031aad14811",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Active recovery,\" Ian said. \"Triggered by controller reduction.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "653843b2-c65f-438c-9dcb-5132c7a5039d"
+      },
+      {
+        "id": "47aafe4b-eb9c-5a7e-81c1-f9a06053e184",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Supported by controller reduction,\" Sarah said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "6a3c09a7-f8c3-4498-b471-9825f8ef80cf"
+      },
+      {
+        "id": "fbb8264f-ec9b-5d2e-8285-a249d69db727",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The records supported a recovery involving reduced loss, current redistribution, and heat removal. They had not watched every strand regain margin. Ian put the electrical and cryogenic traces beside the executed pulse. The change of command belonged in the explanation, but not alone.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4da358e9-c2fd-4910-8719-da350a99fca7"
+      },
+      {
+        "id": "8ca230cb-1375-539f-be68-2c54d3855111",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Vance attended Test Forty.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "8a53395e-0b43-55e9-ba55-4c012d0d9231"
+      },
+      {
+        "id": "c12d914c-6ea8-5c63-8ccb-cb20df6a2493",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Cycles?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "2bfa74c2-fd6b-5b94-b56f-1241ade30b65"
+      },
+      {
+        "id": "64caaa6d-4664-5730-a213-cf818efcbbb1",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Two hundred equivalent modulation cycles at the current test level,\" Aris said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "7bc9a08a-b0a3-46c0-8aa3-3f964af17959"
+      },
+      {
+        "id": "0d4f61ab-7617-5548-8369-c8d5eb08916c",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Damage?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "94242c4a-c576-59aa-950d-bccfec0ea70f"
+      },
+      {
+        "id": "a3c41d10-931c-5bff-8849-ec81b45c8779",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"None detected.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d6882844-ecaf-5bd1-a306-3fc889b6a650"
+      },
+      {
+        "id": "65f1e61a-26f8-520b-a301-0452678ee06f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Current-sharing excursions?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4e66f3d1-6f18-5e33-a9ec-b65ab7f09ada"
+      },
+      {
+        "id": "49d36a7f-db34-5bf1-8e7b-fef497cc9b86",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Three intentional. Also two incidental minor entries into amber. No destructive quench.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "d9e2cab5-1edd-4eef-950e-77061cc662fc"
+      },
+      {
+        "id": "8bf2b495-eb0f-5ac9-ba80-98cb0082ca1f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Cryogenic margin?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4f1116ac-0460-530f-922e-f6e65ccb9648"
+      },
+      {
+        "id": "27141daf-22c2-54f0-99dd-a0a168931304",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Characterized over the tested conditions. Not every internal state measured.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "b7eaca7a-6d85-464f-b451-939055860261"
+      },
+      {
+        "id": "cd65187a-52ff-507b-a788-a9e17a24608e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Manufacturing repeatability?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "b7c31d19-8733-5184-a283-1b55693cdc53"
+      },
+      {
+        "id": "8bab8f1c-d496-5ea1-82fc-64fac15160c5",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"One full prototype.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "de7b66cd-8789-55be-8cb3-a2ee56e75cf4"
+      },
+      {
+        "id": "000ecd27-2e34-5cd8-a086-be3586a38e38",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Vance moved to Sarah without writing yes against it.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "0acc9f8a-a440-48cc-ad24-d0dd4b01b897"
+      },
+      {
+        "id": "0009adfb-f8fa-5fb4-baa1-d79ebba96758",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Safe-state transitions passed the specified tests for one sensor dropout, one failed voltage channel, and one simulated actuator fault,\" she said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "223d5a7b-5d10-42d1-8215-dbee81d87e0c"
+      },
+      {
+        "id": "15800e56-7581-5602-aeb7-a69a13d2d864",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Fast path?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "6ce60906-87fa-48d8-b38c-a83633c14f83"
+      },
+      {
+        "id": "7f473734-376b-5a6e-81a3-50d213e5bc8a",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Eighteen microseconds nominal from sampled input to command. About thirty-eight with adverse sample timing. Not a worst-case bound from physical onset. Main-bias decay is separate.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "78136d4e-a9f5-431f-8791-bc43fbe77a06"
+      },
+      {
+        "id": "e601f915-7826-50eb-b26b-f07615b0047e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Then Ian.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "1b3092e7-9365-5879-a3ec-ec11c1e8e3ba"
+      },
+      {
+        "id": "c0446af3-f4d9-533b-9f4a-5f29f6239534",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The optical response follows changes in executed configuration across the tests. Current or dissipation alone hasn't explained the full pattern. The interpretation remains open.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "ac13f2ce-626a-47c3-9481-92850f321e3e"
+      },
+      {
+        "id": "4558017b-6135-5b49-83d3-46094c1da558",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The report retained its restrictions: one prototype, a limited operating range, no external replication result in this review. These tests advanced parts of the six-month gate. They did not close all of it.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "5d084e47-f2c8-4624-8eca-4fe785072dc1"
+      },
+      {
+        "id": "ee42a301-bacc-550c-a960-4ac664178bda",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Vance pointed to the spool, the conductor, the controller.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "5da8e4f1-b37f-4182-9871-f39a054fccf9"
+      },
+      {
+        "id": "8f44bd7c-ca69-58b2-9399-9134fea5be19",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"You've made light early enough. You've made metal survive. You've made the machine say no. What is the next thing the geometry has to move?\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "534545e3-7c75-4b61-a47b-1d802da4fd92"
+      },
+      {
+        "id": "58cc7ab8-264d-5a22-b422-b7c24673a6ca",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian knew what he wanted to ask. Aris already had the fixture in procurement. Neither fact was a measurement.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "6f171a2e-1608-4415-8237-e1db7fc029d8"
+      },
+      {
+        "id": "93caef72-5ee1-5053-956b-dad13887703e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The object arrived two days later: a cylinder of high-purity tungsten, nominally two thousand kilograms. Dense, mechanically stable, with a weak paramagnetic response that still had to be measured. Aris had rejected lead as too soft and depleted uranium with a brief explanation.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "09f564f1-a60a-4e10-a185-4ce41b992024"
+      },
+      {
+        "id": "e300d015-2fa8-560f-9c89-a2f93ba2398e",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Because I enjoy sleeping.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "84f5702f-8580-596f-a8b8-9a0e1793611d"
+      },
+      {
+        "id": "66b94498-d61a-5125-ab23-07bea7ee0b05",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The cylinder rested in a steel transport cradle beneath the crane. Ian walked around it. No polish. No symbolic shape. Just mass.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "ff0ec561-618d-47e3-9cde-ed5a3e6dec22"
+      },
+      {
+        "id": "2bd576c1-cc48-5b57-8cf8-7499807fedff",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Do not call it antigravity,\" Sarah said.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "7bd82838-30ce-4aa4-a68c-8cdd26f89db0"
+      },
+      {
+        "id": "45cf7f2f-9ecd-5d2e-bda3-5795c5995bd3",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"I wasn't.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "94b670e1-690c-5965-a21d-dd7fa6615a2f"
+      },
+      {
+        "id": "e9e3320e-3a76-5039-9cf5-e6107041cd45",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Aris brought a magnetic survey probe. \"Before either of you gets philosophical, we characterize the block.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "a281345b-c3aa-49a1-a5cd-2cfe565a67c3"
+      },
+      {
+        "id": "157bb16e-d9a2-5520-b94f-19235177c395",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"The certificate says two thousand kilograms.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "73a39e22-a813-49b0-bf0a-38b08c8c7102"
+      },
+      {
+        "id": "3f3a3d34-b334-58d2-a79b-eb63e18157d7",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Nominal.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "441fc857-9bd8-40f2-aacf-910d8de4c501"
+      },
+      {
+        "id": "819c6524-de3d-5be5-b84d-28eb9412109a",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Load-cell calibration, density distribution, magnetic susceptibility, temperature, center of mass. Ian read the list before offering an objection. The cylinder had arrived as one number on a certificate. Around it, Aris was already finding surfaces, load paths, temperatures, and places where an ordinary force could make them wrong.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "89d2c19f-29ac-4fc7-859b-7684c0ccbf22"
+      },
+      {
+        "id": "2212d005-28f7-53d7-a839-d92c6e197d59",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Three days measuring a block.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4b965d68-baab-4925-b9c7-9d9408558195"
+      },
+      {
+        "id": "74a87cd6-930a-575f-a230-3b5b8d17c79a",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "\"Four if it annoys me.\"",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "535a3596-c964-5157-a12e-a7b55136100b"
+      },
+      {
+        "id": "bf9ca37b-d10e-5b9b-af41-3a162fd00965",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "That evening he returned to the conductor laboratory. The failed Fourteen section remained in its evidence tray beside a CICC sample. Neither object was operating. In the bay, Mark II had survived tests by accommodating motion, redistribution, cooling, and reductions he had not requested.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "c983ce0c-971e-4a91-a42e-04fe2d5b7486"
+      },
+      {
+        "id": "5c835a98-c661-5073-8000-ed50607a1978",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Ian opened his notebook.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "47f91875-7dfc-5dbd-8d07-fcc5dab3346d"
+      },
+      {
+        "id": "ba046d02-9616-520c-b735-f0e783f70ea5",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "CURRENT-SHARING BOUNDARY",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "02966966-9ba8-5842-9356-da89774921ca"
+      },
+      {
+        "id": "e682cb0a-0f2d-5b4e-b620-33c5a5025438",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "He wrote:",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "4d33e226-d5d2-5e47-b3d0-d014992cb923"
+      },
+      {
+        "id": "8f4fd4ff-bff1-5da0-b7d4-14ace7a498af",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The operating boundary is not simply where superconductivity ends.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "58ea94d7-4193-49e4-8696-5b0067c00f18"
+      },
+      {
+        "id": "d3a26557-187e-576c-8d65-7ff965262f60",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "It is where the machine must begin responding before local loss becomes self-amplifying.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "483b97bf-9b00-58db-b324-430f15d81ae3"
+      },
+      {
+        "id": "486e0c07-6630-50f9-937f-8a4f0c551e04",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Below it:",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "1c84cca8-a5a9-4654-ae20-e1b575f0e465"
+      },
+      {
+        "id": "f8b32ffd-2808-5206-9328-c1322a96e408",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Protection does not create operating margin.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "21adc363-68a6-53f0-92c4-a81fa2b8fbb1"
+      },
+      {
+        "id": "dfd6705b-5b36-538b-8e86-7e2d5fe5dfeb",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Cooling does not replace control.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "89bbad22-d3c7-534e-9fc5-be871a7ad58c"
+      },
+      {
+        "id": "14f8bf58-7a93-5ccc-a8a8-f4c8d997373a",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Control does not replace conductor stability.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "38071cd5-3c5d-5ea6-8ece-ed6f01484d38"
+      },
+      {
+        "id": "e5f60f76-bbcd-5903-8abe-16b5c2e11e67",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Field geometry cannot be specified independently of any of them.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "51db0c13-5a88-59df-88d2-6ab96624b220"
+      },
+      {
+        "id": "b3744b0f-4481-5dab-af43-b9ffe5f93de5",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "He added:",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "30634f38-0041-4771-98e5-c6e40088f8a4"
+      },
+      {
+        "id": "7d087057-20da-5484-ba93-038a9678ccda",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The executed solution is the intersection of what the equation requests and what the hardware can survive.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "78f6a0fa-c17b-594c-ba36-8cbe24a89da8"
+      },
+      {
+        "id": "0c2916e0-36c3-5c12-9a88-a1b2e673a7e7",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "He read it twice, then wrote estimated limits beneath it. The sentence was useful shorthand. The amber trace showed how much could depend on what they knew late.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "aef022e2-3110-42b9-8a99-5ede36429260"
+      },
+      {
+        "id": "29b69fa9-7b18-54d0-9a17-6f5b06fa37da",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Outside, technicians positioned the nominal two-ton cylinder beneath the test frame. Ian closed the notebook and went to see how they would support it.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "3d53e3d8-416b-4794-92ec-b626f438c2f0"
+      },
+      {
+        "id": "4ec62c2d-8934-5b1c-8053-006ab74d2ee2",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "The next question was heavier.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "9015e9a8-7494-58ef-9f21-1d3844534055"
+      },
+      {
+        "id": "a255e8bc-ee01-5c87-a7bd-929ed0fc6741",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "Literally.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "79691870-e19d-5966-ad6a-ed713c7f5ab5"
+      },
+      {
+        "id": "6dc4cc12-882a-58d3-bdcc-1b9513d6699f",
+        "versions": {
+          "A2-CH3-SC2-RESTART-D1": {
+            "note": "A2-CH3-SC2-RESTART-D1",
+            "content": "First, they would measure what it took to hold the cylinder still.",
+            "version": "A2-CH3-SC2-RESTART-D1",
+            "createdAt": "2026-09-12T11:30:12.358334+00:00"
+          }
+        },
+        "activeVersion": "A2-CH3-SC2-RESTART-D1",
+        "revisionVersionId": "15efc82d-6b1a-464a-a268-5750ed082068"
+      }
+    ],
+    "publication": {
+      "applied_at": "2026-09-12T11:30:12.358334+00:00",
+      "checkpoint_id": "4ca3882a-2d13-4232-b26f-e91014ae2a03",
+      "approved_sha256": "759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77",
+      "editorial_version": "A2-CH3-SC2-RESTART-D1",
+      "working_snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710"
+    },
+    "publicationHistory": [
+      {
+        "scene": {
+          "id": "ec639075",
+          "title": "[Scene 2: The Current-Sharing Boundary]",
+          "number": 2,
+          "paragraphs": [
+            {
+              "id": "2ecc9f8b",
+              "versions": {
+                "v_en": {
+                  "author": "Kwang Yong Yoo",
+                  "content": "Aris erased Ian's field map.\n\nNot metaphorically.\n\nAt 07:12 the morning after the Test Fourteen review, Ian entered the magnet-design room and found half of the whiteboard empty.\n\nHis optimized phase-control geometry was gone.\n\nThe current-density contours were gone.\n\nThe section showing maximum field uniformity across the optical interaction volume was gone.\n\nOnly the coordinate axes remained.\n\nIan stopped in the doorway.\n\n\"Where is it?\"\n\nAris sat at the table with a cable cross-section open on his screen.\n\n\"Where is what?\"\n\n\"My field solution.\"\n\n\"Archived.\"\n\n\"Why did you erase it?\"\n\n\"Needed the board.\"\n\nIan looked at the empty surface.\n\n\"There were three other boards.\"\n\n\"Those have useful things on them.\"\n\nSarah, seated behind two timing displays, did not look up.\n\nIan turned toward her.\n\n\"You knew he was doing this.\"\n\n\"Yes.\"\n\n\"And?\"\n\n\"I wanted to see what happened.\"\n\nIan looked back at Aris.\n\n\"What exactly are you designing without the field?\"\n\n\"The thing that has to survive long enough to make one.\"\n\nAris stood.\n\nOn the board he drew a circle.\n\nThen another around it.\n\nNothing else.\n\n\"Test Fourteen died here.\"\n\nHe marked a small region inside the inner circle.\n\n\"Not because the whole winding got hot.\"\n\n\"I know.\"\n\n\"Not because average critical current was exceeded.\"\n\n\"I know.\"\n\n\"Not because the protection system was slow.\"\n\n\"I know.\"\n\nAris looked at him.\n\n\"Then stop designing to averages.\"\n\nIan folded his arms.\n\n\"The model resolves current density spatially.\"\n\n\"In an idealized conductor volume.\"\n\n\"With perturbations.\"\n\n\"Not enough.\"\n\nAris drew several smaller circles inside the first one.\n\n\"Strands.\"\n\nThen gaps between them.\n\n\"Contact.\"\n\nThen an outer path.\n\n\"Stabilizer.\"\n\nAnother ring.\n\n\"Insulation.\"\n\nAnother.\n\n\"Structure.\"\n\nHe tapped the center.\n\n\"And somewhere in here, a few cubic millimeters become the entire experiment.\"\n\nIan looked at the sketch.\n\n\"Hotspot.\"\n\n\"Eventually.\"\n\n\"Before that, current sharing.\"\n\nAris nodded.\n\nThat was the boundary.\n\nNot superconducting versus normal.\n\nNot working versus failed.\n\nThe region between them.\n\nThe dangerous interval in which the superconducting strands could no longer carry all the transport current but the conductor had not yet become obviously resistive.\n\nPart of the current remained in Nb3Sn.\n\nPart transferred into copper.\n\nVoltage rose slightly.\n\nHeating rose.\n\nLocal critical current fell.\n\nMore current transferred.\n\nThe feedback could remain recoverable.\n\nOr not.\n\nAris wrote:\n\nI_transport = I_sc + I_Cu\n\nThen:\n\ncurrent-sharing margin = local, not average\n\nIan read it.\n\n\"Obvious.\"\n\n\"Good.\"\n\nAris handed him a marker.\n\n\"Design around it.\"\n\nIan stepped to the board.\n\nHe began with the field requirement.\n\nAris stopped him.\n\n\"No.\"\n\nIan looked at him.\n\n\"What?\"\n\n\"Thermal boundary first.\"\n\n\"That reverses the problem.\"\n\n\"Exactly.\"\n\n\"The physics defines the required field.\"\n\n\"The physics defines a family of fields.\"\n\nIan did not answer.\n\nAris continued.\n\n\"You have been giving me one.\"\n\n\"The optimized one.\"\n\n\"For what?\"\n\n\"Geometric efficiency.\"\n\n\"Exactly.\"\n\nAris tapped the damaged conductor sample lying on the table.\n\n\"You optimized the wrong objective.\"\n\nSarah looked up now.\n\nIan said:\n\n\"The phase fold per ampere matters.\"\n\n\"Yes.\"\n\n\"Per unit stored energy matters.\"\n\n\"Yes.\"\n\n\"Spatial error matters.\"\n\n\"Yes.\"\n\nAris added:\n\n\"Peak conductor field.\"\n\nIan nodded reluctantly.\n\n\"AC loss.\"\n\n\"Yes.\"\n\n\"Strain.\"\n\n\"Yes.\"\n\n\"Cooling path.\"\n\n\"Yes.\"\n\n\"Current-sharing recovery.\"\n\nIan paused.\n\nAris waited.\n\n\"Yes.\"\n\n\"Good.\"\n\nHe pointed to the blank board.\n\n\"Now optimize.\"\n\nThe solution did not exist that morning.\n\nThat was the first thing Ian had to accept.\n\nHis earlier model treated the conductor as a boundary condition around the target field.\n\nNow the conductor became part of the objective function.\n\nSarah watched the optimization terms accumulate.\n\ngeometric response\n\nfield error\n\npeak B\n\ndB/dt\n\nconductor strain\n\nestimated coupling loss\n\ncoolant pressure drop\n\nlocal enthalpy margin\n\nactuator bandwidth\n\nIan looked at the list.\n\n\"This is ugly.\"\n\nAris smiled.\n\n\"Physical.\"\n\n\"It has too many competing minima.\"\n\n\"Also physical.\"\n\nSarah said:\n\n\"You forgot control observability.\"\n\nIan looked toward her.\n\n\"Meaning?\"\n\n\"If a local region approaches current sharing, I need to know before the average voltage tells me.\"\n\n\"More sensors.\"\n\n\"Not only more. Better placement.\"\n\nAris nodded.\n\n\"Temperature inside the conductor is late.\"\n\n\"Voltage taps are faster.\"\n\n\"Sometimes.\"\n\n\"Fiber strain?\"\n\n\"Maybe.\"\n\n\"Acoustic?\"\n\n\"Useful for mechanical events, not enough for primary protection.\"\n\nSarah stood and added:\n\ndistributed quench observability\n\nto the board.\n\nIan stared at the expanding optimization problem.\n\nThe best mathematical field had become one term among nine.\n\nHe did not like that.\n\nIt was correct.\n\nThe old winding architecture had made one thing easy.\n\nPrecision.\n\nThe reacted Nb3Sn winding pack had been rigidly supported and impregnated.\n\nOnce assembled, its geometry barely moved.\n\nThat was valuable to Ian.\n\nIt was also one reason Aris wanted to abandon it.\n\n\"Rigid isn't the same as stable,\" Aris said.\n\n\"It reduces conductor motion.\"\n\n\"Yes.\"\n\n\"Which reduces field error.\"\n\n\"Yes.\"\n\n\"And frictional heating.\"\n\n\"Sometimes.\"\n\nIan looked at him.\n\nAris continued.\n\n\"But when your loss is volumetric and local, rigid epoxy is also a thermal wall.\"\n\n\"It conducts.\"\n\n\"Poorly compared with flowing helium where you need it.\"\n\n\"Bath cooling—\"\n\n\"Not enough for the pulse family you're asking for.\"\n\nAris changed screens.\n\nA cross-section appeared.\n\nDozens of superconducting strands twisted into sub-bundles.\n\nThose bundled again.\n\nThe cable enclosed inside a steel conduit.\n\nVoid space remained between strands.\n\nNot empty.\n\nCoolant space.\n\n\"Cable-in-conduit conductor,\" Aris said.\n\n\"I know CICC.\"\n\n\"Then you know why fusion machines use it.\"\n\n\"Large current. Structural conduit. Internal helium cooling.\"\n\n\"Good.\"\n\nIan zoomed into the strand bundle.\n\n\"Field quality will be worse.\"\n\n\"At first.\"\n\n\"Current distribution less deterministic.\"\n\n\"At first.\"\n\n\"Coupling loss can be worse.\"\n\n\"If we design it badly.\"\n\n\"Joints become a nightmare.\"\n\n\"Yes.\"\n\n\"Pressure drop.\"\n\n\"Yes.\"\n\n\"Manufacturing variability.\"\n\n\"Yes.\"\n\nIan looked at him.\n\n\"And this is your solution?\"\n\n\"No.\"\n\nAris pointed to the damaged Test Fourteen conductor.\n\n\"That was my old solution.\"\n\nThen the CICC model.\n\n\"This is the next argument.\"\n\nThe first prototype was not a magnet.\n\nIt was four meters of cable.\n\nVance had secured access to an existing Nb3Sn cabling line that had an unused qualification window after another program slipped.\n\nAris refused to call that luck.\n\n\"Luck is when the slot exists.\"\n\nHe looked toward Vance.\n\n\"This is someone finding out before anyone else.\"\n\nVance shrugged.\n\n\"The other customer was six weeks late.\"\n\nIan asked:\n\n\"And now they're behind us?\"\n\n\"No.\"\n\nVance looked at him.\n\n\"They kept their slot. We bought the maintenance gap.\"\n\nAris smiled.\n\n\"Predator.\"\n\nVance ignored him.\n\nThe prototype arrived in Denver eleven days later.\n\nNo winding.\n\nNo coil.\n\nJust conductor.\n\nIan was disappointed.\n\nAris seemed happier than he had been since Test Fourteen.\n\nThey mounted the four-meter sample in a cryogenic test fixture.\n\nThe helium circuit entered one end of the conduit and exited the other.\n\nDense single-phase helium flowed through the internal cable voids under controlled pressure.\n\nNo boiling interface.\n\nNo vapor pocket allowed to define the local cooling state.\n\nTemperature sensors sat at inlet and outlet.\n\nAdditional sensors monitored the conduit wall.\n\nVoltage taps divided the sample into short sections.\n\nA transverse magnetic background simulated the operating environment.\n\nPulsed transverse field coils imposed the modulation spectrum Ian expected from the auxiliary phase system.\n\nSarah looked through the procedure.\n\n\"No geometric experiment.\"\n\nAris nodded.\n\n\"Correct.\"\n\nIan said:\n\n\"We could put an optical path through the fixture.\"\n\n\"No.\"\n\n\"Why?\"\n\n\"Because if something changes, you'll want to keep the cable.\"\n\nIan stared at him.\n\nAris continued.\n\n\"This test is designed to damage it.\"\n\nTest Fifteen was therefore four meters of cable and no spacetime.\n\nThe current rose.\n\nNot to full target.\n\nEnough to characterize baseline loss.\n\nHelium inlet temperature remained stable.\n\nOutlet warmed slightly.\n\nPressure drop matched model.\n\nThe transverse modulation began.\n\nLoss increased.\n\nExpected.\n\nNo local voltage anomaly.\n\nTest ended.\n\nAris smiled.\n\nIan said:\n\n\"Nothing happened.\"\n\n\"Exactly.\"\n\nTest Sixteen increased modulation frequency.\n\nSeventeen increased amplitude.\n\nEighteen changed helium mass flow.\n\nNineteen deliberately reduced coolant flow until the thermal margin narrowed.\n\nSarah watched the segmented voltage channels.\n\nThe first current-sharing signature appeared under controlled conditions.\n\nSmall.\n\nRecoverable.\n\nThe pulse ended.\n\nThe resistive component disappeared.\n\nThe conductor returned to fully superconducting transport without a quench.\n\nIan leaned toward the screen.\n\n\"Again.\"\n\nAris nodded.\n\nThis time he agreed immediately.\n\nThey repeated it.\n\nThen again.\n\nThe transition occurred within a narrow but not identical range.\n\nAris overlaid the data.\n\n\"That's the boundary.\"\n\nIan looked at the voltage rise.\n\n\"So the onset is reproducible.\"\n\n\"Statistically.\"\n\n\"Not a single current.\"\n\n\"Never was.\"\n\nAris highlighted coolant flow, field, temperature, and pulse history.\n\n\"Current sharing isn't a switch. It's a surface.\"\n\nIan looked at him.\n\n\"In state space.\"\n\n\"Your language.\"\n\nAris handed him the marker.\n\n\"Use it.\"\n\nIan wrote:\n\n$$ M_{\\mathrm{cs}} = I_c(B,T,\\varepsilon)-I_{\\mathrm{transport}} $$\n\nWhere positive M_cs represented remaining superconducting current margin.\n\nAris added:\n\nlocal\n\nunder the equation.\n\nThen:\n\nhistory-dependent\n\nSarah added:\n\nobservable with delay\n\nIan looked at both of them.\n\n\"This is becoming graffiti.\"\n\n\"It's becoming a machine,\" Sarah said.\n\nThe next problem was recovery.\n\nIn the old impregnated winding, once the local region entered current sharing under Test Fourteen conditions, heat accumulated faster than the structure could remove it.\n\nIn the CICC sample, forced-flow helium changed the response.\n\nAt modest penetration into current sharing, the conductor recovered after the pulse.\n\nAt deeper penetration, it did not.\n\nAris deliberately mapped both.\n\nIan disliked the destructive runs.\n\n\"You've already proven where the boundary is.\"\n\n\"No.\"\n\n\"You have enough data.\"\n\n\"I have the easy side.\"\n\nAris pointed to the graph.\n\n\"I need the cliff.\"\n\n\"You don't design at the cliff.\"\n\n\"Correct.\"\n\n\"You design away from it.\"\n\n\"How far?\"\n\nIan stopped.\n\nAris smiled.\n\n\"That's why I need the cliff.\"\n\nTest Twenty-Three crossed it.\n\nThe local voltage rose.\n\nThe coolant outlet temperature followed.\n\nThe automatic system terminated the pulse.\n\nThe conductor entered a short resistive state.\n\nBut unlike Test Fourteen, the normal zone did not accelerate uncontrollably.\n\nForced flow removed enough heat while current was reduced.\n\nVoltage peaked.\n\nFell.\n\nThe sample recovered.\n\nNo destructive quench.\n\nSarah watched the timing.\n\n\"Protection didn't save it.\"\n\nAris nodded.\n\n\"Cooling plus reduced current saved it.\"\n\n\"Important distinction.\"\n\nIan looked at the traces.\n\nThe conductor had crossed into the state that destroyed Test Fourteen.\n\nAnd returned.\n\nHe said:\n\n\"So CICC solves it.\"\n\nAris shook his head.\n\n\"No.\"\n\nIan frowned.\n\n\"It recovered.\"\n\n\"This four-meter sample recovered.\"\n\n\"At representative current density.\"\n\n\"One current density.\"\n\n\"Representative field.\"\n\n\"One field orientation.\"\n\n\"Representative modulation.\"\n\n\"One spectrum.\"\n\nIan sighed.\n\nAris continued.\n\n\"Congratulations. You're learning to hate evidence.\"\n\nThe next cable variant changed twist pitch.\n\nThe goal was to reduce interstrand coupling currents under the fast modulation spectrum.\n\nToo much electrical coupling between strands increased AC losses.\n\nToo little could harm current sharing and stability.\n\nAgain, no optimum existed in isolation.\n\nIan watched Aris compare three variants.\n\n\"You choose the middle.\"\n\n\"Probably.\"\n\n\"Why not the lowest measured coupling loss?\"\n\n\"Because its current redistribution is worse.\"\n\n\"The copper stabilizer handles it.\"\n\n\"Until it doesn't.\"\n\nIan nodded.\n\nEverything came back to the boundary.\n\nA good conductor had to carry current efficiently while superconducting.\n\nShare it safely while partially degraded.\n\nTransfer it into copper when necessary.\n\nGive cooling enough time to act.\n\nAnd allow protection to remove the stored energy before the local normal zone became destructive.\n\nIt was not one material property.\n\nIt was a sequence.\n\nSarah changed the control architecture in parallel.\n\nThe old system treated protection as a layer around the field controller.\n\nThe new one treated protection as part of the field solution.\n\nIan objected immediately.\n\n\"Protection shouldn't alter normal operation.\"\n\n\"It won't unless the state approaches the envelope.\"\n\n\"Then it alters the pulse.\"\n\n\"Yes.\"\n\n\"Which changes the geometry.\"\n\n\"Yes.\"\n\n\"So my commanded field is no longer deterministic.\"\n\nSarah looked at him.\n\n\"The hardware state was never deterministic in the way you meant.\"\n\nIan stared.\n\nShe continued.\n\n\"If conductor margin changes, the safe field changes.\"\n\n\"Then the experiment isn't repeatable.\"\n\n\"It is repeatable if we record the state.\"\n\n\"That's not the same waveform.\"\n\n\"No.\"\n\nSarah brought up the controller diagram.\n\nThree layers.\n\nSUPERVISORY REQUEST\n\nLOCAL PHASE CONTROL\n\nLOCAL PROTECTION ENVELOPE\n\nThe supervisory system requested a geometric state.\n\nThe phase controller generated the permitted actuator pattern.\n\nThe protection envelope could reduce or terminate that pattern based on local hardware state.\n\nIan pointed.\n\n\"You're giving the machine veto authority.\"\n\n\"Yes.\"\n\n\"Over the field solution.\"\n\n\"Yes.\"\n\nAris looked over from the conductor station.\n\n\"Finally.\"\n\nThe sampling remained fifty kilohertz.\n\nOne sample every twenty microseconds.\n\nIan wanted one hundred.\n\nSarah refused.\n\n\"Why?\"\n\n\"Because faster sampling does not make every sensor faster.\"\n\n\"The electrical channels are.\"\n\n\"Some.\"\n\n\"Voltage.\"\n\n\"Yes.\"\n\n\"Current.\"\n\n\"Yes.\"\n\n\"Optical phase.\"\n\n\"Yes.\"\n\n\"Then one hundred kilohertz.\"\n\nSarah pointed at the full pipeline.\n\nAcquisition.\n\nFiltering.\n\nCross-channel validation.\n\nDecision.\n\nActuator path.\n\n\"The sample interval is not our only latency.\"\n\n\"Reduce filtering.\"\n\n\"Then noise trips us.\"\n\n\"Parallelize.\"\n\n\"Already.\"\n\n\"Faster FPGA.\"\n\n\"Not the limit.\"\n\nIan looked at her.\n\n\"What is?\"\n\n\"The part where reality takes time.\"\n\nHe frowned.\n\nSarah continued.\n\n\"Your auxiliary phase windings can respond quickly. The main superconducting bias system cannot. Some thermal channels respond slowly. Mechanical channels have their own bandwidth. If I sample uselessly fast, you will start believing every channel has twenty-microsecond physics.\"\n\nIan looked at the architecture.\n\n\"So fifty kilohertz remains.\"\n\n\"At this stage.\"\n\n\"Compute-to-actuator?\"\n\n\"Eighteen microseconds nominal.\"\n\n\"Worst case from physical threshold crossing to commanded auxiliary response?\"\n\n\"Near thirty-eight microseconds if the event begins just after a sample.\"\n\nIan nodded.\n\n\"Main winding?\"\n\n\"Not part of that number.\"\n\n\"Good.\"\n\nSarah looked at him.\n\n\"You remembered.\"\n\n\"The main field isn't a microsecond actuator.\"\n\n\"Exactly.\"\n\nThe bulk CICC winding would establish a quasi-steady bias state.\n\nFast phase modulation belonged to low-inductance auxiliary windings and RF/optical phase actuators.\n\nProtection could terminate the fast modulation rapidly.\n\nThe energy-rich bias conductor required protected current commutation and controlled decay.\n\nNo one would pretend terajoules, or even megajoules, disappeared because software issued a zero.\n\nThat mattered later.\n\nThey did not know how much later.\n\nBy Test Twenty-Eight, Sarah could predict when the conductor would veto Ian.\n\nNot perfectly.\n\nEnough.\n\nThe system calculated a real-time operating-margin estimate from electrical and cryogenic channels.\n\nNot the true local critical-current margin.\n\nThat remained partly unobserved.\n\nAn estimator.\n\nSarah labeled it accordingly.\n\n$$ \\hat{M}(t)=F(I,B,V_{\\mathrm{section}},T_{\\mathrm{in}},T_{\\mathrm{out}},\\Delta P,\\varepsilon,\\mathrm{history}) $$\n\nIan looked at it.\n\n\"Too many empirical terms.\"\n\n\"Yes.\"\n\n\"Not fundamental.\"\n\n\"No.\"\n\n\"Hard to extrapolate.\"\n\n\"Yes.\"\n\n\"Then why use it?\"\n\n\"Because the magnet doesn't care whether the controller is elegant.\"\n\nAris laughed.\n\nIan ignored him.\n\nSarah defined three zones.\n\nGREEN — full requested modulation permitted\n\nAMBER — modulation envelope reduced\n\nRED — auxiliary abort / main protection transition\n\nIan looked at amber.\n\n\"How much reduction?\"\n\n\"State dependent.\"\n\n\"So two nominally identical physics trials can have different executed amplitudes.\"\n\n\"Then they are not identical trials.\"\n\n\"Exactly.\"\n\n\"And the analysis records the executed field, not the requested one.\"\n\nIan stared at her.\n\nThat was the correct answer.\n\nHe hated it.\n\nThe first full-length prototype came after Test Thirty.\n\nNot planetary scale.\n\nNot even room scale.\n\nA CICC winding large enough to reproduce the Denver optical geometry at higher current while remaining within existing power and cryogenic infrastructure.\n\nThe conductor sat inside a stainless conduit formed into the main bias winding.\n\nInternal helium channels ran continuously through the winding pack.\n\nThe assembly looked less precise than the old impregnated coil.\n\nMore plumbing.\n\nMore joints.\n\nMore instrumentation.\n\nMore ways to fail.\n\nAris called it Mark II.\n\nIan called it temporary.\n\nSarah used the asset number.\n\nThe first energization took three hours.\n\nIan complained once.\n\nOnly once.\n\nThe helium circuit had to establish stable dense single-phase flow throughout the conductor.\n\nPressure.\n\nTemperature.\n\nFlow distribution.\n\nNo trapped vapor.\n\nNo abnormal pressure oscillation.\n\nThe main current rose in conservative steps.\n\nAt each plateau, the control system compared measured strain against the structural model.\n\nThe winding moved.\n\nMicroscopically.\n\nEnough for Ian's field model to care.\n\n\"Position error.\"\n\nAris looked at him.\n\n\"Elastic deformation.\"\n\n\"Same consequence.\"\n\n\"Different cause.\"\n\nIan opened the metrology.\n\nThe winding displaced outward under Lorentz loading.\n\nExpected.\n\nBut the detailed shape differed from the finite-element prediction by enough to perturb the target phase geometry.\n\nIan frowned.\n\n\"Field correction.\"\n\nSarah nodded.\n\n\"Auxiliary.\"\n\n\"We'll lose dynamic range.\"\n\n\"Some.\"\n\n\"How much?\"\n\n\"Calculate it.\"\n\nIan did.\n\nThe correction consumed eight percent of the auxiliary phase budget.\n\nHe hated the number.\n\nAris looked pleased.\n\n\"Metal.\"\n\nIan said:\n\n\"I know.\"\n\nThey compensated.\n\nNot mechanically.\n\nMathematically.\n\nThe bulk winding produced the field the hardware could produce safely.\n\nThe auxiliary system corrected the residual field geometry.\n\nThe phase-control solver accepted the measured winding deformation as an input.\n\nFor the first time, Ian's field solution depended on strain gauges before execution.\n\nHe stared at the updated code.\n\nSarah saw.\n\n\"What?\"\n\n\"Nothing.\"\n\n\"That's never true.\"\n\nIan looked at the live hardware state entering the solver.\n\n\"At Geneva, the equation told the machine what to do.\"\n\nSarah shook her head.\n\n\"The machine told us what it could do then too.\"\n\n\"Less explicitly.\"\n\n\"Because we had seconds.\"\n\n\"Milliseconds.\"\n\n\"You know what I mean.\"\n\nIan did.\n\nDenver was slower because they had the luxury of avoiding catastrophe.\n\nTest Thirty-Three applied the first full phase-control pulse through Mark II.\n\nThe optical delay line responded.\n\nOne hundred and thirty-six picoseconds.\n\nNo current-sharing signature.\n\nOutlet helium temperature rose.\n\nReturned.\n\nNo local voltage residual.\n\nNo structural anomaly.\n\nIan looked at Aris.\n\n\"Again.\"\n\nAris nodded.\n\nThirty-Four.\n\nSame.\n\nThirty-Five.\n\nDifferent pulse orientation.\n\nDelay reversed.\n\nThermal response nearly symmetric.\n\nThirty-Six increased duty cycle.\n\nThe operating-margin estimator entered amber before the final pulse.\n\nSarah's controller automatically reduced modulation amplitude by six percent.\n\nIan saw it.\n\n\"You clipped the field.\"\n\n\"The machine clipped the field.\"\n\n\"The optical result is now useless.\"\n\n\"No.\"\n\n\"The commanded geometry wasn't executed.\"\n\n\"Then analyze the executed geometry.\"\n\nIan looked at the trace.\n\nThe optical shift was smaller.\n\nExactly as the reduced field predicted.\n\nThat made it more useful, not less.\n\nHe said nothing.\n\nSarah did not smile.\n\nThat made it worse.\n\nTest Thirty-Seven deliberately forced amber.\n\nNot by increasing current.\n\nBy reducing helium flow within the validated safe test envelope.\n\nIan disliked the test.\n\nAris wanted it.\n\nSarah required it.\n\nThe same field request produced a smaller executed modulation because the controller recognized reduced cooling margin.\n\nThe optical effect decreased accordingly.\n\nWhen coolant flow returned, the full response returned.\n\nNo quench.\n\nNo current sharing.\n\nThe system had not merely protected the magnet.\n\nIt had preserved the experiment inside a changing hardware envelope.\n\nIan watched the result.\n\n\"Closed-loop hardware constraint.\"\n\nSarah nodded.\n\n\"Exactly.\"\n\nAris said:\n\n\"Your equation finally knows the cable exists.\"\n\nTest Thirty-Eight went closer to the boundary.\n\nStill controlled.\n\nThe voltage channels detected the first hint of current sharing in one section.\n\nBefore the state could grow, the phase controller reduced auxiliary modulation.\n\nLocal voltage fell.\n\nThe conductor recovered.\n\nNo abort.\n\nNo main dump.\n\nThe entire event lasted milliseconds.\n\nIan looked at Aris.\n\n\"That was active recovery.\"\n\n\"Partly.\"\n\n\"Cooling plus current redistribution.\"\n\n\"Yes.\"\n\n\"Triggered by controller reduction.\"\n\n\"Yes.\"\n\nSarah corrected:\n\n\"Supported by controller reduction.\"\n\nIan nodded.\n\nNo single system had saved the conductor.\n\nControl created time.\n\nCopper redistributed current.\n\nHelium removed heat.\n\nThe superconducting strands regained margin.\n\nThe machine recovered because several imperfect systems overlapped.\n\nThat was less elegant than exact cancellation.\n\nIt was engineering.\n\nVance attended Test Forty.\n\nBy then he understood enough not to ask whether the coil had \"worked.\"\n\nHe looked at Aris.\n\n\"Cycles?\"\n\n\"Two hundred equivalent modulation cycles at current test level.\"\n\n\"Damage?\"\n\n\"None detected.\"\n\n\"Current-sharing excursions?\"\n\n\"Three intentional. Two incidental minor entries into amber. No destructive quench.\"\n\n\"Cryogenic margin?\"\n\n\"Measured.\"\n\n\"Manufacturing repeatability?\"\n\nAris shook his head.\n\n\"One full prototype.\"\n\n\"So no.\"\n\n\"Correct.\"\n\nVance looked at Sarah.\n\n\"Control?\"\n\n\"Safe-state transition validated under one sensor dropout, one failed voltage channel, and one simulated actuator fault.\"\n\n\"Fastest path?\"\n\n\"Eighteen microseconds compute-to-actuator after acquisition.\"\n\n\"Worst-case detection?\"\n\n\"Approximately thirty-eight microseconds for the fast auxiliary protection path at fifty kilohertz.\"\n\n\"Main winding?\"\n\n\"Controlled decay. Separate timescale.\"\n\nVance nodded.\n\nThen Ian.\n\n\"Physics?\"\n\n\"The phase-fold response remains reproducible and scales with the executed geometric field, not simply current or dissipation.\"\n\n\"Interpretation?\"\n\n\"Still open.\"\n\nVance looked at all three.\n\n\"Then why are we still in this room?\"\n\nIan frowned.\n\n\"What do you mean?\"\n\nVance pointed at the optical spool.\n\n\"You've made light early enough.\"\n\nThen at the conductor.\n\n\"You've made metal survive.\"\n\nThen at Sarah's controller.\n\n\"You've made the machine say no.\"\n\nHe looked at Ian.\n\n\"What is the next thing the geometry has to move?\"\n\nIan did not answer immediately.\n\nHe knew.\n\nSarah knew.\n\nAris already had the next test fixture in procurement.\n\nThe object arrived two days later.\n\nA cylindrical mass of high-purity tungsten.\n\nTwo thousand kilograms.\n\nNot because tungsten was exotic.\n\nBecause it was dense.\n\nMechanically stable.\n\nWell characterized.\n\nWeakly paramagnetic enough that its magnetic response could be modeled and measured, but not ignored.\n\nAris had rejected Ian's first suggestion.\n\n\"Lead?\"\n\n\"Too soft.\"\n\n\"Depleted uranium?\"\n\n\"No.\"\n\n\"Why?\"\n\n\"Because I enjoy sleeping.\"\n\nTungsten won.\n\nThe cylinder sat in a steel transport cradle under the high-bay crane.\n\nIan walked around it.\n\nNo polish.\n\nNo symbolic shape.\n\nJust mass.\n\nThe next experiment would not ask whether light arrived sixty picoseconds early.\n\nIt would ask whether two tons of matter still coupled to gravity in the same way inside the controlled geometry.\n\nSarah joined him.\n\n\"Do not call it antigravity.\"\n\n\"I wasn't.\"\n\n\"You thought it.\"\n\n\"No.\"\n\nAris approached with a handheld magnetic survey probe.\n\n\"Before either of you gets philosophical, we characterize the block.\"\n\nIan looked at him.\n\n\"We know its mass.\"\n\n\"Do we?\"\n\n\"Certificate says two thousand kilograms.\"\n\n\"Certificate says nominal.\"\n\nSarah said:\n\n\"Load-cell calibration first.\"\n\n\"Density map,\" Aris added.\n\n\"Magnetic susceptibility.\"\n\n\"Temperature.\"\n\n\"Center of mass.\"\n\nIan looked at the tungsten.\n\n\"You are going to spend three days measuring a block.\"\n\nAris nodded.\n\n\"Four if it annoys me.\"\n\nThat evening, Ian returned alone to the conductor laboratory.\n\nA section of the old Test Fourteen winding remained in its evidence tray.\n\nBeside it sat the new CICC sample.\n\nTwo architectures.\n\nSame superconducting material family.\n\nDifferent philosophy.\n\nThe old design had tried to keep everything fixed.\n\nThe new one accepted movement.\n\nCoolant flowed through it.\n\nCurrent redistributed.\n\nThe controller adjusted.\n\nThe conductor could approach failure and recover.\n\nIt did not survive by refusing to change.\n\nIt survived because change had been designed into it.\n\nIan opened his notebook.\n\nAt the top:\n\nCURRENT-SHARING BOUNDARY\n\nHe wrote:\n\nThe boundary is not where superconductivity ends.\n\nThen:\n\nIt is where the machine must begin responding before local loss becomes self-amplifying.\n\nBelow:\n\nProtection does not create operating margin.\n\nCooling does not replace control.\n\nControl does not replace conductor stability.\n\nField geometry cannot be specified independently of any of them.\n\nHe stopped.\n\nThen added:\n\nThe executed solution is the intersection of what the equation requests and what the hardware can survive.\n\nIan read the sentence twice.\n\nThree years earlier, he would have considered that a compromise.\n\nNow he understood it as a definition.\n\nOutside the laboratory, technicians were positioning the two-ton tungsten cylinder beneath the test frame.\n\nThe glass had already told them that propagation could change.\n\nThe conductor had told them what it would tolerate.\n\nThe next question was heavier.\n\nLiterally.\n\nFor the first time, they were going to ask whether gravity itself could be made to let go.",
+                  "version": "v_en",
+                  "createdAt": "2026-08-28 12:00"
+                }
+              },
+              "activeVersion": "v_en"
+            }
+          ]
+        },
+        "preserved_at": "2026-09-12T11:30:12.358334+00:00",
+        "checkpoint_id": "4ca3882a-2d13-4232-b26f-e91014ae2a03"
+      }
+    ]
+  },
+  "queried_at": "2026-09-12T12:43:34.636091+00:00",
+  "document_md5": "be848d36546391df491bb8eb58cc95e0",
+  "document_updated_at": "2026-09-12T11:30:12.358334+00:00"
+}

@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "editorial_version": "A2-CH3-SC1-RESTART-D1",
+  "approved_body": {
+    "blocks": 270,
+    "display_formulas": 3,
+    "bytes": 23724,
+    "sha256": "2b1f154f45127a8d68b15ec56929e4046185a64046228f2957ef0dc4e0a9e1b1"
+  },
+  "source_handoff": {
+    "bytes": 94343,
+    "sha256": "a8df3d90aa75138b076af4baa17205ddadcb8cfc6baa3140ae6e7bdc8670ba88"
+  },
+  "readback_hashes_equal_approved": {
+    "approved_md": true,
+    "working_readback": true,
+    "reader_readback": true
+  },
+  "execution": {
+    "rollback_trial": "PASS",
+    "rollback_state_restored": true,
+    "commit": "PASS",
+    "independent_readback": "PASS",
+    "local_verifier": "PASS",
+    "localhost_ui": "COMPLETE",
+    "trial_and_apply_sql_differ_only_in_transaction_termination": true
+  },
+  "postcommit_checks": {
+    "workingEqualsApproved": true,
+    "readerEqualsApproved": true,
+    "historyEqualsOld": true,
+    "backupMapEqualsOld": true,
+    "outsideSceneUnchanged": true,
+    "versionLinksVerified": true,
+    "aggregatesVerified": true
+  },
+  "warning": "apply.sql already committed successfully and must not be rerun"
+}

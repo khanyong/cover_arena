@@ -1,0 +1,1437 @@
+{
+  "status": "PASS",
+  "changes": [
+    {
+      "unit_id": "a394c841-9b46-52ea-9a4f-d4377a869ec9",
+      "position": 3,
+      "body_hash": "b3680dca16e694a3441ee389af1cf8b3",
+      "body_sha256": "e30d41dabb7e2f5638a9ef39453d7939a94612896e3b426c441ff388385e76da",
+      "new_version_id": "0aec7e75-84c5-46e7-bc4a-58ecaa2f6632",
+      "new_word_count": 35,
+      "old_version_id": "fc3bfefb-3dca-4588-bede-983ab9747e41",
+      "old_word_count": 8
+    },
+    {
+      "unit_id": "099bc93d-fbc3-5fc9-a23e-6b5b810f228e",
+      "position": 5,
+      "body_hash": "9f8077d47e562d79ab3fdb5abed07633",
+      "body_sha256": "c2853db830892b2c68606b4b194b6ae29dda953984f47029d8c3e5c0a8bf0757",
+      "new_version_id": "89d0f79b-1b64-4a8a-9669-951ea98d69cc",
+      "new_word_count": 14,
+      "old_version_id": "5fce6da8-7eda-4a8e-8bb0-cec36d85c9cb",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "7f2663ce-07a3-587e-ad1c-3f6f729ba928",
+      "position": 8,
+      "body_hash": "47e685acc943c853ab237ab3bf9c4510",
+      "body_sha256": "bf785cb46ab2035dbadfb33a528e09e81701b66b0564a9ea01a98804dbca37d4",
+      "new_version_id": "08265f9b-2e55-4041-bbba-c14f2d9c2912",
+      "new_word_count": 42,
+      "old_version_id": "2109d5ae-a291-496e-92d7-71abdaa36295",
+      "old_word_count": 10
+    },
+    {
+      "unit_id": "86df8771-4220-5b37-9b9f-5c32aabff5c0",
+      "position": 9,
+      "body_hash": "522d1e4094fc605f28bb8282ae2301df",
+      "body_sha256": "bba1a2abbbfe11521f826e2d9ad73bdcc07df60420841337a67fa22c52a3db15",
+      "new_version_id": "a432b5e5-ce40-4cc1-92d8-834c491fab79",
+      "new_word_count": 7,
+      "old_version_id": "a68d5262-c834-43ec-a97f-c943b15a9417",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "0f851c6a-f2de-5676-87df-afeada23a633",
+      "position": 11,
+      "body_hash": "75c2dbaa5b9797674998c941cf26bc03",
+      "body_sha256": "819475ebf7ffb6112048668ca549dac1565c278093546ca200f7b23160221475",
+      "new_version_id": "c4a49c69-719b-4f93-90d8-750c78a992d4",
+      "new_word_count": 12,
+      "old_version_id": "2fae598e-cc94-44c1-ae28-4e925065b711",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "dc781e0b-4acc-50c4-84ad-2693c0c22ad0",
+      "position": 12,
+      "body_hash": "5b974a8f9c254fd6a8accb48955bb262",
+      "body_sha256": "0b0679a3db44fe18a1daff9bae2abc4e70c9c530e6f1c70b89d6bd4b1a29eb11",
+      "new_version_id": "0036325f-d46f-405f-a9c3-71ed3dc96104",
+      "new_word_count": 19,
+      "old_version_id": "ae0ce82b-f751-49c4-9776-6e12639a155e",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "a6adaebf-5c03-50d3-86de-29422070e46c",
+      "position": 13,
+      "body_hash": "c4151faf03b0421b0b53a702506f3d84",
+      "body_sha256": "26b7175d36b7c39e3e98250318f57276837c95a9356034ab32542c81e4ee5b06",
+      "new_version_id": "438499eb-8863-46f1-b32b-030d767497c5",
+      "new_word_count": 4,
+      "old_version_id": "79f48c0f-f767-49ca-8ee6-f9bedcde479f",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "94475472-5cff-5066-97e6-3408e678432e",
+      "position": 14,
+      "body_hash": "3c6c8ccae1bf0a4cf87a6b9817ed46d1",
+      "body_sha256": "6b7929e60949a9f6de22c7c31175af57bb34aa3699408de35037e3c4ab24ca57",
+      "new_version_id": "f7afd237-f3dc-418f-b631-e488ec85ff20",
+      "new_word_count": 15,
+      "old_version_id": "1add2bb5-479a-460c-a713-685fd02308eb",
+      "old_word_count": 7
+    },
+    {
+      "unit_id": "c7aab2ae-354d-5593-b27f-d2d88435daa8",
+      "position": 16,
+      "body_hash": "d10702db4f919bb973591429e5633273",
+      "body_sha256": "021b657555832fa8f6b4fc8c9144bd6e6be0dc7f37a89901c2a39d5e6b61307f",
+      "new_version_id": "582d11df-2784-4e0f-92e3-b5593d7f7987",
+      "new_word_count": 9,
+      "old_version_id": "9218a471-1ee6-47f7-a8c4-570da221ecfd",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "7e6f6cf8-2930-5c38-b3cd-8890823c5727",
+      "position": 17,
+      "body_hash": "56a4a8cc035f4328c7688e1b64be861e",
+      "body_sha256": "b9d2df5c168498260bc1e9d6abbf3d51c0692eba8bd8970edd1142632339c4b7",
+      "new_version_id": "90e35a16-14b6-413d-92a7-6cb692599884",
+      "new_word_count": 21,
+      "old_version_id": "962dccf6-d411-42dd-9727-468b2219f57c",
+      "old_word_count": 8
+    },
+    {
+      "unit_id": "90ea3563-93f8-50fd-a44a-b9a0bfb2da17",
+      "position": 21,
+      "body_hash": "298efbaafd0fe793ea8f7ec6576068be",
+      "body_sha256": "e2e43c0f4a69cc20237b02e6b7cd5cc0f244a4dd9c2928fe1c6763f1d99ac4fd",
+      "new_version_id": "79073bdb-ad71-4d2a-bb4f-5d7f1e5943e4",
+      "new_word_count": 48,
+      "old_version_id": "f343be1c-a73c-4544-ad8e-38def8b78ea8",
+      "old_word_count": 17
+    },
+    {
+      "unit_id": "1c00f64e-c805-5533-ad57-cccfa29a69a5",
+      "position": 22,
+      "body_hash": "629a7f4aca7f884cf4590b46207d7ac6",
+      "body_sha256": "78cdd63c68cdea18fee3ef879b27eb810d784f3b07de6d6da6d5bd95420424bb",
+      "new_version_id": "65f0e2e3-b73a-4b6c-b936-d5ccb218c741",
+      "new_word_count": 7,
+      "old_version_id": "0a469615-ec6d-4e0d-9562-8deb30969fda",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "43c6a071-3990-577c-b8bc-92cf6bec53bb",
+      "position": 24,
+      "body_hash": "92aa87828e4941d5ec0b240ad427f94a",
+      "body_sha256": "c4f5e6754e77e3e9c67d8dac6afb8fa035617cab54fb0151a2abef14ca62c630",
+      "new_version_id": "393908f2-455b-4e7c-83fd-dd9546181813",
+      "new_word_count": 8,
+      "old_version_id": "0e04b515-7f3a-40a3-8a83-a48dd110d508",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "cd246eac-c793-5bfb-a5f9-62389509ba18",
+      "position": 25,
+      "body_hash": "2ab5841214366a4b3496f2a84e2b93a2",
+      "body_sha256": "c552f8b68ec5a5452a53c404c9bc4a34510437800c8ced65b0717e4451a596ca",
+      "new_version_id": "fe7159e8-599c-4e4f-b426-b67e6067fdfc",
+      "new_word_count": 6,
+      "old_version_id": "85142407-452b-4ab9-acc8-4af2aa73a1db",
+      "old_word_count": 1
+    },
+    {
+      "unit_id": "d7bebb73-ffd0-5841-8560-69f601c44574",
+      "position": 28,
+      "body_hash": "cb9c38db8d45b8a4717c9b09858ca666",
+      "body_sha256": "c93162111291558c6a352b581d00c88eb9ff84155bc55cc6d2342762ebbbd8d7",
+      "new_version_id": "87d6a73f-04a5-4327-9ba7-c2d89d2e09d6",
+      "new_word_count": 13,
+      "old_version_id": "973f861a-5760-459f-bcbb-9f613c317c62",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "d8b221ac-ee9c-5fad-916e-cd38fc2fc67f",
+      "position": 30,
+      "body_hash": "8e88f318e06fa36c6693e62b7a76a03c",
+      "body_sha256": "3ba560501975cdd4f309ea9c8f6657843c708ad320b5c8cea01a0249e26d83ca",
+      "new_version_id": "03737624-f4ca-41d3-b4ff-5fd25dd31f6c",
+      "new_word_count": 3,
+      "old_version_id": "e0eff2a4-ae45-4bb1-b03a-daf0e9c24146",
+      "old_word_count": 1
+    },
+    {
+      "unit_id": "cc802902-7984-5e7c-9e32-7d72b4fc9242",
+      "position": 31,
+      "body_hash": "c2e0d10d9ef5ea8169eac1cf39667005",
+      "body_sha256": "854353d2d23e30e35a91a012d9310b76cc3d33f870a5447ab5fa352e528b92c7",
+      "new_version_id": "b241a3a2-e3e1-4131-819e-b2572b64aef8",
+      "new_word_count": 37,
+      "old_version_id": "171f273d-67fe-4100-bdbb-bc742ce1ce1e",
+      "old_word_count": 11
+    },
+    {
+      "unit_id": "ab7fd72b-9225-5f01-93d9-e4c83b52f7b2",
+      "position": 32,
+      "body_hash": "aeab9712beac04ff71898ba3ee502643",
+      "body_sha256": "1f44a109abdda37b79f9a0633444dc0beef9fbe6ed2657470812070d7c538cba",
+      "new_version_id": "824c588b-53be-4db0-8819-454acc447be6",
+      "new_word_count": 47,
+      "old_version_id": "44c88542-b96d-474e-9116-830698e96de7",
+      "old_word_count": 16
+    },
+    {
+      "unit_id": "86a18c6d-6a71-5689-88bd-3134fb739d01",
+      "position": 33,
+      "body_hash": "558d18b313199a778ea8f3701fdb8dc3",
+      "body_sha256": "608eeca1fa8964a6daa3662a1a3c6228210a958d2e65c75548dd3c61a79da580",
+      "new_version_id": "aecf30aa-33e0-4ad0-b54f-f75b5d384d9c",
+      "new_word_count": 3,
+      "old_version_id": "f563c631-ea61-4c37-a3ef-474cccfbc14d",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "c7dbb11b-7f52-57b6-81c1-4ba0463e5c7f",
+      "position": 44,
+      "body_hash": "690c6f391633091d329dbfe22603c49d",
+      "body_sha256": "ac7bcd917f5008050d36ce6a1b57259ad34551b05921813763e5ed9bb092e16a",
+      "new_version_id": "2afb3b00-35f9-4dda-8412-4522189a68cf",
+      "new_word_count": 3,
+      "old_version_id": "18b84062-6f20-4504-a8d0-47e2eb442a4a",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "6db684af-c313-5014-a258-dc9f62b09720",
+      "position": 45,
+      "body_hash": "62f3d2e9b240cd6fb813c16afb9c71b8",
+      "body_sha256": "61ca09f79529277db36ab0b2d1154fc00014ed8b2db763c87eba343f2cc20dea",
+      "new_version_id": "e00fc0e9-d9ea-452c-b990-585d2b7ebbd1",
+      "new_word_count": 4,
+      "old_version_id": "d5e081cd-52ba-4b99-a728-61966b8aee5f",
+      "old_word_count": 1
+    },
+    {
+      "unit_id": "dc8d1329-8e34-54d4-ad74-e0246c0acb27",
+      "position": 46,
+      "body_hash": "c403c42fd4dc43d55aad46eb4ccd5760",
+      "body_sha256": "f83b99f8a0c6b75119bb9d81a70a4a0da6c8680030f68deba2ec22a616357dbe",
+      "new_version_id": "a51282dd-12e0-4cf7-81bb-791caf1c6720",
+      "new_word_count": 32,
+      "old_version_id": "2a81a2a3-1e29-4cac-bc87-6cf4b7ac48cb",
+      "old_word_count": 8
+    },
+    {
+      "unit_id": "22bfc759-2d7a-5dd0-945e-d4ec1b88ba20",
+      "position": 48,
+      "body_hash": "d1a13996323d6ee23dcfdd423a09e5f9",
+      "body_sha256": "0058c8b318a5de9d6f04fb7222b11967f87c0d22b60692d2f846001298bebb09",
+      "new_version_id": "b5bd9cb4-c69d-46aa-9164-eb591b4bc2ac",
+      "new_word_count": 29,
+      "old_version_id": "3cca6594-56e2-40b6-a5e1-7dbf7baadc02",
+      "old_word_count": 8
+    },
+    {
+      "unit_id": "0562d5e5-2687-5561-a944-713a1d2973ce",
+      "position": 49,
+      "body_hash": "c98ae38aa255e1b2bac086531712dc3a",
+      "body_sha256": "a7a1770c472f2b038d40886119d33cb2804a8ce2059f753fa9d725d5a58f90b5",
+      "new_version_id": "ec42c327-c71a-4000-93a6-bd647b65770e",
+      "new_word_count": 5,
+      "old_version_id": "0ac96a03-284d-4793-821a-c80be28c3bc8",
+      "old_word_count": 1
+    },
+    {
+      "unit_id": "59bddd34-cc5f-5621-b6cf-8282415b47f4",
+      "position": 51,
+      "body_hash": "02470c00f1d91b9d66ce7b92d0714fb0",
+      "body_sha256": "5b8e80b172ec1d00408452cf6656f5a4561b142b49c619114d7ef8d9581da5a1",
+      "new_version_id": "01c54e6c-5cc9-4c63-a6db-5225e5e10a8c",
+      "new_word_count": 29,
+      "old_version_id": "cd785da4-2d3a-4da9-95ae-8dc1d99ad2ad",
+      "old_word_count": 8
+    },
+    {
+      "unit_id": "a1137c52-f932-5b00-b9ad-1e3c7d4bd5f0",
+      "position": 52,
+      "body_hash": "fb9b1ecc100ff90458aa26b5f60612fc",
+      "body_sha256": "88c87cd0b78530741589185f4271a9eb9768f673cd024f7727aba16574ccc221",
+      "new_version_id": "17dfeb12-288d-43e3-ad5e-f9603413fa8d",
+      "new_word_count": 30,
+      "old_version_id": "fdae4825-11cc-4495-91c6-8c2c4c96ead9",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "0be2791f-ccb8-5f8b-98e6-0f8d52d481a6",
+      "position": 54,
+      "body_hash": "b319dcd2bbd130b5d3dea0462f9cde16",
+      "body_sha256": "5beef4ea213b67f2b0c8c66e609e391d12da3b0bfb33c75072203172aa3cf3e7",
+      "new_version_id": "ed597043-1c8b-4f48-85e2-1a79e9c4a64f",
+      "new_word_count": 6,
+      "old_version_id": "d54ab264-533e-44eb-97b2-fa2d6dd0e312",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "34ff2299-c54c-5bd4-b09d-89434b7e4ccb",
+      "position": 55,
+      "body_hash": "905425f70ae2863515d589c55a1f3507",
+      "body_sha256": "4051f971805d692b19453e5ca511cd377d37aca3f98326809d194a276f519335",
+      "new_version_id": "b50d1f28-c8b8-407a-9166-a0abc58073b1",
+      "new_word_count": 13,
+      "old_version_id": "adec8d78-95b6-4eaa-8d8d-d83164a49d1f",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "221369ad-89ce-52ae-818b-ec394594ab4a",
+      "position": 56,
+      "body_hash": "83496d2859236eed7416c2154c5645b2",
+      "body_sha256": "24609b0eed1b3d7445b3bf9e14b8471e523fe4abb36493bfab11bd265529d3ea",
+      "new_version_id": "532ab530-f1c6-4aa2-a4e5-d4940e787171",
+      "new_word_count": 42,
+      "old_version_id": "14144ad8-2aac-4f4e-987c-5dc5200c04f8",
+      "old_word_count": 17
+    },
+    {
+      "unit_id": "b0413f33-9e1b-5498-b8f8-ea520d2ff862",
+      "position": 57,
+      "body_hash": "80f179f336e002ed95091ebd1ec0ee02",
+      "body_sha256": "4b23de83d0358ff29abf8c903cb396b3304e10296a7aac4ef801e60147103509",
+      "new_version_id": "126ab03f-8121-4674-b6a8-737f97b98bb5",
+      "new_word_count": 15,
+      "old_version_id": "a627cdbe-b8e2-4a0f-8dda-f156df705927",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "c8832b40-4632-58d5-bf7c-3f9a9f0868b5",
+      "position": 58,
+      "body_hash": "6515fb712c06dfeaca0c0f71958b9b73",
+      "body_sha256": "8968b65e5a49b5bf01748a98f05ad417fe8707a2922d68b82a79fb4165ce018e",
+      "new_version_id": "59fe6dca-4aea-43da-b76d-3076d07a3afa",
+      "new_word_count": 6,
+      "old_version_id": "ab633593-1118-4e4e-9fa8-a2d638c6649b",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "4280cc95-763c-56dd-99dc-a717c212f887",
+      "position": 60,
+      "body_hash": "214c85fcc17db949e5bb38858efd95af",
+      "body_sha256": "70dc9ab9cfdb47090f479d51264f0fb094c57071a3e7abeac718c59e81e5009a",
+      "new_version_id": "e3c1d33f-bcd7-40ac-bf1b-0ea73778eaac",
+      "new_word_count": 19,
+      "old_version_id": "9ef46cd4-f79b-4860-8e3d-03283d157a6e",
+      "old_word_count": 7
+    },
+    {
+      "unit_id": "e8776103-23ff-5a90-92eb-42915bf7728a",
+      "position": 61,
+      "body_hash": "7165f0addb1fdc3c471380c8211d606d",
+      "body_sha256": "09ba9929cb9a883c1aa91e0640e43e1e38fc7902c5807ad5ac91d74b818bfbf3",
+      "new_version_id": "472e1c62-f0be-4d53-a9dc-adadebc4d7c4",
+      "new_word_count": 44,
+      "old_version_id": "16c1f5f2-d443-42a0-b8a6-e3e01af1a754",
+      "old_word_count": 16
+    },
+    {
+      "unit_id": "90ff62bd-ba1e-567b-bd19-603e832cb1c0",
+      "position": 62,
+      "body_hash": "826c8a6ef02db10dadcc1123bd1c8e5c",
+      "body_sha256": "5cbb1f433a7967e417db929ae94e9570367fc4fdc68c00538ad2ce18fe2f803a",
+      "new_version_id": "f364887e-3c94-426f-856b-336ab369bea6",
+      "new_word_count": 13,
+      "old_version_id": "a4cadb44-c656-4487-bbc3-96e79daa69c5",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "1b46bd2d-f3e0-5dba-a8dc-1c999ccf5e79",
+      "position": 63,
+      "body_hash": "734fe415b95a268512e49b41c7225b4f",
+      "body_sha256": "ecbc562b97058f6ea05e800d932f09b2808e2fd3ed454f616e8e9d35b3a5f423",
+      "new_version_id": "e1d3013d-faf0-42d4-bf07-f7c4aa79292e",
+      "new_word_count": 21,
+      "old_version_id": "91fecc43-777d-4fa0-88bd-938d70e94889",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "bcf0df18-d472-58ca-ae1e-26eab6416e5e",
+      "position": 64,
+      "body_hash": "0888422def5a2d6ebf4d4688d89ac3d5",
+      "body_sha256": "a8d339d613229dbff8fb9b1fedee8d3e917ec99f28c554bc5254be68b7c33df4",
+      "new_version_id": "458ce14c-6f62-4868-999d-932d72c212e8",
+      "new_word_count": 14,
+      "old_version_id": "46fb3da9-f2b7-475b-a962-ba5c3716e2e3",
+      "old_word_count": 9
+    },
+    {
+      "unit_id": "0fc9b491-76fe-5fde-962c-5babe931b0e2",
+      "position": 65,
+      "body_hash": "9f653057446f6d2f81a78bca59de0d79",
+      "body_sha256": "d017b7e0f557fff450d3bbba9c0bc644e346fe236cc723801f9bebf7d77a975a",
+      "new_version_id": "e0629b44-0bbd-442b-afe2-2c002f7fb4e2",
+      "new_word_count": 9,
+      "old_version_id": "ee899d47-71a9-48f5-8c0d-653934fcce6b",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "20af4e1c-95fb-58d1-8dd2-b3381a2d7cdc",
+      "position": 66,
+      "body_hash": "c2729fc1c014b3dc2343e13ded0e88e4",
+      "body_sha256": "508b7f7c7ab031bd1cd46fb36b3c58d680c1a608997c628ba898019014d44c76",
+      "new_version_id": "c679dc33-0a3e-4335-ad12-1a3a9ce88254",
+      "new_word_count": 7,
+      "old_version_id": "4c226f2a-74ea-4c33-b139-6169901685b6",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "ae22dd70-4635-5b89-9c39-e35cfa8bb929",
+      "position": 69,
+      "body_hash": "fece6049e0d1325c0e4e2343b9dc1c10",
+      "body_sha256": "8377ebaa9f9d587b96cdc243f7a8f7541719efaf0608a1a1ee1a2e0e71064ff8",
+      "new_version_id": "6e2ff478-5228-4911-a14b-c8a1317d2f9e",
+      "new_word_count": 23,
+      "old_version_id": "60766be6-3cda-424b-88db-15e208d37f46",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "1ae1c86a-2e10-5f87-ad6d-da6d71e776cd",
+      "position": 70,
+      "body_hash": "d03871cbc34018607e6294b1735ab09f",
+      "body_sha256": "99b6e615954d0a0bc17dd25f2aa63e690e446f0731b6b03d7a97881f2a53072e",
+      "new_version_id": "f101c8a6-5cc1-45d5-bf94-ee5ea4cff3a1",
+      "new_word_count": 47,
+      "old_version_id": "c99f23ae-1a7c-43aa-8fc4-ebb92a52cbdf",
+      "old_word_count": 13
+    },
+    {
+      "unit_id": "608fc8dd-2aad-527d-843f-41ffd587b073",
+      "position": 71,
+      "body_hash": "340cb95c76d1f0542a907be074a74f8d",
+      "body_sha256": "23ef13bf8b89aa56a60ad40a0b588eedddf30bf0fc4b5f3ad4f5baae83670328",
+      "new_version_id": "b25c4155-6416-45fd-a1e2-3716e1caa4d5",
+      "new_word_count": 58,
+      "old_version_id": "c24d810d-cccf-4710-b424-2a2132ed619a",
+      "old_word_count": 25
+    },
+    {
+      "unit_id": "a5283950-aaee-56ec-8116-ab31a5795793",
+      "position": 72,
+      "body_hash": "b7582da897726870a7788ce6479af0da",
+      "body_sha256": "8958ba6a16dbb018f5a5bc0c29893924b3ba48a80e82f89d728421c638f89d7d",
+      "new_version_id": "cae335fe-74ad-4682-b887-54b49d28c921",
+      "new_word_count": 7,
+      "old_version_id": "6fab4e9e-f40a-4ea8-a1ad-03b5d7feb64a",
+      "old_word_count": 1
+    },
+    {
+      "unit_id": "34a4d5c1-57aa-5944-b467-99ff3bf54031",
+      "position": 73,
+      "body_hash": "565690f12969ab0c1d71e0c05f8c1ec5",
+      "body_sha256": "e1aa1e37bd5107c5f1e644ec74b74d3580ffb9685b2751e9a1142368d4719291",
+      "new_version_id": "66814c8c-c8d8-4648-a06d-7a3ad04ac6b6",
+      "new_word_count": 10,
+      "old_version_id": "8032f76d-367d-46e4-a820-2f6816a26958",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "d8fd2930-9438-5579-a76f-55b3b8a247e8",
+      "position": 74,
+      "body_hash": "2caa5858e789837dee788b2d30b147ec",
+      "body_sha256": "15bc7ddcc585491081588d7ee2627bcfa1bc723946f021916c6fd362d2ccaf5a",
+      "new_version_id": "7d3d2e50-bfc9-49d4-ba62-e4303d7c6649",
+      "new_word_count": 18,
+      "old_version_id": "2995c848-0747-4b87-af4d-6c06a60e4390",
+      "old_word_count": 8
+    },
+    {
+      "unit_id": "1b143220-c1a3-542d-956c-7368f3f2120b",
+      "position": 75,
+      "body_hash": "e84541612f78a618731b80a629f67429",
+      "body_sha256": "215aaf7dac23554d08e122c1709f527660f98e7447ea37d53c28080b0677e36e",
+      "new_version_id": "48e4f92d-eed9-4152-8903-59242d43f147",
+      "new_word_count": 27,
+      "old_version_id": "75ec6dd9-bf39-41c3-b977-aebd8d4c98cc",
+      "old_word_count": 12
+    },
+    {
+      "unit_id": "5bdc88db-ae57-5d49-be74-bf5e3e2b2726",
+      "position": 76,
+      "body_hash": "ea49c17f99526e7ec8a16878dd6b938d",
+      "body_sha256": "539c8d04bcb4489b6a2cfb7a400e992ce0c5eb3355240175d95bcfd441c2c463",
+      "new_version_id": "449cdd98-6c2a-403a-b8c5-ccdc7a06ef37",
+      "new_word_count": 36,
+      "old_version_id": "b2b2e250-3a1f-4bf9-ac7d-c05816faca3f",
+      "old_word_count": 13
+    },
+    {
+      "unit_id": "ac0ae043-3ab6-5e15-9fc1-d5680c60f8c2",
+      "position": 77,
+      "body_hash": "d3ae4238e9e6115e16909faee4b15621",
+      "body_sha256": "38d500b4e8e3d9fa710f314189a4e9eadce27bec2420acb926dbe1865d2b9d0a",
+      "new_version_id": "09cf0674-1510-4cc4-a788-b030815b1f09",
+      "new_word_count": 4,
+      "old_version_id": "64dd35c1-e8a6-4d16-ad16-b90b3d5f78e7",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "c111bd4e-3e04-5f9f-a4a4-9826a9923778",
+      "position": 79,
+      "body_hash": "648b679685aeff05bf3b809a99583642",
+      "body_sha256": "20ad0b7567cd9eeb39e38ca0430615e44f564311b25e8a3b01b83daa852150f2",
+      "new_version_id": "d5c5e890-a245-45a5-9e44-187ff260bf4c",
+      "new_word_count": 20,
+      "old_version_id": "f3e5e93d-e7fb-45d7-abda-0366bc91fcfb",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "9a5cd439-7b49-51fc-b460-97872792bae1",
+      "position": 80,
+      "body_hash": "897f5a12ecba55d3b93fcb6845d850b3",
+      "body_sha256": "8bcdfa0e98fe8658642b8a1290d0d2370b2331074d14c07a2d834a5e1f685070",
+      "new_version_id": "304d8b67-1035-48db-849c-12f599515db5",
+      "new_word_count": 39,
+      "old_version_id": "ad25cf7d-ea61-491c-8694-4f215c203d24",
+      "old_word_count": 11
+    },
+    {
+      "unit_id": "9bf90ccd-1cde-5056-b4df-1814083397f3",
+      "position": 81,
+      "body_hash": "aa502f84885dbda1111a7a35d7f69957",
+      "body_sha256": "65ce5f9b665b804c4ee6d1a96701060145a2a10e06c00a3e8c6b4d9b65095471",
+      "new_version_id": "0146ecf5-40eb-43cb-abbf-90667fe5380e",
+      "new_word_count": 8,
+      "old_version_id": "9cea4cc0-0f3b-4fdb-a944-84c68bba221f",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "deb1bb91-c668-5074-804e-ca68092a2c89",
+      "position": 84,
+      "body_hash": "d2a64bb9c59189356af00d963e24e847",
+      "body_sha256": "60a5f5c2ab494898225edc318a93a9f973c79df2f6e898d58e70e1db22254457",
+      "new_version_id": "52894f13-e77e-414b-8c4d-5e6e76f1d783",
+      "new_word_count": 4,
+      "old_version_id": "a8e7dddc-b27c-4421-b6a9-ff3641cbb582",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "0419445d-5199-5c8d-b744-60e14b9feee9",
+      "position": 86,
+      "body_hash": "d2b46ec2e22dd65b904f526f2c8c4ff5",
+      "body_sha256": "39ff161e2d3ad85a6e2deb4b93ff21e2de09b42191b8dda4823516499868b620",
+      "new_version_id": "d8ff845f-24d8-4eb2-a5c3-b460100b24bf",
+      "new_word_count": 7,
+      "old_version_id": "8031b258-3b87-4872-8d56-d35f5bdbb826",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "3d5fcff2-b2d6-5e59-b959-df015c69616e",
+      "position": 87,
+      "body_hash": "2409ed8e0e98d42ac8f34536b04339f9",
+      "body_sha256": "8e242ab6febff677b5548289f0424ee397c747b6afc04c7ecfc3aba52d28aa88",
+      "new_version_id": "3d2340d7-0e2f-413d-9a19-5212e42b71ca",
+      "new_word_count": 35,
+      "old_version_id": "df5299c1-fd17-4fac-9731-90e097a320ab",
+      "old_word_count": 10
+    },
+    {
+      "unit_id": "f3a7dd7b-dcce-58a5-a9c5-d2dd906115b3",
+      "position": 93,
+      "body_hash": "5db7f0260a88b16bc7edf7295269b8b0",
+      "body_sha256": "c7702de4e5990696207d2238e42411db7c19e9ae213389a61b4b8b66994464b6",
+      "new_version_id": "73ef87e1-a84b-44e0-b8cb-2b8b78cfe61a",
+      "new_word_count": 4,
+      "old_version_id": "c4f2f508-93e4-4238-9992-00882794b0b1",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "c2b78bdd-e262-5d77-9114-2ed3a7b230b8",
+      "position": 94,
+      "body_hash": "411c759163a78efa251c356c9e3d6635",
+      "body_sha256": "26a852c29fb6d8f29d238b2577813729e80d93073a16b88ff563e0541876dc0e",
+      "new_version_id": "400eebc7-c775-4a54-93fa-08d00de2e178",
+      "new_word_count": 44,
+      "old_version_id": "26f2f2e8-55b1-4666-9961-df2c6cbe9915",
+      "old_word_count": 19
+    },
+    {
+      "unit_id": "af5fd83b-1f92-59c5-8b5f-de7560ec87c8",
+      "position": 95,
+      "body_hash": "6e85f3785c5307bf5df702c79bd58de8",
+      "body_sha256": "666726f34064e24a9de34947dd7072c09cb918228bcacf89fdc465534aec4959",
+      "new_version_id": "4c430e4d-3231-4ee7-a224-5deb10432b80",
+      "new_word_count": 11,
+      "old_version_id": "ed0f0e74-33a4-459c-9ad8-0b652c0b28a4",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "ff0372e9-e6cb-5be9-abeb-eabb05e5f922",
+      "position": 96,
+      "body_hash": "366048e5b40e02c77265665564faf1b8",
+      "body_sha256": "50c31a6ac702c7590aeebf27649968d562c303a5f78e485eece01663fe11b687",
+      "new_version_id": "f1ab4694-188b-46c0-b017-77be935689a2",
+      "new_word_count": 11,
+      "old_version_id": "53e3ec4d-699f-4ade-8a72-fd86051de0ef",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "5fb73f2e-e1c0-585a-b815-9a0efa10ab90",
+      "position": 98,
+      "body_hash": "6c58d592363931ba78b79c52f24847fc",
+      "body_sha256": "375df9c9b2f55077472e439faad3d4276575a3abf1fc878e4d2c6eb9d402928e",
+      "new_version_id": "1c2d1099-0a20-48ed-8ecc-24bdd92ea215",
+      "new_word_count": 21,
+      "old_version_id": "bb694948-94d6-4e4a-b03a-fbd8135c7f93",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "9754af1b-1435-5fdb-a414-2ad449d68f0b",
+      "position": 99,
+      "body_hash": "149df8a6a1e1405a387e74ddd86fa847",
+      "body_sha256": "805271da3d10155dcb738375cbbc3239ecf6d29fca054f76d97cef885e048faf",
+      "new_version_id": "bf8498d1-969f-42dd-9d46-3ad2723ebfb1",
+      "new_word_count": 44,
+      "old_version_id": "4e16fe52-7c69-4ba1-8965-27a5fcd43342",
+      "old_word_count": 16
+    },
+    {
+      "unit_id": "83b08d16-86d8-5597-8e64-1dd377b609d4",
+      "position": 100,
+      "body_hash": "30defe249dff63bd33d66ba362fc88f7",
+      "body_sha256": "ff1067193b8daab5e3fdc96403d203a36d9cfe43128bd43ae7e90f1980f602e6",
+      "new_version_id": "6531ad74-45d1-4ed9-bff7-af197250cf50",
+      "new_word_count": 7,
+      "old_version_id": "c8bcd7b9-62bb-428b-a14d-a6294827168f",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "15a69883-dacd-52f9-9618-abe933e9edf3",
+      "position": 101,
+      "body_hash": "9832ee490056bedcedb301525606e333",
+      "body_sha256": "ff2888b99a2e720fc061e753bfa24a99996e7634ba1b8bb61b7b331c5682481b",
+      "new_version_id": "aff68744-5f45-4d52-b4e8-3355bd7a7076",
+      "new_word_count": 6,
+      "old_version_id": "8a87d43d-24ca-47ba-a787-a4ea9ec4e662",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "de2fba10-ffef-5a71-be77-32ed4d774b00",
+      "position": 102,
+      "body_hash": "e217b77555cc1a91e71b85574295e273",
+      "body_sha256": "c7c52a34415b41b241e297adfe6383e36b77e2dbf47dac582584d2a8ad1f7158",
+      "new_version_id": "4a93db3a-01aa-45cf-98c0-22e1c00ce6bf",
+      "new_word_count": 14,
+      "old_version_id": "2dd8c0fd-9ec8-4972-a622-3d34eacd7dfc",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "75b866c3-9594-5a6e-b567-60b2a1d32605",
+      "position": 105,
+      "body_hash": "ce6f7d0f8ba07d04a6eb051ed73b02d6",
+      "body_sha256": "b19c6e3b2461bdf9ebe939a2e3195226934a77cc9302a0d7b430dcb136b3cb22",
+      "new_version_id": "f7dfaa81-7f37-4459-a30d-965c00e61620",
+      "new_word_count": 6,
+      "old_version_id": "d7ed5049-21de-4f21-ad04-a4dddc0fa7bb",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "a061f118-6e10-5372-9ac1-6df0cb5d2f52",
+      "position": 106,
+      "body_hash": "6e748c33b013faf4ab2082e6301f96aa",
+      "body_sha256": "edc4e0603307eed9d732b83a527320278fb8949f3ccf77acd01812e5e52d8e63",
+      "new_version_id": "248343a2-4c90-41bc-b4ca-2f8b411b484e",
+      "new_word_count": 8,
+      "old_version_id": "5a0833bd-5eed-42c4-8cd7-4ec933226cf4",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "16ae6f3c-e8a0-5ea0-9884-dd5faeef3a97",
+      "position": 107,
+      "body_hash": "ca404e10329f0aee969f7787ce41e14a",
+      "body_sha256": "74f210516d152c362dcca0fe0bd7ef511af37f1368024e06cfdccab59b3945af",
+      "new_version_id": "2e50dfe7-9945-47dd-a242-c92ba43ec460",
+      "new_word_count": 39,
+      "old_version_id": "7205c008-0a0c-4611-852b-4db50988c502",
+      "old_word_count": 7
+    },
+    {
+      "unit_id": "8ad99885-2c23-5ed0-8727-bcd8f7ae18d9",
+      "position": 108,
+      "body_hash": "70135c37aff43f2b5b3c086af81b7461",
+      "body_sha256": "cd68aca9e789089e3f79f0ee605bfedf0f1582d12aea94c3c7baec67fe12810d",
+      "new_version_id": "6fcbbf87-c985-4e58-aa5f-f3c0ef93e793",
+      "new_word_count": 8,
+      "old_version_id": "e59621e9-19fe-4fb7-8988-031a7675fcb0",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "36d4783d-0989-56af-81e7-61148fc19d48",
+      "position": 109,
+      "body_hash": "72c0114a7a6c1b199ab93dfc8ff8b422",
+      "body_sha256": "92c8f17cb8f5cdbd10983aca26d79c397f9734d1f9908083dd92f940f78429fd",
+      "new_version_id": "07ca7753-2d58-41e7-9fe7-3561d1c47119",
+      "new_word_count": 46,
+      "old_version_id": "f9e2983a-3112-43bd-bdd5-293f89584cda",
+      "old_word_count": 17
+    },
+    {
+      "unit_id": "e9e69240-5e29-5f58-9e71-b1a5419523ac",
+      "position": 110,
+      "body_hash": "41a04dda8f5eabc4383e640d9e51e7df",
+      "body_sha256": "09c54f2f40a24b9f63cac9ace5b4f8cdc01b86322d93500292cfc98cc07f3f1b",
+      "new_version_id": "ae5af38c-c3a0-486d-9396-0d387e069876",
+      "new_word_count": 39,
+      "old_version_id": "2b07d47f-3ef5-4725-b738-b28b6117fc66",
+      "old_word_count": 10
+    },
+    {
+      "unit_id": "ba2b4cfd-781f-50b0-b201-7f0abe647c13",
+      "position": 111,
+      "body_hash": "6e4fe8cbecfe15297e88d9b200dda372",
+      "body_sha256": "340d88da2c1ffed94facd79b26973e916732a00c486f41d224bb043adf6734cb",
+      "new_version_id": "8bac35fb-4c78-4174-b5a6-6818f2f20c3c",
+      "new_word_count": 27,
+      "old_version_id": "811322c0-05a9-480f-a6f6-b8e290a3dbb7",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "f341f705-d44d-501e-92e8-9c090f1c4ee3",
+      "position": 113,
+      "body_hash": "656614fa205a36617a537c052f55d77d",
+      "body_sha256": "ff5a243772b8565711c76028e019f6694917d4036400d8122f8f96e943525dd8",
+      "new_version_id": "ed307a72-e662-4b10-b880-47562fea4960",
+      "new_word_count": 7,
+      "old_version_id": "0a30024c-71ea-4a39-8f08-ec9021596eb3",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "6c30fbdd-d34b-5ba7-9bd1-05217c1e2a88",
+      "position": 114,
+      "body_hash": "879b8a96a6e2850c414270655c4a16da",
+      "body_sha256": "6b2dfb3e87b1a655957faf78cd4a9c1a03d3f3e29323adbe1fbcccb33668727e",
+      "new_version_id": "ce6f7ee5-5107-4a39-aa54-1039c39e17ff",
+      "new_word_count": 8,
+      "old_version_id": "3440cdbd-362c-4ae0-b206-7ba6d1c8227a",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "fb9dd21c-8285-5c17-bcc3-8f3ae533d2de",
+      "position": 115,
+      "body_hash": "8eaa703560fb11b4717ab8c8d077af25",
+      "body_sha256": "492d7986cbbcfd8f13af591111563067ac003ad2148a2a6cf64903aa4c4cec36",
+      "new_version_id": "35b1b6c9-868d-4e6a-aee0-c2d1cfc48534",
+      "new_word_count": 8,
+      "old_version_id": "44a23ee5-972b-49dc-a5dd-0fa38438562d",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "6fdff091-c6cc-5ab7-828c-c0e60fc795ba",
+      "position": 116,
+      "body_hash": "4f6386354775372fdcdd0b79a6f48ca6",
+      "body_sha256": "2384086300551bbeded0ff2c5d9be51e02990156feb0bb4b8c798899e57ff40d",
+      "new_version_id": "a0b5b221-7b34-4523-92d2-fec7e4fa8a20",
+      "new_word_count": 7,
+      "old_version_id": "e56825e9-ee72-47a3-8854-f64a61ccd382",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "f02cb130-bd65-55e2-83a8-fea90a229ca4",
+      "position": 117,
+      "body_hash": "ec8a96ed85848d1db3a5055bfa8f85fc",
+      "body_sha256": "c3a1d224f1341e22ec37ff8dd86a62b3de58d0bdf5e12e6f6ec4e822c2923937",
+      "new_version_id": "8132f71f-f56f-4124-8e5e-ffa6aac776dc",
+      "new_word_count": 15,
+      "old_version_id": "5fec7f1e-aae3-47be-ad4b-4b66f23e2c52",
+      "old_word_count": 7
+    },
+    {
+      "unit_id": "c4f05082-5bdc-53f2-901d-622f40f35a8c",
+      "position": 118,
+      "body_hash": "ff9f4009871bd395cbdd6aabdda1c5f5",
+      "body_sha256": "c596afd37340f0f29cb3951ecc845180536f7708ff22eb84523983900ad55171",
+      "new_version_id": "7cc3fa3e-8305-404e-a4c4-ba348757828b",
+      "new_word_count": 5,
+      "old_version_id": "154b73af-69ae-43f0-bdc3-de221616c0de",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "04c86fe5-8680-532f-8dc9-8b9bf10f8d60",
+      "position": 122,
+      "body_hash": "dd0d823c0ff3efcef4cfa25ea84ec052",
+      "body_sha256": "08a7e231d255ec5736f0b377f1e83cbcf6072f45049627a726c49498943541c7",
+      "new_version_id": "ade0070e-91fa-45e3-b0f8-edda406e687c",
+      "new_word_count": 55,
+      "old_version_id": "c5d43211-648a-481a-bb8c-d294a6d55373",
+      "old_word_count": 13
+    },
+    {
+      "unit_id": "d0a5240f-987e-59e7-8e20-682db6eb263d",
+      "position": 123,
+      "body_hash": "bf2e30230b82b73281c7a2570f7f9f9f",
+      "body_sha256": "140b276b5803758ddc4f284d67160f98864146f4bb24f9d839e13e32e46944e1",
+      "new_version_id": "ab7bd7e9-0c26-4723-9430-006592fea176",
+      "new_word_count": 13,
+      "old_version_id": "1c16a965-b4ec-44ec-9e49-a5174b3139c7",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "f74c3366-83f7-5c23-b3e8-dd499971fee8",
+      "position": 124,
+      "body_hash": "3e40e3a39163d579cd247bcf777c7c8f",
+      "body_sha256": "3443cceb67008bcf83f6767eaa1a5a553b2e83321a82e5545e95449ee7ec31d1",
+      "new_version_id": "4ed3b2a1-4bdd-434c-849b-d0eb91b93034",
+      "new_word_count": 9,
+      "old_version_id": "4b834014-03bf-4855-9ef4-ab41a408484c",
+      "old_word_count": 8
+    },
+    {
+      "unit_id": "064cab8b-f2c4-5ee6-b445-6134048493b6",
+      "position": 125,
+      "body_hash": "69e0258cb2b39fd3ffbfdc2127ba12d4",
+      "body_sha256": "dcb10da8b618800346d7af7c2e827e7668ee238a8943e1e6b6e948f2505b803b",
+      "new_version_id": "8ed26bf4-0c3a-4874-bde6-7ea9f7f094ee",
+      "new_word_count": 3,
+      "old_version_id": "1848f2dc-5369-4ff5-a791-7e7d8eff6f9b",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "daaad507-e2d3-5f74-a899-6cb15d67598d",
+      "position": 126,
+      "body_hash": "737b4699ac53b1706ec912fa20c76f10",
+      "body_sha256": "d33dc159098a04c408957323c5bf5a31a67bc3cae44c4e87befc44c66fd106b0",
+      "new_version_id": "ee9ef0de-d633-4c99-b125-5b52316abe4d",
+      "new_word_count": 20,
+      "old_version_id": "5009b585-d62b-4a32-960b-3a0982d1bafc",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "15df5317-5844-52d2-be87-7544ee3549a2",
+      "position": 127,
+      "body_hash": "932dc95847dcb86d5031e59f7021febb",
+      "body_sha256": "2e5b85329438b9c13a42a30538d06a9fa4c8bd088a85ca74be36420b4c34c359",
+      "new_version_id": "e834770a-31b5-4541-ab9d-3bdb549dfb22",
+      "new_word_count": 5,
+      "old_version_id": "a68e286b-c2f5-4033-973d-e588996238bb",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "712a18b3-4c74-528f-a812-e8f209b7976c",
+      "position": 128,
+      "body_hash": "95f0e75f99b4d7d67d6dbdd91de87dbe",
+      "body_sha256": "be6b8b732eaf621abecb08d360f492cb07c3407725490c7dae58878643414f87",
+      "new_version_id": "1d8cc0dc-64be-409d-b6a5-a95b0f4ab091",
+      "new_word_count": 13,
+      "old_version_id": "0371ecc8-f879-4c84-8f08-2747efaee651",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "a178af72-141a-53ff-93b4-211a6a91fb9a",
+      "position": 131,
+      "body_hash": "439357822bbccb215c96b6971354f3c8",
+      "body_sha256": "fe01c0054752da9825b4273f382088f4707da965d33ab245724b9096d69278ce",
+      "new_version_id": "c5cba310-f279-4170-ac39-d1f100b8fa57",
+      "new_word_count": 32,
+      "old_version_id": "48b61bc5-0974-4338-9beb-2e8c80dece0e",
+      "old_word_count": 14
+    },
+    {
+      "unit_id": "a80694d7-600f-5d55-9539-cd498019c125",
+      "position": 132,
+      "body_hash": "76220b3213e22bfd6867dcaefef2c30a",
+      "body_sha256": "4ef05b19223ee2002e4c2d7679130991382058db1d0e551469540af2db9e93a4",
+      "new_version_id": "dc93b2b2-e746-4fb8-9107-b1341dd1c78c",
+      "new_word_count": 42,
+      "old_version_id": "e16d99ee-2f65-4eab-bb54-9cd3715e5bdc",
+      "old_word_count": 17
+    },
+    {
+      "unit_id": "23469832-0c10-5f64-b318-4f4e28da2df0",
+      "position": 135,
+      "body_hash": "5d487b8415e338bc442a77b8d0a00015",
+      "body_sha256": "c1e45fe32f31190c6b90c3c54b59c7cacfedd3ced7fd2b516702aee504e5a874",
+      "new_version_id": "8efb1ca7-35e9-424f-9bb3-1a64b0ea998c",
+      "new_word_count": 35,
+      "old_version_id": "d5ab3172-ed9f-46be-8243-5af29a9d9417",
+      "old_word_count": 9
+    },
+    {
+      "unit_id": "e9e32116-0fc5-50e1-a0fb-c5c26a69ae71",
+      "position": 136,
+      "body_hash": "10e4fa1fabe15ff6cf740cdfd03a380d",
+      "body_sha256": "5918e9aab43b1dbf338a306630fbb0d197ccc2b79e52452f7b1084ecadc79a4c",
+      "new_version_id": "3ecfdc43-5260-4869-9508-b04d3f35c216",
+      "new_word_count": 29,
+      "old_version_id": "775d3fa1-4605-4256-9ee0-8b6c2f178d67",
+      "old_word_count": 10
+    },
+    {
+      "unit_id": "02699318-f0c1-5d25-b68f-9fac1ff41bca",
+      "position": 137,
+      "body_hash": "9f72b0855c661929091966896852b88d",
+      "body_sha256": "fee471b768afccd8e3c87b618f089b5e106c7dd48959eb0af8957555b9227c3c",
+      "new_version_id": "12fa1b5c-42b2-4502-a4cb-253dc2bdd33c",
+      "new_word_count": 6,
+      "old_version_id": "219e29d5-9926-449a-8733-52f7dda2caec",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "bee85ca8-a5f4-55a5-8c7c-21993ec4844f",
+      "position": 138,
+      "body_hash": "d2b0683de3e90e9e44aac0d065cf814a",
+      "body_sha256": "ab1bf0b303a9c2ac198aff8066200d65cdc08eb8026a00c519439897acbd1e1e",
+      "new_version_id": "bf2cc901-47eb-4571-916f-417e8c5a23a8",
+      "new_word_count": 7,
+      "old_version_id": "fe5907a7-6437-4556-ae65-41a07e6bddce",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "61532eb5-1fb6-5067-8c28-eff1202d9047",
+      "position": 139,
+      "body_hash": "9a6593d0c1953eced2b24c9fa39d9de6",
+      "body_sha256": "269d4cd003872c402c406c05d71a384d7fd58403698578dcd62e1304f70fa7eb",
+      "new_version_id": "4831f78c-783e-4739-97ec-dc2da4a8153b",
+      "new_word_count": 7,
+      "old_version_id": "375514e3-f357-468b-b115-32ff8c8fee87",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "183569b6-18f2-5b7e-a32a-39287c875d63",
+      "position": 140,
+      "body_hash": "5bc0ac4970a398890d4a035ecb7dd3bd",
+      "body_sha256": "5a9b18c6cf8a575f79e736b1903f76577587bd260ef58992ec52c9e395f8f729",
+      "new_version_id": "bb2848c9-1afd-4bbb-ab3c-b8e1a90d33ac",
+      "new_word_count": 9,
+      "old_version_id": "9074ef98-e221-4ab6-912b-9b90f25f0106",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "dd454400-3d6a-52b5-aca1-09a885e96ef3",
+      "position": 144,
+      "body_hash": "0481b17d14504e8b77accd9243b60a24",
+      "body_sha256": "55d8d80b6a54f0935964a0e88e179de0eddc3de8f67d9105b55775c47c58e07e",
+      "new_version_id": "b6c52d93-eeb2-4703-83ca-9acf1fbbfa42",
+      "new_word_count": 40,
+      "old_version_id": "ffc52aa9-4b93-4abc-b2d3-050aa7f17be6",
+      "old_word_count": 10
+    },
+    {
+      "unit_id": "c7c8dbd8-0611-51a4-ada8-c668c9f71834",
+      "position": 145,
+      "body_hash": "5eccad14553b7a738c0cc550cd8c69ff",
+      "body_sha256": "ce3a1deac9fc6e50208e3c363bba9bb6bce3b57f9bff2404681ff0d452871580",
+      "new_version_id": "3a5b4855-fc4d-466f-ba17-fea3fb1e394d",
+      "new_word_count": 22,
+      "old_version_id": "079b821b-d3f5-4d87-819f-ac35bbf6f71f",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "54226c52-4d10-5ae0-9f1c-2d2394540611",
+      "position": 146,
+      "body_hash": "c36ff0f0d5060d806c780f43a19d31d1",
+      "body_sha256": "f94c5a32636d0bf0126221cc47a1a7e49d363d5d66afc4c1fc1d5a83b5d05d4f",
+      "new_version_id": "1454d664-d8a2-4ab5-9790-9fb3b4dadc41",
+      "new_word_count": 36,
+      "old_version_id": "275ee005-b708-4e8b-864f-cc0273f67fa6",
+      "old_word_count": 9
+    },
+    {
+      "unit_id": "0d1da83b-784f-5b02-9da5-5a674ac02b4d",
+      "position": 147,
+      "body_hash": "f2e7934e20a5c72aa61121d42c46d4ad",
+      "body_sha256": "b546a9d8331dcea319ee0508f72138aeeec912ae53a51ed34697e03074985717",
+      "new_version_id": "3f478bbb-bd7e-41fa-9575-01f34b27553e",
+      "new_word_count": 49,
+      "old_version_id": "7e1f0fd5-ad4b-45f4-a472-399c5063650b",
+      "old_word_count": 12
+    },
+    {
+      "unit_id": "55cb8629-ce62-5e52-8aec-cf2188134d7d",
+      "position": 148,
+      "body_hash": "ea7e7f865b5dc1fa41be9f53045bfbac",
+      "body_sha256": "800c263b3c2c778c6ad0d076a922b2e2a150f0b468566cf65f36b6ddbb4d809f",
+      "new_version_id": "c2f16b7f-afc9-4afd-81ce-c9c165fdc87a",
+      "new_word_count": 33,
+      "old_version_id": "ea1d57d0-160f-4d44-874c-5777de08657d",
+      "old_word_count": 11
+    },
+    {
+      "unit_id": "cee29b94-f803-5f26-a03e-b686b0d545c0",
+      "position": 149,
+      "body_hash": "6cf90654bbbe820ff9fdd5d68f495c3d",
+      "body_sha256": "fc31e38ba0486ad66ce96ef4170efc808812a61b2e0b518f5b306a8a44ab7ed2",
+      "new_version_id": "dffa109f-45e4-49d6-821f-5d0ea114b170",
+      "new_word_count": 19,
+      "old_version_id": "10c2a460-be04-4a82-9652-eb9b566fe837",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "f3c7cbba-4182-56be-8704-72b03394c6d2",
+      "position": 150,
+      "body_hash": "734ac3f3e71dc7af9dd4012819bacba2",
+      "body_sha256": "ebe935dc16d5dc2c7462099a6dfeeb5405d53200d938bbdd857c509177ec1535",
+      "new_version_id": "a1a77ea2-3c81-4bd9-8573-3b9cc687d460",
+      "new_word_count": 4,
+      "old_version_id": "619fb597-9a0a-4b0a-8b9e-f3ff29f0c4d8",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "b538f720-1375-513c-8f50-3148420825de",
+      "position": 154,
+      "body_hash": "e5176dbfe9c958d2e75563ecc1d15626",
+      "body_sha256": "a25a43158f535a5845b26a35c40a773e6d3c9c5bfb6895599de6a2923ca20d5d",
+      "new_version_id": "00f63510-c651-4027-83d4-066ee383d611",
+      "new_word_count": 19,
+      "old_version_id": "2535d7df-4792-49ce-a72e-11542f20d191",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "9700608a-4e77-56d9-be57-2d164c99bcb8",
+      "position": 156,
+      "body_hash": "439340989d8dcf838830262ca8ad6bd8",
+      "body_sha256": "73daeb5ed6757a74e24f76f18f7bfa18b7fbfc2bcd4952c52bb7dd7175f9b6bc",
+      "new_version_id": "e1b18d3a-af31-4dab-9ca3-0cb289e76d9f",
+      "new_word_count": 68,
+      "old_version_id": "0e2dfebe-7d7d-44f9-ac66-8a496036c99b",
+      "old_word_count": 17
+    },
+    {
+      "unit_id": "16b3644a-f9b6-58c8-b34c-b6d2a107a2c7",
+      "position": 158,
+      "body_hash": "8058ba9c8c824b0e8266a39d15f62a89",
+      "body_sha256": "26ac7a122da8f472ee550e52c4a902533bfecacc4d471100b2dc2a52b8f42ec7",
+      "new_version_id": "5d5e0f4f-757d-4fd0-90ad-877dcc7930af",
+      "new_word_count": 12,
+      "old_version_id": "770da2e8-c126-4a3a-8695-4dce6586aa6b",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "b2f36dc4-4392-570b-99aa-a1406e7cd253",
+      "position": 160,
+      "body_hash": "4a61c333c6c712f89e3ffaf8b2cd4042",
+      "body_sha256": "a90ca0003b92e3dd12f86e4cdca37d12460ef5f772e7d4aaecd694640842f13b",
+      "new_version_id": "0de09c77-3bbf-4685-8f8a-ac5252617cc5",
+      "new_word_count": 4,
+      "old_version_id": "bf0aa0d6-fed3-409e-98cb-b303b3c13a9a",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "9e911a92-3c26-5f63-a38e-808bbc5c7161",
+      "position": 161,
+      "body_hash": "ab985cec6bb620a71018b36aecbff354",
+      "body_sha256": "8e9c9ae213d1583928a9e7f9558be2c95ed0d76277fa0db99c67894ad9e6d474",
+      "new_version_id": "9bfd649f-4e79-480c-92a6-25039f5043ec",
+      "new_word_count": 21,
+      "old_version_id": "637b67bb-7b89-492b-a1f1-96876d18d2be",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "3fbd31ed-61c7-520c-8839-253d8606ddfc",
+      "position": 162,
+      "body_hash": "941ba769e7a7506c5bdcafa488fd376d",
+      "body_sha256": "cd2bcf7fd6b3e5b86bf7d85c0b1ce9c86a8b97f47aa06b89d0dbdc015e13217c",
+      "new_version_id": "eccf565e-ad34-4e6d-8a3f-6a4a14b841df",
+      "new_word_count": 43,
+      "old_version_id": "3dcf259d-37ab-4e18-ba3f-a7aec7d91ab2",
+      "old_word_count": 17
+    },
+    {
+      "unit_id": "1b876cab-9f27-5cc8-9db1-1283fb093cd9",
+      "position": 163,
+      "body_hash": "c2740638e00d71169bb4e9dbac2dfe36",
+      "body_sha256": "c22e519ac7788542b59581d33db910718fea5c417a1a2605effcf08da54166ef",
+      "new_version_id": "9117e31a-1369-4622-ad90-21bce3457d78",
+      "new_word_count": 3,
+      "old_version_id": "d74409b5-6fef-4110-89ae-642fa4c3ad94",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "1a2f5b96-bfe7-5567-afca-a6bc8c5c3a8a",
+      "position": 164,
+      "body_hash": "c9b05c18f71de395695a6e0ad3cf3fa6",
+      "body_sha256": "60a3a3f6fbbabff1d4b1d3419a10ab7310f2be8a75ea288e087414507cd38529",
+      "new_version_id": "c24b0b8c-e706-45a1-bbfb-abd7c0e238f8",
+      "new_word_count": 19,
+      "old_version_id": "0265a24e-4d13-4d24-87c9-83d86cc7ab2c",
+      "old_word_count": 9
+    },
+    {
+      "unit_id": "31a23765-b6ec-5fb3-9ea3-d9ba61529e6c",
+      "position": 165,
+      "body_hash": "fce2a6b58a32621199fea6d9a2780f75",
+      "body_sha256": "85e51fda8202afd7fd2a115d28772aedd5f34b7b5c82cb7d9848e35d32f0eca2",
+      "new_version_id": "bc90beb4-d3da-41ff-920e-7eb37997a3c0",
+      "new_word_count": 25,
+      "old_version_id": "cd809740-d13e-4475-b396-391ec43b5008",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "6eaff05a-6a1f-5bb6-aed1-bdf9e539dbca",
+      "position": 170,
+      "body_hash": "e25d344f39141ebe8002e057a160b69d",
+      "body_sha256": "a430090b8f7fab9842bfd463e83bc18cc09944208d2acd251c8d89e111724b31",
+      "new_version_id": "0905fb5c-4c7c-4168-b06e-70a1f433f2da",
+      "new_word_count": 54,
+      "old_version_id": "6476ab3a-cdd5-45ea-93db-32a0ef7df811",
+      "old_word_count": 17
+    },
+    {
+      "unit_id": "2b364902-4f1f-5453-a1dd-136b191649b8",
+      "position": 171,
+      "body_hash": "6e7cdbb12e6cad7f61e882f1c2837f13",
+      "body_sha256": "3f44bdf8cd0ab84d11de8c60f217a1fbd8c38581e38c23fb5fec12c73b13da38",
+      "new_version_id": "f375f090-cc5c-43b9-8a4f-a918cdaced5c",
+      "new_word_count": 11,
+      "old_version_id": "0b0ed16d-d16d-42dd-870d-f1bf430dbefc",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "09d07fbd-437a-5148-909e-b23253af1c57",
+      "position": 172,
+      "body_hash": "6410f894b6fcb46baaf0442590913516",
+      "body_sha256": "2905c774d728c98876385286e37dd8eb7ab515cd17168556774599475500278d",
+      "new_version_id": "d296cf1c-f68e-404d-acd1-8b5af8236787",
+      "new_word_count": 34,
+      "old_version_id": "0cc8ef85-c824-409d-ae94-46271707c867",
+      "old_word_count": 9
+    },
+    {
+      "unit_id": "c862bf7b-3e9c-5aee-8761-d455b588b2d8",
+      "position": 173,
+      "body_hash": "5f430ea1a3314e2d25afb6bb64f36b83",
+      "body_sha256": "7169c861086f28e7146dbe7de733e845c810e8c60a08b557bdf318d920ad749c",
+      "new_version_id": "fbead1a1-a482-45c9-9c32-54beb21026c3",
+      "new_word_count": 36,
+      "old_version_id": "9c474336-3ab0-4b36-84cb-5333c2b85f34",
+      "old_word_count": 14
+    },
+    {
+      "unit_id": "6c23e784-817e-5c5a-81b3-d74ae1a5722e",
+      "position": 174,
+      "body_hash": "b56ff7a522ebb67f7e1dca306f325766",
+      "body_sha256": "555de5af22949d0974141b850b01cc14ba49d73e35f1f9aa13fb757b2970263b",
+      "new_version_id": "39feaf1a-d5b4-4566-8522-48916eeb7df7",
+      "new_word_count": 12,
+      "old_version_id": "6500ac54-1d28-4269-9aa2-004d8025fef9",
+      "old_word_count": 1
+    },
+    {
+      "unit_id": "fb8f2574-93b3-504d-8635-728038403946",
+      "position": 175,
+      "body_hash": "9b000f18f7fa3f3628e8d1da24285916",
+      "body_sha256": "d8714d7e72cfe860aac03dd50eb78394b554d8e32ce36a1e4dfba88a6b3586f5",
+      "new_version_id": "5e473060-7e11-4e87-ac1e-1cac103fd69d",
+      "new_word_count": 5,
+      "old_version_id": "00557cdc-bdd7-49f6-9999-51341b9f06b0",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "630a8de1-0050-52e7-9ea9-ee72d26d0d56",
+      "position": 176,
+      "body_hash": "2f11a6a1ee0c07db66074714089cea16",
+      "body_sha256": "5c5b71d0783a8c8695f17d823f9488212af3d47275b30020aaeb8604c7e410ff",
+      "new_version_id": "3bf24e3c-2fb7-4e15-bbdb-c7d849d3ef35",
+      "new_word_count": 9,
+      "old_version_id": "7f644789-1aa0-4437-92e0-fab32e9ce46b",
+      "old_word_count": 6
+    },
+    {
+      "unit_id": "c02bd596-1ec3-5ef1-afc5-867b3d5d1296",
+      "position": 177,
+      "body_hash": "bb4f0eb7708aaa4b3af503847321e919",
+      "body_sha256": "fb8ca73609db43070f0ccc7b737799cf098072e1d7d67f565a8120335b7765e2",
+      "new_version_id": "fd9b4f2c-a6ad-479f-b2d1-39a847d66788",
+      "new_word_count": 38,
+      "old_version_id": "dfb38c7e-b172-458b-80b0-9b7e9d77dea2",
+      "old_word_count": 14
+    },
+    {
+      "unit_id": "59ec21fd-4dac-5ded-b016-7031aad14811",
+      "position": 178,
+      "body_hash": "3991bcbf02a6826c1f536add0ee17ca7",
+      "body_sha256": "a9ca8a588fed4ba9e41cca7370e5dfc69c54bc559b4452608f3dd34aff57ffb5",
+      "new_version_id": "cbef9d22-2b89-47f2-9cba-ab806da0b726",
+      "new_word_count": 8,
+      "old_version_id": "653843b2-c65f-438c-9dcb-5132c7a5039d",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "47aafe4b-eb9c-5a7e-81c1-f9a06053e184",
+      "position": 179,
+      "body_hash": "b67f745c5cabb148da2aabf9576402e7",
+      "body_sha256": "c5f369b0321da93ffd53bce4fd9437712753d3e27512f59ce3e10d0c164a63a4",
+      "new_version_id": "a2e2c945-a534-433e-bd1d-20d25235759a",
+      "new_word_count": 6,
+      "old_version_id": "6a3c09a7-f8c3-4498-b471-9825f8ef80cf",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "fbb8264f-ec9b-5d2e-8285-a249d69db727",
+      "position": 180,
+      "body_hash": "f7a6df229ecbacbae19b152292c28233",
+      "body_sha256": "dff4a2cc38d5c0f63b301943143ae9a80ec734f4ad1f5b93e2c0cf7acf8c0931",
+      "new_version_id": "184d28de-3e71-4c0c-9ee9-d4c27c8a336f",
+      "new_word_count": 43,
+      "old_version_id": "4da358e9-c2fd-4910-8719-da350a99fca7",
+      "old_word_count": 9
+    },
+    {
+      "unit_id": "64caaa6d-4664-5730-a213-cf818efcbbb1",
+      "position": 183,
+      "body_hash": "24dd8d39fdd1e6eee1c09aef05c44dd0",
+      "body_sha256": "35a97987be47f6301607f0f8ff996cae2889c6654a31739cecac1a4d9bee667f",
+      "new_version_id": "4364de98-815a-4292-9dd8-b2e69aeecc29",
+      "new_word_count": 12,
+      "old_version_id": "7bc9a08a-b0a3-46c0-8aa3-3f964af17959",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "49d36a7f-db34-5bf1-8e7b-fef497cc9b86",
+      "position": 187,
+      "body_hash": "bb2a90d17559d58da02917a5753aa612",
+      "body_sha256": "0edd998fe2dc933b9033993958237d7190d2486dcded94c25665c15121096a9b",
+      "new_version_id": "17bd5f0c-a4a7-40c5-bba8-63b1f748449e",
+      "new_word_count": 12,
+      "old_version_id": "d9e2cab5-1edd-4eef-950e-77061cc662fc",
+      "old_word_count": 4
+    },
+    {
+      "unit_id": "27141daf-22c2-54f0-99dd-a0a168931304",
+      "position": 189,
+      "body_hash": "459960b0d447c8bd722d5ab413953464",
+      "body_sha256": "ad4c0cfa2581488f1c6e69d15013d01a9ee9889450abb038f662f50d12f357b2",
+      "new_version_id": "625e594b-ffb1-40b0-b237-1e940476f6d7",
+      "new_word_count": 10,
+      "old_version_id": "b7eaca7a-6d85-464f-b451-939055860261",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "000ecd27-2e34-5cd8-a086-be3586a38e38",
+      "position": 192,
+      "body_hash": "e3cdbf5577f2225c28a4267dc9526d5e",
+      "body_sha256": "1457c587a53dff1130c58fc87e92e0d555582a0791a41a436634574521ffa351",
+      "new_version_id": "e89ca3a9-8d07-4a5e-a1b6-5e3bda63c7a1",
+      "new_word_count": 9,
+      "old_version_id": "0acc9f8a-a440-48cc-ad24-d0dd4b01b897",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "0009adfb-f8fa-5fb4-baa1-d79ebba96758",
+      "position": 193,
+      "body_hash": "2a2c79c596a69abb44168e92d5de423e",
+      "body_sha256": "51b5a1a0f643180aa2e2594a234217eaeb8f603f7b37d63f36cda4d4db6b01bd",
+      "new_version_id": "ca6c2310-50bd-4e72-b862-29929f87f80d",
+      "new_word_count": 21,
+      "old_version_id": "223d5a7b-5d10-42d1-8215-dbee81d87e0c",
+      "old_word_count": 13
+    },
+    {
+      "unit_id": "7f473734-376b-5a6e-81a3-50d213e5bc8a",
+      "position": 195,
+      "body_hash": "0086dedaab2d40d74d1a3e134e726d86",
+      "body_sha256": "317f25092dbf5b3e98a0dc6f8986e7b4a8b38c3bbafd837cff6694cbf4f06303",
+      "new_version_id": "4c11862d-5c2e-4f9e-b305-7e2cc26cdc84",
+      "new_word_count": 25,
+      "old_version_id": "78136d4e-a9f5-431f-8791-bc43fbe77a06",
+      "old_word_count": 13
+    },
+    {
+      "unit_id": "c0446af3-f4d9-533b-9f4a-5f29f6239534",
+      "position": 197,
+      "body_hash": "9cbb2a6f8fa01d35d7b095986d30dc2e",
+      "body_sha256": "e4c7b2030accf64a35b4fafac305eefc129eb27f43c9bdf24a7482fa2b43cb97",
+      "new_version_id": "6f0f36e2-3bd1-40e0-a757-73f53ed112e2",
+      "new_word_count": 24,
+      "old_version_id": "ac13f2ce-626a-47c3-9481-92850f321e3e",
+      "old_word_count": 11
+    },
+    {
+      "unit_id": "4558017b-6135-5b49-83d3-46094c1da558",
+      "position": 198,
+      "body_hash": "8e2e228addd1d6b179c17b517badef5c",
+      "body_sha256": "86eccfa7cf551c0cff13c9ec70cd3d54b411defee487d8b9d9ecc601a2f9dedb",
+      "new_version_id": "1c3e4ec1-6092-4864-95db-6b5136621d69",
+      "new_word_count": 33,
+      "old_version_id": "5d084e47-f2c8-4624-8eca-4fe785072dc1",
+      "old_word_count": 12
+    },
+    {
+      "unit_id": "ee42a301-bacc-550c-a960-4ac664178bda",
+      "position": 199,
+      "body_hash": "890d6faad1d4f8e2a5bcb4504ecf81e2",
+      "body_sha256": "9ec79d133e955f12a1fe677b29f9e7027510658eeee24d82f08025cdf02d6d97",
+      "new_version_id": "d855b0fa-c008-432e-91e3-613be6d717f9",
+      "new_word_count": 9,
+      "old_version_id": "5da8e4f1-b37f-4182-9871-f39a054fccf9",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "8f44bd7c-ca69-58b2-9399-9134fea5be19",
+      "position": 200,
+      "body_hash": "b8fdaa9e1095bf46422388c6d814a2e3",
+      "body_sha256": "c85cffd5c6f7b14d81906bb66b6f730909dfb27067456207e18531a88f877719",
+      "new_version_id": "47d1c3b3-8075-46db-b29d-6a24f1194e19",
+      "new_word_count": 25,
+      "old_version_id": "534545e3-7c75-4b61-a47b-1d802da4fd92",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "58cc7ab8-264d-5a22-b422-b7c24673a6ca",
+      "position": 201,
+      "body_hash": "223da9229b6a13c1a6d546cdf9a9ae6c",
+      "body_sha256": "96c6113f325cf7f004b945ea5cb646f0dc41ea0c9a526cb66a72fe20c8f05780",
+      "new_version_id": "bea650ca-fde4-42ac-bf0a-1c840a107ff7",
+      "new_word_count": 19,
+      "old_version_id": "6f171a2e-1608-4415-8237-e1db7fc029d8",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "93caef72-5ee1-5053-956b-dad13887703e",
+      "position": 202,
+      "body_hash": "0203c641a053205ad90b145813218a47",
+      "body_sha256": "63db8289c86a2d51eb007854d19b6bd5bfe335b7fb405b533ba0ff5f839e819a",
+      "new_version_id": "772d40b5-441e-405e-acf9-53c9be2953b9",
+      "new_word_count": 43,
+      "old_version_id": "09f564f1-a60a-4e10-a185-4ce41b992024",
+      "old_word_count": 14
+    },
+    {
+      "unit_id": "66b94498-d61a-5125-ab23-07bea7ee0b05",
+      "position": 204,
+      "body_hash": "73b7e1cb9fa8df5cf38d8fe17c5b59aa",
+      "body_sha256": "a9718bf3a8b526ceb3e4b1c7b18a5fad1a4ab87abb53fac863cfc0d1e61a030f",
+      "new_version_id": "aae60c2a-f810-45e7-ad82-13827e796caa",
+      "new_word_count": 22,
+      "old_version_id": "ff0ec561-618d-47e3-9cde-ed5a3e6dec22",
+      "old_word_count": 9
+    },
+    {
+      "unit_id": "2bd576c1-cc48-5b57-8cf8-7499807fedff",
+      "position": 205,
+      "body_hash": "18fb312038453404eab1a68ce0c42845",
+      "body_sha256": "720f79178fc3404f17358e8d7021c47e12996eeb29ab1e1d67db6fcd11abfa9c",
+      "new_version_id": "4303c810-fe9c-47c7-9f9f-49d905f1b1e0",
+      "new_word_count": 7,
+      "old_version_id": "7bd82838-30ce-4aa4-a68c-8cdd26f89db0",
+      "old_word_count": 2
+    },
+    {
+      "unit_id": "e9e3320e-3a76-5039-9cf5-e6107041cd45",
+      "position": 207,
+      "body_hash": "b8c2f3d674a949c0fe1e50a011300a56",
+      "body_sha256": "6b0c5151b5575a56f9e31becb8ae6116b939f8b2fc2da41911eeb97e8bd3ccc3",
+      "new_version_id": "eed781a1-2719-4bfb-8719-26167cbcdf78",
+      "new_word_count": 16,
+      "old_version_id": "a281345b-c3aa-49a1-a5cd-2cfe565a67c3",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "157bb16e-d9a2-5520-b94f-19235177c395",
+      "position": 208,
+      "body_hash": "a7a8fcdba67fe2b814cbaa094e3c1c36",
+      "body_sha256": "d82e02883bcd1cea70e738aba718f2a0f6d1393bff84920c179419596e7fa755",
+      "new_version_id": "6b3d7fef-da95-4e08-b365-cf92dce1b15c",
+      "new_word_count": 6,
+      "old_version_id": "73a39e22-a813-49b0-bf0a-38b08c8c7102",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "819c6524-de3d-5be5-b84d-28eb9412109a",
+      "position": 210,
+      "body_hash": "3a9d35bc957abaf02efcbcbdbe373eb3",
+      "body_sha256": "4f814a7d6ccfd21db30bf51ed052972c952a02a05949133bb51f181bad5c0c68",
+      "new_version_id": "2e32397b-3205-4a7e-a43e-c7d340a4923f",
+      "new_word_count": 48,
+      "old_version_id": "89d2c19f-29ac-4fc7-859b-7684c0ccbf22",
+      "old_word_count": 15
+    },
+    {
+      "unit_id": "2212d005-28f7-53d7-a839-d92c6e197d59",
+      "position": 211,
+      "body_hash": "d32ec852f953237344e673be13dd0134",
+      "body_sha256": "6dbf0b21e197cec2e2f058ded9010ec74ae9ed2dc9242f8e03c15aa83b7f734f",
+      "new_version_id": "f5945eaa-aef5-4686-a303-4aed64eefb26",
+      "new_word_count": 5,
+      "old_version_id": "4b965d68-baab-4925-b9c7-9d9408558195",
+      "old_word_count": 3
+    },
+    {
+      "unit_id": "bf9ca37b-d10e-5b9b-af41-3a162fd00965",
+      "position": 213,
+      "body_hash": "8d43ec30b47bcc0d1711d04d21b41405",
+      "body_sha256": "831401a4473723410f21477e2f060fcb3838bb0de375a3f2c595906f669aed5a",
+      "new_version_id": "6d20f913-d124-4973-bbfd-adde5beeac7e",
+      "new_word_count": 44,
+      "old_version_id": "c983ce0c-971e-4a91-a42e-04fe2d5b7486",
+      "old_word_count": 12
+    },
+    {
+      "unit_id": "8f4fd4ff-bff1-5da0-b7d4-14ace7a498af",
+      "position": 217,
+      "body_hash": "8aa21631af5a77107b19b6b87fac4d1a",
+      "body_sha256": "dbe88b218d6ff8309c0b7340a44e2a872c5d266c32d78ce8d235f15c6a372afe",
+      "new_version_id": "0581f5b0-6317-49e6-a75c-b5e2e130b387",
+      "new_word_count": 9,
+      "old_version_id": "58ea94d7-4193-49e4-8696-5b0067c00f18",
+      "old_word_count": 5
+    },
+    {
+      "unit_id": "486e0c07-6630-50f9-937f-8a4f0c551e04",
+      "position": 219,
+      "body_hash": "04e74d6ece4b05e644d7d9f012818491",
+      "body_sha256": "98d5c6344349832b873d4a90a262894be6f6c153a75369ca8989dd41a6e8d842",
+      "new_version_id": "79c68201-e5c1-40f1-b918-be67e1284b1f",
+      "new_word_count": 2,
+      "old_version_id": "1c84cca8-a5a9-4654-ae20-e1b575f0e465",
+      "old_word_count": 1
+    },
+    {
+      "unit_id": "b3744b0f-4481-5dab-af43-b9ffe5f93de5",
+      "position": 224,
+      "body_hash": "282919dbd000ce554f500693a12c58e6",
+      "body_sha256": "917ab413bb39ae00c2540564dc35876465e70a048fca3c9434d121a8125087d7",
+      "new_version_id": "cd6168ec-2f0b-4221-aa33-6c65a19968b5",
+      "new_word_count": 2,
+      "old_version_id": "30634f38-0041-4771-98e5-c6e40088f8a4",
+      "old_word_count": 1
+    },
+    {
+      "unit_id": "0c2916e0-36c3-5c12-9a88-a1b2e673a7e7",
+      "position": 226,
+      "body_hash": "c4dc697d22e916faa61d9580812209aa",
+      "body_sha256": "b3cd3bb7e572d8ba1e43480804d689736127e6442ff5477071e1a9e9a23565c5",
+      "new_version_id": "3f47e828-6052-428e-ad52-81d917140299",
+      "new_word_count": 28,
+      "old_version_id": "aef022e2-3110-42b9-8a99-5ede36429260",
+      "old_word_count": 8
+    },
+    {
+      "unit_id": "29b69fa9-7b18-54d0-9a17-6f5b06fa37da",
+      "position": 227,
+      "body_hash": "5d9ca64ef09c2fd7282fb549e007c99d",
+      "body_sha256": "5a0603b3835f8230f0ee3716894862eba2e8d40ddf0d1b042fd75ce8e43d51d6",
+      "new_version_id": "38ccfd83-28df-49dd-8384-9b767ed2b04f",
+      "new_word_count": 24,
+      "old_version_id": "3d53e3d8-416b-4794-92ec-b626f438c2f0",
+      "old_word_count": 8
+    },
+    {
+      "unit_id": "6dc4cc12-882a-58d3-bdcc-1b9513d6699f",
+      "position": 230,
+      "body_hash": "ab3fdb2cbc0302c23e63aa973a78827c",
+      "body_sha256": "53eb87010ac154e89ccf1d6aa34625e3931143e8b862281c0fefde06769b43e1",
+      "new_version_id": "74536498-cd54-4404-8b8b-89d4d4b5c491",
+      "new_word_count": 12,
+      "old_version_id": "15efc82d-6b1a-464a-a268-5750ed082068",
+      "old_word_count": 4
+    }
+  ],
+  "new_lineage": 142,
+  "new_versions": 142,
+  "checkpoint_id": "0b8df80e-9bfb-4fdd-8e58-76e27f9c204e",
+  "correction_id": "A2-CH3-SC2-RESTART-D1_WORDCOUNT_CORRECTION_C01",
+  "manifest_hash": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f",
+  "target_word_count": 3183,
+  "snapshot_word_count": 201892,
+  "reader_links_changed": 142,
+  "mapping_links_changed": 142,
+  "stable_links_unchanged": 88,
+  "transaction_started_at": "2026-09-12T12:51:15.913283+00:00",
+  "excluded_links_unchanged": 585
+}

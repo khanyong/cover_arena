@@ -1,0 +1,39 @@
+{
+  "checked_at_kst": "2026-09-12 21:56:36 KST",
+  "status": "PARTIAL",
+  "target_url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-ec639075",
+  "agent_browser": {
+    "available": false,
+    "result": "command not found / no executable path returned"
+  },
+  "localhost_http": {
+    "reachable": false,
+    "result": "curl: (7) Failed to connect to localhost port 3000; HTTP 000"
+  },
+  "native_cua": {
+    "chrome_running": true,
+    "reader_window_identified": true,
+    "window_title": "[EN] The Resonance of Spacetime - 소설 집필 & 버전 스튜디오",
+    "screenshot_observed": true,
+    "observed": [
+      "English Reader application window",
+      "ACT 2: THE IMPOSSIBLE INVESTMENT menu",
+      "Chapter 3: Math vs Metal menu"
+    ],
+    "input_result": "noWindowsAvailable",
+    "refresh_or_target_navigation_succeeded": false
+  },
+  "verified_after_commit_on_screen": [],
+  "not_verified_after_commit_on_screen": [
+    "[v1] Scene 2: The Current-Sharing Boundary title",
+    "approved first and last blocks",
+    "three display-math blocks and absence of raw $$",
+    "SUPERVISORY REQUEST / LOCAL PHASE CONTROL / LOCAL PROTECTION ENVELOPE",
+    "GREEN / AMBER / RED and CURRENT-SHARING BOUNDARY",
+    "previous Test Fourteen and next Test Forty-Two screen boundaries",
+    "UI behavior for metadata-only correction Version IDs"
+  ],
+  "db_verification_separate": true,
+  "manuscript_reapplied_or_restored": false,
+  "user_final_review": "pending"
+}

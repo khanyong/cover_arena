@@ -1,0 +1,21 @@
+SELECT jsonb_build_object(
+ 'queried_at',now(),
+ 'working_blocks',(SELECT jsonb_agg(jsonb_build_object('map',to_jsonb(m),'version',to_jsonb(v)) ORDER BY m.position) FROM public.revision_content_map m JOIN public.paragraph_versions v ON v.id=m.paragraph_version_id WHERE m.snapshot_id='66cda81f-6a3a-4c8b-a226-c7169ffd2710' AND m.parent_unit_id='a91813d6-bc60-56b8-86d7-114fee4c761e'),
+ 'reader_scene',(SELECT data#>'{chapters,3,scenes,1}' FROM public.novel_documents WHERE id='quantum-vibration-novel-en-act-2'),
+ 'reader_updated_at',(SELECT updated_at FROM public.novel_documents WHERE id='quantum-vibration-novel-en-act-2'),
+ 'working_snapshot',(SELECT to_jsonb(s) FROM public.revision_snapshots s WHERE id='66cda81f-6a3a-4c8b-a226-c7169ffd2710'),
+ 'working_scene_map',(SELECT to_jsonb(m) FROM public.revision_content_map m WHERE snapshot_id='66cda81f-6a3a-4c8b-a226-c7169ffd2710' AND unit_id='a91813d6-bc60-56b8-86d7-114fee4c761e'),
+ 'backup_snapshot',(SELECT to_jsonb(s) FROM public.revision_snapshots s WHERE id='53fcd213-db2d-4de1-b7cc-7831d89eee46'),
+ 'backup_map_count',(SELECT count(*) FROM public.revision_content_map WHERE snapshot_id='53fcd213-db2d-4de1-b7cc-7831d89eee46'),
+ 'backup_map_hash',(SELECT md5(string_agg((to_jsonb(m)-'snapshot_id')::text,'|' ORDER BY unit_id)) FROM public.revision_content_map m WHERE snapshot_id='53fcd213-db2d-4de1-b7cc-7831d89eee46'),
+ 'backup_target_map',(SELECT jsonb_agg(to_jsonb(m)-'snapshot_id' ORDER BY position) FROM public.revision_content_map m WHERE snapshot_id='53fcd213-db2d-4de1-b7cc-7831d89eee46' AND parent_unit_id='a91813d6-bc60-56b8-86d7-114fee4c761e'),
+ 'outside_working_map_hash',(SELECT md5(coalesce(string_agg(to_jsonb(m)::text,'|' ORDER BY unit_id),'')) FROM public.revision_content_map m WHERE snapshot_id='66cda81f-6a3a-4c8b-a226-c7169ffd2710' AND parent_unit_id IS DISTINCT FROM 'a91813d6-bc60-56b8-86d7-114fee4c761e'::uuid AND unit_id<>'a91813d6-bc60-56b8-86d7-114fee4c761e'),
+ 'other_documents_hash',(SELECT md5(coalesce(string_agg(to_jsonb(d)::text,'|' ORDER BY id),'')) FROM public.novel_documents d WHERE id<>'quantum-vibration-novel-en-act-2'),
+ 'content_units_count',(SELECT count(*) FROM public.content_units),
+ 'content_units_hash',(SELECT md5(string_agg(to_jsonb(u)::text,'|' ORDER BY id)) FROM public.content_units u),
+ 'new_versions',(SELECT jsonb_agg(to_jsonb(v) ORDER BY id) FROM public.paragraph_versions v WHERE change_note LIKE 'PRO-CH3-SC2-RESTART-D1;%'),
+ 'new_lineages',(SELECT jsonb_agg(to_jsonb(l) ORDER BY child_version_id,sequence_no) FROM public.paragraph_version_lineage l WHERE note LIKE 'PRO-CH3-SC2-RESTART-D1;%'),
+ 'old_target_versions',(SELECT jsonb_agg(to_jsonb(v) ORDER BY id) FROM public.paragraph_versions v WHERE id IN (SELECT paragraph_version_id FROM public.revision_content_map WHERE snapshot_id='53fcd213-db2d-4de1-b7cc-7831d89eee46' AND parent_unit_id='a91813d6-bc60-56b8-86d7-114fee4c761e')),
+ 'working_map_count',(SELECT count(*) FROM public.revision_content_map WHERE snapshot_id='66cda81f-6a3a-4c8b-a226-c7169ffd2710'),
+ 'locked_snapshot_count',(SELECT count(*) FROM public.revision_snapshots WHERE state='locked')
+) AS verification;

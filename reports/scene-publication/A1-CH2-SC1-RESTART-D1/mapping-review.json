@@ -1,0 +1,13 @@
+{
+  "review": "Primary agent reviewed full 773 original blocks, all approved blocks and all reuse contexts; manually corrected candidate mapping for moved archive disclosure, chronological flag, sky-region and frequency analysis, institutional review and six-week summary.",
+  "reuse": 70,
+  "new_versions": 168,
+  "lineages": 480,
+  "unreferenced": 227,
+  "limitations": "Contextual replacements are not assertions of direct literary derivation. No independent subagent review.",
+  "preparation_errors": [
+    "Candidate generator hash literal altered by broad numeric replacement; assertion stopped before DB writes. Corrected exact expected hash.",
+    "Initial stdout capture truncated; repeated with sufficient budget; no database operation involved.",
+    "Initial plan replacement patch rejected; applied valid update patch."
+  ]
+}

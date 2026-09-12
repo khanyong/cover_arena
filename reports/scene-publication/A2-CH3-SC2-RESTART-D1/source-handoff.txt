@@ -1,0 +1,1105 @@
+A2-CH3-SC2-RESTART-D1 — The Current-Sharing Boundary
+단일 최종승인·실행 전달 파일 / APPROVED H02
+HANDOFF_H02 | APPROVED — FINAL MANUSCRIPT
+원검토안 작성 기준일: 2026-09-12 / H02 발행 기준일: 2026-09-12
+
+0. 현재 효력 — 최종 문안 승인 및 지정 Scene 반영용 전달서
+
+문안 상태: APPROVED — FINAL MANUSCRIPT
+문안 ID: A2-CH3-SC2-RESTART-D1
+전달서 ID: HANDOFF_H02 / 버전 H02
+승인 근거: 사용자가 이 대화에서 해당 D1 편집안에 대해 요청한 “위의 내용으로 최종승인본을 제공해줘”.
+문안 최종 승인: GRANTED — 말미의 독립 마커 사이 D1 영문 전체
+작업본 B1_v1.1_STRUCT_DRAFT 저장: AUTHORIZED — 지정 Scene·사전조건·보존·검증 규칙에 한정
+localhost가 사용하는 기존 영어 Reader 원격 DB의 대상 Scene 반영: AUTHORIZED — 동일한 한 Scene에 한정
+사전 대상 대조·기존본 보존·안전성이 확인된 제한적 적용 시험·독립 재조회·localhost 기술 확인: AUTHORIZED WITHIN THIS HANDOFF
+기술담당의 최종 수행작업 결과보고서 제출: REQUIRED
+기술 실행의 사용자 요청: 아래 실행 메시지를 사용자가 이 H02와 함께 기술담당 대화에 직접 전달
+사용자 localhost 최종 정독·수용: PENDING — 실제 반영 이후의 별도 확인 단계
+이번 H02 발행에 따른 실제 DB 반영·독립 DB 재조회·기술 화면 검증: NOT PERFORMED
+현재 DB 반영 여부·이번 Scene의 실제 관계형/Reader 식별자: NOT QUERIED AT THIS ISSUANCE
+Notion·Git 커밋/푸시/병합·배포·애플리케이션·DB 스키마·권한·인증정보 변경: NOT AUTHORIZED
+제목·다른 Scene·잠긴 기존 이력·현재 release 지정·현행 Scene/작업본 자동 잠금: NOT AUTHORIZED
+
+[사용자가 승인 파일과 함께 기술담당 채팅에 전달할 실제 실행 메시지]
+요청하는 작업은 실제 DB 반영입니다. 파일 검증이나 내용 검토만을 요청하는 것이 아닙니다.
+
+사용자인 제가 「The Current-Sharing Boundary」의 A2-CH3-SC2-RESTART-D1 전체 영문을 최종 승인하고, 첨부한 A2-CH3-SC2-RESTART-D1_APPROVED_COPY_ALL.txt의 APPROVED H02에 따라 지금 실제 DB 반영을 수행하도록 명시적으로 지시합니다. 이 채팅 메시지를 사용자 승인 및 실행 요청으로 기록하고, H02의 대상 대조·사전조건·기존본 보존·저장·검증 규칙을 이번 작업의 요구사항으로 채택하십시오.
+
+대상은 The Resonance of Space: Architects of Spacetime — English / Book I, ACT 2: THE IMPOSSIBLE INVESTMENT / Chapter 3 — Math vs Metal / Scene 2 — The Current-Sharing Boundary입니다. H02의 독립 마커 사이 영문 전체만 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 실제로 사용하는 기존 영어 Reader 원격 DB의 해당 Scene에 변경 없이 같은 트랜잭션으로 반영하십시오. 승인문·마커·제목·편집 해설은 본문에 넣지 마십시오.
+
+승인 기준은 전체 230블록·독립 수식 3개·21,404 bytes이며, 본문 SHA-256은 759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77입니다. 영문·수식·수치·따옴표·대시·공백·문단 경계를 변경하지 마십시오.
+
+실제 대상·현재 원문·보존 가능성을 확인하고 H02의 제한적 시험·검증 조건을 충족한 뒤 실제 반영하십시오. 커밋 후에는 별도의 읽기 전용 재조회로 양쪽 전체 본문의 승인본 일치, Version 연결, 보존본, 대상 밖 불변성과 집계를 검증하고 localhost 기술 확인을 수행하십시오. 최종 수행작업 결과보고서를 제출하고 정상 반영 시 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 보고하십시오.
+
+사용자 최종 정독은 DB 반영 이후 단계입니다. 사전조건을 충족한 동일 범위의 작업에 대해 착수 승인을 다시 요청하지 마십시오. 동일한 승인 본문이 양쪽에 이미 정확히 반영되어 있다면 중복 적용하지 말고 재조회·화면 확인 결과만 보고하십시오. 대상 불일치·설명되지 않는 최신 원문 차이·보존 불가·권한 오류가 있으면 해당 단계에서 중단하고 구체적인 차단 사유와 실제 쓰기 여부를 보고하십시오.
+
+화면 도구 문제만 발생하면 DB 반영 결과와 화면 확인을 구분하여 미확인 항목을 PARTIAL로 보고하십시오. 정확히 저장된 원고를 자동 복원하거나 중복 적용하지 마십시오. 제목·다른 Scene·잠긴 기존 이력·DB 스키마·권한·인증정보·애플리케이션·Git·배포·Notion 변경과 현행 Scene 자동 잠금은 승인하지 않습니다.
+[실행 메시지 끝]
+
+이 파일은 승인 대상과 안전한 반영 범위를 확정하는 문서다. 기술담당의 실제 쓰기는 사용자가 해당 대화에서 이 파일과 함께 보낸 명시적 실행 요청을 근거로 수행한다. 위 실행 메시지는 더 이상 H01의 미발효 승인 예시가 아니라 최종 승인된 문안에 대한 전달용 실행 요청문이다. 그러나 파일 내부에 문구가 존재하거나 파일이 수신됐다는 사실만으로, 기술담당 대화에 아직 없는 사용자 요청을 생성하거나 이미 전달됐다고 주장하지 않는다. 사용자가 실행 요청을 함께 전달하고 사전조건이 충족되면, 사용자 정독 전이라는 이유로 같은 범위의 착수 승인이나 별도 DB용 승인 파일을 반복 요구하지 않는다. 실제 차단 사유는 제9절에 따라 보고한다.
+
+이번 승인은 A2-CH3-SC2-RESTART-D1 / The Current-Sharing Boundary 한 장면에 대한 것이다. 직전 Test Fourteen의 승인이나 이전 Scene의 기술 반영 결과를 자동 확대한 것이 아니다. 다음 Scene 3 — Test Forty-Two의 새 편집·반영, 다른 Scene의 보완 과제 해결도 포함하지 않는다. 본문 속 설계·시험·조달·제어 변경은 소설의 사건이지 현실 장비나 애플리케이션 변경 지시가 아니다.
+
+이번 H02는 기존 D1의 승인 상태와 반영 요구사항을 확정하는 전달서 개정이다. 영문 본문·문체·사건·수치·수식·표제·상태 행·대화·문장부호·공백·문단 순서를 한 바이트도 변경하지 않는다. 문안 D2가 아니며, 문안 변경이 필요하면 별도 편집 검토와 새 문안 승인을 거친다.
+
+[원검토안 보존과 승계 범위]
+원파일: A2-CH3-SC2-RESTART-D1_COPY_ALL.txt
+원파일 전체 크기: 76,054 bytes
+원파일 전체 SHA-256: 9b29b6330e391f10bc3377398f6293c9c91b42e281e4a63d1029af7efc750bb6
+H01 제1–8절 보존 구간: 41,296 bytes
+보존 구간 SHA-256: eea311d1d11db20dcc48d33e4443365a04d2cddb7ea25756f0640512a04e2cbb
+D1 영문 본문: 21,404 bytes / 전체 230블록 / 독립 수식 3개
+본문 SHA-256: 759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77
+
+이 H02의 제1–8절은 원 H01의 대상·원천·충돌 지점·편집 판단·핵심 문구·후속 과제·확인 한계·검증값을 바이트 단위로 그대로 보존한 검토 기록이다. 그 안의 H01, “이번”, “제안”, “향후”, 과거 독해·외부 확인·미조회 표기는 원검토 단계에 대한 기록이다. 현재 승인 효력은 제0·10절, 기술담당의 수행 조건은 제9절, 이번 발행의 실제 수행 범위는 제11절, 본문 추출 기준은 제12절에 따른다. 원 H01 전체 파일은 덮어쓰지 않는다. H01 제0·9–11절의 과거 승인 대기 상태와 미발효 양식은 원파일에 보존한다.
+
+이번 승인은 H01에 제시한 다음 선택을 D1 문안 그대로 확정한다: 보존된 field map과 07:12의 시작 시점, 설계 아홉 항목에 관측성을 열 번째로 추가하는 순서, 4 m CICC 시험편과 뒤의 Mark II 구분, Twenty-Three의 짧은 저항 상태 진입과 제한적 회복, “Protection alone didn't save it”, 이미 존재한 abort 권한과 새 상태 의존적 진폭 제한의 구분, 18/약38 μs의 명령 endpoint, 실제 여유와 추정기/amber의 구분, 8% phase budget과 6% request-amplitude reduction의 서로 다른 기준, Thirty-Six를 exact prediction pass로 쓰지 않는 처리, Fourteen의 동결 예측 미통과 보존, 200 equivalent cycles와 제한된 고장시험, 미완료된 외부 복제·전체 six-month gate, nominal 2,000 kg과 마지막 지지력 관측 준비 문장. 이를 승인 단계에서 새로 편집하거나 실험으로 입증하지 않는다.
+
+H01 제6절의 후속 과제는 승인 뒤에도 남는다. Test Forty-Two의 질량·하중·안전 체인·cradle·통상적 힘·새 load case에 대해 숨은 보정값이나 새 수치를 넣지 않는다. 현재 장면 승인으로 후속 관측의 원인·성공·전체 gate 완료를 선행 확정하지 않는다.
+
+직전 Test Fourteen은 이 대화에서 H02 문안 승인과 기술담당에게 전달할 실행 요청문을 제공한 상태다. 실제 반영 결과보고는 이번 요청까지 제공되지 않았으므로, DB 완료/미반영 어느 쪽으로도 단정하지 않는다. 이번에는 직전 DB나 상대경로 증적을 조회하지 않았다. The Sealed Kilometer 및 The Phase Fold의 기존 화면 PARTIAL·사용자 정독 대기도 이번 발행으로 완료 처리하지 않는다.
+
+H01에 기록된 역사적 PDF 전체 독해·렌더·가이드·개념 논문·외부 출처·후속 도입부 검토와 세 수식 컴파일을 이번 H02 발행에서 새로 수행했다고 표시하지 않는다. 이번에는 실제 H01 TXT 및 영문 전체, 이전 H02의 승인·보존·검증 형식, 저장한 새 H02의 로컬 동일성을 확인한다. 로컬 원천 해시 보존은 DB 상태나 전권 원고 감사의 증거가 아니다.
+
+동일 본문이 이미 양쪽 저장 계층에 반영되어 있으면 중복 Version·lineage·checkpoint·publication을 만들지 않는다. 한쪽만 반영됐거나 별도 최신 개정이 있으면 그 상태를 보고하고 자동 복원·일괄 덮어쓰기를 하지 않는다. 이미 존재하는 실제 사용자 수용 이력이 있으면 동일 본문 재확인이나 이 파일 발행만으로 그 상태를 대기로 되돌리지 않는다.
+
+원고의 문체·인물·서사·과학적 해석은 사용자와 편집 대화에서 결정한다. 기술담당은 최종 승인 본문의 정확한 저장·보존·Version 연결·표시·검증과 최종 수행작업 결과보고를 담당하며, 임의 교정·축약·보완은 하지 않는다.
+
+1. 편집 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+Act: ACT 2: THE IMPOSSIBLE INVESTMENT
+Chapter: Chapter 3 — Math vs Metal
+Scene: Scene 2 — The Current-Sharing Boundary
+대상 범위: 이 Scene 제목 다음 첫 문장부터 다음 Scene 제목 직전 마지막 문장까지의 전체 영문.
+Act·Chapter·Scene 제목, 소속, 에피그래프, Scene 순서 및 다른 Scene은 변경하지 않는다.
+
+역사적 첫 문장:
+Aris erased Ian’s field map.
+D1 첫 문장:
+Aris erased Ian's field map.
+단어는 유지하고 새 D1의 apostrophe를 앞선 승인 문체와 같은 직선 표기로 선택했다. 기존 PDF나 승인 파일을 정규화한 것이 아니다.
+두 번째 문장 “Not metaphorically.”도 유지한다.
+시작 시각: Test Fourteen review 다음 날 07:12. 실제 quench 다음 날로 앞당기지 않는다.
+
+역사적 마지막 세 문장:
+The next question was heavier.
+Literally.
+For the first time, they were going to ask whether gravity itself could be made to let go.
+D1 마지막 세 문장:
+The next question was heavier.
+Literally.
+First, they would measure what it took to hold the cylinder still.
+마지막 문장은 새 편집이다. 중력 자체의 변화라는 해석보다 다음 실험의 지지력 관측을 앞세운다. 질문을 실제 성공으로 바꾸지 않는다.
+
+직전:
+ACT 2 / Chapter 3 — Math vs Metal / Scene 1 — Test Fourteen
+기준 파일: A2-CH3-SC1-RESTART-D1_APPROVED_COPY_ALL.txt / H02
+기준 결말: “The response had survived.” → 열린 권선을 보고 쓰는 동작 → “The conductor had not.”
+은퇴한 Test Fourteen 권선을 이번 실험에 다시 투입하지 않는다. 새로운 4 m CICC 시료와 나중의 Mark II는 서로 다른 개발 단계다.
+
+직후:
+ACT 2 / Chapter 3 — Math vs Metal / Scene 3 — Test Forty-Two
+역사적 첫 문장: The tungsten cylinder weighed 19.61 kilonewtons.
+이번에는 인쇄 p614–620의 도입부를 읽고 렌더로 확인했다. 다음 Scene 전체 검증·편집·승인은 아니다. 다음 도입부의 06:08 Monday, 하중계·안전 체인·cradle·자기력 추정·Test Forty-One과 시험 중단 조건은 비교 기록이며 이번 본문에 선행 삽입하지 않았다.
+
+기술 대상 배경 — 이전 사용자 보고에서 승계한 참조값, 이번 원격 실측 아님:
+- Supabase 프로젝트: khanyong_projects / iklsghevdtqqkjuaympc
+- content project: 707e3ae1-0817-467a-bb42-5401c646151e
+- 작업 Snapshot: B1_v1.1_STRUCT_DRAFT / 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+- Act 참조: 97ada920-0018-5af7-8b60-c0228f0c7ff4
+- 기존 영어 Reader 문서 후보: quantum-vibration-novel-en-act-5
+- 직전 Test Fourteen Reader 후보 f7cf08b2는 이번 Scene ID가 아니다.
+- 이번 Chapter 3 UUID·관계형 Scene UUID·Reader Scene ID·JSON 경로·내부 source_path·현재 원문·Version·매핑·단어 집계·사전 해시: NOT QUERIED.
+
+사용자용 ACT 2에서 내부 act 번호를, Chapter/Scene 제목에서 배열 위치를 추정하지 않는다. Chapter 2의 UUID나 이전 성공 apply.sql을 이번 Chapter 3에 재사용하지 않는다. 같은 Scene ID가 기본 언어 문서에도 있을 수 있으므로 향후 실제 언어·Reader 문서·부모 계층·제목·본문·앞뒤 경계를 함께 대조해야 한다.
+
+2. 직접 사용한 원천과 독해 전사 기록
+
+2.1 역사적 주원문
+파일: The Resonance of Space20260828_1559.pdf
+실제 로컬 파일: /mnt/data/The Resonance of Space20260828_1559.pdf
+전체 PDF: 2,058,930 bytes / 1,487 pages
+전체 PDF SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b
+대상: 인쇄 p587–614 / PDF viewer 1-based p588–615 / 0-based index 587–614.
+p587의 [Scene 2: The Current-Sharing Boundary] 뒤부터 p614의 [Scene 3: Test Forty-Two] 직전까지다. 앞뒤가 같은 페이지에 있다는 이유로 이웃 Scene의 문장을 포함하지 않는다.
+
+해당 전체 텍스트를 읽었다. 인쇄 p587–620을 로컬로 렌더링하여 여섯 contact sheet에서 대상 28페이지와 다음 도입부의 추가 6페이지, 총 34페이지를 확인했다. p598과 p604의 수식 페이지는 개별 이미지로 추가 확인했다. OCR을 사용하지 않았다. PDF 조판은 수식·표시·경계의 확인 기준이며, 텍스트 추출에서 어긋난 모자기호·아래첨자를 OCR로 추측하지 않았다.
+
+2.2 대상 독해 전사
+PDF 대상 추출 블록: 815개. 이는 PDF text box 수이며 현행 DB Unit/문단/Version 수가 아니다.
+처리 전 독해본 source-extracted-raw.txt:
+28,040 bytes / 3,797 전체 공백 토큰
+SHA-256: 8402aeb1bc6ad8b55335bce53a03ab1d04fbeec4f7d87e89a4a34ba9efc457dd
+독해 비교본 source-reading.txt:
+28,133 bytes / 3,802 전체 공백 토큰 / 세 수식 블록 제외 3,782단어
+SHA-256: 16e0858227307faea533189729fc90937b0280a3763b11ed12351d0e3e3fa10f
+
+독해용 전사는 원본 PDF나 DB 변경이 아니다. 처리 내역:
+- 대상 제목·앞뒤 Scene·페이지 footer를 제외했다.
+- 같은 PDF text box 내부의 조판 줄바꿈을 공백으로 연결하고 box 사이는 LF LF로 구분했다.
+- 인쇄 p596: aux-[줄바꿈]iliary → auxiliary.
+- 인쇄 p603: sys-[줄바꿈]tem → system.
+- 인쇄 p603: twenty-[줄바꿈]microsecond → twenty-microsecond. 실제 합성어 하이픈을 유지했다.
+- 인쇄 p613: hard-[줄바꿈]ware → hardware.
+- 합자 ﬀ 세 곳: p591 efficiency, p598 graffiti, p600 efficiently의 독해용 ff 전사.
+- p590의 일반 텍스트식 I_transport = I_sc + I_Cu를 독립 LaTeX display로 전사했다. 원본에서는 일반 문자식이므로 “원본에 조판된 수식 세 개”라고 부르지 않는다.
+- p598의 M_cs 관계식과 p604의 M-hat 추정식은 원본의 독립 조판 수식 두 개다. 전류의 아래첨자, T_in/T_out, ΔP, ε, history, M의 hat 위치를 이미지와 대조하여 LaTeX로 전사했다.
+- 원문의 두 조판 수식 + 한 일반 문자식을 비교본 및 새 D1에서 세 독립 수식 블록으로 취급했다. 원천의 수학적 관계를 새로 추가한 것이 아니다. 독해 비교 시에도 같은 세 블록 전체를 단어 수에서 제외했다.
+- 따옴표는 독해 비교본에서 원문 표기를 유지했다. 핵심 문구를 대조할 때만 곡선/직선 인용부호 및 문장부호 경계를 구분했다. D1과 과거 승인 파일의 바이트를 그 비교 규칙으로 정규화하지 않는다.
+
+따라서 3,782단어는 이번 독해 비교 기준이지 DB 사전 단어 수가 아니다. 815개 추출 box도 DB 포함 매핑 수로 사용하지 않는다. 추출·조판 전사·저자 편집·기술 저장을 분리한다.
+
+2.3 직전 승인본 대조
+직전 H02 전체: 94,343 bytes
+전체 SHA-256: a8df3d90aa75138b076af4baa17205ddadcb8cfc6baa3140ae6e7bdc8670ba88
+직전 마커 사이 본문: 23,724 bytes / 270블록 / 독립 수식 3개
+본문 SHA-256: 2b1f154f45127a8d68b15ec56929e4046185a64046228f2957ef0dc4e0a9e1b1
+본문 전체를 읽고 장치 은퇴, CICC 설계 결정, 동결 예측 미통과, 전압 잔차와 current-sharing 추론의 구분, 지연 endpoint와 review의 시간 기준을 대조했다.
+
+앞선 The Phase Fold H02의 본문도 별도 마커 추출본으로 보존하여 연속성 관련 기록과 비교했다. 본문 hash는 9f4f13f7af829a2b5be98bb91fecff047f3af6728cf83c831e43302005ecdea1이다. 외부 복제 장치 추진과 완료의 구분, 미완료된 전체 six-month gate, propagation advance 표기 기준을 승계한다. 이번에 모든 과거 H02 본문을 처음부터 끝까지 새로 재독했다고 주장하지 않는다.
+
+The Man Who Owns Delay의 후보 CICC 시료는 이 대화에 제공된 승인 본문과 관련 기록에서 대조했다. Ian이 이번에 CICC를 처음 알게 된 것으로 쓰지 않는다. 이전 공급망·기술 배경을 현재 장면의 새 측정값으로 사용하지 않는다.
+
+2.4 후속 도입부와 가이드의 확인 한계
+next-opening-reading-614-620.txt: 7,904 bytes
+SHA-256: 5e5dd52c0c3f9b87c51bca7b63cc641ce4163f803b182f2800e8f727e8585515
+이 파일은 다음 Scene 첫 문장부터 p620의 “Human override?”까지의 비교 전사다. 다음 전체 원고·승인본·DB 본문이 아니다. 수식의 수치와 하중 분배 문제는 후속 과제로 제6절에 기록했으며 이번 Scene에서 교정하지 않았다.
+
+사용자 제공 English Manuscript Validation Guide의 관련 발췌에서 과학 → 인식론 → 연속성 → 인물 → 서사 → 문체 순서, 실패 보존, 후속 발견 보호, Book I의 조건부 국소 제어와 Ian의 Truth → Control 흐름을 확인했다. 가이드의 모든 페이지나 전역 Protected Asset·Series Debt DB를 이번에 감사한 것은 아니다.
+
+Spatial_Vibration_II_v09.3.pdf의 관련 발췌는 광학 전파 변화·경로 단축·국소 c 보존이라는 작품의 개념적 원천으로만 참고했다. 해당 논문이 Denver CICC의 Ic, 손실, 회복, 136 ps, 200 cycles 또는 텅스텐의 지지력 변화를 정량적으로 입증하는 것은 아니다. 논문 전체의 타당성을 이번에 새로 검증했다고 주장하지 않는다.
+
+3. 먼저 식별한 충돌·미정의 지점
+
+C1 — 최적화 항목 수.
+원문은 아홉 항목 뒤 Sarah가 distributed quench observability를 추가하지만 “one term among nine”라고 정리한다. D1은 원래 아홉 항목의 문구·순서를 보존하고 “a tenth entry”로 추가를 명시한다. 중요 안전 한계를 단순 가중 목적함수 항목과 동일하게 교환할 수 없다는 대화도 새로 보완했다.
+
+C2 — 이미 존재하는 veto와 새 제어 기능.
+직전 승인본과 제네바 배경에는 local abort 권한이 있다. 이번 원문을 그대로 요약하여 “기계가 처음으로 거부권을 가졌다”고 하면 그 이력을 지운다. D1은 이미 있는 abort와 이번의 정상 시험 중 상태 의존적 진폭 제한을 구분한다. 혁신은 거부권 발명 자체가 아니라, 허용된 실행을 하드웨어 상태에 맞춰 바꾸고 그 실제 실행을 과학 분석에 넣는 것이다.
+
+C3 — 반복 가능성과 기록.
+원문의 “It is repeatable if we record the state”는 기록만으로 반복성이 보장되는 인상을 준다. D1은 comparable conditions 아래 반복성을 시험할 수 있다는 답으로 바꾼다. 서로 다른 요청/실행을 같은 파형으로 부르지 않고 부분 관측을 완전한 상태 지식으로 올리지 않는다. 결정론의 철학적 반증이나 Ian의 세계관 최종 전환은 만들지 않는다.
+
+C4 — 18/38 μs의 측정 범위.
+원문의 compute-to-actuator, physical threshold crossing, worst-case detection은 앞선 승인 endpoint와 충돌한다. D1의 두 timing 대화 모두 sampled input → drive command의 약 18 μs와 샘플 직후 추가 대기 거의 20 μs를 구분한다. 약 38 μs는 그 두 구간의 합산 척도다. 실제 전류·자기장 응답, 보이지 않는 열적 onset, 전체 관측·필터 경로 밖 지연, 주 권선 감쇠의 worst-case bound로 쓰지 않는다.
+
+C5 — cliff와 Test Twenty-Three의 회복.
+원문은 깊은 진입에서 회복하지 못한 시험을 말한 뒤 “Test Twenty-Three crossed it”라고 쓰고 회복을 보고한다. it이 되돌릴 수 없는 실패 경계를 뜻하는지, 전류분담/저항 상태 진입을 뜻하는지 불명확하다. D1은 비회복 시험 기록을 유지하고 Twenty-Three를 “entered a short resistive state”로 특정한다. 즉시 가역성을 잃는 동일 경계를 넘고도 돌아왔다는 새 물리법칙을 만들지 않는다. 어느 다른 시험이 정확히 얼마만큼 손상되었는지, 추가 시료가 몇 개인지 등 없는 로그를 채우지 않는다.
+
+C6 — protection의 공헌.
+원문은 자동 종료와 전류 감소로 회복하면서 “Protection didn't save it”라고 말한다. D1은 “Protection alone didn't save it”로 바꾼다. 보호 명령, 실제 전류 감소, 열 제거가 연결되는 사건을 보존하면서 명령만으로 열이 사라진다는 뜻도 피한다. 회복이 모든 CICC에 일반화되는 것은 아니다.
+
+C7 — Test Thirty-Six의 예측 성공.
+원문은 6% clipping 후 “Exactly as the reduced field predicted”라고 말하지만 해당 사전 예측 범위·불확실성·고정 시점은 제시하지 않는다. D1은 실행 감소와 함께 광학값이 작아지는 결과를 유지하고, 실행 상태를 사용한 비교와 원래 요청의 예측 통과를 구분한다. Fourteen의 실패한 동결 범위가 Mark II의 성과로 사후 통과되지 않도록 명시했다.
+
+C8 — 실제 local margin과 추정값.
+원문 스스로 M-hat를 true local critical-current margin과 구분한다. 그 차이를 강화했다. M_cs의 Ic와 I_transport는 같은 전기적 크기에서 비교해야 하며, 전류 합계의 여유가 개별 strand의 여유를 보장하지 않는다. Green/Amber/Red는 운전 상태 규칙이고, amber가 곧 실제 current sharing 발생이라는 뜻은 아니다.
+
+C9 — 첫 strain 입력·최종 인물 변화의 과장.
+원문의 “For the first time”와 마지막의 “Now he understood it as a definition”을 압축·대체했다. Ian은 이전부터 장치와 보호를 알고 있다. 이번에는 실행 전에 변형을 solver에 넣고, 원하는 파형과 다른 결과도 보존하는 행동으로 발전한다. 하드웨어가 생존 가능한 전체 상태를 이미 안다는 서술은 하지 않는다.
+
+C10 — 다음 실험의 관측량.
+원문의 마지막 “gravity itself ... let go”는 질문이지만, 다음 지원력 실험을 이미 원인까지 특정한 실험처럼 프레이밍할 위험이 있다. D1은 명목 2,000 kg 실린더를 정지 상태로 지지하는 데 필요한 힘을 다음 질문으로 둔다. 질량·중력 결합·반중력·관성 소거의 성공을 선행 선언하지 않는다.
+
+4. 실질 변경과 보존 기록
+
+4.1 장면 기능과 사건 순서 — 유지
+07:12 화이트보드 삭제/파일 보존 → 국소 전류분담과 목적/제약의 재정의 → CICC 후보 설계 → 공급 능력 확보와 4 m 시료 도착 → Test Fifteen부터 손실·회복 시험 → Twenty-Three의 보호된 회복 → 세 cable variant 비교 → 상태 의존적 제어/지연 endpoint/추정기 → Test Thirty 이후 Mark II → 3시간의 첫 통전/변형 보정 → Thirty-Three부터 광학 재현/진폭 제한/냉각조건 시험/부분 회복 → Test Forty의 제한적 성과 검토 → 이틀 뒤 텅스텐 반입/특성화 요구 → Ian의 경계 노트 → 다음 지지력 실험.
+원문의 핵심 전체 단계는 유지했다. 빈 시험번호를 채우기 위해 새로운 실험을 만들지 않았다. 모든 원문 의미 단위나 발화 수를 무삭제 보존했다는 뜻은 아니다.
+
+4.2 첫 장면의 분노와 archive
+Aris가 field map을 지우는 사건과 “Not metaphorically”, 좌표축, 다른 보드 세 개, Sarah가 알고 있던 상황을 유지한다. 디지털 archived solution은 남는다. 새 문장 “Yesterday he had retired the winding...”은 Ian이 장치 은퇴에는 동의했어도 자신의 최적해가 보드에서 물러나는 데 즉시 편안해지지는 않는다는 내면이다. 숨겨진 역사적 문장을 복원한 것이 아니다.
+
+Test Fourteen은 전체 평균이 아니라 국소 문제가 중요했다는 합의를 유지한다. “Not because protection system was slow”라는 전면 면책은 “It ran as designed. That wasn't enough to save the conductor”로 바꾼다. 더 빠른 다른 장치가 무엇을 바꿨을지 검증하지 않았으며 반사실적 결론을 만들지 않는다.
+
+4.3 열적 경계·설계 항목·관측성
+geometric response부터 actuator bandwidth까지 아홉 원문 항목과 뒤의 distributed quench observability를 그대로 독립 블록으로 보존했다. Sarah의 thermal/voltage/strain/acoustic 구분은 남기되 모든 센서를 한 속도로 다루지 않는다. “목표의 가중치를 바꾸면 안전 한계도 돈처럼 교환된다”는 해석을 막는 문장은 새 보완이다. 구체적 최적화 알고리즘·weight·안전계수를 새로 정하지 않았다.
+
+Ian이 기존 objective 아래에 계수 하나만 붙이는 대신 새 specification을 큰 화면에 올리고 Aris가 가까이 앉는 동작은 새로 작성했다. 실제 코드 최적해를 계산했다는 사건은 아니다.
+
+4.4 CICC·조달·개발시간
+같은 Nb3Sn 계열, twisted bundles, copper, steel conduit, helium 공간이라는 원문 구조를 유지했다. 기존 epoxy winding이 이번 pulse family에서 겪은 열 제거 문제를 CICC의 자동 해결로 쓰지 않는다. field quality, current distribution, coupling loss, joint, pressure drop, manufacturing variability를 새 설계의 부담으로 유지했다.
+
+Vance는 기존 cabling line의 qualification/maintenance gap을 구매한다. 다른 고객의 six-week delay와 slot 보존, eleven-day sample arrival은 그대로다. 11일이 새 full-length magnet 제작 완료 기간이라는 뜻이 아니다. Mark II는 Test Thirty 이후에 등장하며 정확한 경과 달력은 원문에 없다. 그것을 채우지 않는다.
+
+시료에서 손상 한계를 조사하는 것과 완성된 장치를 무방비로 파괴하는 것을 구분한다. Aris가 specimen designation을 가리키고 Ian이 optical layout을 닫는 동작은 새 보완이다. 기존 article을 은퇴시키고 새 시료에만 시험하는 연속성을 지킨다. 보호장치 우회·허용치 밖의 신규 실행 수치는 없다.
+
+4.5 시험 번호와 결과 — 원문 데이터 보존
+- Test Fifteen: 4 m 시료, 목표 이하 전류, baseline loss, inlet 안정, outlet 상승, pressure-drop model 비교, modulation loss, local voltage anomaly 없음.
+- Sixteen: modulation frequency 증가.
+- Seventeen: amplitude 증가.
+- Eighteen: helium mass-flow 변경.
+- Nineteen: 감소된 flow 조건에서 작은 current-sharing-compatible signature, pulse 종료 후 회복, 반복 onset 범위의 산포.
+- Twenty-Three: local voltage·뒤따르는 outlet response·자동 종료·transport current 감소·short resistive state·회복·destructive quench 없음.
+- Twenty-Eight까지: operating-margin estimator 사용 준비.
+- Test Thirty 이후: full-length Mark II.
+- Thirty-Three: 첫 full phase-control pulse의 136 ps propagation advance와 회복되는 outlet temperature, 분해 가능한 current-sharing/전압/구조 이상 없음.
+- Thirty-Four: 재현. 새 반복값 136.0 등은 만들지 않는다.
+- Thirty-Five: 다른 pulse orientation, optical sign 반전, thermal response는 거의 대칭.
+- Thirty-Six: duty cycle 증가 후 amber; modulation amplitude 6% 감소; optical response 감소.
+- Thirty-Seven: 시험된 flow envelope 내 냉각조건 변경, same request/different execution, optical 감소·flow 복원 후 response 복귀, quench/current-sharing signature 없음.
+- Thirty-Eight: local voltage에서 작은 resistive signature, auxiliary modulation 감소 후 회복; full abort/main dump 없음; 전체 transient는 milliseconds.
+- Test Forty 검토: 200 equivalent modulation cycles, damage none detected, intentional current-sharing excursions 3개, 별도로 incidental minor amber entries 2개, destructive quench 없음, full prototype 1개, 명시한 세 fault-condition 검사 결과.
+
+중간 모든 번호가 개별로 서술된 것은 아니다. 번호 하나와 pulse cycle 하나를 같은 단위로 세지 않는다. 전류분담 진입 3개와 amber 2개를 합쳐 실제 전류분담 5개로 기록하지 않는다. “equivalent” 환산 기준이나 시험별 분포는 원문에 제공되지 않았으므로 새로 정하지 않는다. 위 사건은 허구적 원문에서 승계한 결과이며 실제 수행한 공학 시험이 아니다.
+
+4.6 회복과 표면의 정의
+I_transport 분해식은 같은 단면의 transport 성분을 가리킨다. 모든 유도 순환전류·전류 경로가 둘뿐이라는 만능 회로 모델이 아니다. M_cs의 critical-current criterion, local/history/observability annotations를 유지하고 전류 범위를 비교하는 짧은 설명을 보완했다. positive margin을 영구 안전 보증으로 쓰지 않는다.
+
+원문의 실패하는 더 깊은 시험도 남긴다. Twenty-Three가 어떤 돌이킬 수 없는 cliff를 넘고도 살아났는지라는 애매함은 저항 상태 진입으로 한정했다. 회복 과정에서 전류를 줄이고 열을 빼는 역할은 삭제하지 않았다. 다른 조건·다른 시료·긴 케이블의 자동 회복까지 확장하지 않는다. “This four-meter sample recovered”와 one-current-density/one-orientation/one-spectrum의 반론을 유지했다.
+
+세 cable variants 중 middle 후보는 조건부 타협이다. 최저 coupling loss의 후보가 current redistribution/recovery에 불리하다는 원문 판단을 유지하며, 중간값이 항상 최적이라는 법칙으로 만들지 않는다. 외부 자료의 짧은 twist pitch 처방을 이번 Denver에 이식하지 않았다.
+
+4.7 요청·실행·분석과 시간
+기존 abort 권한에 더하여 state-dependent shaping을 도입한다. SUPERVISORY REQUEST / LOCAL PHASE CONTROL / LOCAL PROTECTION ENVELOPE의 세 표제는 그대로다. 기록은 requests, executed waveform, 관련 state를 구분한다. 기록을 완전한 관측이나 반복성 보증으로 과장하지 않는다.
+
+50 kHz는 유지되며 100 kHz는 Ian의 미채택 제안이다. 50 kHz에서 20 μs라는 산술만 확인했다. 18+거의20≈38 μs는 현재 bench 구간의 조건부 계산이지 whole-machine latency 검증이 아니다. 필터의 모든 지연을 새로 합산했거나 측정했다고 주장하지 않는다. 주 권선의 전류 감쇠와 fast auxiliary/RF/optical actuation은 계속 분리된다. 원문의 terajoules/megajoules 수사를 이번 장치의 정량 에너지량처럼 보이지 않도록 제거했다.
+
+4.8 M-hat와 표시 규칙
+수식의 hat·아래첨자·입력 순서를 보존했다. F의 함수형태, 훈련자료, 정확도, 누락 관측 보완 알고리즘은 제공되지 않았다. D1은 F를 새로 설계하지 않는다. M-hat를 실제 M_cs 또는 모든 장소의 Ic처럼 읽지 않는다. Green은 시험 범위 안의 적격 요청을 허용하는 규칙이지 어떤 진폭도 허용한다는 문구가 아니다. Amber는 미리 정한 운전 개입 상태로 전류분담의 확정 검출과 다르다.
+
+4.9 Mark II·8%·6%의 서로 다른 기준
+Mark II의 첫 energization 3시간, strain과 structural model의 차이, outward movement, auxiliary phase budget 8%의 보정 비용은 원문대로다. 8%를 energy·main current 감소로 바꾸지 않는다. 실제 굽힘을 코드에서 없앤 것이 아니라, 그 측정된 형상에 맞는 추가 actuator range를 지불하도록 썼다.
+
+Thirty-Six의 6%는 해당 request amplitude 대비 reduction으로 명시했다. 이는 새 명료화 선택이며, 8%와 더해 총 14%의 손실로 계산하지 않는다. 다른 기본량이다. 새 관측 진폭이나 clipped pulse의 숫자 예측을 만들지 않았으며, 광학값 감소와 실행된 파형의 비교를 유지했다.
+
+“Exactly as ... predicted”는 제거했다. 사전 고정/불확실성 정보가 없는 이상 exact prediction pass로 이름 붙이지 않는다. Fourteen의 실패한 동결 범위는 그 자체로 남는다. post-fit이나 더 잘 작동한 후속 장치가 과거 예측을 통과시키지 않는다.
+
+4.10 Thirty-Eight·Forty의 제한된 성과
+Thirty-Eight의 signature와 개입 후 transient가 해소되는 관측은 유지한다. 실제 strand마다 온도·전류를 모두 본 것처럼 서술하지 않는다. “Supported by controller reduction”은 그대로이며 전류 재분배·열 제거는 기록이 뒷받침하는 고장/회복 해석으로 쓴다.
+
+Forty의 200 cycles는 현재 시험 수준이다. 한 prototype으로 양산 반복성을 검증하지 않는다. one sensor dropout / one failed voltage channel / one simulated actuator fault의 시험 결과를 모든 고장 조합에 대한 안전 인증으로 확대하지 않는다. 이 검토에 외부 replication 결과는 제시되지 않았다는 문장을 새로 넣었다. 외부에서 실제로 무엇이 일어났는지 전지적으로 안다는 뜻이 아니다.
+
+six-month gate의 일부 목표에서 진전이 생겼지만 전체 gate를 닫지 않는다. 최종 pulse-cycle acceptance 정의, 외부 복제, 더 넓은 fault combinations, manufacturing repeatability, controlled cancellation 등은 각각 독립 증거가 필요하다. Vance의 다음 실험 질문은 행성 장비·무제한 예산·공식 science approval을 의미하지 않는다.
+
+4.11 텅스텐과 마지막 문장
+반입은 Test Forty 검토 이틀 뒤, nominal 2,000 kg이다. dense/high-purity/weak paramagnetic라는 원문 성질과 실제 block 특성화 필요성을 유지했다. susceptibility가 0이라거나 certificate가 실측 질량이라는 말은 없다. lead·depleted-uranium 반려 대화는 압축했으며 실제 물질 구매나 운송을 지시하지 않는다.
+
+전기적 시료 두 개가 evidence tray/탁자에 있다는 사건과 운전 중 Mark II의 helium flow를 구분했다. 잘라 놓인 시료 안에 냉각수가 실제로 흐른다는 문장을 만들지 않는다.
+
+노트의 첫 문장을 “The operating boundary is not simply where superconductivity ends”로 바꿨다. current-sharing onset의 정의, 운전 제어가 개입할 경계, destructive runaway 경계를 같다고 하지 않는다. “The executed solution is the intersection...”은 원문 Ian의 압축으로 보존하고, estimated limits를 덧붙이는 동작으로 완전한 생존 집합을 이미 알고 있다는 해석을 제한했다.
+
+마지막의 “The next question was heavier. Literally.”는 유지했다. 마지막 문장은 support-force 관측을 준비하는 새 문장이다. 이번에는 cylinder의 levitation·force reduction·gravity coupling·inertia change가 없다.
+
+4.12 문체와 새 문학적 보완
+반복적인 Yes/No/Good·시선 이동·동일 결론 재확인은 줄이고 반론으로 설계나 다음 행동이 달라지는 순간은 유지했다. Ian을 무지한 학생, Sarah를 모든 답을 아는 심판, Aris를 안전 격언만 하는 사람, Vance를 무제한 자금원으로 재작성하지 않았다.
+
+이번에 새로 쓴/구체화한 행동과 내면:
+- 장치 은퇴 다음 날, field map의 삭제에는 아직 불편한 Ian.
+- old objective와 새 specification을 분리하고 큰 화면을 내주는 동작.
+- CICC void를 확대하며 냉각 공간을 모델에서 공짜로 지울 수 없음을 보는 동작.
+- optical bay 대신 conductor fixture로 crate를 따라가는 Ian, 먼저 end connections를 확인하는 Aris.
+- 시료 designation과 protection settings를 구분하는 손짓.
+- 임시 운전선을 마지막 데이터에서 물리지만 얼마가 충분한지 아직 모르는 Ian.
+- 차기 winding 요구사항을 sample trace의 조건과 다른 페이지로 옮기는 행동.
+- loss와 recovery plot을 함께 두고 하나의 순위를 버리는 선택.
+- request와 execution을 함께 표시하도록 기록의 열을 늘리는 동작.
+- strain 보정에 소모되는 actuator range를 지우지 않는 Ian.
+- clipping의 흔적이 사라지지 않도록 실제 실행 파형을 광학 결과와 함께 내보내는 선택.
+- Vance가 manufacturing repeatability에 yes를 쓰지 않고 다음 질문으로 넘어가는 행동.
+- certificate의 한 숫자 대신 load path·온도·자기력 가능성을 보는 장면.
+- 마지막 shorthand 아래 estimated limits를 적고 실제 지지 구조를 보러 가는 Ian.
+
+이는 잃어버린 원문 문장을 복원한 것이 아니라 저자 편집의 새 문학적 보완이다. 별도 승인 전에는 D1 제안이다. 운영 파일·소스코드 변경이 실제로 실행됐다는 기술 보고가 아니다.
+
+5. 이번 D1에서 유지한 원문 핵심 문구
+
+다음 44개는 대상 원문과 D1을 대조한 핵심 문구다. 문구의 핵심 단어를 기준으로 하며, 발화의 마침표가 attribution 앞 쉼표가 된 경우나 곡선/직선 인용부호는 구분한다. 원문 전체 바이트 동일성이나 전역 Protected Asset 등록표 감사 결과가 아니다. 실제 DB Version 재사용 가능성은 향후 문맥·위치로 별도 판단한다.
+
+1. Aris erased Ian's field map
+2. Not metaphorically
+3. Those have useful things on them
+4. The thing that has to survive long enough to make one
+5. Design around it
+6. Thermal boundary first
+7. That reverses the problem
+8. This is ugly
+9. Rigid isn't the same as stable
+10. This is the next argument
+11. They kept their slot. We bought the maintenance gap
+12. This test is designed to damage it
+13. Current sharing isn't a switch. It's a surface
+14. This is becoming graffiti
+15. It's becoming a machine
+16. I have the easy side
+17. I need the cliff
+18. How far?
+19. This four-meter sample recovered
+20. You're learning to hate evidence
+21. The sample interval is not our only latency
+22. The part where reality takes time
+23. The main field isn't a microsecond actuator
+24. The first full-length prototype came after Test Thirty
+25. The first energization took three hours
+26. Aris called it Mark II
+27. Then analyze the executed geometry
+28. Your equation finally knows the cable exists
+29. Supported by controller reduction
+30. None detected
+31. One full prototype
+32. You've made light early enough
+33. You've made metal survive
+34. You've made the machine say no
+35. Do not call it antigravity
+36. Because I enjoy sleeping
+37. Four if it annoys me
+38. Protection does not create operating margin
+39. Cooling does not replace control
+40. Control does not replace conductor stability
+41. Field geometry cannot be specified independently of any of them
+42. The executed solution is the intersection of what the equation requests and what the hardware can survive
+43. The next question was heavier
+44. Literally
+
+세 수학 관계, 최적화 아홉 항목과 뒤의 관측성 항목, 세 제어 계층, 세 zone 행, 각 시험번호와 수치도 아래 검증 목록에서 별도로 확인한다. 변경한 마지막 문장, protection-alone 문장, operating-boundary 문장은 원문 그대로 보존한 목록에 포함하지 않는다.
+
+6. 후속 연속성·과학적 과제 — 다른 Scene은 수정하지 않음
+
+F1. 직전 Test Fourteen H02 실제 반영 결과는 이번 대화에서 미확인이다. 이번 편집 완료로 그 DB 상태를 완료 처리하지 않는다. 과거 성공 SQL은 재실행하지 않는다.
+F2. Test Forty-Two는 동일 Chapter의 Scene 3이다. 다음은 새 Chapter 4나 Test Forty-One이라는 별도 Scene이 아니다. 원문 도입에 있는 Test Forty-One은 cradle test의 번호다.
+F3. 이번 nominal 2,000 kg과 다음 measured 1999.6 kg을 구분한다. 다음 도입의 g≈9.806 m/s²는 source site-survey 값이며 이번에 실제 Denver 지구물리 값을 확인한 것이 아니다.
+F4. 다음 원문 p615의 nominal/static 산술: 1999.6×9.806≈19608.08 N. 같은 도입에는 primary 19.606 kN와 safety-chain 합계 0.038 kN가 함께 있어 단순합이 19.644 kN다. 동일 질량만의 병렬 지지력으로 보면 약 35.92 N 차이가 있다. tare·yoke·preload·기준점·독립 하중 경로를 원문 전체와 대조해야 하며, 이번에는 그 차이를 설명하는 숨은 보정값을 만들지 않는다. 불가능하다고 단정하거나 현 Scene의 mass 값을 조정해 해결하지 않는다.
+F5. 다음 도입의 최초 cradle 간격 30 cm와 이후 20 cm/“Not six”의 관계도 시간·배치 변경과 대조해야 한다. 이번 Scene에는 그 간격을 선행 삽입하지 않았다.
+F6. 다음 magnetic-force approximation, 분포 적분, corrected/raw load, 작중 11 N upper bound, uncertainty inflation과 총 지지력을 구분해야 한다. 단순히 tungsten이 weakly paramagnetic라는 이유만으로 모든 보통 힘이 무시된다고 하지 않는다. current-state-dependent field가 2톤의 도체에 미치는 추가 coupling은 새 load case다.
+F7. 본 Scene의 200 equivalent cycles·세 excursion·두 amber·세 fault-condition 검사는 범위가 제한된다. 다음 “validated hardware”가 새로운 mass-loaded arrangement의 검증을 자동 대체해서는 안 된다. cycle 환산식·제외 조건·독립 수명 검증이 원문에 없으므로 이번에 완료하지 않았다.
+F8. 136 ps는 Mark II의 이번 optical result이며, 앞 장치의 약60 ps나 Fourteen의 141 ps와 같은 조건의 성능 순위가 아니다. prior forecast 실패는 보존한다. 출력 증가·클리핑·부호 규약을 다음 force 관측량과 그대로 합치지 않는다.
+F9. 외부 replication은 이전에 추진됐으나 이번 원문에는 외부 결과가 없다. 이 검토에 보고되지 않았다는 상태를 유지한다. 전체 six-month gate, 양산 반복성, planet-scale control은 미확립이다.
+F10. current-sharing onset, resistive excursion, estimator amber, unrecoverable runaway, abort, main dump를 후속 장면에서도 별개로 취급한다. No detected damage는 absolute zero damage가 아니다. 센서 signature는 모든 내부 state의 직접 관측이 아니다.
+F11. 18 μs와 약38 μs는 명령 endpoint를 유지한다. 다음 mass experiment의 운동·기계적 사고·관성 현상에 그 숫자를 안전한 전체 정지시간으로 사용하지 않는다. actuator saturation과 response delay는 계속 별도다.
+F12. Ian은 원인 설명을 완료하지 않은 채 작동 가능한 제어를 원한다. state-dependent clipping의 수용은 물리적 결정론의 최종 포기가 아니다. 원래의 진실/제어 갈등을 조기 종결하지 않는다.
+
+7. 제한적으로 확인한 외부 기술 자료와 확인 한계
+
+확인 기준일: 2026-09-12. 다음은 일반적인 기술 구분을 확인하기 위한 1차 출처다. 소설 속 시료·시간·광학값·고장·회복을 실제로 검증하지 않는다. 사용자 원문을 외부 교과서로 교체하지 않았으며, 관련 실질 변경은 제3–4절에 표시했다. 영어 소설 본문에는 외부 인용을 넣지 않았다.
+
+R1. ITER Organization, Robustness of ITER's solenoid conductor confirmed, 1 February 2013.
+https://www.iter.org/robustness-iters-solenoid-conductor-confirmed-0
+공식 본문을 확인했다. superconducting/copper cable, conduit, forced helium flow 및 실제 반복 하중 성능의 설계 의존성을 참고했다. ITER의 strand 수·자기장·cycle 수·short twist pitch 처방이나 업체 qualification 성과를 Denver의 값으로 가져오지 않았다. 이번 three-variant의 중간안이 ITER의 특정 최적안이라는 뜻이 아니다.
+
+R2. CERN Courier, Safeguarding the superconducting magnets.
+https://cern-courier.web.cern.ch/a/safeguarding-the-superconducting-magnets/
+CERN의 보호 시스템 설명 본문을 확인했다. 검출, 보호 명령, 전류 추출·감쇠, 국소 발열·손상의 구분을 참고했다. LHC의 실제 L/R·전류·에너지·quench 방식이나 방전시간을 새 장치에 적용하지 않았다. 이 자료로 Thirty-Eight의 milliseconds 또는 18 μs를 검증하지 않았다.
+
+R3. Jens Sorensen, Analog Devices, Sigma Delta Conversion Used for Motor Control.
+https://www.analog.com/en/resources/technical-articles/sigma-delta-conversion-used-for-motor-control.html
+기술 본문의 sampling, filtering, decimation 및 control timing 설명을 확인했다. sample rate와 필터/처리 지연이 같은 수치가 아니라는 일반 구분만 참고했다. 소설 장치의 ADC가 이 제조사 제품이거나 sigma-delta 구조라고 새로 정하지 않았다. 원문에 없는 필터 지연과 group delay 값을 삽입하지 않았다.
+
+R4. Analysis of non-uniform current distribution effects in multistage cable-in-conduit conductors, Cryogenics, publisher record.
+https://www.sciencedirect.com/science/article/abs/pii/S0011227599000612
+검색에 반환된 출판사 본문의 current redistribution·transverse resistance·stability 관련 발췌와 결론 부분을 참고했다. 직접 open은 HTTP 429로 실패했다. 논문 전체를 읽거나 수식·도표를 검증했다고 기록하지 않는다. 일부 조건에서 분포와 재분배가 안정성에 영향을 준다는 제한된 보조 참고이며, source scene의 4 m 회복이나 모든 fast transient의 검증 근거가 아니다.
+
+R5. Change of interstrand contact resistance and coupling loss in various prototype ITER NbTi conductors with transverse loading in the Twente Cryogenic Cable Press up to 40,000 cycles, publisher record.
+https://www.sciencedirect.com/science/article/abs/pii/S0011227504000359
+검색에서 노출된 실험 결론의 발췌만 참고했다. 직접 open은 HTTP 403으로 실패했다. 전체 데이터·도표는 미확인이다. 대상이 NbTi인 실제 연구를 Denver Nb3Sn 시료의 정량 성능으로 옮기지 않았다. contact resistance/coupling loss가 이력과 무관한 상수가 아니라는 제한적 보조 참고다.
+
+제공되지 않은 자료: 실제 시료 lot·Ic criterion 수치·개별 strand 분포·coolant flow/pressure 값·열전달 모델·추정기 함수/실행 코드·sensor bandwidth/placement map·timestamped acquisition log·동결된 Thirty-Six 예측·고장시험 상세범위·equivalent cycle 환산·외부 replication 결과·양산 lot·납기 계약. 이를 이번 새 사실이나 검증 완료로 채우지 않았다. R4/R5의 접근 제한은 R1–R3와 원고의 직접 독해를 하지 못했다는 뜻은 아니다.
+
+8. D1 영문 본문 검증값
+
+인코딩: UTF-8, BOM 없음
+개행: LF, CR 없음
+블록 구분: LF LF
+본문 끝: LF 1개
+전체 콘텐츠 블록: 230
+산문·대화·목록·표시 블록: 227
+독립 수식: 3
+수식 블록 전체 제외 단어 수: 3,163
+수식·$$ 구분자 포함 전체 공백 토큰: 3,183
+본문 크기: 21,404 bytes
+본문 SHA-256: 759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77
+원문 독해 비교값: 3,782단어 — 동일한 세 수식 블록 전체 제외
+감축: 619단어 / 16.37%
+
+이 값은 PDF 독해 전사본 대비 편집 통계다. DB 현행 단어 수·현행 포함 매핑·새 Version 생성 수·Snapshot 감소량을 뜻하지 않는다. 230개 승인 후보 블록이 있다고 신규 Version 230개를 만들라는 지시가 아니다. UI Chapter counter나 저장 Version의 word_count는 수식 처리/범위/역사적 집계 방식이 다를 수 있다.
+
+독립 수식 1-based 위치와 원문:
+022 |
+$$
+I_{\mathrm{transport}} = I_{\mathrm{sc}} + I_{\mathrm{Cu}}
+$$
+
+086 |
+$$
+M_{\mathrm{cs}} = I_c(B,T,\varepsilon) - I_{\mathrm{transport}}
+$$
+
+137 |
+$$
+\widehat{M}(t) = F(I,B,V_{\mathrm{section}},T_{\mathrm{in}},T_{\mathrm{out}},\Delta P,\varepsilon,\mathrm{history})
+$$
+
+대문자 독립 표제 4개:
+119 | SUPERVISORY REQUEST
+120 | LOCAL PHASE CONTROL
+121 | LOCAL PROTECTION ENVELOPE
+215 | CURRENT-SHARING BOUNDARY
+
+Green/Amber/Red 상태 행 3개 — 모두 대문자로만 된 표제는 아님:
+141 | GREEN — full requested modulation permitted
+142 | AMBER — modulation envelope reduced
+143 | RED — auxiliary abort / main protection transition
+
+추가 독립 표시: 원래 아홉 설계 항목 + 뒤의 observability 한 항목, current-sharing margin = local, not average, local / history-dependent / observable with delay. 상태 행의 대시·슬래시·대소문자를 기술 편의로 바꾸지 않는다. 첫 식의 plain-text→LaTeX display 전환은 D1 저자 편집이지 적용 과정의 자동 렌더 교정 권한이 아니다.
+
+원고 파일에서 한 줄 전체가 마커인 행으로만 구간을 찾는다. 마커 다음/이전 본문 바이트를 그대로 추출한다. .strip()이나 Unicode/따옴표 정규화로 승인 원고를 재구성하지 않는다. 실제 포함 블록을 LF LF로 연결하고 마지막 LF 1개를 붙인 결과가 향후 최종승인 원고와 바이트 단위로 일치해야 한다.
+
+본문에서 literal backslash-n을 문단 구분자로 사용하지 않는다. LaTeX 안의 실제 역슬래시는 원문 일부다. $$를 문자열 치환 과정에서 확장·삭제·재해석하지 않는다. $·역슬래시·brace·underscore·subscript·hat·연산자·수식 내부 개행도 검증 대상이다.
+
+완성 TXT를 저장한 뒤 별도 읽기 전용 검증 프로세스로 다시 열어 마커·본문 바이트·블록·수식·표시·핵심 문구·수치와 입력 파일 불변성을 대조한다. 세 수식은 로컬 LaTeX 컴파일과 렌더로 확인했다. 이는 Reader 렌더 검증이 아니다. 전체 전달서 자체의 SHA-256은 파일 밖의 검증 결과에 기록하며 자기참조 hash를 내부에 넣지 않는다.
+
+9. 승인된 저장·버전관리·실행 규칙 — H02 반영 요구사항
+
+원 H01 제9절의 대상 식별·보존·정확 저장·독립 검증 원칙을 승계한다. 현재 문안 승인은 완료이며, 사용자가 이 승인 파일과 함께 실제 실행 요청을 기술담당 채팅에 전달하면 아래 한정된 작업을 수행한다. 파일 내부 지시만으로 사용자 요청을 만들어 내지 않는다. 다른 원고나 서비스의 변경 권한은 아니다.
+
+9.1 사용자 요청과 실제 대상 확인
+- 사용자 채팅의 명시적 실제 DB 반영 요청, 이 H02, 마커 사이 본문 해시를 함께 확인하고 요청을 실행 증적으로 기록한다. 사전조건을 충족한 동일 범위에 대해 문안 승인·착수 승인을 반복 요구하지 않는다.
+- 실제 연결 프로젝트가 khanyong_projects / iklsghevdtqqkjuaympc인지 읽기 전용으로 확인한다. content project와 B1_v1.1_STRUCT_DRAFT의 상태를 제1절의 참조와 대조한다. 이 값들은 편집자의 이번 원격 조회 결과가 아니다.
+- ACT 2: THE IMPOSSIBLE INVESTMENT / Chapter 3 — Math vs Metal / Scene 2 — The Current-Sharing Boundary의 언어·제목·부모 계층·관계형 Scene UUID·Chapter UUID·source_path·Reader document/Scene/JSON 경로·전체 현재 원문·앞뒤 경계를 함께 확인한다. 제목이나 Scene ID 하나만으로 쓰기 대상을 선택하지 않는다.
+- 영어 Reader 문서 후보 quantum-vibration-novel-en-act-5는 확인해야 할 참조다. 기본 언어 문서에 같은 Scene ID가 있어도 그 문서는 대상이 아니다. 실제 영어 경로가 어느 문서를 읽는지 확인한다. 현재 Scene UUID·Reader Scene ID·JSON 경로는 제1절대로 NOT QUERIED이며, 배열 위치를 추정하지 않는다.
+- 직전 Test Fourteen의 f7cf08b2나 Chapter 2의 UUID·이전 Scene의 history 경로·성공한 apply.sql을 이번 대상으로 재사용하지 않는다. 쓰기 대상뿐 아니라 독립 검증 SQL의 publicationHistory와 계산상 이전본 대체 경로도 이번 실제 Scene인지 확인한다.
+- 관계형 작업본과 Reader의 실제 preimage를 각각 현행 저장 구조대로 재구성해 전체 해시·bytes·블록·토큰·재구성 방법을 기록한다. PDF 해시·독해 비교값 3,782단어·815개 추출 box를 DB 사전조건으로 사용하지 않는다.
+- 승인 후의 별도 개정·설명되지 않는 원문 차이·대상 불일치·보존 불가·권한 문제를 만나면 해당 단계에서 멈추고 차이와 실제 쓰기 여부를 보고한다. Canon 차이를 자동 find/replace하지 않으며, 이번 승인보다 최신인 별도 개정을 덮어쓰지 않는다. 제목 오류와 display bug는 별도 보고하고 payload에 섞지 않는다.
+- 직전 Test Fourteen의 실제 반영 결과는 이 파일 발행 단계에서 미확인이다. 앞뒤 경계의 현재 상태를 기술담당이 조회하되, 해당 Scene을 이번 승인으로 재반영하지 않는다. 설명되지 않는 연속성 또는 최신본 차이는 보고한다.
+- 동일한 승인 본문이 작업본과 Reader 양쪽에 이미 정확히 반영되어 있으면 신규 Version·lineage·checkpoint·publication 없이 독립 재조회·화면 확인·결과보고만 한다. 한쪽 반영이나 부분 상태는 구분하여 보고하며 임의 복원·중복 실행하지 않는다.
+
+9.2 기존본 보존과 문맥 연결
+- 변경 전 작업본 매핑과 Reader Scene 전체 JSON을 각각 실제 preimage 그대로 보존한다. 현행 보존 절차의 audit checkpoint 및 대상 Reader의 이전 전체 Scene 보존을 허용하며 실제 범위와 ID를 기록한다. 매핑 checkpoint를 전체 DB·시스템·scene_matrices 백업이라고 부르지 않는다.
+- 원 Version·lineage·잠긴 Snapshot·기존 publicationHistory 항목을 소급 수정·삭제하거나 잠금을 풀지 않는다. 새 audit 보존본의 잠금과 현행 Scene/작업 Snapshot의 자동 잠금을 구분한다. 현행 Scene과 작업본은 자동 잠그지 않는다.
+- 현재 작업본의 draft·canonical/current-release/primary-working 지정, Act·Chapter·Scene 제목·소속·순서 및 대상 밖 본문을 유지한다. 새 보존본에 canonical·current-release·primary-working 지위를 부여하지 않는다.
+- 승인 본문의 230개 콘텐츠 블록 순서를 그대로 따른다. 세 수식은 각 display 전체가 하나의 블록이다. 기술 편의를 위해 문단을 나누거나 합치고 수식을 일반 문장으로 바꾸지 않는다.
+- 정확히 일치하는 기존 Version은 동일 문맥·위치에서 재사용한다. No, Exactly, None detected, How far 등 짧은 발화가 같다는 이유만으로 다른 대화 위치의 Unit을 재사용하지 않는다. 시험번호·상태 행·수식·목록도 실제 문맥을 확인한다.
+- 변경된 블록에만 필요한 새 Version을 만들고 모든 Unit·부모·계보 연결은 대상 Scene 안에 한정한다. 230개 블록을 새 Version 230개 생성 지시로 해석하지 않는다. rewrite/merge가 직접 문학적 유래가 아니라 저장 위치의 대체 기록이면 그 성격을 명시한다.
+- 제외 매핑은 역사적 Version을 삭제하지 않고 현행 구조에 맞게 보존한다. 초기 후보 산출기의 결과를 문맥 검토를 마친 확정 계획과 혼동하지 않는다. 예상하지 못한 신규 Unit·구조 예외는 이유와 실제 영향 범위를 보고하고 스키마 변경으로 우회하지 않는다.
+- 저장 권한 부족을 RLS·role·credential 변경으로 해결하지 않는다. 기존 자료의 보존이나 정상 저장을 확보할 수 없으면 실제 커밋 전에 차단 사유를 보고한다.
+
+9.3 payload·적용 시험·원자적 반영
+- 실제 변경이 필요한 경우에만 이번 대상의 사전조건·짧고 제한된 잠금·timeout·원자성·보존·사후 검증을 준비한다. 이 H02에는 실행 SQL이 없다. 과거 성공 SQL은 증적이지 재실행용 템플릿이 아니다.
+- 현재 쓰기 대상의 trigger·함수·제약·권한과 외부 부수효과를 확인한다. ROLLBACK이 외부 호출·메시지 등까지 되돌린다고 가정하지 않는다. 승인 범위를 벗어난 부수효과가 있으면 중단하고 보고한다.
+- 승인 본문 → 추출 파일 → 확정 계획 → SQL 또는 정상 저장 경로의 실제 payload → 저장 블록을 바이트·순서·수식·특수문자 수준에서 대조한다. 달러·백슬래시·brace·underscore·hat·대시·따옴표·실제 LF가 escape나 템플릿 확장으로 변하지 않는지 로컬 검사한다. 본문을 고쳐 검증을 통과시키지 않는다.
+- 안전성이 확인된 제한적 ROLLBACK 적용 시험을 수행하고, 종료 후 별도 읽기에서 미반영·사전 상태 유지를 확인한다. 시험 중 생성됐다가 롤백된 임시 ID를 실제 보존 ID로 기록하지 않는다. 안전한 시험을 확보하지 못하면 그 제한을 보고한다.
+- 검증한 동일 payload·사전조건으로 B1_v1.1_STRUCT_DRAFT와 localhost가 실제로 사용하는 기존 영어 Reader의 해당 Scene을 같은 트랜잭션 범위에서 갱신한다. 시험 후 사전조건이 달라졌으면 재확인 없이 COMMIT하지 않는다.
+- 로컬 파일 복사나 한쪽 저장만으로 사이트 반영 완료라고 보고하지 않는다. 시험 오류·COMMIT 오류·독립 읽기 오류·화면 도구 오류를 구분하고 실제 쓰기 여부를 기록한다.
+- 부수 범위는 해당 Scene의 정상 publication metadata·실제 Version 연결·승인된 preimage 보존·현행 정의에 따른 작업 Snapshot word_count/manifest 갱신에 한정한다. 기존 release·canonical·primary-working 지정은 변경하지 않는다.
+- word_count·manifest의 수식 처리·null-Version·정렬·집계 범위를 기록한다. Scene 공백 토큰 감소와 Snapshot 저장 단어수 감소가 다르면 실제 증적으로 설명하며, 숫자를 맞추려고 본문·원 Version을 수정하지 않는다.
+- Gateway·P0·Recovery·Exact Import·migration/repair·DB 스키마·권한·인증정보·앱 코드·Git·배포·Notion 변경은 이 반영의 권한이 아니다.
+
+9.4 마커 추출·독립 재조회·전체 동일성
+- 한 줄 전체가 BEGIN MANUSCRIPT인 유일한 행의 LF 바로 다음부터 END MANUSCRIPT인 유일한 행 직전까지 바이트로 추출한다. 마커·제목·해설·통계·승인문은 제외하고 본문 끝 LF 1개를 보존한다.
+- .strip(), trim, Unicode 정규화, quote/dash 치환, LaTeX 재작성, 문자형 backslash-n 문단 구분자 삽입을 하지 않는다. 경계 분석을 본문 정규화에 사용하지 않는다.
+- 커밋 후 별도의 읽기 전용 재조회에서 작업본과 Reader의 실제 포함 블록을 순서대로 LF LF로 연결하고 끝 LF 1개를 붙여, 승인 본문 전체와 바이트 단위로 대조한다. 첫·마지막 문장 확인만으로 전체 동일성 검사를 대신하지 않는다.
+- 실제 Version ID·Reader 연결·base_version_id·순서 있는 부모·relation_type·포함/제외 매핑·기존 Version·보존본을 확정 계획 및 실제 preimage와 대조한다. 대상 밖 본문·매핑·metadata는 명시된 검사 범위에서 확인한다. 미수행 전역 lineage·모든 잠긴 Snapshot 전수감사를 PASS로 확대하지 않는다.
+- 검증 SQL의 history 경로가 이전 Scene을 참조하지 않는지 확인한다. 읽기 오류는 실제 쓰기 오류와 분리하고, 수정 후 유효 재조회 시각·결과·쓰기 유무를 기록한다. 계산상 대상 Scene을 이전 JSON으로 대체해 문서 해시를 비교하는 것은 검증 계산이지 실제 복원이 아니다.
+- 집계는 현행 정의로 독립 재계산하고 범위·사전·사후 값을 보고한다. 트랜잭션 시작 시각을 정확한 커밋 완료 시각으로 부르지 않는다.
+
+승인 본문 대조 기준:
+전체 230블록 / 산문·대화·목록·표시 227블록 / 독립 수식 3개
+독립 수식 블록 전체 제외 3,163단어 / 수식과 $$ 포함 전체 공백 토큰 3,183개
+영문 본문 21,404 bytes
+본문 SHA-256: 759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77
+독립 수식 display: 022·086·137번 — 각 display의 내부 LF와 $$를 포함한 전체가 한 블록
+대문자 독립 표제: 119·120·121·215번
+Green/Amber/Red 상태 행: 141·142·143번 — 대문자 독립 표제 4개와 별도
+설계 항목: 원래 아홉 항목과 뒤의 distributed quench observability 한 항목
+각 수식·표제·상태 행의 정확한 바이트는 제8절과 본문을 따른다. 전류 분해식의 sc/Cu, M_cs의 critical-current 인자, M-hat의 모자기호·입력 순서·in/out·Delta P·history를 그대로 보존한다.
+
+위 부분 검사는 전체 바이트 대조를 보완할 뿐 대체하지 않는다. 승인 본문 전체와 실제 Version/Reader 연결이 함께 확인되어야 한다.
+
+9.5 localhost 기술 확인과 사용자 최종 정독
+- 사용자 실행 요청에 따라 실제 DB 반영 → 커밋 후 독립 재조회 → 기존 로그인 localhost 기술 표시 확인 → 사용자 최종 정독 순서로 수행한다. 최종 정독은 반영 이후 단계이며 동일 범위의 착수 승인을 반복 요구하는 근거가 아니다.
+- 기존 로그인 영어 Reader를 새로고침하고 ACT 2 / Chapter 3 — Math vs Metal / Scene 2 — The Current-Sharing Boundary의 제목·소속·본문을 확인한다. 쿠키·인증정보 복사·신규 토큰·우회 로그인·접근권한 확대를 하지 않는다.
+- 직전 Test Fourteen의 실제 결말과 이번 Aris erased Ian's field map. / Not metaphorically. / 07:12 도입부 경계를 확인한다. 직전 승인 기준의 The conductor had not.이 현재 DB에도 반영됐는지는 별도 실제 조회로 판단한다. 차이가 있다고 이번 승인으로 직전 장면을 수정하지 않는다.
+- 독립 수식 22·86·137번의 렌더링, raw $$ 미노출, 아래첨자·hat·인자 순서·연산자·수식 문단 간격을 확인한다. 로컬 LaTeX 성공이나 DB 바이트 일치가 실제 Reader 수식 표시 검수를 대신하지 않는다. 렌더 문제를 본문이나 앱 코드의 임의 수정으로 해결하지 않는다.
+- 원래 아홉 설계 항목과 열 번째 관측성, 세 제어 표제, 세 상태 행, current-sharing margin = local, not average 및 local/history-dependent/observable with delay 표시를 확인한다.
+- 4 m 시료와 11일 반입, Fifteen 이후의 시험 순서, Twenty-Three의 회복, Twenty-Eight의 추정기, Thirty 이후 Mark II, 3시간의 첫 통전, 136 ps, 8% phase budget과 6% request-amplitude reduction, Thirty-Seven/Thirty-Eight의 서로 다른 사건을 확인한다. 시료 회복과 추정기의 amber를 동일 상태로 합치지 않는다.
+- Test Forty의 200 equivalent cycles·세 excursion·별도의 두 amber·one full prototype·명시된 fault tests, 미완료된 전체 gate, nominal 2,000 kg 반입과 특성화 요구를 확인한다.
+- CURRENT-SHARING BOUNDARY 노트와 estimated limits, 마지막 The next question was heavier. / Literally. / First, they would measure what it took to hold the cylinder still.을 확인한다. 다음 Test Forty-Two의 실제 제목·시작 경계도 대조하되 이번 payload에 포함하지 않는다. 역사적 다음 첫 문장은 The tungsten cylinder weighed 19.61 kilonewtons.이며 최신 DB 차이는 별도 보고한다.
+- 전달 마커·승인문·해설·문자형 문단 구분자가 본문에 노출되지 않는지 확인한다. Chapter counter·Version 배지를 본문 동일성이나 사용자 수용의 증거로 대신하지 않는다.
+- 기존 캡처·로그인·브라우저 제어 상태를 먼저 확인한다. 큰 Reader 전체를 무조건 장시간 캡처하거나 진행 중인 사용자 캡처를 임의 중단하지 않는다. 과거 도구 오류가 현재도 지속된다고 추정하지 않는다.
+- 화면 도구 문제만 있으면 DB 결과와 분리하여 확인 항목·미확인 항목·구체적 사유를 PARTIAL로 보고한다. 정확히 저장된 원고를 자동 복원·중복 적용하지 않는다. 실제 완료된 사용자 수용 이력은 동일 본문 재확인으로 대기로 되돌리지 않는다.
+- 정상 기술 상태는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”다. 사용자 최종 정독 완료는 실제 사용자 확인으로만 기록한다. 공유 원격 Reader 갱신을 localhost 전용 저장이라고 부르지 않으며 외부 로그인/비로그인·API·cache는 실제 확인한 경우에만 검증 완료로 기록한다.
+
+9.6 최종 수행작업 결과보고서 — 필수 산출물
+기술담당은 실제 수행·검증 결과 또는 구체적인 차단 사유를 보고한다. 문안 ID A2-CH3-SC2-RESTART-D1, HANDOFF_H02, Scene 제목 The Current-Sharing Boundary를 정확히 기재한다. 보고를 새 원고 편집안이나 동일 착수 여부 질문으로 대체하지 않는다.
+
+A. 최종 상태·수행 유형
+실제 신규 반영 / 기존 동일 본문 읽기 전용 재확인 / 부분 상태 발견 / 차단을 구분한다. 작업본·기존 영어 Reader DB·독립 재조회·localhost 기술 확인·사용자 최종 정독을 각각 표시한다. 미확인·미수행·실패·차단을 하나의 상태로 합치지 않는다.
+
+B. 사용자 요청·승인 파일·실제 대상
+사용자가 기술담당 채팅에 전달한 실행 지시, 실제 사용한 H02의 전체 파일 해시와 본문 해시, Supabase/content project/Snapshot/Act/Chapter/Scene 식별자, 영어 Reader document/Scene/JSON 경로, 언어·부모·제목·전체 현재 원문·앞뒤 대조 결과를 기록한다. 제1절 참조값을 이번 조회값으로 위장하지 않는다. 같은 Scene ID를 가진 기본 언어 문서는 변경 대상에서 제외한다.
+
+C. 사전 상태·실행·보존
+사전 조회·제한적 시험·시험 후 독립 미반영 확인·실제 COMMIT·최종 유효 독립 재조회·화면 확인의 실제 시각과 시간대를 기록한다. 각 preimage의 hash·bytes·블록·토큰·재구성 방법과 보존본 실제 ID·범위를 기재한다. 시험 임시 ID를 실제 보존 ID로 쓰지 않고 매핑 checkpoint를 전체 시스템 백업으로 과장하지 않는다.
+
+D. 저장 변화·전체 동일성
+포함/제외 매핑, 재사용/신규 Version, 신규 Unit, lineage, checkpoint, Reader 보존 항목의 실제 수를 보고한다. 230블록·수식 3개·21,404 bytes·수식 제외 3,163단어·전체 토큰 3,183개와 양쪽 전체 바이트/SHA-256, Version/Reader 연결을 대조한다. 문구·문맥이 다른 짧은 발화의 재사용 검토를 기록하고 낮은 유사성의 위치 대체를 직접 문학적 유래로 주장하지 않는다. 읽기 전용 재확인은 실제 쓰기 없음·중복 생성 여부를 실제 결과로 보고한다.
+
+E. 집계·대상 밖·화면 한계
+word_count/manifest의 null-Version·정렬·수식·집계 범위와 사전/사후 값을 기록한다. Scene 재구성 토큰 변화와 저장 aggregate 변화가 다르면 증적에서 이유를 설명하고 원고를 수정하지 않는다. 기존 Version·잠긴 자료·대상 밖 본문/매핑/metadata 검사 범위를 특정한다. 미수행 전역 감사를 PASS로 확대하지 않으며, 제9.5절 화면 항목은 실제 관찰한 것과 미확인 항목을 나눈다.
+
+F. 오류·차단·최종 판정
+읽기 쿼리 오류와 실제 COMMIT 오류를 분리한다. 수정한 조회가 있으면 최초 오류·쓰기 유무·최종 유효 재조회 시각을 적는다. 차단 단계·현재 저장 상태·보존 여부·필요 조건을 구체적으로 보고한다. 양쪽 DB 전체 동일성이 확인됐으나 UI가 제한되면 DB 성공과 UI PARTIAL을 구분하며 자동 복원·중복 적용하지 않는다. 사용자 수용은 실제 사용자 확인으로만 완료 처리한다.
+
+G. 증적과 재실행 금지
+사용자 요청·H02 보존 사본·승인 본문·사전 조회·대상 식별·확정 매핑 계획·문맥 검토·시험·실제 커밋·독립 재조회·로컬 검증·UI 확인과 한계를 구분해 증적으로 남긴다. 실제 생성·확인한 파일만 열거한다. 상대경로 링크만 제시한 파일은 다른 대화에서도 실제 접근 가능한 파일과 같지 않다. 성공한 apply.sql은 실행 증적이며 재실행하지 않는다. 편집자가 DB나 화면을 직접 재조회하지 않았다면 독립 원격 감사로 보고하지 않는다.
+
+9.7 명시적 제외
+기술담당의 원고 편집, 제목·다른 Scene·소속·순서 변경, 기존 Version·lineage·잠긴 이력 변경, 현재 release·canonical·primary-working 지정 변경, 현행 Scene·작업본 자동 잠금, 전역 복구·과거 apply.sql 재실행·Gateway·P0·Recovery·Exact Import·migration/repair·스키마·ACL·RLS·role·credential·앱 코드·Git commit/push/merge·배포·공개 권한 확대·Notion·n8n·다른 서비스 변경은 승인 범위에 포함되지 않는다. 새 audit 보존본 잠금·대상의 정상 publication·이전본 보존·현행 집계 갱신만 제9.2–9.3절의 한정된 부수 범위로 허용한다.
+
+10. 최종 승인 및 사용자 전달용 실행 문구
+
+[최종 승인문 — 현재 문안 승인 완료]
+「The Current-Sharing Boundary」의 A2-CH3-SC2-RESTART-D1 전체 영문을 내용 변경 없이 최종 승인한다. 이 H02의 대상 대조·사전조건·기존본 보존·저장·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 영어 Reader의 ACT 2 / Chapter 3 — Math vs Metal / Scene 2 — The Current-Sharing Boundary에 실제 반영하는 범위를 승인한다. 문안 승인, 사용자의 실행 요청 전달, 실제 DB 반영, 독립 재조회, 기술 화면 확인, 사용자 최종 수용은 각각 별도 상태로 기록한다.
+
+[사용자가 H02와 함께 기술담당 채팅에 직접 전달할 실행 메시지]
+요청하는 작업은 실제 DB 반영입니다. 파일 검증이나 내용 검토만을 요청하는 것이 아닙니다.
+
+사용자인 제가 「The Current-Sharing Boundary」의 A2-CH3-SC2-RESTART-D1 전체 영문을 최종 승인하고, 첨부한 A2-CH3-SC2-RESTART-D1_APPROVED_COPY_ALL.txt의 APPROVED H02에 따라 지금 실제 DB 반영을 수행하도록 명시적으로 지시합니다. 이 채팅 메시지를 사용자 승인 및 실행 요청으로 기록하고, H02의 대상 대조·사전조건·기존본 보존·저장·검증 규칙을 이번 작업의 요구사항으로 채택하십시오.
+
+대상은 The Resonance of Space: Architects of Spacetime — English / Book I, ACT 2: THE IMPOSSIBLE INVESTMENT / Chapter 3 — Math vs Metal / Scene 2 — The Current-Sharing Boundary입니다. H02의 독립 마커 사이 영문 전체만 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 실제로 사용하는 기존 영어 Reader 원격 DB의 해당 Scene에 변경 없이 같은 트랜잭션으로 반영하십시오. 승인문·마커·제목·편집 해설은 본문에 넣지 마십시오.
+
+승인 기준은 전체 230블록·독립 수식 3개·21,404 bytes이며, 본문 SHA-256은 759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77입니다. 영문·수식·수치·따옴표·대시·공백·문단 경계를 변경하지 마십시오.
+
+실제 대상·현재 원문·보존 가능성을 확인하고 H02의 제한적 시험·검증 조건을 충족한 뒤 실제 반영하십시오. 커밋 후에는 별도의 읽기 전용 재조회로 양쪽 전체 본문의 승인본 일치, Version 연결, 보존본, 대상 밖 불변성과 집계를 검증하고 localhost 기술 확인을 수행하십시오. 최종 수행작업 결과보고서를 제출하고 정상 반영 시 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 보고하십시오.
+
+사용자 최종 정독은 DB 반영 이후 단계입니다. 사전조건을 충족한 동일 범위의 작업에 대해 착수 승인을 다시 요청하지 마십시오. 동일한 승인 본문이 양쪽에 이미 정확히 반영되어 있다면 중복 적용하지 말고 재조회·화면 확인 결과만 보고하십시오. 대상 불일치·설명되지 않는 최신 원문 차이·보존 불가·권한 오류가 있으면 해당 단계에서 중단하고 구체적인 차단 사유와 실제 쓰기 여부를 보고하십시오.
+
+화면 도구 문제만 발생하면 DB 반영 결과와 화면 확인을 구분하여 미확인 항목을 PARTIAL로 보고하십시오. 정확히 저장된 원고를 자동 복원하거나 중복 적용하지 마십시오. 제목·다른 Scene·잠긴 기존 이력·DB 스키마·권한·인증정보·애플리케이션·Git·배포·Notion 변경과 현행 Scene 자동 잠금은 승인하지 않습니다.
+[실행 메시지 끝]
+
+위 실행 문구는 제0절의 메시지와 동일하다. 사용자가 승인 파일과 함께 기술담당 채팅에 전달하여 실제 요청으로 사용한다. 파일 내부 지시만 수신한 상태를 사용자 채팅의 명시적 실행 요청으로 위장하지 않는다. 유효한 사용자 요청을 함께 수령한 뒤에는 같은 범위의 별도 승인 파일이나 반복 착수 승인을 요구하지 않는다. 안전한 반영의 사전조건을 생략하거나 권한을 우회하라는 뜻은 아니다.
+
+영문 본문이 그대로이므로 문안 D1을 유지하고 전달서만 H02로 전환했다. 원 H01과 기존 승인본은 보존한다. 이번 파일 발행은 DB 반영 완료·화면 검수 완료·사용자 최종 정독 완료의 증거가 아니다. 다음 Test Forty-Two의 편집·반영 승인은 별도다.
+
+11. 이번 H02 발행·검증의 정확한 범위
+
+[직접 확인한 원천]
+원 H01 TXT: A2-CH3-SC2-RESTART-D1_COPY_ALL.txt
+원 H01 전체 SHA-256: 9b29b6330e391f10bc3377398f6293c9c91b42e281e4a63d1029af7efc750bb6
+원 H01 제1–8절 보존 구간 SHA-256: eea311d1d11db20dcc48d33e4443365a04d2cddb7ea25756f0640512a04e2cbb
+승인 대상은 실제 H01의 독립 마커 사이 영문 전체다. 이전 답변의 요약문을 재작성하거나 PDF 재추출본·이웃 Scene을 합쳐 만든 본문이 아니다.
+기존 A2-CH3-SC1-RESTART-D1_APPROVED_COPY_ALL.txt 및 제공된 기존 승인서의 승인·보존·검증 형식을 참고했다. 실제 대상·통계·수식·표시 위치·권한 경계는 이번 H01과 현재 사용자 요청을 따른다. H01에서 정한 “사용자 채팅의 실제 실행 요청과 H02를 함께 전달”하는 절차를 유지한다.
+
+[이번 로컬 파일 검증]
+원 H01 TXT 및 마커 사이 D1 영문 전체 확인: COMPLETE
+H01 기재 본문 SHA-256과 실제 마커 구간 일치: PASS
+D1 전체 230블록·21,404 bytes·전체 공백 토큰 3,183개: PASS
+독립 수식 제외 227블록·3,163단어: PASS
+독립 수식 3개 및 022·086·137 위치·각 display 전체 바이트 보존: PASS
+대문자 독립 표제 4개 및 119·120·121·215 위치·문구 보존: PASS
+Green/Amber/Red 상태 행 141·142·143 위치·문구 보존: PASS
+원래 아홉 설계 항목과 열 번째 observability의 문구·순서 보존: PASS
+제5절의 핵심 문구 44개 유지: PASS — H01/D1 대비 보존 확인이며 역사적 PDF 재검증 아님
+첫 문장·마지막 세 블록·수치·시각·단위·대화·문단 순서의 전체 바이트 보존: PASS
+원 H01 제1–8절과 이 H02 해당 구간의 전체 바이트 일치: PASS
+저장 후 별도 읽기 전용 검증 프로세스의 H02 재개방·마커 추출·전체 본문 바이트 대조: PASS
+UTF-8·BOM 없음·CR 없음·LF LF 블록 경계·본문 끝 LF 1개: PASS
+원 H01·기존 H01/H02·로컬 원문 PDF 파일 변경: NONE — 발행 전후 파일 해시 보존 확인
+D1 본문 재편집: NONE
+
+[수행하지 않은 작업]
+H01에 기록된 역사적 PDF 독해·렌더·후속 도입부·가이드·기반 논문 검토의 재수행: NOT PERFORMED AT H02 ISSUANCE
+외부 출처 재조회·전권 Canon·전역 보호자산·논문 전체 감사: NOT PERFORMED
+세 수식의 새 LaTeX 컴파일·시각 렌더: NOT PERFORMED AT H02 ISSUANCE — 기존 D1 수식 바이트 보존만 확인
+실제 실험·추정기 구현·시료/strand 상태·검정력·고장/회복 원인·지연·control waveform·current-sharing threshold·안전 인증·CICC 성능·납기·공급업체 qualification: NOT PERFORMED
+현재 Scene의 실제 관계형 UUID·Reader Scene/JSON 경로·현재 원문·Version·매핑·해시의 원격 조회: NOT PERFORMED
+Supabase·Reader 조회/변경·ROLLBACK/COMMIT 시험·독립 DB 재조회: NOT PERFORMED
+localhost 기술 화면 확인·사용자 최종 정독 확인: NOT PERFORMED
+다른 에이전트의 원격 DB/화면 검증·독립 외부 실험: NOT PERFORMED
+Notion·Git·배포·권한·스키마·인증정보·애플리케이션 변경: NOT PERFORMED
+
+위 미수행은 이번 파일 발행 단계의 범위다. 최종 문안 승인을 취소하거나, 사용자의 실행 요청을 함께 수령한 기술담당의 한정된 반영을 금지하는 문구가 아니다. 로컬 별도 검증 프로세스는 다른 사람이 원격 DB를 독립 감사한 것과 다르다. 현재 기술 수행 상태는 실제 조회와 결과보고로 확인한다.
+
+H01 제6절의 F1–F12는 유지한다. Test Fourteen의 실제 반영 결과 미확인, 다음 Test Forty-Two의 질량·하중 기준·안전 체인·cradle 간격·자기력과 일반 힘·추정 여유·새 mass-loaded arrangement, 기존 동결 예측 실패, 외부 복제 및 전체 gate 미완료를 이번 승인으로 해결하지 않는다. 새 수치·과학적 결론·문체 개정은 추가하지 않는다.
+
+12. 마커 추출·파일 검증 기준
+
+아래 독립된 BEGIN MANUSCRIPT 행의 LF 바로 다음 바이트부터 독립된 END MANUSCRIPT 행 직전 바이트까지가 저장할 영문 본문이다. 각 마커는 독립된 한 줄로 한 번씩만 존재한다. 설명에 나오는 문자열은 경계가 아니다. 시작 마커 뒤에 빈 줄을 추가하거나 종료 마커 앞의 본문 마지막 LF를 제거하지 않는다.
+
+인코딩: UTF-8 / BOM 없음 / CR 없음 / LF
+콘텐츠 블록 경계: LF LF / 본문 끝 LF 1개
+전체 블록: 230 / 산문·대화·목록·표시: 227 / 독립 수식 display: 3
+독립 수식 블록 전체 제외 공백 단어 수: 3,163
+수식과 독립 $$ 구분자 포함 전체 공백 토큰: 3,183
+영문 본문: 21,404 bytes
+대문자 독립 표제: 4개
+Green/Amber/Red 상태 행: 3개 — 위 네 표제와 별도
+본문 SHA-256:
+759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77
+
+세 수식의 내부 실제 LF·달러 구분자·역슬래시·중괄호·밑줄·sc/Cu/transport·Ic 인자·hat·in/out·Delta P·history·연산자를 보존한다. 각 display 전체가 한 블록이며 내부 줄을 별개 문단으로 저장하지 않는다. 상태 행의 대시·슬래시·대소문자와 설계 항목도 그대로 보존한다. 정확한 문구·위치는 제8절과 아래 본문을 따른다.
+
+저장된 포함 블록을 실제 순서대로 LF LF로 연결하고 마지막 LF 1개를 붙인 전체 결과가 아래 마커 구간과 바이트 단위로 같아야 한다. .strip(), Unicode 정규화, 따옴표·dash·철자·숫자·공백 교정, 문단 분할·병합을 하지 않는다. Chapter 카운터나 Version 배지에 맞추어 승인 본문을 수정하지 않는다.
+
+원 H01 전체·제1–8절 보존 구간·D1 본문·H02 전체는 서로 다른 해시 범위다. 전체 H02의 SHA-256은 파일 밖 검증 결과에 기록하며 이 파일 자신의 전체 해시를 내부에 삽입하는 자기참조 검증을 하지 않는다.
+
+제목·승인 지시·출처·외부 URL·편집 해설·검증 통계·마커는 소설 본문이 아니다. 아래 영문 전체만 저장한다. 작중 시험·설계·controller 변경·Vance의 다음 실험 질문은 현실의 시스템 수정이나 DB 반영 완료의 증거가 아니다.
+
+BEGIN MANUSCRIPT
+Aris erased Ian's field map.
+
+Not metaphorically.
+
+At 07:12 the morning after the Test Fourteen review, Ian entered the magnet-design room and found half the whiteboard empty. His phase-control geometry, current-density contours, and field-uniformity map were gone. Only the coordinate axes remained.
+
+"Where is it?"
+
+Aris had a cable cross-section open on his screen. "Archived. I needed the board."
+
+"There were three other boards."
+
+"Those have useful things on them."
+
+Sarah sat behind two timing displays. She had known he was doing it. Ian looked from her to the surviving axes. Yesterday he had retired the winding. He had not expected its replacement to begin by removing his work from the wall.
+
+"What are you designing without the field?"
+
+"The thing that has to survive long enough to make one."
+
+Aris drew two concentric circles and marked a small region inside them.
+
+"Fourteen's damage was here. The whole winding didn't have to get hot. An acceptable average didn't protect this part."
+
+"The protection sequence ran."
+
+"It ran as designed. That wasn't enough to save the conductor. Stop designing to averages."
+
+"The model resolves current density spatially."
+
+"In an idealized conductor volume. Your perturbations weren't enough."
+
+He added strands, contacts, copper stabilizer, insulation, and structure. "Somewhere in here, a few cubic millimeters can become the entire experiment."
+
+"Hotspot."
+
+"Eventually."
+
+"Before that, current sharing."
+
+The superconducting paths could cease to carry all the transport current while the measured resistive signal was still small. Copper took a share; heating could reduce the local critical current further. The redistribution might remain recoverable. Fourteen had not. Aris wrote the partition for the same conductor section:
+
+$$
+I_{\mathrm{transport}} = I_{\mathrm{sc}} + I_{\mathrm{Cu}}
+$$
+
+current-sharing margin = local, not average
+
+He handed Ian the marker. "Design around it."
+
+Ian began with the field requirement.
+
+"Thermal boundary first."
+
+"That reverses the problem."
+
+"Exactly. Your model allows a family of fields. You keep giving me one."
+
+"The optimized one."
+
+"For geometric efficiency."
+
+Ian looked at the archived solution on his laptop. Phase fold per ampere, per stored energy, spatial error. Those terms mattered. They had not kept the winding usable. He opened a new specification beside the old one.
+
+The old objective was still legible on the screen. Adding a safety factor beneath it would have let him preserve the same ordering: first his field, then everyone else's corrections. He put the new file on the larger display instead. Aris brought his chair to the table.
+
+The list grew:
+
+geometric response
+
+field error
+
+peak B
+
+dB/dt
+
+conductor strain
+
+estimated coupling loss
+
+coolant pressure drop
+
+local enthalpy margin
+
+actuator bandwidth
+
+"This is ugly."
+
+"Physical," Aris said.
+
+"Too many competing minima."
+
+"And limits you don't get to trade away for a better optical result," Sarah said. "You also forgot observability. I need to see a local problem before it becomes an average-voltage problem."
+
+"More sensors."
+
+"Better placement. Thermal channels are late. Section voltages help, but they don't explain themselves. Strain may help. Acoustic channels can reveal mechanical events; they aren't enough for primary protection."
+
+She added a tenth entry.
+
+distributed quench observability
+
+Ian left it in place. Aris was waiting for a cable requirement, Sarah for a state she could detect. Neither could build the missing terms from his field map.
+
+The old impregnated Nb3Sn pack had given him precision: rigid support, little movement, a geometry he could calculate. But the same construction restricted heat removal from the region that failed.
+
+"Rigid isn't the same as stable," Aris said.
+
+"It reduces motion and field error."
+
+"Useful. Not enough for this pulse family. Your heat has to get out."
+
+The CICC cross-section replaced the damage image. Twisted superconducting and copper strands, successive sub-bundles, a steel conduit, coolant space within the cable. Ian had handled the candidate sample before they built Fourteen. Now Aris needed a design, not his recognition of it.
+
+"Field quality. Current distribution. Coupling loss," Ian said. "We gain cooling and inherit all three."
+
+"And joints, pressure drop, manufacturing variation."
+
+"This is your solution?"
+
+Aris pointed to the damaged conductor. "That was my old solution." Then the screen. "This is the next argument."
+
+Ian enlarged the voids between the strands. The coolant needed those spaces. They also left him an internal geometry he could not simply read from the outside. He could not ask Aris to fill those spaces and still claim their cooling in the model.
+
+The first prototype was not a magnet. It was four meters of cable.
+
+Vance secured a qualification window on an existing Nb3Sn cabling line after another program slipped. Aris refused to call it luck.
+
+"Luck is when the slot exists. This is someone finding out before anyone else."
+
+"The other customer was six weeks late," Vance said.
+
+"And now they're behind us?" Ian asked.
+
+"They kept their slot. We bought the maintenance gap."
+
+"Predator," Aris said.
+
+The sample arrived in Denver eleven days later. No winding. Ian followed the crate into the conductor laboratory instead of the optical bay.
+
+Four meters occupied very little of the fixture. He had imagined something closer to the shape they would eventually energize. Aris checked the end connections before looking at the cable itself. An answer here could discard a design before anyone spent months forming it into a magnet.
+
+In its fixture, controlled-pressure helium entered one end of the conduit and left the other. The test required dense single-phase flow. Inlet and outlet temperatures, pressure drop, and segmented voltage taps described parts of the sample's state. They did not reveal every internal temperature. Transverse background and pulsed-field coils supplied the conditions chosen to represent the proposed modulation.
+
+Sarah read the procedure. "No geometric experiment."
+
+"We could put an optical path through it," Ian said.
+
+"No. Because if something changes, you'll want to keep the cable. This test is designed to damage it."
+
+Aris tapped the specimen designation, not the protection settings. Ian closed the optical layout. Fourteen remained retired; this article existed to establish what the replacement could withstand.
+
+Test Fifteen raised current below the full target and characterized baseline loss. The inlet stayed stable, the outlet warmed slightly, pressure drop agreed with the model. Transverse modulation increased the loss without a local voltage anomaly.
+
+"Nothing happened," Ian said.
+
+"Exactly."
+
+Sixteen increased modulation frequency. Seventeen increased amplitude. Eighteen changed helium mass flow. Nineteen reduced flow until the thermal margin narrowed.
+
+A small voltage signature consistent with current sharing appeared. When the pulse ended, the resistive component fell below detection. No quench developed. They repeated the test, then repeated it again. Onset occupied a narrow range, not one fixed current.
+
+Aris highlighted flow, field, temperature, and pulse history.
+
+"Current sharing isn't a switch. It's a surface."
+
+"In state space."
+
+"Your language. Use it."
+
+Ian wrote:
+
+$$
+M_{\mathrm{cs}} = I_c(B,T,\varepsilon) - I_{\mathrm{transport}}
+$$
+
+A positive value represented remaining current margin under the chosen critical-current criterion. Capacity and transport current had to describe the same electrical scale; the cable total could conceal an overloaded strand. Aris wrote beneath it:
+
+local
+
+history-dependent
+
+Sarah added:
+
+observable with delay
+
+"This is becoming graffiti."
+
+"It's becoming a machine."
+
+The next problem was recovery. At modest excursions the sample recovered after the pulse. At deeper excursions it did not. Aris kept both sets of records, including the runs that made the candidate look worse. Ian wanted to stop once the easier transitions repeated.
+
+"I have the easy side," Aris said. "I need the cliff."
+
+"You don't design at the cliff. You design away from it."
+
+"How far?"
+
+Ian moved his proposed operating line away from the last data point. He could not yet say how far was enough.
+
+Test Twenty-Three entered a short resistive state. Local voltage rose; outlet temperature followed. The automatic system ended the pulse, and transport current was reduced. The voltage persisted before it peaked and fell. This time cooling and reduced current allowed recovery without a destructive quench.
+
+"Protection alone didn't save it," Sarah said.
+
+"Cooling plus reduced current," Aris said.
+
+The command had changed the conditions. It had not removed the heat by itself.
+
+"So CICC solves it."
+
+"This four-meter sample recovered."
+
+"At representative current density and field."
+
+"One current density. One field orientation. One spectrum."
+
+Ian looked again at the conditions attached to the trace. He had begun writing the next winding requirement in the margin. Now he moved it to another page, leaving the sample's field orientation and pulse spectrum with the result.
+
+"Congratulations," Aris said. "You're learning to hate evidence."
+
+They compared three cable variants, changing twist pitch and examining coupling loss alongside redistribution. The lowest measured coupling loss did not give the best recovery. The likely compromise was the middle variant, not because the middle was a principle but because the other measurements mattered too.
+
+Current had to travel through the superconducting paths, redistribute when they lost margin, and reach the stabilizer without outrunning cooling and protection. Ian kept the loss plot beside the recovery plot. One no longer ranked the samples for him.
+
+Sarah changed the controller in parallel. It already had authority to abort. Now the hardware envelope would shape an otherwise permitted pulse before an abort became necessary.
+
+"Protection shouldn't alter normal operation."
+
+"Not unless the state approaches the envelope."
+
+"Then my requested geometry isn't what gets executed."
+
+"The request never described the whole hardware state."
+
+"And recording the state makes it repeatable?"
+
+"It lets us test repeatability under comparable conditions. It doesn't make two different waveforms identical."
+
+Her diagram had three layers.
+
+SUPERVISORY REQUEST
+
+LOCAL PHASE CONTROL
+
+LOCAL PROTECTION ENVELOPE
+
+The supervisor requested a state. Local phase control generated a permitted actuator pattern. The protection envelope could reduce or terminate it using the available hardware measurements. Ian followed the new connection into the phase controller. The veto was no longer only the end of his experiment; it could change the result while the experiment continued.
+
+Sampling remained fifty kilohertz: twenty microseconds between samples. Ian proposed one hundred kilohertz.
+
+"Faster sampling doesn't make every sensor faster," Sarah said.
+
+"The electrical channels?"
+
+"Some. Not the whole chain. Acquisition, filtering, cross-channel validation, decision, actuator path. The sample interval is not our only latency."
+
+"Less filtering. More parallel work."
+
+"Noise trips matter. We're already parallel. A faster FPGA isn't the missing part."
+
+"What is?"
+
+"The part where reality takes time."
+
+She separated fast electrical channels from slower thermal and mechanical measurements. Low-inductance auxiliary windings and RF/optical phase actuators could change the fast pattern. The energy-rich CICC bias winding required a different response.
+
+"Eighteen microseconds nominal, sampled input to drive command," she said. "Add almost twenty waiting for the next sample: about thirty-eight for those two stages. Not from hidden heating to a completed field response. Anything outside that measured path remains outside the number."
+
+"The main field isn't a microsecond actuator."
+
+"Exactly."
+
+The new drawing retained protected current commutation and controlled bias decay. A zero command would not dispose of the stored energy. Ian stopped trying to put the main winding inside the fast path's timing box.
+
+By Test Twenty-Eight, electrical and cryogenic measurements supported an operating-margin estimator. It was not the true local critical-current margin; part of that state remained unobserved. Sarah labeled the estimate:
+
+$$
+\widehat{M}(t) = F(I,B,V_{\mathrm{section}},T_{\mathrm{in}},T_{\mathrm{out}},\Delta P,\varepsilon,\mathrm{history})
+$$
+
+"Too many empirical terms. Hard to extrapolate."
+
+"Then we limit where we use it."
+
+Three zones governed requests within the qualified test envelope.
+
+GREEN — full requested modulation permitted
+
+AMBER — modulation envelope reduced
+
+RED — auxiliary abort / main protection transition
+
+Amber was a control condition, not a claim that current sharing had already begun. Its reduction depended on estimated state. Ian opened the trial record and made space for the request, the executed waveform, and the conditions that separated them.
+
+A reduced pulse would not pass the original request by acquiring a new label. It would remain a different execution to analyze.
+
+He had made room for failure in the log. This required room for a result he had not requested but could still use. He widened the columns until both waveforms fitted without one obscuring the other.
+
+The first full-length prototype came after Test Thirty. It was a CICC bias winding for the Denver optical geometry, within the existing power and cryogenic infrastructure. More plumbing, joints, and instrumentation than the old coil. Aris called it Mark II. Ian called it temporary. Sarah used the asset number.
+
+The first energization took three hours. Ian complained once. Helium flow and pressure had to stabilize before current rose through conservative plateaus. At each plateau they compared measured strain with the structural model.
+
+The winding moved outward under Lorentz loading. Expected in direction; different enough in shape to disturb the target field.
+
+"Position error," Ian said.
+
+"Elastic deformation."
+
+"Same consequence."
+
+"Different cause."
+
+Ian calculated the auxiliary correction. It consumed eight percent of the auxiliary phase budget before the intended modulation began.
+
+"Metal," Aris said.
+
+Ian left the consumed capacity visible. The strain channels had cost him no phase budget while they were merely instrumentation. Now their measurements occupied a part of the waveform he had intended for the experiment. A correction on the screen still required real actuator range. The solver now used measured winding deformation before generating the field request; it did not pretend the structure had returned to the drawing.
+
+"At Geneva, the equation told the machine what to do."
+
+"The machine told us what it could do then too," Sarah said.
+
+"Less explicitly."
+
+"We had less time."
+
+Denver had given him time to read the gauges before committing the next pulse. He kept them in the input set.
+
+Test Thirty-Three applied the first full phase-control pulse through Mark II. The optical line registered a propagation advance of one hundred and thirty-six picoseconds. No current-sharing signature was resolved. Outlet helium temperature rose and returned; the voltage and structural channels showed no anomaly.
+
+"Again," Ian said.
+
+Thirty-Four reproduced the response. Thirty-Five changed pulse orientation: the optical sign reversed, while the thermal response remained nearly symmetric.
+
+Thirty-Six increased duty cycle. Before the final pulse the margin estimate entered amber, and the controller reduced modulation amplitude by six percent of the request.
+
+"You clipped the field."
+
+"The machine clipped the field."
+
+"The commanded geometry wasn't executed."
+
+"Then analyze the executed geometry."
+
+The optical shift was smaller, in the direction the reduced execution led him to expect. Ian kept both waveforms in view. Comparison against the executed state still needed its uncertainties; it could not turn a clipped request into an exact prediction success. Nor could a better Mark II result repair Fourteen's missed frozen range.
+
+Sarah waited while he separated the comparisons. She did not smile.
+
+He could obtain a cleaner-looking sequence by showing only the requests. The six-percent reduction would disappear, along with the reason the last point had moved. He exported the executed trace with the optical data.
+
+Thirty-Seven deliberately forced amber by reducing helium flow within the tested envelope. The same request produced a smaller modulation and optical response. Restoring flow restored the full response. No quench developed; no current-sharing signature was detected.
+
+The controller had kept the experiment running under a changed cooling condition.
+
+"Closed-loop hardware constraint," Ian said.
+
+"Your equation finally knows the cable exists," Aris said.
+
+Thirty-Eight went closer to the boundary. A section voltage developed a small resistive signature consistent with current sharing. The controller reduced auxiliary modulation; local voltage fell. The transient resolved within milliseconds, without a full abort or main dump.
+
+"Active recovery," Ian said. "Triggered by controller reduction."
+
+"Supported by controller reduction," Sarah said.
+
+The records supported a recovery involving reduced loss, current redistribution, and heat removal. They had not watched every strand regain margin. Ian put the electrical and cryogenic traces beside the executed pulse. The change of command belonged in the explanation, but not alone.
+
+Vance attended Test Forty.
+
+"Cycles?"
+
+"Two hundred equivalent modulation cycles at the current test level," Aris said.
+
+"Damage?"
+
+"None detected."
+
+"Current-sharing excursions?"
+
+"Three intentional. Also two incidental minor entries into amber. No destructive quench."
+
+"Cryogenic margin?"
+
+"Characterized over the tested conditions. Not every internal state measured."
+
+"Manufacturing repeatability?"
+
+"One full prototype."
+
+Vance moved to Sarah without writing yes against it.
+
+"Safe-state transitions passed the specified tests for one sensor dropout, one failed voltage channel, and one simulated actuator fault," she said.
+
+"Fast path?"
+
+"Eighteen microseconds nominal from sampled input to command. About thirty-eight with adverse sample timing. Not a worst-case bound from physical onset. Main-bias decay is separate."
+
+Then Ian.
+
+"The optical response follows changes in executed configuration across the tests. Current or dissipation alone hasn't explained the full pattern. The interpretation remains open."
+
+The report retained its restrictions: one prototype, a limited operating range, no external replication result in this review. These tests advanced parts of the six-month gate. They did not close all of it.
+
+Vance pointed to the spool, the conductor, the controller.
+
+"You've made light early enough. You've made metal survive. You've made the machine say no. What is the next thing the geometry has to move?"
+
+Ian knew what he wanted to ask. Aris already had the fixture in procurement. Neither fact was a measurement.
+
+The object arrived two days later: a cylinder of high-purity tungsten, nominally two thousand kilograms. Dense, mechanically stable, with a weak paramagnetic response that still had to be measured. Aris had rejected lead as too soft and depleted uranium with a brief explanation.
+
+"Because I enjoy sleeping."
+
+The cylinder rested in a steel transport cradle beneath the crane. Ian walked around it. No polish. No symbolic shape. Just mass.
+
+"Do not call it antigravity," Sarah said.
+
+"I wasn't."
+
+Aris brought a magnetic survey probe. "Before either of you gets philosophical, we characterize the block."
+
+"The certificate says two thousand kilograms."
+
+"Nominal."
+
+Load-cell calibration, density distribution, magnetic susceptibility, temperature, center of mass. Ian read the list before offering an objection. The cylinder had arrived as one number on a certificate. Around it, Aris was already finding surfaces, load paths, temperatures, and places where an ordinary force could make them wrong.
+
+"Three days measuring a block."
+
+"Four if it annoys me."
+
+That evening he returned to the conductor laboratory. The failed Fourteen section remained in its evidence tray beside a CICC sample. Neither object was operating. In the bay, Mark II had survived tests by accommodating motion, redistribution, cooling, and reductions he had not requested.
+
+Ian opened his notebook.
+
+CURRENT-SHARING BOUNDARY
+
+He wrote:
+
+The operating boundary is not simply where superconductivity ends.
+
+It is where the machine must begin responding before local loss becomes self-amplifying.
+
+Below it:
+
+Protection does not create operating margin.
+
+Cooling does not replace control.
+
+Control does not replace conductor stability.
+
+Field geometry cannot be specified independently of any of them.
+
+He added:
+
+The executed solution is the intersection of what the equation requests and what the hardware can survive.
+
+He read it twice, then wrote estimated limits beneath it. The sentence was useful shorthand. The amber trace showed how much could depend on what they knew late.
+
+Outside, technicians positioned the nominal two-ton cylinder beneath the test frame. Ian closed the notebook and went to see how they would support it.
+
+The next question was heavier.
+
+Literally.
+
+First, they would measure what it took to hold the cylinder still.
+END MANUSCRIPT

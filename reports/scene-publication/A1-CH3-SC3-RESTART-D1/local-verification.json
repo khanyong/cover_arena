@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "mode": "post-commit",
+  "blocks": 212,
+  "words": 3128,
+  "bytes": 21726,
+  "math_positions": [
+    29,
+    31,
+    35,
+    56,
+    81,
+    83,
+    85,
+    121
+  ],
+  "sha256": "d2e4bf61624b87229c8aa76ca62677512ac7435eb17dfcdec23ef411843bd4f9",
+  "reused": 48,
+  "new": 164,
+  "lineages": 540,
+  "pre_commit": "PASS; performed before trial and COMMIT",
+  "post_commit": "PASS; readonly verifier rerun after independent readback",
+  "user_review": "PENDING"
+}

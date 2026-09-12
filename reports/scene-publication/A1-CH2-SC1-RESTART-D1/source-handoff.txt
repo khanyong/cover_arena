@@ -1,0 +1,778 @@
+THE RESONANCE OF SPACE — BOOK I
+A1-CH2-SC1-RESTART-D1 / 최종승인본·실제 반영 지시 단일 전달서 H02
+ACT 1: THE RETURNING SIGNATURE
+Chapter 2 — The Epistemological Wall
+Scene 1 — Bureaucratic Suppression
+D1 검토안 작성일: 2026-09-09
+최종 문안 승인·H02 작성일: 2026-09-09
+최종 전달 파일: A1-CH2-SC1-RESTART-D1_APPROVED_COPY_ALL.txt
+
+0. 현재 효력과 요청란 — 최종 승인 / 실행 지시
+
+문안 상태: APPROVED — FINAL MANUSCRIPT.
+문안 버전: A1-CH2-SC1-RESTART-D1 — 기존 D1 본문 변경 없음.
+전달서 버전: H02 — 문안 최종 승인 및 지정 Scene 실제 반영 지시.
+승인 근거: 사용자의 이번 대화 요청 “최종승인본을 제공해줘”와 기존에 합의한 최종승인본·작업본·Reader 반영 절차.
+현재 산출: 최종 승인 영문 전문, 발효된 요청란, 적용 위치, 기존본 보존·버전관리·독립 검증·localhost 검수 규칙.
+문안 최종 승인: GRANTED.
+B1_v1.1_STRUCT_DRAFT의 지정 Scene 저장: AUTHORIZED — 사전조건 충족 후 실제 실행.
+localhost가 사용하는 기존 Reader 원격 DB의 지정 Scene 반영: AUTHORIZED — 사전조건 충족 후 실제 실행.
+Notion 갱신, Git commit/push, main 병합, 배포, 스키마·RLS·권한 변경: NOT AUTHORIZED BY THIS HANDOFF.
+제목·다른 Scene·잠긴 기존 이력 변경 및 승인 Scene 자동 잠금: NOT AUTHORIZED BY THIS HANDOFF.
+이번 H02 작성에서 원격 DB 사전조회/변경, 사용자 Mac 프로젝트 변경: NOT PERFORMED.
+기술 담당자의 본문 반영·독립 재조회·localhost 기술 확인: 이 전달서에 따라 수행할 단계이며, 이 파일 생성으로 실행 완료를 주장하지 않는다.
+사용자 localhost 최종 정독·수용: PENDING — DB 반영 이후의 사용자 단계.
+
+요청란 — 기술 담당자에게 전달할 명시적 실행 지시:
+「Bureaucratic Suppression」의 A1-CH2-SC1-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고하십시오.
+
+이 H02의 요청란은 빈칸이나 미발효 예시가 아니다. 지정 Scene의 문안 확정·작업본 저장·기존 Reader 반영에 관한 실행 지시다. 같은 범위의 별도 승인 파일을 만들거나 같은 착수 질문을 반복하는 대신 실제 사전조건을 점검하고 실행 결과 또는 구체적인 차단 사유를 보고한다. 다른 시스템 변경·권한 확대는 이 지시로 허용되지 않는다.
+실제 대상 불명확, 설명되지 않는 원문 차이, 보존 불가, 인증·권한 오류나 부분 반영이 발견되면 해당 단계에서 중단하고 사실만 보고한다. 동일 승인본이 이미 양쪽에 정확히 있으면 중복 적용 없이 재조회·화면 확인만 수행한다.
+
+발효된 실행 순서:
+대상·현재 저장본·기존 적용 여부 대조 및 기존본 보존 → Supabase 작업본·기존 Reader 반영 → 커밋 후 독립 재조회 → localhost 기술 확인 → 사용자 localhost 최종 정독.
+사용자 정독은 DB 반영 이후의 단계다. 사용자 정독 미완료를 승인된 DB 반영의 선행 보류 조건으로 삼지 않는다. 로컬 전달 파일 저장 또는 관계형 작업본 갱신만으로 작업을 끝내지 않고, localhost가 실제로 읽는 Reader 데이터까지 승인 범위 안에서 반영한다.
+
+승인과 검증의 경계:
+본문을 다시 편집하지 않았다. H01의 1–5절과 그 안의 원문 독해·외부 참고·과학적 한계·후속 연속성 기록은 D1 작성 당시 기록으로 보존한다. H02 작성에서 과거 PDF·논문·웹 자료·DB를 새로 검토하거나 허구의 분석을 재현한 것으로 표시하지 않는다.
+문안 승인은 그 안의 모든 과학적 가설·수치·실제 기관 절차가 실증됐다는 뜻이 아니다. 미확인한 대상 UUID·Reader ID·JSON 경로·현재 DB 해시를 임의로 채우지 않는다. H01 원파일은 변경 없이 보존한다.
+
+1. 대상과 앞뒤 연결
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I.
+Act: ACT 1: THE RETURNING SIGNATURE.
+Chapter: Chapter 2: The Epistemological Wall.
+Scene: Scene 1: Bureaucratic Suppression.
+편집 범위: 두 독립된 원고 마커 사이 전문. 제목·에피그래프·다른 Scene은 편집 범위 밖이다.
+D1 첫 문장: Sarah Hayes did not open the equipment case.
+D1 마지막 문장: But enough for another test.
+
+직전 승인본:
+A1-CH1-SC2-RESTART-D1_APPROVED_COPY_ALL.txt / H02.
+The Six-Month Correlation.
+직전 승인 본문 SHA-256: 0e2fa40afbe9646f9685a12c1dc8203dcf019c19fa6758c9df3abd1bf987df2b
+직전 전달서 전체 SHA-256: 89a8e94e6b43b7d051882f66c35bb367456037cbfd369c7a48869bbf48a56171
+직전 마지막 문장: The second clock had entered the observatory.
+이 실제 파일의 영문 본문 전체와 해당 H02의 시간·검증 부채를 읽고 해시를 확인했다. 파일은 변경하지 않았다. 문안 승인과 실제 DB 반영은 별개이며 이 파일로 직전 Scene의 DB 반영 완료를 새로 판정하지 않는다.
+
+직후 역사적 원문:
+ACT 1 / Chapter 2 / Scene 2: Arrival and the Hidden Node.
+첫 문장: The Geneva data arrived at 04:18.
+도입의 두 암호화 SSD·courier·봉인·인계 문서·제한된 중앙 기록을 읽었다.
+이번 D1 끝에서는 전송 허가와 목록만 도착하며 실제 기록의 인계·개봉·분석은 다음 Scene에 남긴다. 다음 Scene의 04:18을 이번 Scene의 실행시각이나 소설 밖 작업시각으로 사용하지 않는다.
+
+기술 식별 단서 — 원격 실측 아님:
+Supabase 프로젝트: khanyong_projects / iklsghevdtqqkjuaympc.
+작업 Snapshot: B1_v1.1_STRUCT_DRAFT / 66cda81f-6a3a-4c8b-a226-c7169ffd2710.
+Reader 문서 후보: quantum-vibration-novel-en-act-4 — 앞선 ACT 1 반영 보고에 근거한 단서.
+이번 Scene 관계형 UUID, Reader Scene ID, 실제 JSON 경로, 현재 Version·매핑, 현재 DB 원문 해시: NOT QUERIED.
+실제 실행 시 제목·부모 계층·ID·현행 원문·앞뒤 경계로 다시 식별한다. Chapter 번호로 JSON 인덱스를 추정하거나 이전 Scene의 ID·apply.sql을 재사용하지 않는다.
+
+2. 실제 사용한 원문과 집계
+
+2.1 역사적 원문
+The Resonance of Space20260828_1559(1).pdf.
+전체 PDF SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b
+인쇄면 277–302 / PDF 파일 278–303번째 페이지.
+Scene 1 제목 다음 첫 문장부터 Scene 2 제목 직전까지 전체를 읽었다. 텍스트 레이어와 해당 범위 렌더링을 함께 사용했다. OCR은 사용하지 않았다.
+역사적 원문과 새 문안의 첫·마지막 문장은 같다. 따라서 경계 문장 일치만으로 버전이 같다고 판정하면 안 된다.
+
+2.2 독해 전사
+PDF 페이지 번호와 Chapter·Scene 표제를 제외한 원시 텍스트 블록: 773개.
+773은 PDF 추출 단위이며 실제 DB 문단/매핑 수를 확인한 값이 아니다.
+원시 블록 결합본: 26,917 bytes.
+원시 블록 결합본 SHA-256: 6652257004f22409be310ce6b82a0b4cace6ccf226189e2e2e8d59f444e6e1a9
+독해용 사본에서만 행말 분철 여섯 곳을 연결하고, ligature를 해제하고, 문장 내부 줄바꿈·중복 조판 공백을 읽기용 공백으로 연결했다. PDF 원파일·승인 원고·DB는 정규화하지 않았다.
+독립 수식 6개(시차계수, 거리, 주파수, 잔차 정의, PTA 주파수, 천문 주파수)를 렌더링과 대조해 LaTeX로 전사했다. 원문에 함께 있던 평문 Pi/d/f 출력은 비교본에 보존했다. 수식의 단위 앞 쉼표 모양 조판은 LaTeX 간격으로 옮겼다.
+독해 비교본: 3,585단어 — 공백 구분, 독립 $$ 토큰 제외, 수식 내용 포함.
+전체 공백 토큰: 3,597개 — $$ 토큰 12개 포함.
+독해 비교본: 27,041 bytes.
+독해 비교본 SHA-256: 0ce903dc243cc843513a3f036d3ff59c3c34fc15ec0c74aff3b30bcfda492dd8
+이 값은 현행 DB의 사전 해시·단어 수·문단 수를 대신하지 않는다.
+
+2.3 기준 위계
+현재 사용자 합의와 직전 최종승인본문 → 이번 Scene의 역사적 전체 원문 → 사용자 제공 English Manuscript Validation Guide → 관련 원논문의 범위 → 명시적으로 구분한 외부 일반 기술 참고 순으로 사용했다.
+이 장면의 공식 Pass 1 보호자산 전체·원문 JSON은 확보하지 못했다. 아래 유지 앵커를 잠긴 전체 보호자산 명세와 동일시하지 않는다.
+기존 미승인/반려 SQL, 오래된 보안·Recovery 지시, 후속권 스케치를 이번 원문의 대체나 실행 지시로 사용하지 않았다.
+
+3. 편집 구조와 실질 변경 기록
+
+3.1 사건 구조 유지
+커피와 제공 경위 → 세 저장장치·자료 출처 → 비교 규칙 → 시험 코일 → 원래 timing solution 재현 실패·교정 → 가짜 후보 분리 → PTA 방향·주파수와 광학 결과의 제한적 양립 → 네 심사자 → 기관의 세 반론과 여섯 주의 검증 → 기술 노트 → Sterling의 제한된 자료 제공 허가.
+Scene 자체를 삭제·병합·이동하지 않았다. 같은 답을 반복하는 Yes/No/Good, 장비·파일 종류의 독립 단문 열거를 압축하고 선택이 변하는 대화는 유지했다.
+
+3.2 PTA 최초 flag의 시점 — 이번 D1 문안 승인에 포함된 의미 변경
+원문: 최초 flag는 eight months ago이며 Ian의 A-173 발견보다 앞섰다고 두 번 단정한다.
+직전 두 승인 장면: 식별 후 176일 경과에 추가 6개월 follow-up이 이어져 현재까지 약 1년 규모의 연구다.
+이번 D1: eight months를 그대로 두고 'A-173 발견 이후, 현재 preprint의 확인 가능한 유통 이전'으로 순서 관계를 수정했다. 14개월 같은 새 값을 만들어 초기 flag를 앞으로 당기지 않았다.
+3주 전 preprint 유통, 2주 전 timing group 문의는 보존했다. 이후 analyst가 광학 자료를 보고 재분석하려 했다는 사건과 8개월 전 자동검색 flag를 구분했다.
+Flag는 탐색 과정의 시각이지 현상의 물리적 발생시각이 아니다. 이 시각은 최종 방향해가 preprint 이전에 동결됐거나 과거 모든 정보 노출이 없었음을 증명하지 않는다.
+따라서 'timing anomaly predates my astrometric search'라는 장점을 제거했다. 이는 단순 표기 수정이 아니라 독립성 주장 강도의 수정이다.
+
+3.3 저녁 도착과 하루 작업의 분리 — 명시적 연결 보완
+직전 H02의 Sarah 도착은 18:22다. 원문은 28분 전송과 6시간 후 첫 pipeline 거절을 거친 뒤 19:21 baseline 통과를 서술하지만 날짜 전환을 표시하지 않는다.
+D1에서는 도착 당일 저녁에 계획·자료 목록·전송을 처리하고, 다음 날 baseline 재현을 시작하도록 하루 경계를 추가했다.
+6시간, 손실 3시간, 19:21 baseline 통과, 23:46 잔차 생존, 그 다음 아침 09:00 회의는 유지한다. 새 달력 날짜·추가 정밀 시각은 만들지 않았다.
+여섯 주는 그 회의 이후의 joint review 기간이다. 기존 'six months building a method', 'Three years earlier', 'For three years'로 연구 경과를 되감는 문구는 기간을 특정하지 않는 회고로 바꿨다.
+
+3.4 맹검의 지위와 비교 순서 — 실질 변경
+원문: Ian은 자기 광학 방향·주기를 알고 Sarah는 양쪽을 알고 있는데도 회의에서 blind to the astrometric location이라고 답한다.
+D1: 완전 맹검이 아니라 광학 priors를 입력하지 않는 제한적 사전계획·늦은 비교로 표현한다. 'No optical prior in the code. I knew the location. Dr. Hayes knew both results.'로 한계를 회의에서 공개한다.
+가려진 지도는 기억을 지우지 않는다. 기존 자료·분석자의 사전지식·역할을 기록한다.
+사전 계획 구체화: archive inclusion, noise-model families, frequency range, angular bases, comparison statistic, exclusions와 controls를 자료 공개 전에 기록한다. 수치값·원본 코드·threshold가 제공되지 않아 새 숫자는 넣지 않았다. 이 절차는 D1의 보완 제안이며 실제 실행 코드를 확인한 사실이 아니다.
+기존 model-independent 표현은 'declared noise models 아래의 common-process 탐색'으로 바꿨다. MSV template을 쓰지 않는다는 것과 모형이 전혀 없다는 것은 다르다.
+원문의 방향 비교 후 주파수 탐색을, PTA 방향·주파수 결과를 함께 저장한 뒤 광학과 대조하는 순서로 조정했다. 방향의 일치가 선호하는 주파수 선택을 정당화하지 않게 하기 위한 Scene 내부 순서 변경이다.
+실제 신규 관측이나 추가 독립 분석자를 창작하지 않았다. Sarah의 해는 세 번째 드라이브에 보존되고 Ian의 결과가 저장된 뒤 공개된다.
+
+3.5 오차 후보·분석 실패·잔차의 지위
+잘못된 ephemeris frame 변환, backend 처리, dispersion-measure 재현 차이의 세 실패를 보존한다. 과학 모형을 원하는 결과에 맞춰 바꾸는 것과 구현을 공개 검증값에 맞게 교정하는 것을 나누어 기록한다.
+clock component를 단순 삭제하는 문체 대신 알려진 시간표준 보정 적용 전후를 보존하는 것으로 구체화했다. ephemeris·관측주파수·backend에 민감한 후보를 배제하는 것은 모든 계통오차의 영구 배제가 아니다.
+넓은 Perseus 방향, 광학과의 불완전한 겹침, 약한 신호, 관측망 일부의 높은 가중치, multimodal posterior와 cadence/injection tests는 보존했다.
+방향·주파수의 양립은 모형하의 결과이며 공통 원인의 확률이 아니다. 양쪽 분석에 남은 공유 의존성을 감추지 않는다.
+새 Bayes factor·p-value·signal-to-noise·각좌표·PTA pulsar 개수·상관계수·유의도를 만들지 않았다.
+원문에 phase evolution을 비교 목표로 적지만 결과는 주어지지 않는다. 이번에도 교차 위상관계가 확립됐다고 말하지 않고 미완료로 남긴다.
+
+3.6 직전 승인본의 수치 완화 승계
+이번 역사적 원문에는 Pi=1.080±0.004 arcsec와 d=3.020±0.010 ly가 반복된다.
+직전 최종승인본은 공유 자료를 쓰는 두 reduction에서 이 작은 결합오차를 정당화할 자료가 없다고 기록하고 약1.08 arcsec·조건부 약3.0ly로 수정했다.
+D1에서도 근거가 부족한 ±0.004·±0.010을 되살리지 않았다. 해당 두 수식과 반복 출력은 산문으로 통합한다.
+PTA f≈(1.1±0.2)×10^-7 Hz와 optical f=(1.20±0.03)×10^-7 Hz는 원문의 값 그대로 유지한다. ±가 어떤 신용구간·표준불확실성을 뜻하는지는 원자료가 없어 독립 검증하지 않았다. 숫자를 정확한 Gaussian posterior로 대신 쓰지 않도록 넓은 실제 posterior를 따로 언급한다.
+잔차 정의 수식은 관측 TOA와 모형 TOA를 동일한 시간 convention·단위에서 비교하는 개념식으로 유지한다. 단위·프레임의 독립 실측을 수행한 것이 아니다.
+독립 수식: 역사적 원문 6개 → D1 3개. 원문의 중복 f 출력은 후반 비교에 통합했고, 조건부 거리/시차의 과도한 정밀도 두 수식은 제거했다.
+
+3.7 Sarah의 자료와 장비
+공개 release의 timing inputs와 별도 내부 anomaly product를 구분한다. third drive는 Sarah의 재분석이지 새 천문 관측이 아니다. checksum mirror도 별도 독립 측정이 아니다.
+HDF5는 packaging이며 출처가 아니다. 원형 TEMPO2-compatible sources·release identifiers를 보존하는 원문의 취지를 유지한다.
+이동형 timing kit가 옛 pulsar 관측의 terrestrial-clock error를 소급해 없애지는 못한다. 그 기능은 현재 local transfer 검사에 한정하는 설명을 보완했다.
+4.5 kelvin·experimental niobium-tin segment·insufficient current는 보존한다. 실제 현상 재현이나 collider 밖 macroscopic counter-field 성공을 새로 확립하지 않는다. Sarah의 질문에 Ian이 'Not that.'라고 답하는 대화를 추가했다.
+
+3.8 심사회의는 만능 악당도 무조건 옳은 기관도 아니다
+Miriam Kovacs / Laurent Besson / Aisha Rahman / Thomas Reeve 네 역할을 유지한다.
+광학·PTA 공유 barycentric dependencies, terrestrial-clock inheritance, 독립적으로 만든 selection-aware null을 구분한다. minority high-weight pulsar·자료 품질·telescope time이라는 한계도 보존한다.
+위치 측정이라고 PSF 의존성이 사라지는 것은 아니므로 'Position extraction still depends on them.'이라는 Rahman의 반론을 보완했다.
+Kovacs가 원자료나 Ian의 publication을 금지하지 않고 기관의 endorsement와 internal product의 공개를 유보한다는 원문의 핵심은 유지한다.
+미지의 대안 전부를 배제할 수 있다는 식의 답을 피하고, 구체적인 세 반론을 검사할 수 있으나 다음 반론의 부재는 보증하지 않는 것으로 바꿨다.
+이 장면 제목은 Ian의 초반 경험과 해석을 반영하는 서사적 제목이지, 화자가 실제 suppression을 입증했다는 표제는 아니다. 제목을 변경하지 않는다.
+사건이 시험 가능한 objection·기한·공개 technical note를 생성하는 것을 보존한다. 이것이 과거 Geneva의 제한을 정당화하거나 모든 institution을 신뢰하라는 결론은 아니다. Ian의 'This time.'를 추가해 갱신의 범위를 제한한다.
+
+3.9 6주 검증에서 새로 성공을 발명하지 않음
+두 대체 ephemeris 아래 광학 방향 지속, PTA 성분의 강약 변화와 잔존, null의 false-alignment estimate 상승·forecast check 포함시 하락이라는 원문의 정성 결과를 유지한다. 새 수치·관측일·clock test 통과 결과를 만들지 않았다.
+원문의 'null ensemble ... without Ian’s field-selection history'는 'Ian의 implementation과 독립적이지만 기록된 selection history를 반영'으로 변경했다. 탐색 이력을 무시하면 selection 문제를 해결하지 못한다는 수정이다. 이는 실질적 방법론 변경 제안으로 표시한다.
+모든 alternatives가 죽었다는 원문 요약은 사용하지 않는다. 특정 검토 범위의 설명이 약해진 것과 모든 공유 시스템 문제가 제거된 것은 다르다. 별도 terrestrial-clock 완전독립 검증 결과는 이 Scene에 제공되지 않았다.
+technical note의 원문 전문은 영문 표현 그대로 유지한다(조판 줄바꿈·인용부호 스타일 제외). No physical interpretation is presently endorsed.는 검증한 것의 한계이지 원자료 삭제가 아니다.
+
+3.10 마지막 전자첨부와 다음 Scene 물리 배송
+원문은 끝에서 limited release를 전자첨부로 받은 듯 쓰고 다음 Scene에서 04:18 courier로 받는다.
+D1: 전자첨부는 승인·범위 목록이며 데이터는 courier delivery 대상으로 명시한다. 다음 Scene에서 실제 SSD를 받는 사건을 중복 실행하지 않는다.
+NGC INCIDENT ARCHIVE — LIMITED CROSS-REFERENCE REQUEST APPROVED라는 공식 표제와 Ian의 'Nothing.'은 유지한다. 누가 내부 요청을 제출했는지는 자료에 없어 새로 정하지 않는다.
+Sterling의 원문 메시지와 마지막 세 문장을 유지한다. 자료는 part of institutional reconstruction일 뿐 원인 확정이나 전체 NGC archive가 아니다. motif의 wall→narrow door 변화를 유지하되 Sterling의 동기를 선악으로 확정하지 않는다.
+
+3.11 추가한 문학적 동작 — 원문에 있던 실측 증거가 아님
+커피 mug를 cable에서 옮기는 Ian, 공개 supplement를 다시 확인하는 동작, 첫 clock trace를 candidate 옆에 남기는 동작, code container를 넘기기 전 멈춤, 없는 Sterling에게 준비한 답변, 여섯 주 동안 결과와 correspondence를 함께 보존함, 공지문을 과거 요청 옆에 저장함, 마지막 메시지를 suspension 폴더 대신 evidence correspondence로 옮김.
+이 보완들은 관계·선택·비용을 드러내기 위한 D1의 신규 산문이다. 새로운 관측 결과·실제 기관 정책·시리즈 배후 정보가 아니다.
+
+4. 유지 앵커와 보호 범위
+
+아래는 이번 원문 대조에서 선정·유지한 앵커다. 전체 잠긴 보호자산 목록을 확인했다는 주장이 아니다. 따옴표 바깥의 문장 내용 기준이며 이번 편집안 자체의 정확한 저장 기준은 마커 사이 전체 본문이다.
+- Sarah Hayes did not open the equipment case.
+- Coffee first.
+- The data won't improve.
+- No. I will.
+- Frozen inputs.
+- To see whether you can reproduce what I saw without knowing what I saw.
+- No use of optical anomaly direction during PTA reduction.
+- No frequency prior from astrometry during initial PTA search.
+- You lost three hours before claiming spacetime broke.
+- PUBLIC TIMING SOLUTIONS REPRODUCED WITHIN RELEASE TOLERANCE.
+- You are pattern-matching institutions now.
+- INSTITUTIONAL OBJECTION 1: SHARED BARYCENTRIC REFERENCE
+- 2: TERRESTRIAL CLOCK INHERITANCE
+- 3: INDEPENDENT NULL CONSTRUCTION
+- technical note의 전체 문구
+- Careful. Small sample.
+- NGC INCIDENT ARCHIVE — LIMITED CROSS-REFERENCE REQUEST APPROVED
+- If your sky has a clock, Dr. Yoo, compare it against the machine that first taught you to distrust one.
+- Sterling had opened a door.
+- Only a narrow one.
+- But enough for another test.
+
+No physical interpretation is presently endorsed.는 technical note 안의 문장이다. 전체 블록을 쪼개 별도 원고 문단으로 만들라는 뜻이 아니다.
+01:xx 같은 새 정밀시각을 만들지 않았다. 본문 HH:mm 값은 19:21, 23:46, 09:00이다.
+관측 현상 원인, 제네바와 천문현상의 인과방향, 0.23c·도달 countdown, 완전한 topology proof, planetary fast feedback, Book 2의 이동경계·미국 정보국·유지만 생존, 이후 Severance·Genesis는 확립하지 않는다.
+Paper II·III는 모델의 연구 기원이지 이번 허구의 PTA 수치·양립·공개 결정을 입증하는 관측 기록이 아니다.
+
+5. 외부 일반 기술 참고와 남은 한계
+
+외부 참고는 아래 일반 개념 확인에만 사용했다. 본문의 등장인물·European timing consortium·A-173·제네바 사건은 소설이며 실제 해당 관측을 확인한 자료가 아니다.
+- Center for Open Science, Preregistration:
+  https://www.cos.io/initiatives/prereg
+  기존 자료와 이미 알려진 결과를 쓰면 사전지식·계획·탐색적 선택을 공개해야 한다. 이 D1의 위원회 대화는 실제 COS 양식이나 인증 절차의 복제가 아니다.
+- Edwards, Hobbs & Manchester (2006), Tempo2, a new pulsar timing package. II: The timing model and precision estimates:
+  https://arxiv.org/abs/astro-ph/0607664
+  https://academic.oup.com/mnras/article/372/4/1549/1186764
+  TOA와 관측자 운동·분산·relativistic timing·ephemeris·clock 관련 모형 의존성 참고.
+- NANOGrav, Public Data:
+  https://nanograv.org/science/data
+  공개 TOA와 timing-solution 자료라는 형태의 일반적 근거. 본 장면이 특정 실제 data release를 사용했다고 설정하지 않는다.
+
+실제 TOA·선택 manifest·posterior·Bayes factor 원값·noise-family 설정·null code·source direction 좌표·사전등록 파일은 제공되지 않았다. PTA 분석을 실행하거나 통계 유의성을 독립 재현하지 않았다.
+보존한 f_PTA±, 방향 overlap, 원문의 기술 노트는 소설상 결과로 남는다. 약한 자료에서 선택한 localized basis와 작은 신호의 식별성은 모형 의존이며 표준 isotropic GW background와 같은 것이라고 주장하지 않는다.
+기관의 6주 절차와 자격·권한은 원문이 설정한 허구적 운영 구조다. 실제 유럽 기관의 법률·데이터 공개 정책으로 보증하지 않는다.
+공식 보호자산 전량과 DB 원문은 미조회다. 현행 원고가 다른 경우 본문을 자동 덮어쓰지 않는다.
+후속 편집: Arrival and the Hidden Node의 실제 courier 수령·서명문·local/central chronology, 다음 PTA 검증의 자세한 phase·clock·ephemeris 검사가 이번의 제한적 탐색 결과를 반복하면서도 강화되는 방식, 이후 장면의 오래된 3년/3.5년·3.020 수치 승계 여부를 검토한다. 이번 D1이 그 장면들까지 변경한 것은 아니다.
+
+6. 본문 검증 기준
+
+최종 승인 D1 본문 — 기존 H01 검토 본문과 바이트 단위 동일:
+전체 콘텐츠 블록: 238개.
+산문·대화·표시 블록: 235개.
+독립 수식: 3개 — 1부터 센 위치 80·112·114.
+공백 구분 단어 수: 3,012개 — 독립 $$ 토큰 제외, 수식 내용 포함.
+전체 공백 토큰: 3,018개 — $$ 토큰 6개 포함.
+UTF-8 본문 bytes: 20,221.
+본문 SHA-256: 5eb0175eb339f7d6987c85c931650493db8c7ad7aa92cbdf280d9c0cce0a0910
+첫 문장: Sarah Hayes did not open the equipment case.
+마지막 문장: But enough for another test.
+인코딩: UTF-8, BOM 없음. 개행: LF. 블록 사이 LF LF, 본문 끝 LF 1개.
+수식 블록은 각각 독립된 $$ ... $$ 전체이며 내부 LaTeX의 역슬래시·첨자·기호를 그대로 유지한다. 평문 대문자 노트도 임의 Markdown heading으로 바꾸지 않는다.
+문자형 역슬래시-n-역슬래시-n 문단구분: 0개.
+이 해시는 영문 본문 전용이며 승인문·지시사항이 들어간 전달 TXT 전체 해시가 아니다.
+238는 승인 본문 블록 수이며 새 DB Version 238개를 생성하라는 요구가 아니다.
+독해 비교본 대비 감축: 573단어 / 약 15.98%. 실제 DB 감소량은 미조회다.
+
+7. 승인된 저장·버전관리 규칙 — 현재 발효
+
+1) 기술 담당자는 영문 문안·문체·인물·과학 해석·철자·문장부호·수식·문단 경계를 재편집하지 않는다. 논쟁점을 임의 해결하지 않는다.
+2) 원고는 마커 사이 전문만 저장한다. 이 지시문·제목·출처·승인문·마커를 Reader 본문에 넣지 않는다.
+3) 실제 Scene 식별 및 작업본·Reader 사전 원문·버전·매핑을 대조한다. PDF 독해값을 DB 값으로 가장하지 않는다. Canon 차이는 실제 이전 Version 이력으로 설명하고 양쪽 사전 상태를 각각 보존한다. 설명 안 되는 차이는 중단·보고한다.
+4) 동일 승인본이 이미 양쪽에 정확히 있으면 중복 Version·lineage·체크포인트 없이 재조회·화면 확인만 한다. 일부만 반영됐으면 성공한 SQL을 맹목적으로 재실행하지 않는다.
+5) 동일 본문·동일 문맥의 기존 Version은 재사용한다. 같은 문장이 다른 발화 위치에 있다는 이유만으로 Unit을 섞지 않는다. 변경 블록에만 필요한 새 Version·base_version_id·병합/교체 계보를 생성한다.
+6) 계보는 승인문을 기존 저장 단위와 연결하는 기술 이력이다. 낮은 유사성의 위치 대체를 문학적 직접 유래라고 단정하지 않는다. 다른 Scene의 Unit을 사용하지 않는다.
+7) 제외 기존 매핑은 삭제하지 말고 기존 Version 참조와 기록을 보존한다. 위치 충돌 처리가 필요한 경우 실제 제약·승인 계획을 확인하고 대상 Scene 안에서 전후값을 기록한다. 본문을 편의상 분할·병합해 충돌을 해결하지 않는다.
+8) 반영 전 작업본 매핑 보존본과 전체 Reader Scene JSON 이력을 확보한다. 매핑 보존본을 전체 시스템 백업이라고 부르지 않는다. 기존 잠긴 기준본·Version·lineage·publicationHistory·다른 Scene은 소급 변경하지 않는다.
+9) 이번에 승인된 반영 범위는 대상 Scene의 작업본·필요 Version/계보·Reader·그에 필요한 집계 메타데이터다. 제목·다른 Scene·schema/ACL/RLS·Gateway/P0/Recovery·다른 migration·Git/배포·Notion 변경·Scene 자동 lock은 별도 승인이 없다면 제외한다.
+10) 실제 스키마에 맞춘 제한된 트랜잭션·사전조건·보존 검사로 적용하고, 원칙적으로 동일 payload의 ROLLBACK 시험과 독립 미반영 확인 후 실제 COMMIT을 구분한다. 이 전달서는 SQL을 포함하거나 과거 apply.sql의 재실행을 승인하지 않는다.
+11) 커밋 후 별도 읽기로 양쪽 포함 본문을 순서대로 LF LF로 연결하고 끝 LF 1개를 붙여 승인 원문과 바이트 비교한다. 비교 전에 따옴표·공백·LaTeX를 정규화하지 않는다. SQL 생성 중 $$·역슬래시가 변하지 않았는지도 실제 payload와 원문을 비교한다.
+12) 대상 밖 본문·매핑·Reader와 기존 Version 보존, 새 Version/lineage 수 및 연결을 검증한다. 실패하거나 미실행인 전역 검증을 PASS로 표시하지 않는다.
+
+8. DB 반영 후 localhost 기술 검수와 결과 보고 — 현재 발효
+
+DB 반영 후 기존 허용된 로그인 브라우저의 Reader를 새로고침한다. 확인 경로의 실제 Scene anchor는 담당자가 식별한 Reader ID를 사용한다.
+공통 경로 단서: http://localhost:3000/novel/quantum-vibration-novel/en
+확인 항목:
+- 직전 The Six-Month Correlation의 마지막 문장 → Chapter 2/Scene 1 제목 → 이번 첫·둘째 블록.
+- 다섯 NULL과 ALTERNATIVE, 사전규칙·Stage 1–3의 블록 경계.
+- 19:21·23:46·09:00, baseline 재현 완료 표시.
+- 세 수식의 아래첨자·±·10^-7·Hz, 원시 $$ 미노출.
+- 세 기관 반론 표제, technical note 전문, Sterling의 공지 표제·한 문장.
+- 마지막 But enough for another test. → Arrival and the Hidden Node → The Geneva data arrived at 04:18.
+- 마커·해설·문자형 문단 구분자·중복·누락 없음.
+화면 확인은 전체 바이트 비교를 대신하지 않는다. Chapter 전체 카운터와 Scene 승인 단어 수, $$ 포함 공백 토큰을 구분한다.
+인증·도구 문제면 실제로 확인한 범위만 PARTIAL로 남기고 정확히 저장된 원고를 자동 복원·중복 반영하지 않는다. 새 로그인·세션 복사·토큰·접근권한 확대는 임의로 하지 않는다.
+공유 원격 Reader에 반영한 것은 localhost에만 보관한 것이 아니다. 별도 배포 미수행과 외부 독자 미노출은 같은 뜻이 아니다.
+정상 보고 상태: 기술 반영 완료 / 사용자 localhost 최종 검수 대기.
+사용자 최종 정독·수용·Scene 잠금·배포·Notion/Git 보관은 자동으로 완료 처리하지 않는다.
+
+9. 최종 승인 기록·실행 요청 — 현재 발효
+
+문안 승인: A1-CH2-SC1-RESTART-D1 전체 영문 확정.
+적용 승인: B1_v1.1_STRUCT_DRAFT 및 기존 Reader의 식별된 해당 Scene만, 본문의 문자·수식·순서·문단 경계 변경 없이 저장.
+요청 유형: 파일 검토나 계획 작성만이 아니라 사전조건 통과 후 실제 반영 실행.
+실행 요청문:
+「Bureaucratic Suppression」의 A1-CH2-SC1-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고하십시오.
+
+이번 H02의 승인으로 7·8절을 실행 지시로 발효한다. 본문이 바뀌지 않았으므로 D1을 유지하고, 전달서 상태 변경만 H01 → H02로 기록한다. 새로운 문안 버전 D2를 생성하지 않는다. 향후 영문을 변경하려면 새 D버전과 새 검증값으로 별도 검토한다.
+
+보존 원본: A1-CH2-SC1-RESTART-D1_COPY_ALL.txt / H01 / DRAFT.
+보존 원본 전체 bytes: 49,409.
+보존 원본 전체 SHA-256: 1d591b63c0df0afd94894afcfa112efe37f7b9e1d2e8821f12707fe6d6043e5d
+기존 H01 원파일은 그대로 두고 새 APPROVED 파일을 생성했다. 전달 파일 전체 해시와 마커 사이 본문 해시는 서로 다르다. 이 파일 안에 H02 자신의 전체 해시를 삽입하는 자기참조 방식은 사용하지 않는다. 수신자가 최종 파일 bytes와 SHA-256을 직접 계산해 증적에 기록한다.
+
+H02 생성에서 검증한 범위:
+원본 H01과 최종 H02의 마커 사이 본문 바이트 동일성, 본문 SHA-256, 단어·토큰·블록·수식 위치, 개행 및 마커의 단일성. H01의 본문과 기존 작성 기록을 보존했으며 승인 상태·요청란·발효 규칙·검증 표제만 갱신했다.
+H02 생성에서 수행하지 않은 범위:
+Supabase·Reader 조회/반영, 사용자 Mac 프로젝트 수정, SQL 시험·실행, localhost 관찰, Notion 갱신, Git commit/push, 배포. 이 항목들은 H02 파일 생성과 혼동하지 않는다.
+
+정상 인계 완료 보고:
+A1-CH2-SC1-RESTART-D1 — 기술 반영 완료 / 사용자 localhost 최종 검수 대기.
+보고에는 실제 대상 ID·사전 원문·적용 여부·독립 재조회·기존본 보존·화면 확인 범위를 기재한다. DB 동일성 검증과 실제 화면 관찰을 구분한다. 미실행 검사를 PASS로 적지 않으며, 실패한 시험 기록은 후속 성공으로 지우지 않는다. 화면 도구만 문제이면 그 범위만 PARTIAL로 남기고 이미 정확히 저장된 본문을 복원하거나 중복 적용하지 않는다.
+
+10. 최종 승인 영문 본문 전문 — 아래 마커 사이만 저장
+
+BEGIN MANUSCRIPT
+Sarah Hayes did not open the equipment case.
+
+She set it beneath the old brass transit instrument and surveyed the six GPU racks, two FPGA cabinets, and labeled runs of cable. Ian had separated power, timing, storage, and network staging wherever he could. The choices were all his.
+
+She took off her wet coat.
+
+"Define the test," he said.
+
+"Coffee first."
+
+"The data won't improve."
+
+"No. I will."
+
+She found the kettle without asking.
+
+"You remember where everything is."
+
+"You put faster machines where the slower machines used to be."
+
+She filled two mugs. Ian cleared a place for hers beside the staging keyboard, then moved it farther from the cables. She watched without comment.
+
+"Before we load anything," she said, "you need to know why I brought inputs instead of sending the consortium's result."
+
+"Institutional restriction?"
+
+"Partly. Your astrometry preprint went into circulation three weeks ago. Two weeks ago, a timing group asked whether I knew you. One analyst had read it and wanted to revisit an archival residual."
+
+"With my direction in mind."
+
+"Possibly. That's why you aren't getting their final directional fit."
+
+The consortium's automated search had been examining low-frequency common processes, clock and ephemeris errors, gravitational-wave backgrounds, and pipeline stability. It had flagged a weak directional component eight months earlier.
+
+"After I found A-173," Ian said. "But before this preprint."
+
+"Before the circulation we can document. That dates a search result, not when the signal began or every decision made afterward."
+
+He reached for a pen. The earlier flag no longer gave him the clean order he had wanted. He recorded both intervals.
+
+"Why wasn't it published?"
+
+"It was weak. Clock error, ephemeris mismatch, red noise, propagation effects, backend changes, a gravitational-wave signal. None was a question we could settle by noticing your paper."
+
+"How many pulsars?"
+
+"You'll see the archive membership after you commit the inclusion rules. Not which ones dominate their anomaly fit."
+
+She opened the case. Three solid-state drives lay beside an optical-clock transfer module, a timing receiver, and a small FPGA board.
+
+"Expecting a cesium fountain?"
+
+"Not on the train."
+
+The timing kit could test local transfers. It could not repair the clocks in observations made years earlier.
+
+"Frozen inputs."
+
+Sarah laid out the drives: the frozen archive, a checksum mirror, and her own reconstruction. Ian reached toward the third. She covered it with her hand.
+
+"You get the first."
+
+"And the third?"
+
+"To see whether you can reproduce what I saw without knowing what I saw."
+
+"You already know my result."
+
+"And you know yours. Write that down too."
+
+The archive contained released pulse times of arrival, timing parameters, noise-model files, clock corrections, observatory and backend metadata, and solar-system ephemerides. Sarah had packaged the TEMPO2-compatible sources in HDF5, preserving their original representation and release identifiers.
+
+"HDF5 is packaging," Ian said. "Not provenance."
+
+"The manifest is beside it."
+
+The mirror would protect against a failed copy. It was not another observation.
+
+Ian turned to the whiteboard. The astrometric coefficient remained near 1.08 arcseconds, its roughly three-light-year conversion explicitly conditional. He covered the direction and closed the optical plots.
+
+He could still picture them. Sarah watched him add that fact to the protocol. Hiding a screen did not make either of them blind; the enforceable restriction was what their code could use and when its choices could change.
+
+He wrote the competing explanations:
+
+NULL 1: independent pulsar red noise
+
+NULL 2: terrestrial clock error
+
+NULL 3: solar-system ephemeris error
+
+NULL 4: dispersion-measure variations
+
+NULL 5: backend/systematic transition
+
+ALTERNATIVE: spatially correlated directional timing residual
+
+An ordinary gravitational-wave process remained a candidate, not a synonym for MSV. No template derived from his preferred mechanism would enter the initial search.
+
+No use of optical anomaly direction during PTA reduction.
+
+No frequency prior from astrometry during initial PTA search.
+
+He specified the archive cuts, noise-model families, frequency range, sky-search bases, and comparison statistic before opening the timing data. The same choices would apply to the controls. Implementation repairs would be recorded separately from changes to the test.
+
+Stage 1: reconstruct the released timing solutions; search common low-frequency residuals under the declared noise models.
+
+Stage 2: evaluate monopolar, dipolar, quadrupolar, and localized directional descriptions without optical or MSV priors.
+
+Stage 3: freeze the PTA results before comparing direction, characteristic frequency, and any recoverable phase evolution with astrometry.
+
+Direction and frequency would be saved together. A promising overlap on the sky would not become permission to select a spectral peak.
+
+Sarah read the configuration and pointed to an empty exclusion field. Ian completed it. They saved the file, recorded its hash, and printed the rules.
+
+The transfer took twenty-eight minutes. Sarah used them to inspect the cryogenic stand.
+
+"Phase-control hardware?"
+
+"Test hardware."
+
+"How cold?"
+
+"Four point five kelvin in operation. Experimental niobium-tin segment."
+
+"Current?"
+
+"Insufficient."
+
+"For what?"
+
+He did not answer.
+
+She studied the coil. "You're trying to build the counter-field outside a collider."
+
+"Geneva demonstrated a local control law."
+
+"One emergency intervention. In one anomalous event. What have you reproduced here?"
+
+"Not that."
+
+She returned to the transfer screen. He waited for another question about the apparatus; none came. Her refusal to treat it as a working capability was harder to argue with than a prohibition.
+
+"You have not changed as much as your notebook suggests," she said.
+
+"What notebook?"
+
+"The one where you finally learned to write 'unknown.'"
+
+He looked up. "How do you know about that?"
+
+"You left a photograph of the whiteboard in the supplemental files. Metadata discipline, Dr. Yoo."
+
+He checked the attachment list. She had read what he had sent, not what he had meant to show her.
+
+They checked the inventory that evening. The anomaly analysis waited until the following day.
+
+Ian began by reconstructing the published timing solutions. The archive held pulse arrival times, not continuous measurements of spacetime. After accounting for spin evolution, observatory motion, propagation, and relativistic delays, each residual expressed a disagreement with a timing model:
+
+$$ R_a(t) = t_{\mathrm{observed},a} - t_{\mathrm{model},a} $$
+
+For one pulsar, many errors could produce such a difference. Across a distributed array, their spatial relationships could help distinguish explanations. They could not dispense with the models used to obtain them.
+
+Six hours into the reconstruction, Ian rejected his first pipeline. Sarah sat beside Rack Three eating an energy bar.
+
+"What broke?"
+
+"Ephemeris conversion. Wrong internal frame."
+
+"Good. You found it."
+
+"I lost three hours."
+
+"You lost three hours before claiming spacetime broke."
+
+He corrected the transformation and reran it, keeping the failed output. Two remaining discrepancies traced to his treatment of a backend transition and a dispersion-measure reconstruction. Those corrections went into the log as well.
+
+At 19:21, the baseline passed.
+
+PUBLIC TIMING SOLUTIONS REPRODUCED WITHIN RELEASE TOLERANCE.
+
+The first common component looked almost too clean.
+
+"Clock," Ian said.
+
+"Show me."
+
+Its behavior tracked a documented terrestrial time-standard correction. Applying that correction accounted for the component; he kept the before-and-after runs. A dipolar structure changed strongly with ephemeris choice. Another feature depended on observing frequency, and a fourth on one backend generation. None met the persistence checks he had specified.
+
+At 23:46, something did. It was weak, spread across a subset of pulsars, not concentrated at one observatory, and not removed by the tested ephemeris variations. No strong chromatic dependence was resolved.
+
+"Found something?" Sarah asked.
+
+"Maybe."
+
+He kept the known clock correction beside the candidate. Both had looked persuasive when they first appeared. The difference was not how sharply either curve stood out on the screen, but what happened when he changed the assumptions responsible for it.
+
+Ian opened the full search output. A localized directional description was preferred over pure monopole or dipole models, though not decisively. The frequency posterior was broad and multimodal.
+
+Sarah leaned closer.
+
+"Don't pick the peak you like."
+
+"I'm looking at all of them."
+
+"Your pupils disagree."
+
+He returned to the full-range comparison and injection-and-recovery tests using the actual cadences and noise models. Two peaks behaved like sampling artifacts; an annual feature was sensitive to ephemeris treatment. The surviving component remained broad. The rejected peaks stayed in the report.
+
+He saved the joint results, the model versions, and the sensitivity tests before opening either comparison plot. The optical period had not been an input. That did not remove it from his memory.
+
+The timing map favored a broad region toward Perseus. His first impulse was to enlarge the portion nearest A-173. He left the scale unchanged.
+
+Coordinates first. Then the uncertainty region. Only then the optical map.
+
+The regions overlapped. The best-fit points were different, compatible at the quoted uncertainty level under the fitted models. He had not yet accounted for every dependency the two analyses might share.
+
+Sarah opened her third drive. Her reconstruction favored the same broad region, with a different central point.
+
+"Another reduction of the timing archive," she said. "Not another array."
+
+The saved timing-frequency summary read:
+
+$$ f_{\mathrm{PTA}} \approx (1.1 \pm 0.2)\times10^{-7}\,\mathrm{Hz} $$
+
+Beside it, he opened the optical estimate:
+
+$$ f_{\mathrm{astro}} = (1.20 \pm 0.03)\times10^{-7}\,\mathrm{Hz} $$
+
+The broad timing band included the optical value. The plotted posteriors showed more than the compact summaries did. Neither the overlap nor the surviving peak was a probability that the same cause had produced both.
+
+"Two observational architectures," Ian said. "Compatible direction and frequency."
+
+"Yes. Apparent angular displacement and pulse-arrival residuals. Not a common cause yet."
+
+"And an automated timing flag before this preprint circulated."
+
+"Not before your entire search. Don't improve the chronology now that the plots overlap."
+
+He amended the sentence beneath the maps. It hurt more than it should have to remove an advantage he had never possessed.
+
+They had not established a cross-domain phase relation. That test remained on the page without a result.
+
+The next morning, Sarah told him the consortium review was at 09:00.
+
+"You scheduled it before we had a result."
+
+"For either result."
+
+"And if there had been nothing?"
+
+"We would tell them there was nothing."
+
+Four faces appeared on the downstairs network terminal: Miriam Kovacs, the science director; Laurent Besson, pulsar-timing specialist; Aisha Rahman, astrometric calibration lead; and Thomas Reeve, systems integrity officer.
+
+No Sterling. Ian had prepared several answers for a man who was not there.
+
+Kovacs asked for the baseline validation and search record.
+
+"Blind to the optical location?"
+
+"No optical prior in the code. I knew the location. Dr. Hayes knew both results. That limitation is in the record."
+
+Sarah uploaded the configuration, its revision history, and the comparison outputs through staging.
+
+Besson asked for the Bayes factor against the preferred red-noise model. Ian gave the result and the prior specification.
+
+"Interesting," Besson said. "Not extraordinary."
+
+"I agree."
+
+Rahman turned to astrometry.
+
+"A coefficient near one point zero eight arcseconds is enormous."
+
+"Its conversion to distance is conditional."
+
+"Conditioning the claim doesn't validate the model. JWST and HST have different point-spread functions."
+
+"We're comparing positions, not PSF morphology."
+
+"Position extraction still depends on them."
+
+He brought up the sensitivity tests. She asked about reference catalogs, color terms, observer ephemerides, and the field-selection correction. He answered from the records rather than the discussion section.
+
+Reeve asked whether the pipelines depended on proprietary calibration code.
+
+"No."
+
+"Then provide the container."
+
+Ian hesitated. They would see the failed runs, the choices he had abandoned, the parts of his method he would have explained differently in person. Reeve waited without helping him past the silence.
+
+"Yes," Ian said.
+
+Kovacs displayed the two sky regions.
+
+"Enough to investigate. Not enough to interpret as spacetime physics."
+
+"The preprint lists possibilities."
+
+"One with considerably more enthusiasm than the others."
+
+Sarah said nothing. Ian looked at the paragraph Kovacs had highlighted.
+
+"First," Kovacs continued, "shared reference-frame dependencies. Not necessarily one software bug. Ephemerides or barycentric modeling could affect both results."
+
+"We've varied the PTA ephemerides."
+
+"Not through a jointly constructed cross-domain null," Besson said.
+
+Rahman proposed repeating both analyses with alternative ephemeris realizations and tracing which corrections each actually inherited.
+
+"Second: clocks," Kovacs said. "Different observatories do not eliminate shared terrestrial standards in the reduction."
+
+Sarah added the item before Ian could answer.
+
+"Third: selection. We want another group to construct the null ensemble, with the field and frequency searches accounted for."
+
+"At what point does independent become infinite regress?"
+
+Kovacs kept the maps on screen.
+
+"These are specific objections. We can test them. Passing those tests won't exclude alternatives we haven't thought of."
+
+There was no promise that the next answer would be the last. Ian wanted one badly enough to resent her for withholding it.
+
+Besson showed the array weights. A subset of pulsars contributed much of the directional preference.
+
+"Could be response geometry," Ian said.
+
+"Could be imperfect noise models. Both limit what you can infer."
+
+"More pulsars. Longer baselines."
+
+"We don't have enough high-quality timing coverage there. Longer archives also expose more red-noise and backend uncertainty. Telescope time and timing quality are not generated by algebra."
+
+Kovacs authorized an internal cross-validation effort.
+
+"Internal?" Ian asked.
+
+"Initially."
+
+"The released observations are public. My code can be reproduced. What are you withholding?"
+
+"The consortium's interpretation."
+
+He heard Geneva before she finished the explanation.
+
+"We are not deleting observations or restricting the public releases. You can publish your own analysis. We are refusing to attach institutional endorsement to a claim we haven't independently verified. The internal anomaly product remains restricted during the joint review."
+
+"How long?"
+
+"Six weeks for the first review."
+
+"Too long."
+
+"For what?"
+
+He thought of the cartridge upstairs. Of a response at a machine and another in the sky. None of it supplied the deadline he wanted to give her. He had not shown this committee the Geneva comparison.
+
+"Six weeks," Sarah said.
+
+After the call, Ian closed the window. His hand stayed on the mouse.
+
+"They are doing exactly what Sterling did."
+
+"They have left your access and your analysis intact."
+
+"The vocabulary is identical."
+
+"Because some of the vocabulary describes responsible science."
+
+"Restrict. Internal. Unverified interpretation."
+
+Sarah turned her chair toward him.
+
+"You are pattern-matching institutions now."
+
+He stood, but she continued.
+
+"Use the method you used on the sky. What did they do? What would distinguish a review from a delay with no end?"
+
+Ian looked at the empty screen. Kovacs had given them tests and a date. It did not guarantee what she would do next. Neither did the word internal establish that she had already decided.
+
+He returned upstairs and wrote:
+
+INSTITUTIONAL OBJECTION 1: SHARED BARYCENTRIC REFERENCE
+
+2: TERRESTRIAL CLOCK INHERITANCE
+
+3: INDEPENDENT NULL CONSTRUCTION
+
+"If those explanations fail?"
+
+"Then the wall gets smaller."
+
+"And if one accounts for it?"
+
+"Then we change the claim. That is still allowed."
+
+"Six weeks is time we don't get back," Ian said.
+
+"It is. Ask what they do with it."
+
+He looked at the three objections. None required him to trust Kovacs's motives. Each required access to someone else's work, including the work that might undo his own. He could not replace that exchange by deciding in advance which kind of institution she represented.
+
+He added the review date. For six weeks he would be able to see whether it moved.
+
+It did not.
+
+The wait filled with requests for configuration details, replies to objections, and reruns whose results arrived on other people's schedules. Ian could watch his own processors finish. He could not see whether a file he had sent was being read or merely waiting. He kept the correspondence with the analyses. A delay without an answer and a delay that produced a test would otherwise look identical in his memory.
+
+The astrometric direction persisted under two alternative ephemeris solutions, although the central displacement shifted. The PTA component weakened under one realization and strengthened under another. Neither tested change fully explained the correspondence.
+
+The separate group built its controls without using Ian's implementation, but with the recorded selection history. Omitting the search that had found A-173 would have made the comparison easier, not more independent. Its false-alignment estimate rose, then fell when the recorded forecast checks were included. Ian retained both stages and the assumptions behind them.
+
+These results narrowed particular explanations. They did not establish complete clock independence or eliminate every shared systematic.
+
+The consortium issued a technical note:
+
+A low-significance, directionally localized timing residual has been identified in archival PTA data. The residual is statistically compatible with an independently reported astrometric anomaly. Shared solar-system reference-frame systematics investigated to date do not fully account for the correspondence. No physical interpretation is presently endorsed.
+
+Ian read the final sentence three times. Then the one before it.
+
+do not fully account for
+
+He had wanted a statement of what the anomaly was. The note gave him a record of what these tests had not explained. That was something he could use.
+
+"They didn't suppress it," Sarah said.
+
+"They delayed it."
+
+"To test it."
+
+"This time."
+
+She waited.
+
+"I'm updating the model."
+
+"Of the anomaly?"
+
+"Of institutions."
+
+"Careful. Small sample."
+
+Ian almost smiled. He saved the note beside the review request, not in place of it.
+
+Then a notification arrived through the secure review channel.
+
+NGC INCIDENT ARCHIVE — LIMITED CROSS-REFERENCE REQUEST APPROVED
+
+"What did you ask them for?" Sarah said.
+
+"Nothing."
+
+The sender was Arthur Sterling.
+
+If your sky has a clock, Dr. Yoo, compare it against the machine that first taught you to distrust one.
+
+The attachment listed the scope of a limited release for courier delivery: Sector Four central metrology, reference timing reconstruction, and actuator-state chronology. It was an inventory and authorization, not the data themselves or access to the full NGC archive.
+
+If delivered as listed, it would let Ian compare his local cartridge with part of the institutional reconstruction. It would not settle causation.
+
+Sarah read the message.
+
+"That doesn't look like suppression."
+
+Since Geneva, Sterling had been easier to understand as a wall. Ian reread the limits in the attachment. They were still limits. They were also more than he had been able to obtain alone. The message offered no confession, and no explanation of Sterling's motives. Ian moved it into the evidence correspondence rather than the folder containing his suspension.
+
+Sterling had opened a door.
+
+Only a narrow one.
+
+But enough for another test.
+END MANUSCRIPT

@@ -1,0 +1,23 @@
+{
+  "scene_map": {
+    "unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+    "position": 3,
+    "is_included": true,
+    "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "parent_unit_id": "793afd2f-abf2-5f36-94b3-ccc52bff9edd",
+    "title_override": null,
+    "metadata_override": null,
+    "paragraph_version_id": null
+  },
+  "queried_at": "2026-09-12T16:11:16.166715+00:00",
+  "reader_scene_md5": "ba751d09e278fc87f0205de568b6373e",
+  "all_lineages_hash": "65c018741f37588b387457722df127cb",
+  "target_lineages_hash": "d41d8cd98f00b204e9800998ecf8427e",
+  "target_versions_hash": "83b3f3d26b7f888ae6a0abf8658e7248",
+  "checkpoint_name_count": 0,
+  "target_lineages_count": 0,
+  "target_versions_count": 942,
+  "outside_mismatch_count": 7,
+  "outside_mismatch_delta": 46,
+  "editorial_version_count": 0
+}

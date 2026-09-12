@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-09-12T15:52:09+09:00",
+  "status": "PASS",
+  "report_directory_file_count_including_this_file": 25,
+  "checks": {
+    "post_commit_verifier": "PASS",
+    "json_files_parse": true,
+    "result_report_nonempty": true,
+    "approved_working_reader_sha256_equal": true,
+    "approved_sha256": "9f4f13f7af829a2b5be98bb91fecff047f3af6728cf83c831e43302005ecdea1",
+    "credential_pattern_matches": 0,
+    "unrelated_worktree_changes_preserved": true,
+    "git_commit_or_deploy_performed": false
+  },
+  "notes": [
+    "The successful apply.sql is retained as evidence and was not re-executed during artifact checks.",
+    "The localhost display limitation is recorded separately in ui-check.json and does not alter the database verification result."
+  ]
+}

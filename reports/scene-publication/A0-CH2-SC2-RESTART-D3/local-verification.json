@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "sha256": "732b333cce7554d36188ddb85c83a0cf3918d78710196b3e4b6d3d21778eaf57",
+  "blocks": 360,
+  "bytes": 28100,
+  "words": 4376,
+  "arrows": 4,
+  "workingEqualsApproved": true,
+  "readerEqualsApproved": true,
+  "backupAndHistoryPreserved": true,
+  "outsideScenePreserved": true,
+  "readerVersionMismatches": 0,
+  "newVersions": 217,
+  "reusedVersions": 143,
+  "lineageEdges": 461,
+  "excludedMaps": 535,
+  "userLocalhostReview": "PENDING"
+}

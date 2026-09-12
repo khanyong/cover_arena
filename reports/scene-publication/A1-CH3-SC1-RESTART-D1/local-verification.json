@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "mode": "post-commit",
+  "blocks": 183,
+  "words": 2361,
+  "raw_tokens": 2369,
+  "bytes": 16284,
+  "math_positions": [
+    66,
+    68,
+    142,
+    156
+  ],
+  "sha256": "a413171d56787c6e08bceb02b8bc5bb735429cf6aad57b2e46da1afbf809a0aa",
+  "reused": 51,
+  "new": 132,
+  "rewrite": 63,
+  "merge": 69,
+  "lineages": 346,
+  "excluded": 422,
+  "workingEqualsApproved": true,
+  "readerEqualsApproved": true,
+  "historyEqualsOld": true,
+  "backupMapEqualsOld": true,
+  "outsideSceneUnchanged": true,
+  "versionLinksVerified": true,
+  "readback_time": "2026-09-09T13:24:39.313228+00:00",
+  "limitations": "No global historic lineage or locked-snapshot mapping hash audit; SQL does not modify these pre-existing rows."
+}

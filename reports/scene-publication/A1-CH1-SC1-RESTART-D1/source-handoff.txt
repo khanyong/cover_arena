@@ -1,0 +1,535 @@
+THE RESONANCE OF SPACE — BOOK I
+A1-CH1-SC1-RESTART-D1 / 최종승인·실제반영 단일 전달서 H02
+ACT 1 / Chapter 1 — Atmospheric Exile
+Scene 1 — The Calculus of Isolation
+D1 검토안 작성일: 2026-09-09
+H02 최종승인본 작성일: 2026-09-09
+
+0. 현재 효력과 요청란 — 최종 승인 및 실제 반영 지시
+
+문안 상태: APPROVED — FINAL MANUSCRIPT.
+문안 버전: A1-CH1-SC1-RESTART-D1 (본문 변경 없음).
+전달서 버전: H02 (H01의 검토 상태를 대체하는 최종승인·실행 전달서).
+사용자 승인 근거: 이번 대화의 “최종승인본을 제공해줘.” 요청.
+문안 최종 승인: GRANTED.
+B1_v1.1_STRUCT_DRAFT 작업본 저장: AUTHORIZED — 대상 대조·보존·검증 사전조건 충족 후.
+localhost가 사용하는 기존 Reader 원격 DB의 대상 Scene 반영: AUTHORIZED — 같은 사전조건 충족 후.
+사용자 localhost 최종 검수: PENDING — DB 반영 이후 사용자가 직접 정독하는 단계.
+Notion 갱신 / Git commit·push / main 병합 / 별도 배포 / 접근 권한 확대: NOT AUTHORIZED BY THIS HANDOFF.
+본 전달서 작성 과정의 실제 원격 DB 변경: NOT PERFORMED.
+
+요청란 — 실제 실행 지시:
+「The Calculus of Isolation」의 A1-CH1-SC1-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고하십시오.
+
+이번 요청은 파일 검토·계획 작성만을 요청하는 것이 아니다. 별도의 DB용 승인본을 만들거나, 이미 승인된 동일 범위의 착수 승인을 반복 요청하지 않는다. 다만 대상 불명확, 설명되지 않는 기존 원문 차이, 인증·권한 오류, 보존 불가 또는 부분 반영 등 실제 사전조건 불일치는 해당 단계에서 중단하고 구체적으로 보고한다. 이를 해소한다는 이유로 승인 범위를 넓히지 않는다.
+파일 저장이나 관계형 작업본 갱신만으로 종료하지 않고, localhost가 실제 읽는 기존 Reader의 해당 Scene까지 반영한다. 사용자 정독이 미완료라는 사유를 DB 반영 전 차단 조건으로 삼지 않는다.
+기존 공유 Reader를 갱신하면 이를 읽는 외부 로그인 화면에도 표시될 수 있다. 승인 범위는 지정 Reader 데이터의 갱신이며, 새 배포·공유·접근 범위 확대가 아니다. 별도 배포가 없다는 이유로 localhost에만 반영된다고 보고하지 않는다.
+기존 Prologue·Act 0 승인본은 변경하지 않는다. 이번 Scene의 문안 최종 승인과 실제 DB 반영·Notion 저장·사용자 최종 검수 완료를 구분한다.
+
+H01 보존 및 승인 전환 기록:
+원본: A1-CH1-SC1-RESTART-D1_COPY_ALL.txt
+원본 전체: 36,438 bytes
+원본 전체 SHA-256: 7bceda7c9533d338c6a9b283d7078614a0828786e545fd020e17a0e2752fb22f
+H01 원파일은 그대로 보존한다. H02는 승인 상태·실행 지시·저장 절차를 확정한 별도 전달서이며 새로운 문안 D2가 아니다.
+H01과 H02의 마커 사이 영문 본문은 바이트 단위로 동일하다. 본문·수식·문장부호·공백·문단 경계 변경은 0건이다.
+아래 2–5절의 원문 조사·편집 판단·외부 참고 기록은 H01에서 승계한 편집 이력이다. H02 승인 전환에서 PDF·논문·외부 사이트·현행 DB를 새로 조사하거나 모든 과학·운영 쟁점을 재검증했다는 의미가 아니다. 기록된 확인 한계와 후속 검토 사항은 유지한다.
+
+1. 적용 대상과 경계
+
+작품: The Resonance of Space: Architects of Spacetime — Book I / English.
+Act: ACT 1: THE RETURNING SIGNATURE.
+Chapter: Chapter 1: Atmospheric Exile.
+Scene: Scene 1: The Calculus of Isolation.
+문안 식별자: A1-CH1-SC1-RESTART-D1.
+본문 범위: 독립된 BEGIN MANUSCRIPT 다음부터 END MANUSCRIPT 직전까지.
+D1 첫 문장: Three years after Geneva, Ian Yoo had reduced his life to systems that could fail independently.
+D1 마지막 문장: He signed the page, dated it, and left the cartridge disconnected.
+
+독서 순서상 직전 Scene:
+ACT 0 / Chapter 4 / Scene 2 — The Absolute Boundary.
+현재 승인 문안: A0-CH4-SC2-RESTART-D1 / H02.
+직전 승인 본문 SHA-256: cf95b85dd1283ef777a752c91075f3e148a938bc4787518f123dcb9882b312f2
+직전 마지막 문장: And because the choice felt like relief, he mistook it for a conclusion.
+
+서사 시간상 연결 원고:
+Prologue / Chapter 3 / Scene 2 — Exile and the Geometric Boundary.
+현재 승인 문안: PRO-CH3-SC2-RESTART-D1.
+본문 SHA-256: 736bde54debb1d88844e8b43282d361d6fced3b8baed582b40e631e547dec72b
+프롤로그는 추방·제한된 cartridge 전달·초기 Coats 실험실을, 이번 Scene은 이후 연구 생활과 외부 검증의 필요를 담당한다.
+
+직후 Scene:
+ACT 1 / Chapter 1 / Scene 2 — The Six-Month Correlation.
+역사적 첫 문장: Ian waited until morning before opening the Sector Four cartridge.
+이번에 다음 Scene을 수정하거나 그 비교 결과를 앞당기지 않는다.
+
+예정 기술 대상 프로젝트: khanyong_projects / iklsghevdtqqkjuaympc.
+예정 작업 Snapshot: B1_v1.1_STRUCT_DRAFT / 66cda81f-6a3a-4c8b-a226-c7169ffd2710.
+위 프로젝트·Snapshot은 기존 사용자 전달 내역이며 이번에 원격 재조회하지 않았다.
+대상 관계형 Scene UUID, Reader document/Scene ID, 실제 JSON 경로, 현행 DB 사전 본문 해시: NOT QUERIED.
+Act·Chapter 번호만으로 내부 인덱스·UUID·JSON 위치를 추정하여 적용해서는 안 된다.
+
+2. 실제 편집 근거와 출처의 위계
+
+2.1 기본 원문
+The Resonance of Space20260828_1559(1).pdf.
+PDF 전체 SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b
+인쇄면 240–259: The Calculus of Isolation 전체. PDF 파일의 241–260번째 페이지에 해당한다.
+시작: Three years after Geneva, Ian Yoo had reduced his life to systems that could fail independently.
+끝: The sky was about to test whether the gap had a direction.
+다음 Scene 제목 앞에서 원문 추출을 종료했다.
+
+2.2 독해용 추출과 계수
+텍스트 레이어 및 해당 면의 렌더링을 사용했다. OCR은 사용하지 않았다.
+원시 텍스트 블록 추출본 SHA-256: f66b52331da1a88c50be325cace6f60923fcade0c9f7f55ed008f1bf8a7733b7
+독해용 사본에서만 PDF 행말 분철을 연결하고 표준 ligature(ff, fi, fl, ffi, ffl)를 풀었다. 페이지 번호와 Act/Chapter/Scene 표제는 본문 집계에서 제외했다.
+네 독립 수식은 화면을 확인하여 읽기용 LaTeX로 옮겼다. f/T 단위 앞에 보이는 불필요한 쉼표는 단위 간격으로 표현했다. 원문 PDF나 기존 DB를 수정한 것은 아니다.
+분철·ligature 처리 후, 수식 전사 전 독해문은 3,292 공백 토큰이다.
+D1과 같은 LaTeX 표기 및 독립 $$ 토큰 제외 규칙으로 네 수식을 전사한 독해문은 3,300단어다.
+동일 규칙 독해문 SHA-256: 5561e1856ed62979a0acddebf41438cd71ff289324d275b898de173668ba068d
+이 독해본은 편집·분량 비교용이며 현행 DB 원문 또는 불변 Snapshot의 바이트 기준본이 아니다. PDF 추출 블록 수도 관계형 문단 수로 사용하지 않는다.
+
+2.3 참조 기준
+- 사용자 제공 English Manuscript Validation Guide: 과학·인식론·연속성·인물·서사·문체 순서, 실패 보존, 후속권 보호, 10–20% 내외의 차등 압축.
+- 사용자 제공 Mechanics of Spatial Vibration II·III: 현상론적/가설적 틀. 이번 천문 잔차를 이 이론의 존재론적 실증으로 승격하지 않는다.
+- 과거 REPETITION_DEBT_PRO_S5_ACT1_S1_001: 프롤로그 도착과 Act 1의 성숙한 운영 환경을 구분하는 취지만 승계한다. 그 보고서의 ‘6년’은 본문의 ‘Three years after Geneva’와 충돌한다. 이번 검토안은 본문에 직접 명시된 3년을 유지한다.
+- B1_PASS1_ACT1_001 / A01의 전체 Scene별 원자료·공식 보호 자산 목록·정확한 Scene 목표 예산은 이번에 확보하지 못했다. 모든 감사 항목이나 공식 exact-text 자산을 재검증했다고 주장하지 않는다.
+- 과거 보안·마이그레이션·Zero-Diff 보고는 현재 원고 편집의 실행 지시나 현행 DB 증적으로 사용하지 않는다.
+
+3. 편집 판단과 실질적 변경 내역
+
+3.1 장면의 기능
+Coats의 생활과 분석 절차 → A-173 후보 선별 → HST의 과거 기준선 → 가까운 별도 전파원의 VLBI 보조 자료 → 선택효과를 포함한 null ensemble → 실패·버그와 관측 요청 → Marovic의 별도 재분석 → 기관·타인에 의존하는 새 관측 → 시간구조의 제한된 지지 → 제네바 비교 전에 규칙 작성.
+사건 순서와 증거의 사다리를 유지하며, 각 단계에서 동일한 결론을 반복하는 단문 나열을 줄였다.
+
+3.2 시간·후속 장면 정합성
+- 시작의 ‘제네바 3년 후’를 유지한다. 과거 계획서의 6년과 합쳐 새 연대를 만들지 않는다.
+- 원문 말미 ‘For seventeen years’ 대신 ‘Since London’으로 썼다. Act 0의 17세에서 시작된 신념과 이어지되, 17년이라는 경과 기간이나 새로운 현재 나이를 확정하지 않는다.
+- ‘two datasets separated by three light-years of inference’는 삭제한다. 이 장면에서는 거리 추정이 아직 나오지 않았고 다음 Scene의 parallax-like fit을 선취할 수 없다.
+- 원문의 cartridge 연결·directory 열람은 다음 Scene의 ‘아침까지 기다렸다’와 구분하기 위해 이번에는 보유 파일 종류를 아는 것으로 처리한다. cartridge를 책상으로 가져오되 연결하지 않은 채 예측 규칙을 쓰고 종료한다. 기기 안에 새 데이터를 추가한 것이 아니다.
+- 10개의 HH:mm 사건 시각은 유지했다. 완료 예상 ‘03:48:21’은 실제 사건 시각이 아닌 연산 예측이며 초 단위 정밀도가 필요하지 않아 ‘hours’로 압축했다.
+- 네 후보가 남은 뒤 ‘the fifth’를 연다는 지시대상 혼선을 제거하고, 남은 네 후보 중 하나를 연다.
+
+3.3 관측 독립성
+- 한 JWST 관측의 세 광원을 세 독립 장비로 세지 않는다.
+- HST는 11년 전의 기준선이며 최근 잔차를 동시에 관측한 반복 실험이 아니다. ‘It could not’라는 과거 부재의 원인 단정을 제거했다.
+- VLBI는 광학의 동일 광원이 아니라 인접한 별도 전파원이다. 방향적 양립 가능성은 보존하되 동일 진폭·위상·원인을 측정한 것처럼 쓰지 않는다.
+- Marovic는 동일 공개 노출 자료를 다른 소프트웨어·기준 선택·centroid 방법으로 재분석한다. 새로운 망원경 관측과 구분한다.
+- 이전 예측곡선을 닫아 두는 행동을 완전한 blind analysis라고 부르지 않는다. Ian은 자신이 예측한 방향을 기억한다. 고정된 이전 예측은 사후 수정 방지 기능으로 설명한다.
+
+3.4 통계 수치와 모호한 출력
+보존: 100,000 control realizations / 417 equal-or-stronger alignments / 약 4.2 x 10^-3 under current selection model.
+이 비율을 ‘우연일 확률’이나 ‘MSV가 참일 확률’로 바꾸지 않는다. source의 선택효과 반영 취지를 유지한다.
+원문 ‘COMPATIBILITY ... 2.1 sigma’ 및 ‘JOINT DIRECTIONAL COMPATIBILITY: 3.4 sigma’ 두 수치는 D1 본문에서 제외했다. 원문은 귀무모형·검정량·sigma 변환을 정의하지 않아, 높은 sigma를 일치의 강도로 해석할 근거가 부족하다.
+이를 임의로 detection significance 또는 방향 불일치 거리로 재정의하지 않았다. ‘방향은 공분산 범위에서 양립하며 그 자체로 공통 원인을 확정하지 않는다’는 원문의 정성적 결과를 남겼다. 수치 삭제는 H01에서 사용자에게 제시한 실질 편집이며 단순 철자 정정이 아니다. 이번 최종 승인에는 이 D1의 변경이 그대로 포함된다.
+구현 버그가 한때 유의성을 두 배로 만든 실패, 수정 후 더 약해진 결과, 거절·대기·무응답 관측 신청을 유지한다.
+
+3.5 기간·신호·기술 수준
+보존: 14개월 archive, JWST 최초 두 epoch 간 179일, HST 11년 전, 전파 3 epoch, 3주 검증, 2개월 뒤 Marovic, 4개월 뒤 다음 관측 기회, 식별 후 176일째 새 packet.
+‘두 번째 JWST visibility window’ 대신 ‘another observing opportunity’로 표현한다. 실제 좌표·관측일 없이 창 번호와 기간을 확정하지 않는다.
+f 약 1.2 x 10^-7 Hz와 T 약 9.6 x 10^1 days는 유지한다. f의 역수는 약 96.45일로, 둘은 반올림 수준에서 양립한다.
+96일은 sparse time-series의 fitted component이며 연속 관측으로 센 주기가 아니다. 이 시점에는 수치적 신뢰구간을 새로 만들어 넣지 않았다.
+이 주파수를 제네바의 raw frequency나 후속 PTA의 정확한 주기와 같다고 쓰지 않는다.
+A-173을 이동하는 물체·확정된 공간 파열·지구에 접근하는 전면으로 선언하지 않는다. 3광년·0.23c·도달 시점·동일 원인의 입증은 이번 Scene에서 제시하지 않는다.
+
+3.6 인물과 추가한 문학적 동작
+Ian은 엄격한 검증 방법을 사용할 수 있지만 완전한 정보를 얻고 싶다는 신념을 포기하지 않는다. 실제 방법론의 향상을 시리즈 최종의 겸손으로 오해하지 않게 했다.
+원문의 Sarah 메시지 2개와 Marovic의 첫 이메일·짧은 응답을 유지했다.
+추가한 작은 동작/내면: Sarah에게 답을 쓰지 못하는 이유, 재분석의 더 약한 수치를 whiteboard에서 먼저 고치는 행동, Marovic의 ‘probably calibration’을 지우지 않고 두는 행동, 거절 가능한 검증을 여전히 완전한 답으로 가는 길로 받아들이는 생각.
+위 내용은 새 문학적 보완이지 확보한 추가 관측·실제 역사·새 Canon 결정이 아니다.
+서연/아버지의 현재 생존 여부, 미국 정보기관, 이란 파병·Book 2 전투, 비밀 추적 자료는 도입하지 않는다.
+
+4. 이번 D1에서 유지한 주요 문구와 수식
+
+아래는 원문 대조 후 이번 편집에서 유지한 앵커이며, 전체 공식 보호 자산 목록을 대신하지 않는다.
+You have built a bunker with a telescope on the roof.
+Isolation is not the same thing as independence. Eventually you will need another instrument.
+He had built the pipeline to distrust him.
+Everything difficult was hidden inside the word model.
+DO NOT INTERPRET.
+ASTROMETRIC CANDIDATE A-173
+Independent of Geneva analysis until external replication.
+Excitement changes thresholds. Freeze analysis criteria before opening values.
+NOT DISCOVERY.
+FIRST EXTERNAL REDUCTION
+Compatible. Not decisive.
+PREDICTION BEFORE COMPARISON
+No free time warping.
+No local frequency tuning.
+Amplitude and constant phase offset only after global scale is fixed.
+
+수식 네 개의 순서: 관측-모형 각도 잔차 / null ensemble 비율 / fitted frequency / corresponding period.
+이번 D1의 수식 블록 위치: 19, 80, 116, 118번.
+다음 Scene의 고정 global scaling 규칙은 승계한다. 정확한 사전 검정량·성공 기준·scaling 선택 방법의 상세 타당성은 다음 Scene 편집에서 확인해야 하며, 이번 문구만으로 prospective 통계 검증 전체가 재현된다고 주장하지 않는다.
+
+5. 외부 기술 참고 — 원문 사실과 구분
+
+다음은 표현의 범위 점검에만 사용했다. 허구의 A-173, 해당 프로그램·관측 성과·연대를 확인한 자료가 아니다.
+- STScI, JWST Target Viewing Constraints: 태양 차폐 및 목표 위치에 따른 가시성 제약.
+  https://jwst-docs.stsci.edu/jwst-observatory-characteristics/jwst-target-viewing-constraints
+- STScI, HST DrizzlePac 4.5 Absolute Astrometry: 기준좌표·catalog alignment와 관측/필터 간 잔여 오차.
+  https://hst-docs.stsci.edu/drizzpac/chapter-4-astrometric-information-in-the-header/4-5-absolute-astrometry
+- STScI, Hubble Space Telescope Finder Images and Catalogs: 절대/상대 천체측량과 여러 관측 간 정렬의 구분. 이 문서의 MOS 정확도 수치를 A-173의 검출한계로 전용하지 않았다.
+  https://jwst-docs.stsci.edu/jwst-near-infrared-spectrograph/nirspec-operations/nirspec-mos-operations/nirspec-mos-operations-catalogs-and-images/hubble-space-telescope-finder-images-and-catalogs
+- STScI, Exclusive Access Period: 공개 metadata와 접근 제한된 관측 데이터, 권한 있는 공유의 구분. 특정 년도 정책·기간을 미래 소설에 강제하지 않았다.
+  https://jwst-docs.stsci.edu/accessing-jwst-data/exclusive-access-period
+- American Statistical Association, The ASA Statement on p-Values: Context, Process, and Purpose (2016): p-value는 가설이 참일 확률이 아니다.
+  https://doi.org/10.1080/00031305.2016.1154108
+
+실제 target 좌표, 프로그램 ID, 검출 각변위·covariance 수치, raw images, null simulation 코드가 제공되지 않았으므로 해당 허구 관측의 재현 실험을 수행하지 않았다. Coats 시설 운영 상태를 현실 건물의 현재 상태로 확인했다고 주장하지 않는다.
+
+6. 본문 저장·검증 규칙 — 이번 승인에 따라 적용
+
+이번 최종 승인에 따라 아래 규칙과 사전조건을 충족하는 지정 Scene의 작업본·Reader 반영을 수행한다. 실제 대상 식별과 기존본 보존을 생략하는 승인은 아니다.
+- 제목·상태 설명·이 전달서·마커를 원고 본문에 넣지 않는다.
+- UTF-8, BOM 없음, LF. 본문 블록 구분은 LF LF, 본문 마지막 LF 1개.
+- 본문에 자동 맞춤법·따옴표·대시·수식 정규화, 추가 압축, 문단 병합·분할을 하지 않는다.
+- 독립 수식·상태·메시지·노트도 승인된 블록 순서와 경계를 유지한다.
+- KEEP는 해당 원래 문맥의 Version을 재사용한다. 같은 문자열이라도 다른 위치의 발화로 임의 대체하지 않는다.
+- 새 Version은 실제 변경분에 한정한다. 136개는 승인 본문 블록 수이지 신규 Version 수가 아니다.
+- 기술적 매핑·계보를 기록하되 추정 문학적 유래를 단정하지 않는다. 타 Scene Unit·Version을 가져오지 않는다.
+- 실제 작업본과 Reader의 원문을 각각 대조한다. Canon 차이는 기존 승인 이력으로 설명될 때만 분리 기록하며, 설명되지 않는 차이를 자동 보정하지 않는다.
+- 원래 작업본과 Reader가 다르면 각각을 그대로 보존한다. 기존 Version·잠긴 기준본·역사적 Reader 이력을 소급 수정하지 않는다.
+- 이미 같은 문안이 양쪽에 정확히 반영되어 있으면 중복 생성하지 않고 검증만 한다.
+- 실제 저장은 이번 승인에 따라 기술 담당자가 사전조건·범위 제한·기존본 보존을 갖춰 수행한다. 기존 apply.sql을 재사용하거나 과거 SQL을 반복 실행하지 않는다.
+- 커밋 후 별도 읽기에서 포함 블록을 실제 순서로 LF LF 연결하고 끝 LF 1개를 붙여 재구성한다. 정규화 없이 아래 원본문과 바이트 대조한다.
+- localhost 기술 확인은 DB 독립 재조회를 대신하지 않는다. 사용자 최종 정독은 DB 반영 이후의 별도 수용 단계다.
+- 같은 파일의 검토/승인 상태를 바꾸더라도, 본문이 그대로라면 본문 해시가 유지되어야 한다. 본문이 바뀌면 별도 문안 버전을 작성한다.
+
+7. 검증 기준
+
+D1 본문 단어 수: 2,715 (공백 구분, 독립 $$ 토큰만 제외; 수식 내용 포함).
+D1 전체 콘텐츠 블록: 136.
+산문·대화·표시 블록: 132.
+독립 수식: 4.
+D1 본문 크기: 18,168 bytes.
+D1 본문 SHA-256: 0d4ff84977f54e56ccc1eda7f86ae24ea886b3ea67ee1d3a86bbdfa876e888f3
+독해용 원문과의 참고 감축: 3,300 → 2,715, 585단어 / 17.73%.
+이 감축은 위에 명시한 독해용 전사 규칙 기준이며 현행 DB word_count의 실측 감소량은 아니다.
+
+8. 실행 순서·검증 완료 기준 — 이번 승인으로 발효
+
+8.1 대상 및 사전 상태의 읽기 전용 확인
+- 실제 ACT 1 / Chapter 1: Atmospheric Exile / Scene 1: The Calculus of Isolation을 부모 계층·제목·현재 본문·앞뒤 경계로 식별한다.
+- 아직 미확인인 관계형 Scene UUID, Reader document/Scene ID·JSON 경로 및 작업 Snapshot의 현재 상태를 확인해 보고한다. 이전 Act 0 Scene의 ID·배열 위치를 복사하지 않는다.
+- 현재 작업본과 Reader의 포함 본문을 각각 추출하고, 해당 대상의 지정 기존 원문 및 승인 이력과 대조한다. 기존 원문 해시·매핑·Reader Scene 전체·이전 적용 여부를 사전조건에 기록한다.
+- H01의 PDF 독해 비교값·원문 분량·추출 해시는 현행 DB의 바이트 기준값이 아니다. 실제 DB 해시를 새로 확보하되, 사전 조회값을 승인 없는 기존 변경의 정당화에 사용하지 않는다.
+- 문서/대상/본문이 불명확하거나 설명되지 않는 차이가 있으면 덮어쓰지 않고 정확한 차이를 보고한다. 설명되는 Canon 차이는 기존 승인 이력과 함께 분리 기록한다.
+
+8.2 중복·부분 반영의 처리
+- 동일 승인 본문이 작업본과 Reader 양쪽에 정확히 반영돼 있으면 Version·lineage·체크포인트를 다시 만들지 않는다. 기존 실행 증적을 연결하고 독립 재조회와 화면 확인만 수행한다.
+- 한쪽만 반영되었거나 일부만 일치하면 정상적인 미반영으로 취급해 덮어쓰지 않는다. 실제 저장 상태와 차이를 보고하고 기존 보존본 및 적용 범위를 먼저 확인한다.
+
+8.3 기존본 보존과 한정된 적용
+- 기존 작업본 매핑을 검증 가능한 체크포인트로 보존하고, 기존 Reader Scene 전체 JSON은 기존 보존 이력 구조에 그대로 보존한다. 둘의 기존 본문이 다르면 각 버전을 별도로 보존한다.
+- 과거 체크포인트·잠긴 기준본·기존 Version·lineage·scene_matrices를 변경하거나 잠금을 해제하지 않는다. 체크포인트는 실제 확보한 범위만 보고하고 전체 DB 백업이라고 부르지 않는다.
+- 정확한 원래 문맥의 기존 Version을 재사용하고, 변경·병합된 승인 블록에만 필요한 Version과 계보를 만든다. 승인 문단·수식 순서를 저장 편의에 맞춰 바꾸지 않는다.
+- 검토된 기존 적용 방식 안에서 제한된 잠금·사전조건·원자적 트랜잭션을 사용한다. 동일 대상 payload의 ROLLBACK 시험으로 본문·범위·보존 조건을 검사하고, 시험 후 독립 조회에서 미반영 상태를 확인한 뒤 실제 COMMIT한다.
+- SQL payload의 실제 본문 바이트를 승인 본문과 쓰기 전에 대조한다. 문자열 치환에서 $$·역슬래시가 달라지면 중단한다. 오류를 맞추려고 원고를 수정하지 않는다.
+- 작업본과 기존 Reader의 해당 Scene만 갱신한다. 필요한 대상 Scene의 Version 연결·보존 메타데이터 및 작업 Snapshot의 단어 집계·manifest 갱신은 실제 변경 범위를 명시하고 기존 지정 플래그를 유지한다.
+- 기존 매핑 제외는 삭제와 구분하여 보존한다. 사전 전체 매핑 수와 대상 밖 데이터의 보존 여부를 검사한다. 과거 다른 Scene의 수치를 현재 실행 수치로 복사하지 않는다.
+- 기술 담당자는 기존의 허용된 저장 경로와 권한을 사용한다. 이 전달서는 차단된 권한의 우회나 스키마·RLS·함수·권한 변경을 승인하지 않는다.
+
+8.4 커밋 후 독립 재조회
+- COMMIT과 별개의 읽기에서 작업본과 Reader의 전체 본문을 각각 재구성한다. 포함 블록의 실제 순서대로 LF LF를 연결하고 본문 끝 LF 1개를 붙인다.
+- 양쪽 결과가 승인 본문과 정규화 없이 바이트 단위로 일치하는지 검사한다.
+- 기준: 136개 블록 / 2,715단어 / 18,168 bytes / 독립 수식 4개.
+- 본문 SHA-256: 0d4ff84977f54e56ccc1eda7f86ae24ea886b3ea67ee1d3a86bbdfa876e888f3
+- 수식은 승인 순서 19·80·116·118번의 단일 블록으로 각각 유지한다. $$ 토큰 8개는 본문 바이트에는 포함하되 위 단어 수에서만 제외한다. 수식 내용은 단어 수에 포함한다.
+- 저장된 Reader와 실제 관계형 Version ID의 연결, 기존 원문 보존본의 동일성, 대상 밖 Scene·다른 Reader 문서·제목·기존 Version·잠긴 기준본의 보존을 확인한다.
+- 같은 Reader 문서 안의 다른 Scene도 보존 대상으로 검사한다. Snapshot 집계 등 승인 범위 안의 부수 메타데이터 갱신을 다른 Scene 변경 없음과 구분해 보고한다.
+
+8.5 localhost 기술 확인과 사용자 최종 검수
+- 승인된 DB 반영과 독립 재조회를 마친 뒤 기존 로그인 브라우저에서 Reader를 새로고침하고 사용자에게 실제 확인 경로를 제공한다.
+- Scene 제목·첫 문장·마지막 문장·앞뒤 경계, 네 수식 렌더링, Sarah/Marovic의 메시지, 후보 수와 100,000/417 출력, NOT DISCOVERY., 예측 규칙의 문단 표시를 확인한다.
+- 문자형 \n\n, 전달서 마커·승인문·해설이 본문에 노출되지 않는지 확인한다. 계수나 배지에 맞추려고 원고를 변경하지 않는다.
+- localhost 기술 확인은 전체 본문 바이트 검증을 대체하지 않는다. 사용자 최종 정독은 DB 반영 이후의 별도 수용 단계다.
+- 화면 도구 장애나 로그인 세션 부재가 생기면 확인한 항목과 미확인 항목을 분리해 PARTIAL로 남긴다. 정확히 저장된 원고를 화면 장애만으로 자동 복원하거나 중복 적용하지 않는다. 인증정보 복사·권한 확대를 대안으로 실행하지 않는다.
+
+8.6 최종 보고
+정상 완료 시: “A1-CH1-SC1-RESTART-D1 — 기술 반영 완료 / 사용자 localhost 최종 검수 대기”.
+보고할 값: 실제 대상 ID·경로, 사용 승인 파일, 최초 적용/중복 없이 검증만 했는지, 실제 실행 및 재조회 시각, 본문 hash·bytes·블록·단어·수식 수, 재사용/신규 Version·lineage 수, 기존본 보존 위치·범위, 대상 밖 불변조건, localhost 확인 범위 및 사용자 확인 경로.
+현재 Scene의 실제 증적을 사용한다. 과거 Act 0의 보고서·체크포인트·실행시각·집계값을 제목만 바꾸어 재사용하지 않는다.
+실제 장애가 없으면 반복 착수 질문이 아니라 실행·검증 결과를 제출한다. 사용자가 직접 확인하기 전 사용자 최종 정독을 완료로 기록하지 않는다.
+
+8.7 이번 승인에서 제외한 작업
+Git commit·push/main 병합·배포, 스키마·권한·RLS·보안/Gateway/migration, P0 SQL·Recovery·Exact Import·이전 apply.sql 재실행, Notion 갱신, 다른 Scene·제목·에피그래프 변경, 원문 자동 교정, 기존 잠긴 이력 수정, Scene·작업 Snapshot 자동 잠금은 포함하지 않는다. 현재 Scene의 반영 전 체크포인트를 보존 목적으로 잠그는 것과 현행 작업 Scene을 자동 잠그는 것은 다르다.
+
+기술 담당자에게 대화로 함께 전달할 한 문장:
+「The Calculus of Isolation」의 A1-CH1-SC1-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고하십시오.
+
+9. 본문 시작
+아래 두 독립 마커 사이만 원고다. 마커 외 모든 내용은 작가·검토·기술 전달용이다.
+
+BEGIN MANUSCRIPT
+Three years after Geneva, Ian Yoo had reduced his life to systems that could fail independently.
+
+At Coats Observatory, Atlantic weather passed over Paisley in layers of cloud, rain, and brief clear intervals. The old dome still dominated the building. Ian rarely opened it. Most of the sky he studied arrived on removable storage.
+
+In the former instrument workshop, two second-hand GPU racks had become six. FPGA boards occupied a shielded cabinet; storage arrays filled a frame bolted to the masonry. Behind a safety partition stood the compact cryogenic test rig. He had rebuilt the power conditioning, clock distribution, and environmental monitoring twice.
+
+The network terminal remained downstairs in the old public office. Downloads passed through checksums, removable media, and an isolated staging machine before entering the laboratory. No cloud compute, remote administration, or automatic updates. No license server that could end a calculation when somebody else's contract expired.
+
+Ian called it independence.
+
+Sarah Hayes had sent two messages during the first year. In the first she wrote:
+
+You have built a bunker with a telescope on the roof.
+
+Six months later:
+
+Isolation is not the same thing as independence. Eventually you will need another instrument.
+
+He had answered neither. Both remained in his correspondence archive. Keeping them had been easier than deciding what he would say. A failed calculation could be run again with one assumption changed. He had no equivalent procedure for reopening a conversation.
+
+At 02:14 local time, the cluster completed another pass through fourteen months of archival astrometric data.
+
+CANDIDATE RESIDUALS: 18,441
+
+Ian drank cold coffee. Rain tapped the western windows; a stronger gust worked through the building as small sounds of timber and metal. He kept reading.
+
+Most candidates would disappear under detector artifacts, cosmic-ray contamination, persistence, point-spread-function mismatch, or failed registration. Others would resolve into proper motion, parallax, extended source structure, or uncertainty the model had understated.
+
+The remaining hazard was his own recognition of a pattern.
+
+He had built the pipeline to distrust him.
+
+Catalog positions and observatory metadata supplied the expected apparent motion across imaging epochs. Measured source centroids were compared with a forward model for each instrument. He was not trying to make a JWST image look like an HST image. Their apertures, wavelength responses, detectors, and distortion models differed.
+
+Each solution retained the source identity, observation time, observer's barycentric position, centroid vector, covariance, wavelength band, and calibration state. The difference he wanted was simple to write:
+
+$$ \Delta\theta_i = \theta_{\mathrm{observed},i} - \theta_{\mathrm{model},i} $$
+
+Everything difficult was hidden inside the word model.
+
+By 02:47, the screening had reduced the list to 312. Detector-position correlations cut it to 147; persistence flags to 81; extended morphology to 43. Catalog uncertainty absorbed another twenty-four. Removing known binaries left twelve.
+
+He opened the first survivor. A compact quasar field, two JWST epochs, an apparent displacement that resolved into residual distortion near the detector edge. He recorded the rejection. The next failed under a color-dependent centroid shift, the third under guide-star reconstruction. The fourth was not the same source in both epochs.
+
+The rejected entries stayed in the run history with their reasons. He removed them from the active list, not from the record of what the search had tried.
+
+He worked through the list. By 03:31, four candidates remained. One was a sparse extragalactic field projected toward Perseus, archived by a team studying a distant galaxy population. Ian had selected it for its compact background references, not for anything expected to happen there.
+
+The two JWST epochs were separated by one hundred and seventy-nine days.
+
+The barycentric correction and observer ephemeris checked out. The distortion solution was current; the guide-star state was nominal. One compact source had an offset. So did a second and a third.
+
+Ian sat straighter but left the vector scale unchanged. He printed the numerical table beside the plot. The sources occupied different detector positions and had different brightnesses. Their displacement directions agreed within the stated covariance.
+
+Three sources were not three independent instruments. All had passed through the same telescope and reduction family.
+
+He checked for a common detector axis and solar-elongation dependence. Neither gave an obvious explanation. Aberration and parallax were included in the forward model; ordinary proper motion of these extragalactic references was negligible at the working precision.
+
+In the calibrated exposures he found no obvious corruption, cosmic-ray event, persistence trail, or saturation. That inspection did not establish that the calibration was right. It left him without a visible reason to reject the result.
+
+The displacement was small enough to disappear into an accommodating calibration model. He wrote beneath the candidate ID:
+
+DO NOT INTERPRET.
+
+An earlier distortion calibration weakened the residual; a later one strengthened it slightly. Removing one source left the directional solution. Removing another widened the uncertainty. He kept the less convenient reductions beside the first.
+
+Across the room, the Sector Four cartridge remained in its case.
+
+He knew the trace it contained. If he used it now, every later choice of calibration, reference, and fitting window could become an attempt to recover a resemblance he already wanted. Leaving the cartridge closed could not erase his memory. It could keep that memory out of the next fit.
+
+He went to the whiteboard.
+
+ASTROMETRIC CANDIDATE A-173
+
+Independent of Geneva analysis until external replication.
+
+He underlined external. So far he had one telescope, one reduction family, and one field.
+
+At 04:06, he went downstairs to search for the same field at another observatory and an earlier epoch. The public office was colder than the lab. He pulled his sleeves over his hands while the archive returned its matches.
+
+Hubble had observed a partly overlapping region eleven years earlier. Different filters, resolution, and pointing geometry; several references remained visible.
+
+The download estimate was twenty-three minutes. Ian went upstairs rather than watch it. He washed the coffee mug, attended to Rack Four's coolant-filter warning, and checked the cryogenic stand. When he returned, the files had arrived.
+
+Checksums, removable storage, staging. He carried the data up through the building instead of connecting the machines. The procedure added delay. At least he could account for where that delay came from.
+
+By 05:02, the HST field was reconstructed in its native astrometric frame. He modeled the instruments separately and brought the resulting positions and uncertainties into a common reference frame, keeping their calibration assumptions visible.
+
+The older sources were faint. One was unusable; two survived with wider covariance. The first JWST epoch remained compatible with their long-baseline positions under ordinary motion and parallax. The second did not. Changing the weighting and removing a reference preserved the sign of the discrepancy.
+
+At 05:41, he wrote:
+
+HST archival baseline: compatible with JWST epoch 1.
+
+JWST epoch 2: coherent residual across multiple compact sources.
+
+Instrument-independent confirmation: NOT YET.
+
+HST supplied a history. It had not observed the recent deviation. The absence of that displacement in an older exposure did not tell him when, or why, anything had changed.
+
+At 06:03, he searched radio astrometry. Most optical references were unsuitable for very long baseline interferometry. Expanding the search found one compact radio source nearby on the sky, observed repeatedly for geodetic calibration. It was not one of his three optical sources.
+
+The public metadata showed three useful epochs: one before the JWST deviation, two after.
+
+Radio telescopes on continental baselines offered different receivers, signal paths, and calibration problems. A compatible radio result would make an explanation confined to JWST optics less persuasive. It would not make the two sources identical, or turn every error into an independent one.
+
+Ian felt his pulse quicken. He took his hand off the download control and opened the notebook.
+
+Excitement changes thresholds. Freeze analysis criteria before opening values.
+
+He wrote the test:
+
+Fit the VLBI source under its established proper-motion/parallax model.
+
+Compute post-fit residual vectors.
+
+Do not rotate or rescale to match optical data.
+
+Test whether the later residual direction is statistically compatible with the optical anomaly direction within combined covariance.
+
+Record failure if not.
+
+He saved and timestamped the criteria before opening the solutions.
+
+The first epoch was nominal. The second showed an offset. The third showed another in the same quadrant. Their amplitudes differed from the optical values, but the later directions remained compatible within the combined uncertainty.
+
+He had not tested identical amplitude, equal phase, or a common cause. A neighboring source with a compatible direction was support for another investigation, not a duplicate measurement of the same event.
+
+At 06:47, the heating came on. A pipe clicked behind the whiteboard. Ian flinched, then looked at the three names he had written there: JWST, HST, VLBI.
+
+He could already arrange them into a persuasive sentence. He opened a new file instead.
+
+NULL ENSEMBLE.
+
+The search had begun with thousands of candidates. He needed to know how often a search that extensive could find an alignment at least as convincing under ordinary residuals. Testing only the final field would forget how many opportunities he had given himself to find it.
+
+He built controls matched in source density, astrometric uncertainty, epoch spacing, and detector-position distribution. The selection procedure had to search those controls too.
+
+The computation would take hours. He tried to stay awake for it.
+
+At 08:12, he woke with his head on the desk and a painful neck. The cluster was still running. For several seconds he could not remember why the monitors held covariance matrices. Then the reason returned, followed by the excitement.
+
+Rack Four reported a temperature warning. He dealt with that before sitting down again.
+
+At 09:26, the ensemble completed.
+
+CONTROL REALIZATIONS: 100,000
+
+ALIGNMENTS >= CANDIDATE A-173: 417
+
+About four cases in a thousand, under the selection model he had constructed. Not the probability that A-173 was an illusion, and not the probability that his preferred explanation was true. Errors missing from the controls were missing from the answer.
+
+He felt relief before disappointment. A result this qualified did not yet require him to bring Geneva out of its cabinet. The damaged machine, the restricted archive, the reason he was here could remain a separate problem a little longer.
+
+He saved the output and wrote:
+
+False-alignment rate ~4.2 x 10^-3 under current selection model.
+
+$$ p_{\mathrm{null}} \approx 4.2\times10^{-3} $$
+
+NOT DISCOVERY.
+
+Three weeks passed. He reprocessed lower-level calibrated products, changed centroid estimators and reference catalogs, excluded detector regions, modeled chromatic terms, and injected synthetic shifts to check recovery bias.
+
+One implementation bug briefly doubled the apparent significance. Correcting it weakened the result without removing it. He kept the failed implementation's output with the correction note. The more attractive number no longer belonged in his summary. He changed the whiteboard before making coffee. Leaving the stronger result visible for another hour would make it no more defensible, but he knew how easily a number became familiar.
+
+Meanwhile he searched for future observations. The field's position relative to the Sun restricted JWST's access; he could not order continuous monitoring. HST might supply some epochs, VLBI others. Comparing nonsimultaneous measurements would depend on how slowly the residual evolved.
+
+He saved a trajectory from the simplest phenomenological fit. At the next accessible optical epoch, it predicted a larger displacement along the same projected direction. A return to baseline would fail that prediction, not erase every earlier measurement.
+
+One observing request was rejected, another queued, a third unanswered. He submitted again without Geneva or spacetime in the description:
+
+Unexpected coherent astrometric residual across compact background references; independent epoch requested for calibration discrimination.
+
+It described the work he could defend. He disliked how much easier it was to send once he had removed why it mattered to him.
+
+Two months after A-173 survived the first screening, an email arrived from Dr. Elena Marovic, an astrometrist in Leiden.
+
+Dr. Yoo,
+
+Your reduction notes are irritatingly thorough.
+
+He read on.
+
+We repeated the centroid extraction from the publicly available frames without using your residual vectors as priors. We see something in the same direction, but our significance is lower. Before you become excited: I still think this is probably calibration.
+
+Her software, reference selection, and centroid method differed. The sign survived with larger uncertainty. These were still the same archived exposures, not another observation. She had tested his reduction without inheriting its answer.
+
+He wanted to send the trajectory. Instead he replied:
+
+Please do not compare against my modeled trajectory yet. Send only your centroid vectors, timestamps, covariance matrices, and calibration exclusions.
+
+Three minutes later:
+
+That was already my plan.
+
+Ian almost smiled. Her disagreement had arrived with data he could use. He reread the last sentence of her first message. Probably calibration. He wanted her to be wrong, but she had attached the work that could let him find out. He left her wording intact beside the result.
+
+That afternoon he added to the whiteboard:
+
+FIRST EXTERNAL REDUCTION
+
+Compatible. Not decisive.
+
+Next requirement: temporal evolution.
+
+Four months after identifying A-173, another JWST observing opportunity opened. One visit was delayed; another executed. Part of the data remained under the observing team's exclusive access.
+
+Ian requested access and received no answer. He contacted Marovic. She knew someone on the program who could reach the principal investigator. Messages passed through people whose schedules did not match the timetable on his wall. A week passed without the packet he needed.
+
+His laboratory could finish a calculation while a request remained unread. None of the equipment he had installed could turn that calculation into another exposure.
+
+He could build compute and control electronics. He could preserve what entered the room. He could not build another JWST.
+
+Sarah's message was still downstairs.
+
+Eventually you will need another instrument.
+
+He left the request open rather than withdraw it. There was no alternative instrument waiting behind his refusal.
+
+On the one hundred and seventy-sixth day after he first identified A-173, Marovic sent the agreed packet: centroid vectors, observation epochs, covariance, and calibration exclusions. No causal interpretation.
+
+Ian brought it through staging. He kept the earlier predicted curve closed while processing the new positions. He remembered its direction; this was not blindness. The saved prediction could at least prevent him from quietly changing what he had asked the next epoch to do.
+
+The three optical references showed offsets. Their combined uncertainty narrowed, and the displacement had increased along the direction suggested by the earlier epochs.
+
+He opened the saved prediction. The new result lay close to it, not exactly on it. He kept the difference in the fit.
+
+Across the accumulated epochs, a periodic component was now supported under the fitted time-series model:
+
+$$ f \approx 1.2\times10^{-7}\,\mathrm{Hz} $$
+
+The corresponding period was approximately:
+
+$$ T \approx 9.6\times10^{1}\,\mathrm{days} $$
+
+Roughly ninety-six days. A timescale inferred from sparse samples, not a clock he had watched complete uninterrupted cycles.
+
+Something in the fitted structure reminded him of Sector Four. It was not the same raw frequency; the local machine record and the astronomical data occupied radically different timescales. Recognition gave him a question. It could not supply the comparison.
+
+For nearly six months he had kept the Geneva trace out of the astronomical reduction. A-173 now had several optical epochs, an older HST baseline, neighboring radio support, an external reduction, and a temporal fit. Each had a different limitation. Together they justified the next test, not its outcome.
+
+He crossed to the cabinet and lifted out the cartridge. Dust marked one edge of the case. He wiped it with his thumb and set it beside the isolated reader.
+
+He knew the directory he would find.
+
+ACTUATOR COMMAND STREAM
+
+LOCAL PHASE METROLOGY
+
+PROTECTION TELEMETRY
+
+FINAL LOCAL RING BUFFER
+
+Local machine memory. No complete NGC event archive, no independent explanation waiting to be extracted from it.
+
+He reached for the connector, then opened his notebook instead.
+
+PREDICTION BEFORE COMPARISON
+
+If the astronomical residual and Sector Four share a common dynamical structure, an independently measured frequency ratio and phase relation should survive a single locked global scaling transform.
+
+No free time warping.
+
+No local frequency tuning.
+
+Amplitude and constant phase offset only after global scale is fixed.
+
+Since London, he had wanted enough information to leave no competing account. Tonight he had written conditions under which another account could survive his own. He still intended to reduce those alternatives until only one remained. A test allowed to refuse him was the strongest route he knew toward that end.
+
+He signed the page, dated it, and left the cartridge disconnected.
+END MANUSCRIPT

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "mode": "post-commit",
+  "blocks": 238,
+  "words": 3012,
+  "bytes": 20221,
+  "math_positions": [
+    80,
+    112,
+    114
+  ],
+  "sha256": "5eb0175eb339f7d6987c85c931650493db8c7ad7aa92cbdf280d9c0cce0a0910",
+  "reused": 70,
+  "new": 168,
+  "lineages": 480
+}

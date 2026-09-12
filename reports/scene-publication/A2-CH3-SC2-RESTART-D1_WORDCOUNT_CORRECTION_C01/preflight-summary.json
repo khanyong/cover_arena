@@ -1,0 +1,121 @@
+{
+  "mode": "READ ONLY",
+  "snapshot": {
+    "id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "code": "B1_v1.1_STRUCT_DRAFT",
+    "name": "Book 1 v1.1 Structural Revision Draft",
+    "state": "draft",
+    "locked_at": null,
+    "locked_by": null,
+    "created_at": "2026-09-03T03:51:20.430952+00:00",
+    "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+    "updated_at": "2026-09-12T11:30:12.358334+00:00",
+    "word_count": 200000,
+    "description": "Working draft cloned from B1_v1.0_LOCKED",
+    "is_canonical": true,
+    "manifest_hash": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f",
+    "snapshot_kind": "formal",
+    "base_snapshot_id": "1f54a517-1921-5d5d-8a16-048597a41a93",
+    "is_current_release": false,
+    "is_primary_working": true
+  },
+  "hierarchy": [
+    {
+      "id": "793afd2f-abf2-5f36-94b3-ccc52bff9edd",
+      "title": "Chapter 3: Math vs Metal",
+      "unit_type": "chapter",
+      "created_at": "2026-09-03T01:56:58.144278+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:5:ch:3",
+      "source_path": "act-5/ch-3",
+      "original_position": 3,
+      "original_parent_id": "97ada920-0018-5af7-8b60-c0228f0c7ff4"
+    },
+    {
+      "id": "97ada920-0018-5af7-8b60-c0228f0c7ff4",
+      "title": "ACT 2: THE IMPOSSIBLE INVESTMENT",
+      "unit_type": "act",
+      "created_at": "2026-09-03T01:56:57.534299+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:5",
+      "source_path": "act-5",
+      "original_position": 5,
+      "original_parent_id": null
+    },
+    {
+      "id": "f69327d2-29d5-5118-aa1a-32ceac117618",
+      "title": "[Scene 2: The Current-Sharing Boundary]",
+      "unit_type": "scene",
+      "created_at": "2026-09-03T01:56:58.308498+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:5:ch:3:sc:2",
+      "source_path": "act-5/ch-3/sc-2",
+      "original_position": 2,
+      "original_parent_id": "793afd2f-abf2-5f36-94b3-ccc52bff9edd"
+    }
+  ],
+  "scene_map": {
+    "unit_id": "f69327d2-29d5-5118-aa1a-32ceac117618",
+    "position": 2,
+    "is_included": true,
+    "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "parent_unit_id": "793afd2f-abf2-5f36-94b3-ccc52bff9edd",
+    "title_override": null,
+    "metadata_override": {
+      "publication": {
+        "applied_at": "2026-09-12T11:30:12.358334+00:00",
+        "checkpoint_id": "4ca3882a-2d13-4232-b26f-e91014ae2a03",
+        "approved_sha256": "759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77",
+        "editorial_version": "A2-CH3-SC2-RESTART-D1",
+        "working_snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710"
+      }
+    },
+    "paragraph_version_id": null
+  },
+  "queried_at": "2026-09-12T12:41:43.037984+00:00",
+  "units_hash": "8ec369ffab0b257d17d4a6f7f5d1ca43",
+  "reader_body": {
+    "id": "ec639075",
+    "bytes": 21404,
+    "title": "[Scene 2: The Current-Sharing Boundary]",
+    "blocks": 230,
+    "sha256": "759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77",
+    "links_match": true,
+    "history_count": 1
+  },
+  "document_md5": "be848d36546391df491bb8eb58cc95e0",
+  "working_body": {
+    "bytes": 21404,
+    "blocks": 230,
+    "sha256": "759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77",
+    "tokens": 3183
+  },
+  "lineage_count": 11039,
+  "matrices_hash": "d0e07891a5c201ccfd7f70c9414f1fb5",
+  "outside_stored": 198709,
+  "target_summary": {
+    "maps": 815,
+    "d1_rows": 147,
+    "excluded": 585,
+    "included": 230,
+    "mismatches": 142,
+    "stored_sum": 1291,
+    "correct_sum": 3183,
+    "d1_mismatches": 142,
+    "d1_correct_rows": 5,
+    "d1_wrong_stored": 952,
+    "d1_wrong_correct": 2844,
+    "d1_correct_stored": 13
+  },
+  "versions_count": 49785,
+  "whole_map_hash": "a41575d85ddb3bfffd7aaeff7ffe94f1",
+  "d1_lineage_hash": "58b820ece1ad77b816530438d3a69034",
+  "outside_correct": 198755,
+  "whole_map_count": 45647,
+  "d1_lineage_count": 514,
+  "outside_map_hash": "8722590c2ae5c5b0075446f36bbb882b",
+  "correction_versions": 0,
+  "other_documents_hash": "39cf91b8bd2cccc8c81a060c780a40e1",
+  "other_snapshots_hash": "b496a8190b415b27ea7e915dd6265254",
+  "correction_checkpoint_count": 0
+}

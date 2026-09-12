@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "transaction_termination": "ROLLBACK",
+  "transaction_started_at": "2026-09-12T16:17:00.919647+00:00",
+  "phase_completed_at": "2026-09-12T16:17:14.727682+00:00",
+  "temporary_checkpoint_id": "a5037785-6781-498a-aed2-5cf230d6e852",
+  "new_versions": 169,
+  "reused_versions": 64,
+  "lineage_edges": 587,
+  "scene_tokens": 3406,
+  "snapshot_expected_word_count": 201021,
+  "trial_snapshot_manifest_hash": "5bb112d2129f199afa8e5e7a43465b88a772cffd2285b87262d9aacd7f141456",
+  "note": "The returned state was observed inside the transaction and was rolled back by trial.sql. The checkpoint ID was temporary and must not be used as the committed checkpoint ID."
+}

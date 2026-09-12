@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "queried_at": "2026-09-12T11:29:33.759262+00:00",
+  "working_sha256": "fa80face25b0acbbfeb5eb9b07d16b56ed55a73d42bec1548f9fab173dd2d6fe",
+  "reader_sha256": "fa80face25b0acbbfeb5eb9b07d16b56ed55a73d42bec1548f9fab173dd2d6fe",
+  "included_count": 815,
+  "total_map_count": 45647,
+  "target_map_hash": "f68128e63a051e7494269f1f77c70f09",
+  "outside_map_hash": "8722590c2ae5c5b0075446f36bbb882b",
+  "reader_doc_md5": "13222b6159335647bface9aaedbe648a",
+  "other_docs_hash": "39cf91b8bd2cccc8c81a060c780a40e1",
+  "snapshot_word_count": 202505,
+  "snapshot_manifest": "9669613d93d1ea15475ca96c0f606e36a65af07d28b072baee9b325d44ce05a2",
+  "checkpoint_count": 0,
+  "new_version_count": 0
+}

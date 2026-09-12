@@ -1,0 +1,40 @@
+{
+  "unit": {
+    "id": "61c8f2ab-e98a-5179-9de3-106312c64c3e",
+    "title": "[Scene 2: The Phase Fold]",
+    "unit_type": "scene",
+    "created_at": "2026-09-03T01:56:58.02742+00:00",
+    "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+    "source_key": "act:5:ch:2:sc:2",
+    "source_path": "act-5/ch-2/sc-2",
+    "original_position": 2,
+    "original_parent_id": "9490bc34-fa07-5715-94f8-633dee1d677e"
+  },
+  "snapshot": {
+    "id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "code": "B1_v1.1_STRUCT_DRAFT",
+    "name": "Book 1 v1.1 Structural Revision Draft",
+    "state": "draft",
+    "locked_at": null,
+    "locked_by": null,
+    "created_at": "2026-09-03T03:51:20.430952+00:00",
+    "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+    "updated_at": "2026-09-12T05:37:21.70533+00:00",
+    "word_count": 203560,
+    "description": "Working draft cloned from B1_v1.0_LOCKED",
+    "is_canonical": true,
+    "manifest_hash": "f432f55f721befe68d425d8c3a49dc685a78b41436f0ff7cef76c8ecfa6e6581",
+    "snapshot_kind": "formal",
+    "base_snapshot_id": "1f54a517-1921-5d5d-8a16-048597a41a93",
+    "is_current_release": false,
+    "is_primary_working": true
+  },
+  "queried_at": "2026-09-12T06:42:53.318268+00:00",
+  "document_md5": "f65a85aa09bc96284d51e590d9ca9ceb",
+  "lineage_count": 0,
+  "version_count": 0,
+  "checkpoint_count": 0,
+  "working_map_hash": "aaa53b4296284dc4b39ad5eb25f55d09",
+  "target_blocks_md5": "adbba4a3d1cec12e68ad90eded5cfcae"
+}
+

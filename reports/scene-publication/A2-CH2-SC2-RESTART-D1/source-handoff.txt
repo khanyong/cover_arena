@@ -1,0 +1,929 @@
+A2-CH2-SC2-RESTART-D1 — The Phase Fold
+단일 최종승인·실행 전달 파일 / APPROVED H02
+HANDOFF_H02 | APPROVED — FINAL MANUSCRIPT
+원검토안 작성 기준일: 2026-09-12 / H02 발행 기준일: 2026-09-12
+
+0. 현재 효력 — 최종 문안 승인 및 지정 Scene 실제 반영 요청
+
+문안 상태: APPROVED — FINAL MANUSCRIPT
+문안 ID: A2-CH2-SC2-RESTART-D1
+전달서 ID: HANDOFF_H02 / 버전 H02
+승인 근거: 사용자가 이 대화에서 해당 D1 편집안에 대해 요청한 “최종승인본을 제공해줘”.
+문안 최종 승인: GRANTED — 말미의 독립 마커 사이 D1 영문 전체
+작업본 B1_v1.1_STRUCT_DRAFT 저장: AUTHORIZED
+localhost가 사용하는 기존 영어 Reader 원격 DB의 대상 Scene 반영: AUTHORIZED
+사전 대상 대조·기존본 보존·안전성이 확인된 제한적 적용 시험·독립 재조회·localhost 기술 확인: AUTHORIZED WITHIN THIS HANDOFF
+기술담당의 최종 수행작업 결과보고서 제출: REQUIRED
+사용자 localhost 최종 정독·검수: PENDING — 실제 DB 반영 이후의 별도 확인 단계
+이번 파일 발행에 따른 실제 DB 반영·기술 화면 검증: NOT PERFORMED
+현재 DB 반영 여부·실제 대상 식별자: NOT QUERIED AT THIS ISSUANCE
+Notion·Git 커밋/푸시/병합·배포·애플리케이션·DB 스키마·권한·인증정보 변경: NOT AUTHORIZED
+제목·다른 Scene·잠긴 기존 이력·현재 release 지정·Scene 자동 잠금: NOT AUTHORIZED
+
+[요청란 — 실제 실행 지시]
+「The Phase Fold」의 A2-CH2-SC2-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 영어 Reader의 ACT 2 / Chapter 2 — The Optical Delay Line / Scene 2 — The Phase Fold에 승인 본문 전체를 변경 없이 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 최종 수행작업 결과보고서를 제출하십시오.
+
+이 요청은 전달서 검토·본문 해시 확인·적용 계획 작성만으로 끝내라는 지시가 아니다. 기술담당은 실제 대상·사전조건·기존본 보존 가능성을 확인한 뒤 승인 범위의 실제 반영을 수행한다. 요청란이 비었다거나 사용자 최종 정독 전이라는 이유로 동일 범위의 착수 승인 또는 별도 DB용 승인 파일을 반복 요구하지 않는다. 실제 대상 불일치·설명되지 않는 최신 원문 차이·보존 불가·인증/권한 오류 등 차단 사유가 있으면 해당 단계에서 중단하고 구체적인 사실과 실제 쓰기 여부를 보고한다.
+
+승인은 이번 사용자의 요청에 근거하며, 직전 The Sealed Kilometer의 승인·반영 완료를 자동 확장한 것이 아니다. 이번 대상은 ACT 2 / Chapter 2 — The Optical Delay Line / Scene 2 — The Phase Fold 한 장면이다. 직전 Scene의 ID·경로·실행 SQL을 이번에 재사용하지 않는다. 다음 Chapter 3 / Scene 1 — Test Fourteen의 편집·반영도 포함하지 않는다.
+
+동일한 승인 본문이 작업본과 기존 영어 Reader 양쪽에 이미 정확히 반영되어 있으면 중복 적용하지 않고 독립 재조회·화면 확인·결과보고만 수행한다. 한쪽만 반영되었거나 이후 별도 개정이 확인되면 그 상태를 보고하고 자동 복원·일괄 덮어쓰기로 해결하지 않는다. 실제 반영·검수 완료 이력이 있으면 이 파일의 발행 사실만으로 그 상태를 다시 미반영·대기로 되돌리지 않는다.
+
+이번 H02는 기존 D1의 승인 상태와 실행 지시를 확정하는 전달서 개정이다. 영문 본문·수치·문장부호·대화·표제·아홉 독립 수식·문단 경계·순서를 한 바이트도 변경하지 않는다. 문안 D2가 아니며, 문안 변경이 필요하면 별도 편집 검토와 새 문안 승인 절차를 거친다.
+
+[원검토안 보존과 승계 범위]
+원파일: A2-CH2-SC2-RESTART-D1_COPY_ALL.txt
+원파일 전체 크기: 64,911 bytes
+원파일 전체 SHA-256: 75d241469db1397bb71b4074b7b2d600e0ac89bcbe55b904c5b18f73beedd684
+H01 제1–8절 보존 구간: 35,459 bytes
+보존 구간 SHA-256: 8d5757c4c845307896ae07b48f057d20bef5556a43906004d04be8bd1661dc23
+D1 영문 본문: 16,944 bytes / 전체 191블록 / 독립 수식 9개
+본문 SHA-256: 9f4f13f7af829a2b5be98bb91fecff047f3af6728cf83c831e43302005ecdea1
+
+이 H02의 제1–8절은 원 H01의 대상·원천·충돌 지점·편집 판단·핵심 문구·과학적 한계·후속 과제·검증값을 바이트 단위로 그대로 보존한 검토 기록이다. 그 안의 H01, “이번”, “제안”, 과거 독해·외부 확인·미조회 표기는 원검토 단계의 기록이다. 현재 승인 효력과 실행 범위는 제0·9·10절, 이번 파일 발행의 실제 수행 범위는 제11절, 본문 추출 규칙은 제12절에 따른다. 원 H01 파일은 덮어쓰지 않는다. 원 H01의 미발효 양식은 역사적 기록으로만 남으며 이 파일에는 현재 발효하는 승인·실행 문구를 적용한다.
+
+D1에 포함된 새 첫 문장 “The propagation advance grew by a few picoseconds.”, 최초 보조 진폭 기준과 후반의 작은 증분, positive-advance 표시와 음수 transit-time change의 구분, 조건 추측과 조건표 노출의 구분, C(s)의 해석 한계, 진공 시험 INCONCLUSIVE, 외부 복제 추진과 외부 재현의 구분, 미완료 전체 six-month gate를 승인 문안 그대로 유지한다. 이번 승인 발행에서 그 선택을 새로 편집하거나 실험으로 검증하지 않는다. H01 제6절의 Test Fourteen 연속성 과제도 해결된 것으로 처리하지 않는다.
+
+H01에 기록된 역사적 PDF 독해·페이지 렌더·가이드·기반 논문·후속 도입부·외부 자료 확인·수식 컴파일을 이번 H02 발행 단계에서 새로 수행했다고 표시하지 않는다. 이번에는 실제 H01 TXT와 영문 전체, 기존 H02의 승인·실행·검증 형식, 새 H02의 로컬 동일성을 확인한다. 로컬 파일 해시 보존은 DB·사이트의 저장 상태나 전권 원고 감사 결과를 대신하지 않는다.
+
+직전 The Sealed Kilometer의 상태는 사용자 제공 기술담당 보고 기준 “DB 기술 반영 완료 / localhost 기술 확인 PARTIAL / 사용자 최종 정독 대기”다. 이번에는 그 DB나 보고서의 상대경로 증적을 직접 재조회하지 않았다. 직전의 미완료 화면 검수를 이번 파일 발행으로 완료 처리하거나 이미 정확히 저장된 직전 장면을 재반영하지 않는다.
+
+원고의 문체·사건·인물·과학적 해석은 사용자와 편집 대화에서 결정한다. 기술담당의 업무는 승인 본문의 정확한 저장·보존·버전관리·표시·검증 및 최종 수행작업 결과보고서 제출이다. 기술 편의에 따른 교정·축약·보완은 허용하지 않는다. 본문 속 Vance의 지시·Reserve it·실험 결과는 소설의 사건이며 실제 사이트 반영 완료나 사용자 최종 검수의 증거가 아니다.
+
+1. 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+Act: ACT 2: THE IMPOSSIBLE INVESTMENT
+Chapter: Chapter 2 — The Optical Delay Line
+Scene: Scene 2 — The Phase Fold
+대상 범위: 해당 Scene 제목 다음 첫 문장부터 Chapter 3 제목 직전 마지막 문장까지의 영문 전체.
+Act·Chapter·Scene 제목·에피그래프·다른 Scene은 변경 대상이 아니다.
+
+역사적 첫 문장:
+The delay grew by four picoseconds.
+이번 D1 첫 문장:
+The propagation advance grew by a few picoseconds.
+역사적 및 D1 마지막 두 문장:
+The glass had answered Ian.
+Now the metal would.
+
+직전:
+ACT 2 / Chapter 2 — The Optical Delay Line / Scene 1 — The Sealed Kilometer
+기준 파일: A2-CH2-SC1-RESTART-D1_APPROVED_COPY_ALL.txt / APPROVED H02
+직전 마지막 두 문장:
+This time the machine had acted first.
+And light had answered.
+직전에서 합의한 다음 10% 증폭 → 이번 다음 날 08:12의 시험으로 이어진다. 직전의 약 24 ps 및 mid-twenties 기록을 새 정밀 기준값으로 소급 변경하지 않는다.
+
+직후:
+ACT 2 / Chapter 3 — Math vs Metal / Scene 1 — Test Fourteen
+역사적 다음 첫 문장:
+Test One lasted eleven milliseconds.
+이번에는 그 도입부의 인쇄 p557–561을 대조했다. 다음 Scene 전체의 재편집·승인·검증은 수행하지 않았다. 새 장치의 Test One은 보조 제어만 시험하고 광학계는 뒤에 연결하므로, 이번 결말을 다음 날 즉시 고자장 광학 성공이 예정된 것으로 쓰지 않는다.
+
+기술 식별자 — 이전 기술담당 보고의 참조값, 이번 실측 아님:
+- Supabase: khanyong_projects / iklsghevdtqqkjuaympc
+- content project: 707e3ae1-0817-467a-bb42-5401c646151e
+- 작업본: B1_v1.1_STRUCT_DRAFT / 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+- Act 참조: 97ada920-0018-5af7-8b60-c0228f0c7ff4
+- Chapter 참조: 9490bc34-fa07-5715-94f8-633dee1d677e
+- 영어 Reader 문서 후보: quantum-vibration-novel-en-act-5
+- 이번 The Phase Fold Reader Scene 후보: 2571b97a / {chapters,1,scenes,1}
+- 이번 관계형 Scene UUID·source_path·현재 포함 매핑·전체 DB 원문·Version·사전 해시: NOT QUERIED.
+
+이 참조값만으로 쓰지 않는다. 실제 제목·부모 계층·영어 언어 경로·현재 본문·앞뒤 경계를 함께 재확인해야 한다. 기본 언어 문서에도 같은 Reader Scene ID가 있을 수 있다는 직전 보고의 주의를 승계한다. 직전 Scene의 e9c8ba2a 또는 73a67014-cd4a-5b6b-a04d-b871dd914f24를 이번 대상 식별자로 재사용하지 않는다.
+
+2. 직접 사용한 원천과 독해·검증 범위
+
+2.1 주원문
+문서: The Resonance of Space20260828_1559.pdf
+실제 로컬 파일: /mnt/data/The Resonance of Space20260828_1559.pdf
+전체: 2,058,930 bytes / 1,487 pages
+전체 PDF SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b
+
+대상: 인쇄 p538–557 / PDF viewer 1-based p539–558 / zero-based index 538–557.
+시작: [Scene 2: The Phase Fold] 다음 첫 문장.
+종료: Chapter 3: Math vs Metal 직전의 Now the metal would.
+해당 20페이지의 전체 대상 텍스트를 읽고, 렌더한 다섯 개 2×2 묶음에서 조판·문장 경계·수식의 배치를 확인했다. OCR은 사용하지 않았다. 검색 발췌에서 페이지 숫자의 앞뒤 귀속이 모호할 수 있어 위 범위는 실제 PDF 하단 인쇄 번호와 경계로 확인했다.
+
+2.2 독해 전사 — 실제 DB preimage 아님
+PDF 추출 블록: 574개. 이는 PDF 조판 블록이며 실제 content unit·문단·DB 매핑 수가 아니다.
+블록 내부 줄을 공백으로 연결한 처리 전 독해 파일: source-extracted-raw.txt
+크기: 19,852 bytes / 전체 공백 토큰 2,693개
+SHA-256: b267785315515cf606d4d7f221e44f203ad4ef38a21d0d2f4ea2f5f37886a341
+
+독해 비교본: source-reading.txt
+크기: 20021 bytes
+SHA-256: 80c59e8bc537c6f4771374448463c65b74afa9137ba10c5d701363f63f2fad20
+블록: 573개 — 원래 별도 추출된 분수 분모를 해당 수식에 연결해 하나 줄어듦.
+독립 수식: 9개.
+독립 수식 블록 전체 제외 공백 단어 수: 2670
+수식·독립 $$를 포함한 전체 공백 토큰: 2723
+
+독해용 줄끝 처리 다섯 곳:
+- p538: mid-[줄바꿈]twenties → mid-twenties / 합성어 하이픈 유지.
+- p540: mono-[줄바꿈]tonic → monotonic / 조판 분철 하이픈 제거.
+- p545: millime-[줄바꿈]ters → millimeters / 조판 분철 하이픈 제거.
+- p547: pre-[줄바꿈]registered → pre-registered / 합성어 하이픈 유지.
+- p553: conven-[줄바꿈]tional → conventional / 조판 분철 하이픈 제거.
+합자 ﬀ·ﬁ·ﬂ·ﬃ·ﬄ는 대상 추출에서 발견되지 않아 합자 교정을 수행하지 않았다.
+
+수식은 원문의 표시 아홉 개를 눈으로 대조해 LaTeX 독립 블록으로 전사했다. 원래 추출 블록 203·204의 분자·분모는 하나의 분수로 연결했다. 수식 안 단위 앞·인자 사이에 보이는 쉼표는 새 조판에서 얇은 간격으로 표현했다. 단위·부호·적분항·근사기호·분모를 바꾸지 않는 표기 정리이며, 원본 PDF나 기존 DB의 바이트 정규화가 아니다. 기존 원문에 새 공식을 발견했다고 주장하지 않는다.
+
+독해 비교본의 곡선 따옴표는 원문을 따르고, 새 D1의 직선 따옴표는 직전 승인본과 같은 저자 편집 표기 선택이다. 비교를 위해 따옴표를 해석한 것과 기술 적용 중 원고를 정규화하는 것은 다르다. 기존 PDF·승인본·DB 원문은 수정하지 않았다.
+
+2.3 직전 및 이전 승인본 대조
+직전 The Sealed Kilometer:
+파일 A2-CH2-SC1-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 79,399 bytes / SHA-256 ca07104b75d3841fae876a006208417748368e1a087c6e489935d84cd897d5aa
+본문 19,375 bytes / 230블록 / 수식 제외 2,836단어 / 전체 토큰 2,847개
+본문 SHA-256 eab6063f30b70bf22fb905a85e07117cdba34070fdfa163ab66a2935bec5457a
+마커 사이 전체를 읽고 약 24 ps, positive-advance 표시, 개별 계측 chain, 20 ps 후보 기준, 기존 위상 반전 시험, 다음 10% 합의, 미완료 전체 gate를 대조했다.
+
+Apocalypse and Latency:
+파일 A2-CH1-SC2-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 73,752 bytes / SHA-256 9618e0ed3113c9e78fde859c329038f27ae020aa5d739185cea8229833177f02
+본문 17,226 bytes / SHA-256 31ef02bab5df8f4ad37c745dc4a8ff90b1eef9d27f0b5df3fb0ff9be54eb9b09
+대화에 제공된 전체 문안과 로컬 본문의 gate·중단·심사 범위를 대조했다. 여섯 달의 조건은 optical response 하나가 아니며, 비검출의 과학적 범위와 지출 중단은 구분한다.
+
+The Man Who Owns Delay:
+파일 A2-CH1-SC1-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 66,386 bytes / SHA-256 d31bea68b68a276bd6acd83274b52a494a2c57ac568ee7461cdf8170ae8cf04c
+본문 23,123 bytes / SHA-256 addabfaf2a895d03cd9f9b6d3867db6cc53a09f06c4e4ebd6a2e209c5ab82e36
+이 대화의 전체 승인 문안과 후보 CICC·실패 rig·지연 endpoint·다음 회의의 연속성을 참조했다. 후속 고자장 도체나 CICC 재설계를 이미 완성된 것으로 가져오지 않았다. 승인 파일들은 읽기 전후 동일성 검사 대상이며 덮어쓰지 않았다.
+
+2.4 다음 장면과 다른 자료의 한계
+Test Fourteen 도입부 p557–561을 읽고 렌더로 확인했다. p557은 이번 Scene 끝과 다음 시작이 함께 있으며 다음 네 페이지는 추가 묶음에서 확인했다. 작업용 next-opening-pages.txt에는 페이지 표제·이번 Scene 꼬리·다음 도입이 함께 들어 있다.
+해당 파일: 6,037 bytes / SHA-256 9d798747f7bbf805428203066d6be329fff7362a20a15cab062f92db9597aeee
+이는 다음 Scene 전체의 독해본이나 승인 원고가 아니다. 검색에서 보인 더 후반 Test Thirteen·Test Fourteen 실패·재설계 발췌를 현재 사건으로 앞당기지 않았다.
+
+English Manuscript Validation Guide 관련 발췌에서 과학 → 인식론 → 연속성 → 인물 → 서사 → 문체 순서, 실패 보존, 후속 발견 보호, Book I의 조건부 국소 제어와 Ian의 Truth → Control 흐름을 확인했다. 모든 가이드 페이지·전권 Canon·전역 보호 문구 등록표를 새로 감사한 것은 아니다.
+
+Spatial_Vibration_II_v09.3.pdf의 III절 관련 텍스트에서 surplus phase delay, geometrical path-shortening, local c 보존이라는 제안을 대조했다. 이 논문은 개념적 원천이며 이번 26.8·59.6 ps, C(s)의 특정 공간 프로파일, RF·보조 권선 제어의 정량적 실증 근거가 아니다. 논문 전체의 물리적 타당성을 이번에 새로 입증하지 않았다. 다른 권의 옛 조합본으로 이번 원문을 대체하지 않았다.
+
+3. 먼저 식별한 충돌·미정의 지점
+
+C1. 원문 첫 문장 “four picoseconds”와 26.8 ps, 직전의 약 24 ps·mid-twenties 사이에는 정확한 비교 기준이 없다. 22.8 ps라는 숨은 직전 평균을 발명하지 않는다. D1은 “a few picoseconds”로 바꾸고 관측 결과 26.8은 유지한다. 정확한 첫 문장을 변경한 실질 편집이다.
+
+C2. +20·30·40·50%와 31·36·41·47 ps가 증가한다고 해서 제안된 비례법칙의 통과가 자동 성립하지 않는다. 원문 수치는 그대로 두고 단조 증가와 정량적 모델 적합을 구분한다. 새 오차막대·기울기·p-value·확정 비선형성의 조기 발견을 만들지 않는다.
+
+C3. 직전의 positive-advance 표시와 원문 Δt≈−60 ps는 정의가 없으면 충돌한다. D1은 표시의 양수=앞당김, 식의 Δt=controlled minus reference transit time으로 명시한다. +P/-P는 제어 상태 표지이며 파형을 본 뒤 붙인 결과 부호가 아니다.
+
+C4. 광학 결과로 상태를 추측하는 것과 실제 무작위 조건표가 노출되는 것은 다르다. 원문처럼 Ian이 자원하여 분류에서 빠지는 사건은 유지하되 “추측했으므로 무조건 맹검이 깨졌다”라는 해석을 바꾼다. 예상이 수동 판정에 미칠 위험을 기록하고 기존 데이터·고정 분석을 보존한다.
+
+C5. 서로 다른 장비·반대 진행방향·비슷한 열 부하는 일부 대체 설명을 어렵게 하지만 모든 공통 오차를 제거하지 않는다. 원문의 유의미한 결과는 유지하고, 관측하지 않은 독립성과 정확한 원인 배제를 확정하지 않는다.
+
+C6. 12.3 mm fiber equivalent와 약 18 mm vacuum optical-path equivalent는 정의가 다르다. 둘 다 물리적 수축 측정값이 아니다. 단일 위상값과 군지연도 구분한다.
+
+C7. C(s)는 국소 metric 실측이 아니며, 단일 경로 적분만으로 beta 변화와 C의 곱을 유일하게 분리하지 못한다. 단축 방향의 C<1을 반대 제어 방향까지 똑같이 적용하지 않는다. 주파수·제어 상태 의존성을 생략한 축약식의 한계를 명시한다.
+
+C8. 짧은 진공 경로의 비검출을 성공 경향 또는 보편적 전파 효과의 입증으로 바꾸지 않는다. 반대로 그것이 기존 광섬유 결과를 지운다고도 하지 않는다.
+
+C9. 내부 재현, 외부 복제 장치 주문, 외부 기관의 재현 성공은 별개다. Marovic의 내부 검토와 기존 분석 참여를 함께 기록하고, “Independent enough”라는 일괄 인증은 제거한다.
+
+C10. 원문의 “six-month gate early”는 이미 승인된 전체 조건과 충돌한다. D1은 광학 성과와 제한된 다음 실험·외부 복제 추진만 남기고 전체 gate는 열어 둔다. 실제 고장 시험·도체 수명·제어된 cancellation을 소급 완료시키지 않는다.
+
+C11. 내일 “increase field”라고 약속하는 결말은 다음 장치가 조립·qualification 중이고 Test One이 보조 제어 시험인 도입과 구분할 필요가 있다. D1은 고자장으로 향하는 계획과 준비 완료 후 실행을 분리한다. 새 commissioning 날짜를 발명하지 않는다.
+
+4. 편집 판단 — 보존한 사건과 새 제안을 구분
+
+4.1 전체 사건 순서
+08:12 증폭 → 26.8·31·36·41·47 ps → 역방향 46 ps → 18:40 +P/-P → Ian의 분류 이탈·43분 후 결과 → 56 ps에서 Aris의 단계 제한 → 59.6·58.9·59.2 ps → 길이 등가 계산·진폭 유지 → 짧은 경로·100 m 외부 대조 → overlap 34·48·27 ps → Phase Fold 명명·C(s) → 짧은 진공 시험 비검출 → 이틀 뒤 Marovic 내부 검토 → Vance의 외부 복제 추진 → 저녁 감쇠·baseline 복귀 → working definition → 두 헬멧과 다음 장치.
+Scene 전체 병합·이동·삭제를 제안하지 않는다. 광학 성공과 새로운 질문을 모두 유지한다. 단문과 Yes/No를 줄였지만, 실제 결정을 바꾸는 반론·시험·거절은 남겼다.
+
+4.2 첫 수치·증폭의 기준
+26.8 ps를 관측 결과로 유지하고 +20·30·40·50%를 원문대로 최초 보조 제어 진폭 대비로 명시했다. main bias를 매 단계 빠르게 다시 올린다고 쓰지 않는다. 원문의 fifth randomized block 종료 후 진폭 도표 공개를 구체화하여 Ian에게 진폭 label이 그때까지 보이지 않는 것으로 연결했다. 이 접근 순서의 문장화는 새 보완이며 실제 무작위화 로그를 확보한 결과가 아니다.
+
+후반 “another ten / five”는 최초 진폭 기준의 같은 증분 축으로 기록하도록 제안했다. 즉 이번 D1은 10%포인트 대신 5%포인트의 작은 단계로 읽는다. 원문은 그 후반 기준을 재명시하지 않아 이것은 해석 선택이다. 실제 A0 전류·절대 진폭·56 ps 직전의 정밀 설정값을 새로 만들지 않았다. 다른 증가 기준을 채택하려면 검토 단계에서 문안 버전을 바꾸어야 하며 기술담당이 임의로 바꾸지 않는다.
+
+4.3 모델을 좋아하는 Ian과 모델을 검증하는 일
+원문의 “Expected range”는 첫 결과를 읽는 Ian의 판단으로 유지한다. 증가하는 점을 보고 싶어 하는 내면과 Sarah의 “Increasing isn't the same as proportional”를 새로 썼다. Ian이 기존 곡선을 지우지 않고 측정 잔차와 불확실성의 문제를 남기도록 했다.
+모형 실패를 확정한 새 통계시험은 없다. 후속 Test Eleven의 통계적으로 유용한 비선형 이탈을 이번에 이미 발견했다고 하지 않는다. “완벽한 선이면 누군가 실수했다”라는 원문의 강한 일반화는 제거했다. 불완전한 선 자체가 올바른 과학이라는 보장은 없다.
+
+4.4 hardware margin과 진행방향
+원문의 AC loss 수치를 Aris가 말해 주는 사건은 남지만 실제 숫자가 제공되지 않아 발명하지 않는다. 손실량을 current-sharing margin과 같은 단위처럼 직접 비교한 문장은 현재의 열 평가·허용 가능한 여유로 풀었다. 새 재료 상수나 발열 허용치를 만들지 않는다.
+역방향 46 ps와 정방향 47 ps는 원문의 combined-uncertainty 평가 범위로 남긴다. 서로 다른 송수신 장치와 시계가 있어도 공통 오차는 남을 수 있다는 Sarah의 문장을 보완했다. 방향이 반대라면 전자계 오차는 불가능하다는 단정은 삭제했다. 다른 파장의 baseline과 timing transfer를 함께 비교해야 한다는 설명은 새 명료화이며 실제 calibration 자료의 확보가 아니다.
+
+4.5 +P/-P와 맹검
+이전 Scene에도 위상 반전 검사가 있었으므로 이번은 더 체계적인 두 방향 비교다. 18:40, nearly equal RMS, comparable dissipative load, twenty blocks, field-off trial 없음, trial 1:+ / 2:− / 3:− / 4:+, trial six의 추측, 43분, thermal load 4% 이내라는 원문 정보는 유지한다. twenty blocks를 twenty trials로 바꾸거나 각 block의 미제공 trial 수를 채우지 않는다.
+field-off가 없는 이번 비교에서는 이미 특성화한 unactuated baseline과 그 drift가 비교에 남는다고 보완했다. 새로운 off trial을 넣은 것이 아니다.
+원문의 “더 이상 blind가 아니다 / Fair” 대신 조건표 노출 여부와 기대가 수동 분류에 미칠 위험을 나눈 대화를 썼다. Ian의 분류 이탈과 고정 자동 분석은 유지한다. 앞선 trial들을 삭제하지 않고, 새 exclusion cut·재무작위화·추가 성공률을 만들지 않는다. “밖에서 기다리며 더 고칠 수 있는 일이 없었다”는 내면은 새 문학적 보완이다.
+4% 이내 열 부하 일치는 완전 대칭이나 모든 공간·시간 분포의 동일성으로 확대하지 않는다. 관측된 반전이 기존 calibrated thermal response로 설명되지 않는다는 범위까지만 유지한다.
+
+4.6 56 ps의 제한과 세 결과
+56 ps에서 Aris가 광학 곡선보다 빠르게 커지는 AC-loss 곡선을 보여 주고, Ian이 10 대신 5를 받아들이는 사건은 보존한다. 59.6 ps / 58.9 ps / 59.2 ps는 별도 표시 블록이며 하나의 평균이나 error bar로 바꾸지 않는다. 검증 chain의 군지연과 주 phase-equivalent 표시는 별도 calibration의 결과다.
+Ian이 작은 증분을 받아들인다고 공학의 모든 가치를 최종 이해한 인물로 만들지 않는다. 이후에도 더 올리고 싶어 하며 다음 단계의 한계가 남는다.
+
+4.7 부호·수식·기계적 길이
+아홉 수식의 관계와 순서를 유지했다. 첫 수식 앞에 controlled minus reference 정의를 넣어 positive-advance 표시와 음수 Δt를 연결한다. 역방향이라는 이유로 부호를 자동 반전하지 않는다. 제어 패턴 반전과 광학 진행방향 반전은 다른 조작이다.
+endpoint fiducials, mandrel strain, external interferometric reference와 열 보정 후 <1 μm의 원문 관측을 유지한다. 모든 감긴 유리 구간을 직접 측정했다고 확장하지 않는다. 12.3 mm·18 mm는 미제공 국소 metric 값이나 사라진 유리의 길이가 아니다.
+수식 옆에 가정을 적을 자리를 남겨 단독 caption으로 떼어 읽히지 않도록 하는 Ian의 동작은 새 보완이다. 계산은 제7절에 별도 기록한다.
+
+4.8 60 ps에서 멈추는 이유와 대조시험
+60 ps는 직전부터 interesting scale이었으며 절대적인 자연 임계점·최종 검출 기준이 아니다. 원문의 “target에 도달했으므로 그만”을 판별시험을 하기 충분한 반응을 확보했으므로 진폭을 유지한다는 결정으로 바꾸었다. 20 ps 기준을 결과에 맞춰 60으로 바꾸지 않는다.
+짧은 reference·동일 주변 전자장치·100 m 외부 경로의 부정적 결과와 full-kilometer의 overlap 검사는 그대로다. 짧은/외부 경로는 길이와 결합도 함께 바뀌므로 그 시험 하나로 공간 의존성을 완전히 분리했다고 말하지 않는다. 후속 full-kilometer overlap이 더 구별력 있는 이유를 남겼다.
+물리 재배치마다 안전 정지와 새 baseline이 필요하다는 연결 문장은 이번 공학적 편집 보완이다. 원문에 없는 시험 날짜·추가 결과·서명된 안전 인증을 창작하지 않았다. 34·48·27 ps와 사전 예측 동결, 절반 overlap이 정확한 절반 신호를 보장하지 않는다는 내용은 원문 그대로다. 다른 비교 곡선을 지우지 않는 행동은 새 문학적 보완이다.
+
+4.9 Phase Fold 명명과 현상론
+이름을 얻는 사건·Aris의 반응·Sarah의 경계·원문의 세 노트 표제는 보존한다. fixed endpoints와 material contraction 비검출은 관측 범위로, path weighting은 모형으로 나눈다.
+원문의 “local vacuum speed limit / Not established”를 “해석은 local vacuum limit을 보존하지만 이번 실험이 local speed를 측정한 것은 아니다”로 명료화했다. Paper II의 제안과 어긋나는 초광속 확정을 넣지 않는다.
+C(s)의 원문 설명 문장은 그대로 남겼다. 단축 방향에서만 작은 below-unity fit이라는 범위를 붙이고, 반대 방향에는 반대 integrated response가 필요함을 명시했다. 0·negative connectivity나 실제 통로의 절단을 도입하지 않는다.
+단일 적분이 beta 변화와 C의 곱을 유일하게 구분하지 못한다는 설명, compact 식이 생략한 주파수·제어 상태 의존성, 군지연을 단일 위상값으로 대체하지 못한다는 설명은 이번 추가다. 새 tensor equation·국소 metric·C(s)의 측정 지도·세계관 전체의 증명을 만들지 않았다.
+
+4.10 진공 시험의 실패 보존
+짧은 vacuum path, 낮은 예상 크기, 다섯 block의 none/none/방향 일치지만 미달/방향 일치지만 미달/mixed, Not detected, New experiment, FREE-SPACE TEST: INCONCLUSIVE를 유지했다.
+기대 신호가 작다는 것은 Ian의 모형 외삽이다. 실제 검출력이 제공되지 않아 왜 못 봤는지를 확정 원인으로 선언하지 않는다. “광섬유 결과를 측정보다 먼저 진공관 안으로 가져갔다”는 Ian의 내면은 새 보완이다. 보편적 효과의 미확립과 현재 광섬유 결과의 유지가 함께 남는다.
+
+4.11 내부 검토와 외부 재현
+Marovic는 기존 분석에 참여했고 hardware 이해관계는 없다는 원문 역할을 유지한다. 장비 이해관계가 없다는 사실을 완전 독립 심사로 바꾸지 않는다. 핵심 답변 “We have changed effective propagation time in a way not accounted for by tested conventional mechanisms.” 및 “This is enough to become dangerous.”를 보존했다.
+Vance의 마지막 10분 참석, 별도 rig 6–8주 추정, 기존 장비 부품을 가져오지 않음, 다른 power/staff/environment/electronics, 처음에는 같은 field-control design, Marovic의 자기 연구실 거절, Netherlands 시설 제안, Reserve it을 보존했다. 실제 기관 이름·새 계약·예약 완료·현실 납기를 만들지 않는다.
+“No external replication yet”, shared design/analysis 공개, 특정 replication rig에 한정한 Do it, 다른 gate 요건 미완료는 새 명료화다. “시설을 골랐다는 이유로 이미 재현한 것은 아니다”도 새 문장이다.
+
+4.12 baseline 복귀와 working definition
+저녁 auxiliary off와 느린 main-bias decay, thermal recovery 후 baseline 복귀, 아홉 번째 식 Δt→0, 추가 hysteresis·잔여 shortening·물리 변화·굴절률 signature가 관찰되지 않았다는 원문 경과를 유지했다. 절대적 무변화가 아니라 검사한 채널·감도 범위로 한정한다. 화살표는 정확한 미시상태 복원을 증명하지 않는다.
+원문의 working definition과 세 No claim 문장은 그대로다. definition은 단축 방향에 대한 것으로 한정하고, 반대 방향의 지연 증가도 함께 표시했다. “maximum validated”는 “Largest internally verified shortening-state response”로 좁혀 외부 재현 완료와 혼동하지 않게 했다. 약 60 ps는 그 장비·field geometry의 현재 성과이지 더 작은 configuration의 결과를 대체하는 값이 아니다.
+원문의 원칙 해설 반복 대신 Ian이 한정 문구를 지우지 않으면서 이름에 밑줄을 긋는 동작을 썼다. 그는 실패를 처음 허용하는 사람이 아니며, 원인이 미정인 상태에서도 사용할 수 있는 제어를 원한다.
+
+4.13 전체 gate와 결말
+여섯 달 gate를 광학 성과 하나로 통과시키지 않는다. 이번에는 내부적으로 반복·반전·복귀하는 광학 결과가 있고, 다음 제한된 실험과 외부 복제 추진의 이유가 생긴다. 도체 endurance, fault shutdown, broader failure envelope, demonstrated cancellation은 각자의 증거가 필요하다. 구동을 제거하고 baseline으로 돌아온 것만으로 그 전부를 대체하지 않는다.
+Aris가 두 헬멧을 가져오는 사건과 “Enough to make the conductor start voting”, “Because your equations are leaving the optical table”를 보존한다. 즉시 시험 완료가 아닌 준비된 새 장치로 향하는 계획으로 연결했다. Ian이 헬멧을 가져가는 행동은 새 문학적 보완이다. The glass had answered Ian. / Now the metal would.는 원문 그대로다.
+
+5. 이번에 대조한 핵심 문구·수치와 표시
+
+아래 목록은 이번 장면에서 골라 보존한 문구다. 전역 protected-assets 데이터베이스의 모든 항목을 확인했다는 뜻은 아니다. 곡선/직선 인용부호와 PDF 조판 줄바꿈을 구분하여 독해상 일치를 검사했으며, 이 절차를 DB의 따옴표 정규화나 다른 문맥 Version 재사용 허가로 쓰지 않는다. 대화 태그를 붙이면서 종결 마침표가 쉼표가 된 세 항목은 종결 부호를 제외한 문구로 표기했다. 문구 보존과 문장 전체 바이트 보존을 혼동하지 않는다.
+
+1. Do not react
+2. You moved seven centimeters.
+3. The list of ordinary explanations had not reached zero.
+4. It had become expensive.
+5. You were supposed to argue.
+6. I can if necessary.
+7. Equivalent fiber propagation length.
+8. WORKING SHORTHAND: PHASE FOLD
+9. Not a literal fold in the fiber.
+10. C(s) is a phenomenological connectivity weighting inferred from propagation measurements, not a directly measured local metric component.
+11. That sounds suspiciously like saying magic without saying magic.
+12. New experiment.
+13. FREE-SPACE TEST: INCONCLUSIVE
+14. We have changed effective propagation time in a way not accounted for by tested conventional mechanisms.
+15. This is enough to become dangerous.
+16. Not my lab
+17. I helped design the analysis.
+18. Another queue moved.
+19. PHASE FOLD — WORKING DEFINITION
+20. A reversible control state in which the accumulated optical propagation delay between fixed endpoints is reduced without a corresponding measured reduction in the physical length of the transmission medium.
+21. Equivalent to approximately 12.3 mm of fiber propagation length at fixed nominal group index.
+22. No claim of local superluminal propagation.
+23. No claim of literal material contraction.
+24. No claim yet of a spacetime metric modification.
+25. Because your equations are leaving the optical table
+26. More ways for a correct equation to become an incorrect machine.
+27. The glass had answered Ian.
+28. Now the metal would.
+
+핵심 수치의 위치와 역할:
+- 08:12: 다음 날 첫 증폭. 18:40: 두 제어 방향 비교.
+- 최초 진폭 대비 +10/+20/+30/+40/+50%: 26.8/31/36/41/47 ps.
+- 역방향 초기 46 ps / 정방향 47 ps; 서로 다른 측정의 uncertainty 비교이며 산술 평균으로 바꾸지 않음.
+- +P/-P: twenty blocks; trial 1,2,3,4의 표시 부호 +,−,−,+; trial six에서 추측; 43분 후 결과; thermal loading within 4%.
+- 다음 아침 50 ps 초과 → 56 ps 제한 → 다음 step 5 선택; 59.6/58.9/59.2 ps 세 표시.
+- 열 보정 후 endpoint movement <1 micron, n_g≈1.4682, 약 −60 ps, |ΔL_equiv|≈12.3 mm, vacuum equivalent≈18 mm, 비율 약 1/80,000.
+- 100 m 외부 대조 경로, full kilometer의 half overlap, 34/48/27 ps.
+- 진공 시험 다섯 block. 외부 복제 장치 6–8주 추정. 검토 이틀 뒤가 아니라 진공 시험 후 이틀 뒤 Marovic 검토; Vance는 마지막 10분 참석.
+- 1 km SMF-28, 두 헬멧, baseline 복귀 및 수식 아홉 개.
+
+원문의 4 ps 증가량은 위 목록에서 의도적으로 유지하지 않았으며 제3·4절의 변경 기록에 포함한다. 60 ps를 사전 검출 threshold로 새로 채택하지 않는다. 제4.2절의 후반 증분 기준도 새 해석 선택임을 유지한다.
+
+6. 후속 연속성 과제 — 다음 Scene을 이번에 고치지 않음
+
+6.1 다음 Test Fourteen의 본문 전체를 먼저 읽어야 한다. 현재는 p557–561 도입부만 대조했다. title에 Fourteen이 있다고 곧바로 14번째 시험부터 시작하지 않는다. Test One의 11 ms, 보조 제어만 실행, 광학계는 Test Six부터 연결하는 순서를 보존해야 한다.
+
+6.2 다음의 93 ps 및 “first statistically useful departure”는 이번의 단조 증가 관찰과 구분한다. 이번 D1은 비례법칙이나 비선형 이탈을 통계적으로 확정하지 않았다. 다음 C(s,A)≈1−alpha(s)A와 “positive second-order term”이 connectivity weighting·advance display·실제 Δt 중 어느 부호를 말하는지 확인해야 한다. 여기서 새 계수를 넣거나 다음 수식을 미리 고치지 않았다.
+
+6.3 다음 장치에서 main bias·auxiliary modulation·RF/field state의 amplitude, rise, flat-top, recovery가 각각 어떤 기준인지 확인한다. 이번 5% 증분을 다음의 +7%, +5% bias 등 다른 장치·기준의 값으로 옮겨 쓰지 않는다. 초기 sampled-input→command latency를 실제 field settling·dump 시간으로 사용하지 않는다.
+
+6.4 다음의 Nb3Sn 조립·열처리·지지 구조와 이번 후보 CICC 또는 완성되지 않은 후속 재설계를 구분한다. “react-and-wind was impossible” 같은 절대 표현은 실제 장치의 선택과 일반 재료 명제를 나누어 검토해야 한다. 해당 공정을 이번에 새 제조 자료로 검증하지 않았다.
+
+6.5 다음 Test Nine의 거부·sensor 교체·fault injection은 아직 이번 장면의 완료 성과가 아니다. 재시도 때 같은 번호를 쓰더라도 이전 실패 기록을 지우는 것으로 읽히지 않는지 검토한다. 전체 gate의 fault tests·반복 수명·cancellation을 차례로 닫아야 한다.
+
+6.6 외부 실험은 Netherlands facility 제안과 rig 준비 지시 단계다. 기관의 수락·설치·baseline·masked run·외부 분석 완료는 아직 없다. 6–8주는 작중 Aris의 추정이고 현재 세계의 실제 조달 납기가 아니다. 후속에서 분석을 설계한 연구자의 자기 검증을 완전 독립이라고 부르지 않는다.
+
+6.7 짧은 vacuum test의 INCONCLUSIVE는 계속 남는다. 추가 integration이나 변경된 apparatus는 새 실험이다. 이번 효과가 glass 밖에서도 보편적이라는 결론, 국소 metric 확정, matter transport, planet-scale shield, topology severance 등은 아직 성립하지 않는다.
+
+6.8 원자료·최소 분해능·오차막대·공분산·randomization seed·분류 코드·구체적 coil current·RF waveform·개별 shot log는 제공되지 않았다. 원문의 허구적 결과를 편집했으며 현실의 실험·검출력·재료 내구성·기하학적 가설을 검증한 것은 아니다. 미제공 값이 없다는 사실과 작품에서 이미 일어난 결과 자체를 부정하는 일은 구분한다.
+
+6.9 전권 protected-assets 및 현행 DB 원문은 미조회다. 다음 기술 단계의 현재 저장본과 이번 역사적 원문이 설명 없이 다르면 기술담당은 덮어쓰기 전에 보고해야 한다. 이 편집안의 과학적 한계를 이유로 기술담당이 단어·수식·결과를 임의로 고치지 않는다.
+
+7. 제한적 외부 참고와 로컬 산술
+
+외부 자료는 소설의 원천을 대체하지 않으며, 일반적인 기술 구분을 확인하는 데만 사용했다. 소설의 실험 결과·장비 성능·SF 가설은 이 자료로 증명되지 않는다. 본문에는 외부 문장이나 학술 인용을 삽입하지 않았다. 확인 기준일: 2026-09-12.
+
+R1. Keysight, E5080B VNA Help, Group Delay.
+https://helpfiles.keysight.com/csg/e5080b/Tutorials/Group_Delay6_5.htm
+확인 범위: 군지연은 위상의 주파수 변화율과 관련되며 측정 aperture와 calibration의 조건을 함께 다룬다는 일반 구분. 소설의 장비가 이 VNA라는 뜻이 아니며, 해당 장치의 성능·대역폭·위상 convention을 소설에 이식하지 않았다. D1에는 새 군지연 수치나 추가 미분 수식을 넣지 않았다.
+
+R2. NIST TN 1297, Section 5, Combined Standard Uncertainty.
+https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty
+확인 범위: 개별 standard uncertainty와 관련 covariance를 결합하며 보정값과 그 보정의 불확실성은 구분한다. 서로 다른 장비라는 사실만으로 공통 오차를 0으로 취급하지 않기 위한 일반 참고다. 46/47 또는 59.6/58.9/59.2 ps의 실제 covariance·coverage·통계적 일치를 계산하지 않았다.
+
+기반 논문과 가이드는 제2.4절의 사용자 제공 자료다. MSV II의 local-c/path-shortening 제안은 소설의 해석적 제약으로 사용했으며 현대 계측 결과로 확증된 사실로 표시하지 않았다.
+
+로컬 산술 — 입력은 원문과 같은 nominal n_g=1.4682, |Δt|=60 ps, nominal L=1000 m; c=299792458 m/s:
+- c|Δt|/n_g = 12.251428606456887 mm → 12.3 mm fiber-equivalent.
+- c|Δt| = 17.98754748 mm → 약 18 mm vacuum-equivalent.
+- n_g L/c = 약 4.897388046 μs.
+- |Δt|/(n_g L/c) = 약 1.22514×10^-5 → 약 1/81,623, 원문의 roughly one part in eighty thousand와 반올림 범위에서 정합.
+이 산술은 실제 설치 경로의 굴절률·길이·환경·60 ps 결과를 측정한 것이 아니다.
+26.8에서 약 24를 단순히 빼면 2.8이지만, 약 24는 정확한 직전 matched mean이 아니다. 이 뺄셈을 새 관측 증가량으로 쓰지 않았고, 26.8−4=22.8이라는 역산을 숨은 실험 결과로 만들지도 않았다.
+
+8. D1 영문 본문 검증 기준
+
+문안 ID: A2-CH2-SC2-RESTART-D1
+전체 콘텐츠 블록: 191
+산문·대화·노트·표시 블록: 182
+독립 수식 display: 9
+독립 수식 블록 전체 제외 공백 단어 수: 2397
+수식·독립 $$ 포함 전체 공백 토큰: 2450
+영문 본문: 16944 bytes
+인코딩: UTF-8 / BOM 없음
+개행: LF / 블록 사이 LF LF / 본문 끝 LF 1개
+문자형 backslash-n 문단 구분자: 없음
+본문 SHA-256: 9f4f13f7af829a2b5be98bb91fecff047f3af6728cf83c831e43302005ecdea1
+
+분량 비교: 수식 제외 2670 → 2397단어, 273단어 감소(10.22%).
+이는 위 PDF 독해 전사본 대비 편집 통계다. 현행 DB 감소량·Reader Chapter 카운터·신규 Version 수가 아니다. 전체 공백 토큰의 source 2723 → D1 2450은 양쪽에 같은 LaTeX 표기를 사용한 비교이며, PDF raw math 토큰과 직접 비교하지 않는다.
+
+독립 수식의 1-based 블록 위치와 원문:
+064 | \Delta t \approx -60\,\mathrm{ps}
+066 | \Delta L_{\mathrm{equiv}} \approx \frac{c\,\Delta t}{n_g}
+068 | n_g \approx 1.4682
+070 | |\Delta L_{\mathrm{equiv}}| \approx 12.3\,\mathrm{mm}
+076 | c|\Delta t| \approx 18\,\mathrm{mm}
+111 | \Phi = \int \beta(s)\,\mathrm{d}s
+113 | \Phi_{\mathrm{eff}} = \int \beta(s)\,\mathcal{C}(s)\,\mathrm{d}s
+115 | \mathcal{C}(s) \approx 1
+167 | \Delta t \to 0
+
+대문자 독립 표제의 1-based 위치:
+107 | WORKING SHORTHAND: PHASE FOLD
+137 | FREE-SPACE TEST: INCONCLUSIVE
+170 | PHASE FOLD — WORKING DEFINITION
+
+59.6 ps, 58.9 ps, 59.2 ps는 각각 독립 표시 블록으로 보존한다. 마지막 정의 및 No claim 세 문장도 개별 블록을 유지한다. 수식은 $$ 시작·종료 행을 포함하는 display 전체가 한 콘텐츠 블록이며 제목·마커·해설과 섞지 않는다.
+
+로컬에서 아홉 수식의 LaTeX를 컴파일하고 한 페이지 렌더로 분수·부호·mathcal C·아래첨자·적분·단위를 확인했다. 이는 localhost 또는 Reader의 KaTeX/MathJax 구현을 실제 확인한 것이 아니다. 영문 본문 자체의 바이트 검증과 별도로 수행했다.
+
+9. 승인된 저장·버전관리·실행 규칙 — 현재 발효
+
+아래 규칙은 제0절의 최종 승인과 함께 현재 효력이 있다. 지정된 한 Scene의 안전한 반영 조건이며, 다른 원고나 서비스의 변경 권한이 아니다.
+
+9.1 대상 확인
+- 이 H02의 최종 승인과 제0·10절의 명시적 실행 지시에 따라 해당 Scene만 처리한다. 사전조건을 충족하면 실제 반영을 수행하며 동일 범위의 착수 승인을 반복 요구하지 않는다.
+- 실제 연결 프로젝트, B1_v1.1_STRUCT_DRAFT의 상태, ACT 2 / Chapter 2 / Scene 2 제목·부모·언어·Scene UUID·Reader 경로·전체 현재 원문과 앞뒤를 함께 대조한다. 제1절의 참조 ID·JSON 위치를 무검증 명령으로 사용하지 않는다.
+- historical PDF·독해 비교본 해시를 DB 사전 원문 해시로 사용하지 않는다. 관계형 작업본과 Reader preimage를 각각 현재 방식대로 재구성·해시한다. 기본 언어 문서와 영어 문서를 혼동하지 않는다.
+- 현재 본문에 별도 승인 개정·Canon 차이·부분 적용·설명되지 않는 차이가 있으면 해당 단계에서 멈추고 차이와 실제 쓰기 여부를 보고한다. 기존 제목 오류를 이번 payload로 같이 고치지 않는다.
+- 같은 최종 승인 본문이 양쪽에 이미 정확히 저장됐다면 중복 Version·lineage·checkpoint 없이 독립 재조회와 화면 확인만 한다. 한쪽만 반영되어 있으면 임의 복원·일괄 덮어쓰기를 하지 않는다.
+
+9.2 기존본 보존과 버전 연결
+- 변경 전 전체 작업본 매핑과 해당 Reader Scene의 전체 JSON을 그 실제 preimage대로 보존한다. 매핑 checkpoint를 전체 DB·scene_matrices·시스템 백업이라고 부르지 않는다.
+- 기존 잠긴 snapshot·Version·lineage·publicationHistory를 수정·삭제하거나 잠금을 풀지 않는다. 새 audit 보존본과 현행 Scene의 자동 잠금은 다른 일이다. 현행 Scene·작업본을 자동 잠그지 않는다.
+- 본문 191개 블록을 그대로 유지한다. 기술 편의를 위해 합치거나 쪼개지 않는다. 수식 display도 각각 한 블록이다.
+- 현행 절차에 필요한 audit checkpoint 추가와 대상 Reader의 이전 전체 JSON 보존을 허용한다. 기존 이력 항목은 변경하지 않고 필요한 새 보존 항목만 추가한다. 새 보존본에 canonical/current-release/primary-working 지위를 부여하지 않는다.
+- 정확히 일치하는 기존 Version은 문맥·위치까지 확인해 재사용한다. Yes/No/Five 같은 짧은 문자열만으로 다른 발화의 Unit을 끌어오지 않는다. 변경 블록만 필요한 Version을 추가하고 부모·계보는 대상 Scene 안으로 제한한다.
+- 191개를 신규 Version 191개 생성 명령으로 해석하지 않는다. rewrite/merge 관계가 기술적 위치 대체이면 문학적 직접 유래와 구분해 기록한다. 제외 매핑은 이력 보존 규칙에 따라 남긴다.
+- canonical/current-release/primary-working 지정, 제목·소속·Scene 순서·대상 밖 본문은 유지한다. 정상 저장 권한 부족을 RLS·role·credential 변경으로 우회하지 않는다.
+
+9.3 payload·실행 안전
+- 이 승인에 따라 실제 변경이 필요하면 현행 대상에 맞춘 사전조건·짧고 제한된 잠금·timeout·원자적 갱신·보존·사후 검증을 준비한다. 과거 Scene의 apply.sql은 증적이며 재실행하지 않는다.
+- trigger·함수·외부 호출의 부수효과를 먼저 확인한다. ROLLBACK이 외부 메시지나 호출까지 취소한다고 가정하지 않는다. 허용 범위를 벗어난 부수효과가 있으면 중단하고 보고한다.
+- 원문→추출 파일→payload→실제 저장 블록에서 바이트·순서·수식·특수문자를 대조한다. SQL/템플릿 escape가 달러·백슬래시·인용부호를 변형하지 않도록 로컬 검사한다. 본문을 바꾸어 검사에 맞추지 않는다.
+- 제한적 적용 시험이 안전하고 승인 범위에 있을 때만 수행하며 종료 후 별도 읽기로 미반영을 확인한다. 실제 적용에서는 관계형 작업본과 localhost가 읽는 기존 영어 Reader를 검증한 동일 트랜잭션 범위로 갱신한다.
+- 시험을 수행했다면 검증한 동일 payload와 사전조건으로 실제 COMMIT을 진행한다. 시험 뒤 사전조건이 달라졌으면 재확인 없이 커밋하지 않는다. 안전한 보존·원자성·적용을 확보할 수 없으면 실제 커밋 전에 그 제약을 보고한다. 한쪽 저장이나 로컬 TXT 복사만으로 사이트 반영 완료라고 보고하지 않는다.
+- 허용된 대상 publication metadata·버전 연결·보존 이력·기존 정의에 따른 word_count/manifest 갱신만 부수 범위로 한정한다. 수식 포함 집계와 소설의 수식 제외 단어 수는 다를 수 있다.
+- 이번 H02에는 실행 SQL이 없다. 현재의 최종 승인과 실행 지시도 Gateway·Recovery·migration·전체 exact import·권한·스키마·앱 코드·Git·배포·Notion 변경을 승인하지 않는다.
+
+9.4 정확 추출과 독립 재조회
+- 한 줄 전체가 BEGIN MANUSCRIPT인 유일한 행의 LF 바로 다음부터 END MANUSCRIPT인 유일한 행 직전까지를 바이트로 추출한다. 마커 자체는 제외하고 본문 끝 LF 1개를 보존한다.
+- .strip(), trim, Unicode 정규화, smart quote 변경, dash 치환, LaTeX 재작성, 단어 수에 맞춘 교정을 하지 않는다. 문자형 backslash-n을 문단 구분자로 저장하지 않는다.
+- 커밋과 별개인 새 읽기에서 두 저장 계층의 실제 포함 블록을 순서대로 LF LF로 연결하고 마지막 LF 1개를 붙여 승인본문과 전체 바이트를 대조한다. 첫·마지막 문장 확인은 전체 일치 검사를 대체하지 않는다.
+- 실제 Version ID·Reader 연결·base_version_id·순서 있는 부모·relation_type·포함/제외 매핑·preimage·대상 밖 해시를 가능한 명시 범위에서 대조한다. 하지 않은 전역 lineage/잠긴 snapshot 감사는 PASS로 쓰지 않는다.
+- 실제 old/new body hash·새 Version·lineage·재사용·checkpoint·publication 수·집계 정의와 검증 범위를 보고한다. 트랜잭션 시작 시각은 정확한 커밋 완료 시각이 아니다.
+
+- 승인 본문 대조 기준: 전체 191블록 / 일반 블록 182개 / 독립 수식 9개 / 수식 제외 2,397단어 / 전체 공백 토큰 2,450개 / 16,944 bytes.
+- 본문 SHA-256: 9f4f13f7af829a2b5be98bb91fecff047f3af6728cf83c831e43302005ecdea1
+- 독립 수식 display는 1-based 064·066·068·070·076·111·113·115·167번이다. 각 display의 $$·내부 LF·LaTeX 전체를 하나의 블록으로 유지한다. 렌더 문제를 승인 수식의 재작성이나 앱 코드 변경으로 해결하지 않는다.
+- 대문자 독립 표제는 107·137·170번이며, 59.6 ps / 58.9 ps / 59.2 ps는 56·58·60번의 별도 표시 블록이다. No claim 세 문장은 175·176·177번에 각각 남는다. 전체 본문 바이트 검사가 이 부분 검사를 포함해야 한다.
+
+9.5 localhost와 결과보고
+- 이 H02의 최종 승인·실행 지시는 현재 유효하다. Supabase 반영 → 독립 재조회 → 기존 로그인 localhost 기술 확인 → 사용자 최종 정독 순서다. 아직 사용자 정독 전이라는 이유로 같은 착수 승인을 반복 요구하지 않는다. 기존 사용자 최종 검수 완료 증적이 있으면 동일 본문 재확인으로 그 상태를 대기로 되돌리지 않는다.
+- 기존 로그인 영어 Reader를 새로고침해 Chapter/Scene 제목, 직전 끝 → 이번 새 첫 문장, 08:12·18:40, 증가 수치·세 ps 표시, +P/-P·시험 경계, 아홉 수식, 세 표제, working definition·No claim, 마지막 두 문장 → Test Fourteen 시작을 확인한다.
+- raw $$·승인 마커·해설이 본문에 노출되지 않는지 확인한다. 수식 분수·마이너스·아래첨자·mathcal C·간격을 실제 렌더에서 검사한다. 로컬 LaTeX 성공이 사이트 렌더 성공을 뜻하지 않는다.
+- 기존 GoFullPage 팝업 등 화면 작업 상태를 먼저 확인한다. 도구·로그인 문제만 있으면 DB 성공과 분리해 UI를 PARTIAL로 기록하고 정확 저장된 본문을 자동 복원·중복 적용하지 않는다. 인증정보 복사·토큰 발급·권한 확대를 해결책으로 자동 실행하지 않는다.
+- 정상 기술 완료 상태는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”다. UI 미확인은 구체적 항목별로 남긴다. [v1]이나 Chapter 단어 카운터를 사용자 최종 수용 증거로 사용하지 않는다.
+- 공유 원격 Reader 갱신을 localhost 전용 저장이라고 부르지 않는다. 외부 로그인·비로그인·캐시·다른 API를 확인하지 않았으면 미확인으로 둔다. 다음 보고는 실제 수행·독립 재조회·UI 결과 또는 구체적 차단 사유여야 한다.
+
+- 직전 경계: ACT 2 / Chapter 2 / Scene 1 — The Sealed Kilometer. 마지막 두 문장은 This time the machine had acted first. / And light had answered.이다.
+- 이번 승인 첫 문장: The propagation advance grew by a few picoseconds.
+- 이번 승인 마지막 두 문장: The glass had answered Ian. / Now the metal would.
+- 직후 경계: ACT 2 / Chapter 3 — Math vs Metal / Scene 1 — Test Fourteen. 역사적 첫 문장은 Test One lasted eleven milliseconds.이며 이번 승인으로 다음 Scene을 수정하지 않는다. 실제 앞뒤가 설명 없이 다르면 보고한다.
+- 기존 GoFullPage 팝업의 현재 존재 여부는 먼저 관찰한다. 이전 보고의 PARTIAL을 현재 상태로 추정하거나 진행 중인 사용자 캡처를 임의 종료하지 않는다. 화면 문제만 있으면 확인한 구간과 미확인 구간을 별도로 보고한다.
+
+9.6 최종 수행작업 결과보고서 — 필수 산출물
+기술담당의 다음 산출물은 실제 수행·검증 결과 또는 구체적인 차단 사유를 담은 최종 보고서다. 동일 착수 승인 질문이나 새 원고 편집안으로 대체하지 않는다. A2-CH2-SC2-RESTART-D1 / APPROVED H02 / The Phase Fold를 정확히 기재하며, 직전 Scene의 실행 시각·UUID·checkpoint·수량을 이번 결과로 복사하지 않는다.
+
+A. 최종 상태와 수행 유형
+실제 신규 반영 / 기존 동일 본문 읽기 전용 재확인 / 부분 상태 발견 / 차단을 구분한다. 작업본, 기존 영어 Reader DB, 독립 재조회, localhost 기술 확인, 사용자 최종 정독의 상태를 각각 표시한다. 미확인·미수행·실패·차단을 같은 상태로 합치지 않는다.
+
+B. 승인 근거와 실제 대상
+사용자의 실행 지시, 실제 사용한 H02의 전체 파일 해시·본문 해시, 실제 Supabase·content project·작업 Snapshot·Act·Chapter·Scene의 ID, 영어 Reader document·Scene ID·JSON 경로, 제목·부모·언어·현재 본문·앞뒤 대조 결과를 기록한다. 제1절의 참조값을 실제 조회값으로 위장하지 않는다. 기본 언어 문서에 같은 Scene ID가 있어도 그 문서를 변경하지 않았음을 검사 범위에 포함한다.
+
+C. 실행·보존 기록
+사전 조회, 적용 시험 수행 여부, 실제 COMMIT, 독립 재조회, 화면 확인의 실제 시각과 시간대를 적는다. 트랜잭션 시작 시각을 정확한 커밋 완료 시각으로 부르지 않는다. 작업본과 Reader의 사전 해시·bytes·블록·재구성 방식, 보존본의 실제 ID·범위, 시험 후 미반영·사전 상태 유지 결과를 기재한다. 매핑 checkpoint를 전체 시스템 백업이라고 부르지 않는다.
+
+D. 저장 변화와 전체 동일성
+포함·제외 매핑, 재사용·신규 Version, 신규 content unit, lineage, checkpoint, Reader 보존 이력의 실제 수를 기록한다. 191개 승인 블록을 신규 Version 191개로 추정하지 않는다. 두 계층의 전체 바이트·본문 SHA-256, 191블록·16,944 bytes·아홉 수식·2,397단어·2,450토큰과 실제 Version·부모·Reader 연결을 대조한다. 같은 본문의 읽기 전용 재확인이면 실제 쓰기 없음과 중복 생성 0건 여부를 실제 결과에 따라 보고한다.
+
+E. 대상 밖·이력·표시·집계
+기존 Version·잠긴 자료·대상 밖 매핑·본문·metadata의 검사 범위와 한계를 기록한다. 하지 않은 전역 lineage·전체 locked snapshot 감사는 PASS로 확대하지 않는다. 현행 word_count·manifest의 정의, 수식 토큰·null-Version·정렬·집계 범위와 실제 결과를 보고한다. 아홉 수식의 저장값과 실제 렌더, 세 표제, 세 ps 표시, 08:12·18:40, +P/-P와 분류 이탈, working definition·No claim, 마지막 문장과 다음 Chapter 경계를 확인한 범위대로 적는다.
+
+F. 미완료·차단과 최종 판정
+차단된 단계, 관찰한 오류, 실제 쓰기 여부, 현재 저장 상태, 안전조치와 필요한 조건을 기재한다. DB 전체 동일성이 검증됐으나 화면 확인이 제한되면 DB 성공과 UI PARTIAL을 분리하고 미확인 항목을 열거한다. 정확히 저장된 원고의 자동 복원·중복 반영은 하지 않는다. 정상 기술 완료 상태는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”이며, 사용자 최종 검수 완료는 사용자의 실제 확인으로만 기록한다. 외부 로그인·비로그인·배포 화면·캐시·다른 API는 별도 확인 없이는 미검증으로 남긴다.
+
+9.7 명시적 제외
+기술담당의 문학 편집, 제목·다른 Scene·소속·순서 변경, 기존 Version·lineage·잠긴 이력 변경, 현재 release 지정 변경, 현행 Scene·작업본 자동 잠금, 전역 복구·과거 apply.sql 재실행·Gateway·Recovery·Exact Import·migration·스키마·ACL·RLS·role·credential·앱 코드·Git commit/push/merge·배포·공개 권한 확대·Notion·n8n·다른 서비스 변경은 승인 범위에 포함되지 않는다. 새 audit 보존본의 잠금과 대상의 정상 publication·집계·이전본 보존은 제9.2–9.3절의 한정된 부수 범위로만 허용한다.
+
+10. 최종 승인 및 실행 문구 — 현재 발효
+
+[최종 승인문]
+「The Phase Fold」의 A2-CH2-SC2-RESTART-D1 전체 영문을 내용 변경 없이 최종 승인한다. 이 H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 영어 Reader의 ACT 2 / Chapter 2 — The Optical Delay Line / Scene 2 — The Phase Fold에 실제 저장·반영하는 것을 승인한다. 문안 승인, 실제 DB 반영, 독립 재조회, 기술 화면 확인, 사용자 최종 수용은 각각 별도 상태로 기록한다.
+
+[기술담당에게 함께 전달할 실행 메시지]
+「The Phase Fold」의 A2-CH2-SC2-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 영어 Reader의 ACT 2 / Chapter 2 — The Optical Delay Line / Scene 2 — The Phase Fold에 승인 본문 전체를 변경 없이 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 최종 수행작업 결과보고서를 제출하십시오.
+
+위 실행 문구는 제0절 요청란과 동일하며 현재 발효한다. 미발효 승인 예시가 아니다. 별도 DB용 승인 파일이나 동일 범위의 추가 착수 승인을 요구하지 않는다. 실제 차단 사유와 동일 승인본의 기존 적용 여부는 제9절에 따라 처리한다. 안전한 반영의 사전조건을 생략하거나 권한을 우회하라는 뜻은 아니다.
+
+영문 본문이 그대로이므로 문안 D1을 유지하고 전달서만 H02로 전환했다. 원 H01과 기존 승인본을 보존한다. 현재 대상의 실제 실행 완료는 기술담당의 수행·검증 증적이 확보된 뒤에만 기록한다. 이 파일을 발행했다는 사실은 DB 반영 완료·사용자 정독 완료의 증거가 아니며, 다음 Test Fourteen의 승인도 아니다.
+
+11. 이번 H02 발행·검증의 정확한 범위
+
+[직접 확인한 원천]
+원 H01 TXT: A2-CH2-SC2-RESTART-D1_COPY_ALL.txt
+원 H01 전체 해시: 75d241469db1397bb71b4074b7b2d600e0ac89bcbe55b904c5b18f73beedd684
+원 H01 제1–8절 보존 구간 해시: 8d5757c4c845307896ae07b48f057d20bef5556a43906004d04be8bd1661dc23
+이번 승인 대상은 실제 H01의 독립 마커 사이 영문 전체다. 요약문·PDF 재추출본·직전 Scene 본문을 합쳐 재구성한 문안이 아니다.
+기존 A2-CH2-SC1-RESTART-D1_APPROVED_COPY_ALL.txt의 승인·실행·검증 형식을 참고했다. 그 문서의 대상 ID·수식 수·통계·과거 수행 상태를 이번 Scene의 값으로 복사하지 않는다.
+
+[이번 로컬 파일 검증]
+원 H01 TXT 및 D1 영문 전체 확인: COMPLETE
+H01 기재 본문 SHA-256과 실제 마커 구간의 일치: PASS
+D1 영문 191블록·16,944 bytes·전체 공백 토큰 2,450개: PASS
+독립 수식 제외 182블록·2,397단어: PASS
+독립 수식 9개 및 064·066·068·070·076·111·113·115·167 위치·각 display의 전체 바이트 보존: PASS
+대문자 독립 표제 3개 및 107·137·170 위치·문구 보존: PASS
+세 ps 표시 56·58·60번, No claim 세 문장 175·176·177번의 개별 블록 보존: PASS
+제5절의 28개 핵심 문구 유지: PASS — H01/D1 대비 보존 확인이며 역사적 PDF 재검증 아님
+첫·마지막 문장, 08:12·18:40, 수치·부호·대화·문단 순서의 전체 바이트 보존: PASS
+원 H01 제1–8절과 이 H02 해당 구간의 전체 바이트 일치: PASS
+저장 후 별도 검증 프로세스의 H02 재개방·마커 추출·전체 본문 바이트 대조: PASS
+UTF-8·BOM 없음·CR 없음·LF LF 블록 경계·본문 끝 LF 1개: PASS
+원 H01·기존 세 H02·직전 H01·로컬 원문 PDF 파일 변경: NONE — 파일 해시 보존 확인
+D1 본문 재편집: NONE
+
+[수행하지 않은 작업]
+H01에 기록된 역사적 PDF 독해·렌더·후속 도입부·가이드·기반 논문 검토의 재수행: NOT PERFORMED AT H02 ISSUANCE
+외부 자료 재조회·전권 Canon·전역 보호자산·논문 전체의 재감사: NOT PERFORMED
+수식 LaTeX의 새 컴파일·시각 렌더: NOT PERFORMED AT H02 ISSUANCE — 기존 D1 수식 전체 바이트 보존만 확인
+실제 실험·원자료·검정력·분류 코드·공분산·모형 적합·장비 응답·도체 성능·현실 납기 검증: NOT PERFORMED
+현재 Scene 관계형 UUID·Reader 경로·전체 원문·현재 매핑·Version·해시의 원격 조회: NOT PERFORMED
+Supabase·Reader 조회/변경·ROLLBACK/COMMIT 시험·독립 DB 재조회: NOT PERFORMED
+localhost 기술 화면 확인·사용자 최종 정독 확인: NOT PERFORMED
+독립 외부 실험·다른 에이전트의 원격 DB 또는 화면 검증: NOT PERFORMED
+Notion·Git·배포·권한·스키마·인증정보·애플리케이션 변경: NOT PERFORMED
+
+위 미수행은 이번 파일 발행 단계의 범위다. 현재 승인 효력을 취소하거나 기술담당의 실제 반영을 금지하는 문구가 아니다. 현재 대상의 실제 반영·검증·수용 상태는 제9절의 실제 조회와 결과보고로 구분한다. 로컬 별도 검증 프로세스는 다른 사람이 원격 DB를 독립 감사한 것과 다르다.
+
+H01 제6절의 후속 과제는 유지한다. Test Fourteen의 Test One·Test Six·비선형 이탈·장치별 증폭/지연 기준·실패 보존·재료 공정, 외부 복제의 실제 진행, 진공 시험의 미확립 상태, 전체 gate의 미완료 항목을 이 승인으로 완료 처리하지 않는다. 이번 H02는 새 과학적 결론이나 새 문체 개정을 추가하지 않는다.
+
+12. 마커 추출·파일 검증 기준
+
+아래 독립된 BEGIN MANUSCRIPT 행의 LF 바로 다음 바이트부터 독립된 END MANUSCRIPT 행 직전 바이트까지가 저장할 영문 본문이다. 각 마커는 독립된 행으로 한 번씩만 존재한다. 설명문 속 같은 문자열을 경계로 사용하지 않는다. 시작 마커 뒤에 빈 줄을 추가하거나 끝 마커 앞의 본문 마지막 LF를 제거하지 않는다.
+
+인코딩: UTF-8 / BOM 없음 / CR 없음 / LF
+콘텐츠 블록 경계: LF LF / 본문 끝 LF 1개
+전체 블록: 191 / 산문·대화·노트·표시: 182 / 독립 수식 display: 9
+독립 수식 제외 공백 단어 수: 2,397
+수식과 독립 $$ 구분자 포함 전체 공백 토큰: 2,450
+영문 본문: 16,944 bytes
+대문자 독립 표제: 3개
+본문 SHA-256:
+9f4f13f7af829a2b5be98bb91fecff047f3af6728cf83c831e43302005ecdea1
+
+수식 display의 내부 실제 LF, LaTeX 역슬래시·중괄호·밑줄·간격 명령·달러 구분자·마이너스·적분항·분수·mathcal C를 그대로 보존한다. 각 display 전체가 한 콘텐츠 블록이며 내부 줄을 독립 문단으로 저장하지 않는다. 문자형 backslash-n을 문단 구분자로 넣지 않는다. 수식과 표제의 정확한 문구·위치는 보존된 제8절을 따른다.
+
+저장된 포함 블록을 실제 순서대로 LF LF로 연결하고 마지막 LF 1개를 붙인 전체 결과가 아래 마커 구간과 바이트 단위로 동일해야 한다. .strip(), Unicode 정규화, 따옴표·dash·철자·숫자·공백 교정, 문단 분할·병합을 수행하지 않는다. Chapter 카운터나 Version 배지에 맞추려고 승인 영문을 바꾸지 않는다.
+
+전체 전달서 SHA-256은 본문 해시와 다른 범위를 가리키며 파일 밖 검증 기록에 남긴다. 이 파일 자신의 전체 해시를 내부에 삽입하는 자기참조 검증을 하지 않는다. 원 H01 전체, 제1–8절 보존 구간, D1 본문, H02 전체는 서로 다른 해시 범위다.
+
+제목·승인 지시·출처·외부 URL·편집 해설·통계·마커는 Reader 소설 본문이 아니다. 아래 영문 전체만 저장한다. 소설의 실험 결과·지원 지시·시설 예약과 실제 사이트 반영·사용자 최종 검수는 구분한다.
+
+BEGIN MANUSCRIPT
+The propagation advance grew by a few picoseconds.
+
+At 08:12 the next morning, Sarah raised the auxiliary phase-control amplitude by ten percent. Main bias remained at its established setting. Ian's low-field model called for a roughly proportional increase from the previous valid blocks, whose response had remained in the mid-twenties.
+
+The amplitude labels stayed out of the optical analysis until the fifth randomized block closed. When Sarah opened them, the ten-percent setting returned twenty-six point eight picoseconds.
+
+Ian checked it against the frozen expectation. "Expected range."
+
+At the cryogenic console, Aris reported stable temperature and strain. AC loss had risen. Ian asked for the number; Aris gave it with the thermal assessment. The present current-sharing margin remained acceptable. That did not make the additional heat disappear.
+
+At twenty percent above the original auxiliary amplitude, the advance reached thirty-one picoseconds. At thirty percent, thirty-six. At forty, forty-one. Each percentage used the same original setting, not the preceding step.
+
+Sarah plotted the accepted blocks beside the prediction. The points climbed. Ian wanted that to be the answer.
+
+"Increasing isn't the same as proportional," she said.
+
+He kept the original curve on the plot. The sequence showed an amplitude dependence; whether it followed the proposed law required the residuals and their uncertainties, not a line drawn through the new points.
+
+"How long does your linear approximation hold?" Aris asked.
+
+"I don't know."
+
+"Good. I'm learning your language."
+
+At fifty percent above the original amplitude, the advance reached forty-seven picoseconds. The separately calibrated group-delay chain moved in the same direction, at lower precision. Its values remained separate from the phase-equivalent display.
+
+That afternoon they interrogated the same fiber in reverse. A transmitter at the far end used wavelength-separated channels and separate launch and receive electronics. The measurements were close in time, not simultaneous at identical wavelength. Wavelength-dependent baselines and timing transfer belonged in the comparison.
+
+With the auxiliary state absent, the reverse path returned nominal. With it active, transit time decreased.
+
+"Do not react," Sarah said.
+
+"I didn't."
+
+"You moved seven centimeters."
+
+The reverse advance closed at forty-six picoseconds against forty-seven forward, consistent within the assessed combined uncertainty. Both displays used advance-positive reporting: earlier arrival was positive, regardless of direction.
+
+"Launch electronics?" Ian asked.
+
+"Separate hardware makes that explanation harder. It doesn't remove common errors," Sarah said.
+
+"Thermal?"
+
+"Still a candidate," Aris said. "The calibrated injections have the wrong sign and timing."
+
+The list of ordinary explanations had not reached zero. It had become expensive.
+
+At 18:40, Sarah changed the phase pattern, not the amplitude. Their earlier reversal had suggested a sign change. Now they would compare it systematically.
+
+The auxiliary winding and RF actuators produced two orientations, +P and -P, with nearly equal RMS current and comparable dissipative loading. The labels named programmed states, not signs assigned after inspecting the light. Ian predicted opposite optical responses.
+
+The schedule called for twenty blocks, with no field-off trials in this comparison. Shifts were referred to the characterized unactuated baseline; its drift remained part of the uncertainty. Ian saw only trial numbers.
+
+Trial 1: positive shift. Trial 2: negative. Trial 3: negative. Trial 4: positive.
+
+By trial six, he thought he could reconstruct the code.
+
+"Stop the block."
+
+Sarah looked through the booth window. "Why?"
+
+"I can infer the state."
+
+"From the optical result?"
+
+"Yes."
+
+"That's what we're testing. Have you seen any labels?"
+
+"No. But I have expectations now."
+
+She paused his classification. A guess from the outcome was not an exposed schedule. It could still change how he treated the next marginal trace.
+
+"Log it," he said. "Take me out of classification."
+
+The existing trials stayed. The frozen automated analysis continued without new cuts or a rewritten code. Ian waited outside with nothing he was permitted to improve.
+
+Forty-three minutes later, Sarah brought the result: opposite signs, nearly symmetric amplitudes. Aris reported thermal loading matched within four percent.
+
+"Enough difference to explain the optical reversal?" Ian asked.
+
+"Not through the calibrated thermal response."
+
+"And the delay changes sign while the dissipative load does not," Sarah said.
+
+Heat had become a worse explanation. They had not eliminated every phase-correlated artifact by comparing two power totals.
+
+The next morning the advance crossed fifty picoseconds. At fifty-six, Aris stopped the escalation.
+
+"The margin is still large," Ian said.
+
+"Today."
+
+Aris placed the AC-loss plot beside the optical response. The loss curve was steepening. He would not wait for current sharing to make the objection for him.
+
+"You want another ten percent. I want five."
+
+He marked the smaller step on the same original-amplitude scale. Ian followed it across to the loss estimate. Sarah waited.
+
+"Five."
+
+"You were supposed to argue."
+
+"I can if necessary."
+
+"No."
+
+At the next setting, the primary phase-equivalent advance reached:
+
+59.6 ps
+
+The group-delay verification chain returned:
+
+58.9 ps
+
+Reverse direction:
+
+59.2 ps
+
+Sarah compared their calibrated uncertainties. Ian was watching the mechanical metrology: endpoint fiducials, mandrel strain gauges, and an external interferometric reference.
+
+After thermal correction, maximum measured endpoint displacement during the transition was less than a micron. Mandrel strain remained within the noise envelope. Neither observation surveyed every centimeter of wound glass, but the monitored motion did not account for the optical shift.
+
+For the board, Ian used transit-time change: controlled minus reference. Earlier arrival therefore carried a negative sign.
+
+$$
+\Delta t \approx -60\,\mathrm{ps}
+$$
+
+At fixed group index, the equivalent change in fiber propagation length was:
+
+$$
+\Delta L_{\mathrm{equiv}} \approx \frac{c\,\Delta t}{n_g}
+$$
+
+Using the nominal value:
+
+$$
+n_g \approx 1.4682
+$$
+
+gave:
+
+$$
+|\Delta L_{\mathrm{equiv}}| \approx 12.3\,\mathrm{mm}
+$$
+
+"Twelve millimeters," Aris said.
+
+"Equivalent fiber propagation length."
+
+"Say the whole thing."
+
+"Twelve point three millimeters at unchanged nominal group index. Not a measured contraction."
+
+Sarah pointed to the board. "And eighteen?"
+
+$$
+c|\Delta t| \approx 18\,\mathrm{mm}
+$$
+
+Ian wrote the distinction underneath: vacuum optical-path equivalent, not the same length as the fiber equivalent. Neither measured missing glass. He left space beside the numbers for their assumptions rather than reducing them to a caption someone could detach.
+
+He wanted another amplitude step.
+
+Sarah refused. "We have enough response for the discrimination tests."
+
+"The target wasn't sixty."
+
+"It isn't now. This isn't a new detection rule. We're holding amplitude."
+
+"I need to know where the approximation breaks."
+
+"Eventually," Aris said. "Today we're testing propagation. The next machine can test what the larger field costs."
+
+The change was roughly one part in eighty thousand of the fiber's transit time. It reversed with orientation, appeared in both directions, and survived the tested artifact budget. Ian could not make it larger today. He could ask it a different question.
+
+"Remove the kilometer."
+
+They substituted a short reference assembly, retaining the launch and receive electronics, timing system, and nearby active control hardware. The same randomized +P / -P comparison produced structured noise of a few picoseconds, below threshold. A one-hundred-meter control fiber outside the primary control volume produced no comparable sixty-picosecond response either.
+
+"Spatial dependence," Sarah said.
+
+"Supported. Not isolated by those substitutions alone," Ian said. "Length and coupling changed too."
+
+Aris pointed toward the enclosure. "Put the kilometer back. I want my bay."
+
+They retained the full length but reconfigured the overlap so only half the wound path occupied the strongest modeled control region. Each physical reconfiguration required a safe shutdown and a new baseline; these were not points from an uninterrupted live ramp.
+
+Ian predicted a reduction, not an exact halving. Sarah froze the prediction before the run.
+
+Thirty-four picoseconds.
+
+Two further overlaps returned forty-eight and twenty-seven. In their comparisons, the response followed the proposed spatial weighting better than total current, heat, or stored electromagnetic energy. Ian left the alternative curves on the screen. They made the surviving shape harder to dismiss and harder to call unique.
+
+Sarah watched him. "You were about to name it."
+
+"Phase fold."
+
+She closed her eyes. Aris leaned toward the plot.
+
+"The glass isn't folding," Ian said. "The model changes how position along the path contributes to accumulated propagation. Fixed endpoints. Glass still between them. Less transit time in the shortening state."
+
+"Under the model," Sarah said.
+
+"Yes."
+
+"Local light speed?" Aris asked.
+
+"The interpretation preserves the local vacuum limit. This experiment doesn't measure local speed."
+
+"Phase fold," Aris said.
+
+"Don't encourage him."
+
+"It's better than 'conditional nonlinear geometric hazard.'"
+
+"Almost anything is."
+
+Ian wrote:
+
+WORKING SHORTHAND: PHASE FOLD
+
+Not a literal fold in the fiber.
+
+"Keep that," Sarah said.
+
+At a specified optical frequency, ordinary accumulated phase along path coordinate s was written:
+
+$$
+\Phi = \int \beta(s)\,\mathrm{d}s
+$$
+
+Beta was the propagation constant, affected by temperature, strain, wavelength, and refractive index. The contributions they had tested did not explain the full response. Ian proposed an effective weighting:
+
+$$
+\Phi_{\mathrm{eff}} = \int \beta(s)\,\mathcal{C}(s)\,\mathrm{d}s
+$$
+
+With the control absent:
+
+$$
+\mathcal{C}(s) \approx 1
+$$
+
+For the shortening orientation, his chosen parameterization fitted a small reduction below unity, not zero or negative connectivity. The opposite orientation required the opposite integrated response. One fitted orientation could not stand for both.
+
+"Observed?" Sarah asked.
+
+"The propagation change. Not that local weighting."
+
+"Then label it."
+
+C(s) is a phenomenological connectivity weighting inferred from propagation measurements, not a directly measured local metric component.
+
+He added that the inferred spatial profile depended on the parameterization. The compact equations suppressed frequency and control-state dependence; they did not justify ignoring either. A group-delay prediction had to reproduce the frequency dependence of accumulated phase, not just a phase value converted to picoseconds.
+
+"Not refractive index?" Aris asked.
+
+"That's the interpretation. One path integral doesn't distinguish a change in beta from a weighting multiplying it."
+
+"Then what's different to the photon?"
+
+"In this model, the medium stays locally ordinary while the integrated relation changes. We haven't established that separation experimentally."
+
+Aris frowned. "That sounds suspiciously like saying magic without saying magic."
+
+"It's why we need another test."
+
+A short free-space path in a vacuum tube crossed the control region. Under Ian's extrapolation, its much shorter interaction length put the expected response near the metrology limit. Sarah did not expect a detection. Ian did.
+
+The first two blocks showed nothing resolvable. The third and fourth shifted in the expected direction but stayed below the pre-registered threshold. The fifth was mixed.
+
+"Not detected," Sarah said.
+
+"Trend is correct."
+
+"Not detected."
+
+"More integration could—"
+
+"New experiment."
+
+Ian stopped. He had carried the fiber result into the vacuum tube before the measurements had followed him. The short test did not resolve the extrapolated response; it neither established a universal propagation effect nor erased the fiber result.
+
+He wrote:
+
+FREE-SPACE TEST: INCONCLUSIVE
+
+"That hurt?" Aris asked.
+
+"Yes."
+
+"Good."
+
+Two days later, Elena Marovic joined the internal review remotely. She had no stake in the hardware. Her contribution to the analysis remained on the report.
+
+She checked the approximately sixty-picosecond result, the one-kilometer path, and the twelve-point-three-millimeter equivalence warning. Then forward and reverse measurements, separate group-delay verification, pattern reversal, dummy heating, mechanical limits, and the spatial-overlap comparisons.
+
+"Have you changed spacetime?"
+
+"We have changed effective propagation time in a way not accounted for by tested conventional mechanisms."
+
+"Sarah trained you well."
+
+Ian left the vacuum result open beside the fiber summary.
+
+"And that?"
+
+"Inconclusive."
+
+"Good."
+
+"You all need another adjective."
+
+"No." Marovic returned to the report. "This is enough to become dangerous."
+
+Vance attended the final ten minutes. He read the summary before asking whether another laboratory could reproduce it.
+
+"No external replication yet," Ian said.
+
+"Can we build them one?"
+
+The measurement package could be duplicated sooner than the phase-control hardware. Aris estimated six to eight weeks for a separate rig without taking components from the current machine.
+
+"Do it," Vance said. "The replication rig. The other gate requirements stay open."
+
+"Before we've finished interpretation?"
+
+"Especially before. Not another Atlas building."
+
+Different power, staff, environmental control, and measurement electronics. Sarah wanted the same field-control design initially; otherwise they would not know what they were replicating. Shared design and analysis still had to be declared.
+
+"Europe?" Vance asked.
+
+"Not my lab," Marovic said. "I helped design the analysis."
+
+"Good answer."
+
+Sarah proposed a separate cryogenic photonics facility in the Netherlands. Vance turned to the aide outside the room.
+
+"Reserve it."
+
+Then he left. No site had reproduced anything by being selected. Another queue moved.
+
+That evening Ian entered the empty bay. The auxiliary winding was de-energized; main bias had been brought down through controlled decay. After thermal recovery, the propagation record was consistent with baseline.
+
+$$
+\Delta t \to 0
+$$
+
+No persistent shortening or mechanical change was resolved by the monitored channels. No additional hysteresis beyond the measured thermal recovery had appeared within their sensitivity. No altered refractive-index signature appeared in the checks they had made. The arrow on his page meant that observed return, not proof of an exactly restored microscopic state.
+
+The enclosure stood beneath dim service lighting. Ian followed the accessible length before the rest disappeared into the winding. During control, light had crossed between the fixed endpoints earlier. Now the record no longer distinguished that path from its baseline.
+
+PHASE FOLD — WORKING DEFINITION
+
+A reversible control state in which the accumulated optical propagation delay between fixed endpoints is reduced without a corresponding measured reduction in the physical length of the transmission medium.
+
+Below it he specified the shortening orientation. The opposite orientation increased transit time.
+
+Largest internally verified shortening-state response: approximately 60 ps over 1 km SMF-28 under the present field geometry.
+
+Equivalent to approximately 12.3 mm of fiber propagation length at fixed nominal group index.
+
+No claim of local superluminal propagation.
+
+No claim of literal material contraction.
+
+No claim yet of a spacetime metric modification.
+
+He read the qualifications without crossing one out. Then he underlined the name. He wanted something he could use, even while the explanation remained open.
+
+Aris entered carrying two helmets and put one on the bench.
+
+"Tomorrow's work."
+
+"I don't need a helmet for fiber."
+
+"Tomorrow we stop asking only what happens to light."
+
+"More field?"
+
+"When the next article is ready. Enough to make the conductor start voting."
+
+Ian looked at the helmet.
+
+"Because your equations are leaving the optical table," Aris said.
+
+Beyond the doors, technicians were assembling the next superconducting test article. Larger winding, higher current, more stored energy and strain. More ways for a correct equation to become an incorrect machine.
+
+The optical work had advanced the six-month program, not completed its gate. Conductor endurance, fault shutdown, the broader failure envelope, and demonstrated cancellation still required their own evidence. Returning to baseline after removing a drive did not settle all of them.
+
+Ian took the helmet. This result was enough to design the next limited experiment around. It did not tell him whether the larger machine would survive.
+
+The glass had answered Ian.
+
+Now the metal would.
+END MANUSCRIPT

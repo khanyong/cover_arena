@@ -1,0 +1,99 @@
+{
+  "version": "A0-CH1-SC2-RESTART-D1",
+  "preflight": {
+    "status": "PASS",
+    "mode": "preflight",
+    "version": "A0-CH1-SC2-RESTART-D1",
+    "bytes": 14838,
+    "sha256": "acd6b7f1bafa638fc2086f21c0a5d7935f8ab649125b7ca8ce78d2c21b691a66",
+    "proseBlocks": 294,
+    "displayEquations": 0,
+    "contentBlocks": 294,
+    "words": 2387,
+    "exactHandoffExtraction": true,
+    "distinctPreimageHashesVerified": true,
+    "approvedSpecialBlocksVerified": 17,
+    "neighboringReaderMetadataPreservedAsPreflight": true,
+    "exactCanonDifferencePositions": [
+      330
+    ],
+    "sqlPayloadApprovedExact": true,
+    "sqlPayloadPlanExact": true,
+    "sqlPayloadPreimageExact": true,
+    "reusedVersions": 167,
+    "newVersions": 127,
+    "lineageEdges": 309,
+    "excludedMaps": 321,
+    "unreferencedOldUnits": 139
+  },
+  "root_plan_review": {
+    "reviewed_at": "2026-09-06 13:35:49 UTC",
+    "approved_order_preserved": true,
+    "reviewed_approved_positions": [
+      52,
+      56,
+      59,
+      68,
+      110,
+      128,
+      130,
+      131,
+      132,
+      139,
+      154,
+      162,
+      169,
+      182,
+      232,
+      258,
+      273,
+      280
+    ],
+    "position_258_decision": "Existing source555 acoustic transition is recorded as the replaced storage slot (rewrite), not an unchanged text reuse. Source578 belongs to the later compass-call transition, the source for approved273. These are version-history associations only; approved text is unchanged.",
+    "source_order_inversions_preserved": [
+      132,
+      182
+    ],
+    "scope": "Target-scene storage lineage only. No manuscript rewriting or outside-scene change."
+  },
+  "independent_review": {
+    "status": "PASS",
+    "reviewed_at": "2026-09-06 13:36:51 UTC",
+    "sql_sha256": "b9d7aa6a7710dc49ffc48822b8ff51ec41131ca7f4e4007c8a963f44c835cd50",
+    "scope": "SQL structure, approved payload, preconditions, immutable history, target-only writes and plan lineage reviewed independently without DB execution.",
+    "additional_repeated_text_note": "The line crackled. also occurs at source533, an earlier call transition not reused or referenced by this plan and retained as an excluded mapping. Approved258 replaces the source555 local transition slot; source578 is the parent for approved273. Text equality elsewhere is not asserted as paragraph identity."
+  },
+  "post_commit": {
+    "status": "PASS",
+    "mode": "post-commit-readback",
+    "version": "A0-CH1-SC2-RESTART-D1",
+    "bytes": 14838,
+    "sha256": "acd6b7f1bafa638fc2086f21c0a5d7935f8ab649125b7ca8ce78d2c21b691a66",
+    "proseBlocks": 294,
+    "displayEquations": 0,
+    "contentBlocks": 294,
+    "words": 2387,
+    "exactHandoffExtraction": true,
+    "distinctPreimageHashesVerified": true,
+    "approvedSpecialBlocksVerified": 17,
+    "neighboringReaderMetadataPreservedAsPreflight": true,
+    "exactCanonDifferencePositions": [
+      330
+    ],
+    "sqlPayloadApprovedExact": true,
+    "sqlPayloadPlanExact": true,
+    "sqlPayloadPreimageExact": true,
+    "reusedVersions": 167,
+    "newVersions": 127,
+    "lineageEdges": 309,
+    "excludedMaps": 321,
+    "unreferencedOldUnits": 139,
+    "workingReadbackExact": true,
+    "readerReadbackExact": true,
+    "rawReaderPreimagePreserved": true,
+    "oldWorkingCanonVersionsPreserved": true,
+    "excludedMapsPreserved": true,
+    "savedLineageExact": true,
+    "outsideScenePreserved": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "verified_at_utc": "2026-09-07T15:18:43.727Z",
+  "status": "PASS",
+  "checks": {
+    "prior_report_artifacts_unchanged": true,
+    "config_unchanged": true,
+    "migrations_empty": true,
+    "stopped_at_password": true,
+    "no_password_supplied": true,
+    "no_history_prompt_or_answer": true,
+    "no_generated_migrations": true,
+    "remote_history_absent_in_recorded_before_and_after": true
+  },
+  "artifacts": [
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/safe-pull.py",
+      "bytes": 6964,
+      "sha256": "36949e66bf7f6fb403f4ca104fddfd092e71cdc5818cf2dbbdfb850f88e58545"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/capture-attempt.json",
+      "bytes": 6452,
+      "sha256": "c005c1f4155b1ff79077bbe5c066e3448e2cfa0ebc58cd9ad7c90d0cb429bba1"
+    },
+    {
+      "path": "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/result.md",
+      "bytes": 8670,
+      "sha256": "c91ef104d44390218c974ed789553c81fbd72adb8510101eb59ec8a2880ca337"
+    }
+  ],
+  "manifest_self_hash_excluded": true,
+  "secret_scan": {
+    "status": "NO_FINDINGS_IN_REVIEWED_SCOPE",
+    "scope": [
+      "supabase/config.toml",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/safe-pull.py",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/capture-attempt.json",
+      "reports/schema-baseline/LOCAL_SCHEMA_BASELINE_CAPTURE_20260908/result.md"
+    ],
+    "patterns": [
+      "jwt",
+      "supabase_access_token",
+      "supabase_secret_key",
+      "private_key",
+      "password_bearing_database_url",
+      "literal_secret_assignment"
+    ],
+    "finding_count": 0,
+    "findings": [],
+    "values_displayed": false,
+    "limitations": "Pattern scan only. No baseline SQL exists. Not an audit of all repository or remote schema secrets."
+  }
+}

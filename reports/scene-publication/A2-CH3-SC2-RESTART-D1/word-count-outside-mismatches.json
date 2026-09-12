@@ -1,0 +1,94 @@
+{
+  "mode": "READ ONLY",
+  "rows": [
+    {
+      "delta": -10,
+      "unit_id": "d5b86f9f-0b7a-5415-8f7e-cb5ee8826df2",
+      "position": 4,
+      "version_id": "f3b658fa-4ca5-4d0d-bfd2-93e4abd90f1c",
+      "change_note": null,
+      "parent_title": "[Scene 1: The Architecture of Consensus]",
+      "parent_unit_id": "55b46292-0335-5fbc-ab9e-baa44d3bea70",
+      "computed_tokens": 11,
+      "stored_word_count": 1,
+      "parent_source_path": "act-2/ch-2/sc-1"
+    },
+    {
+      "delta": -8,
+      "unit_id": "6da615ef-05f0-5c45-a6e5-e436d2f7e639",
+      "position": 6,
+      "version_id": "c2ca133c-462d-406c-8065-8e627dedf33f",
+      "change_note": null,
+      "parent_title": "[Scene 1: The Architecture of Consensus]",
+      "parent_unit_id": "55b46292-0335-5fbc-ab9e-baa44d3bea70",
+      "computed_tokens": 9,
+      "stored_word_count": 1,
+      "parent_source_path": "act-2/ch-2/sc-1"
+    },
+    {
+      "delta": -9,
+      "unit_id": "0cc54b6f-9025-5ed7-af67-07a94be4e5e3",
+      "position": 7,
+      "version_id": "86513758-dcba-4565-8aaf-f23de0b664ee",
+      "change_note": null,
+      "parent_title": "[Scene 1: The Architecture of Consensus]",
+      "parent_unit_id": "55b46292-0335-5fbc-ab9e-baa44d3bea70",
+      "computed_tokens": 10,
+      "stored_word_count": 1,
+      "parent_source_path": "act-2/ch-2/sc-1"
+    },
+    {
+      "delta": -7,
+      "unit_id": "29a9f0d5-9f14-5c31-9680-1929631392df",
+      "position": 8,
+      "version_id": "19ae4253-0065-4a87-aa34-cc25d478c1a2",
+      "change_note": null,
+      "parent_title": "[Scene 1: The Architecture of Consensus]",
+      "parent_unit_id": "55b46292-0335-5fbc-ab9e-baa44d3bea70",
+      "computed_tokens": 8,
+      "stored_word_count": 1,
+      "parent_source_path": "act-2/ch-2/sc-1"
+    },
+    {
+      "delta": -3,
+      "unit_id": "393b2060-b7b6-5900-bcc8-e13df7ccbfb2",
+      "position": 11,
+      "version_id": "3645f434-1e06-4a2b-96eb-ad3fa345da1c",
+      "change_note": null,
+      "parent_title": "[Scene 1: The Architecture of Consensus]",
+      "parent_unit_id": "55b46292-0335-5fbc-ab9e-baa44d3bea70",
+      "computed_tokens": 5,
+      "stored_word_count": 2,
+      "parent_source_path": "act-2/ch-2/sc-1"
+    },
+    {
+      "delta": -7,
+      "unit_id": "8ec8038c-795f-5b6a-8435-74ce4ea4ef17",
+      "position": 13,
+      "version_id": "1f486bbe-001b-4d50-9e9f-6f31b886ff20",
+      "change_note": null,
+      "parent_title": "[Scene 1: The Architecture of Consensus]",
+      "parent_unit_id": "55b46292-0335-5fbc-ab9e-baa44d3bea70",
+      "computed_tokens": 8,
+      "stored_word_count": 1,
+      "parent_source_path": "act-2/ch-2/sc-1"
+    },
+    {
+      "delta": -2,
+      "unit_id": "4ead67e4-6d10-51cb-a9d7-594059864dcc",
+      "position": 14,
+      "version_id": "59877cae-b007-45ed-a208-e70d95736eac",
+      "change_note": null,
+      "parent_title": "[Scene 1: The Architecture of Consensus]",
+      "parent_unit_id": "55b46292-0335-5fbc-ab9e-baa44d3bea70",
+      "computed_tokens": 3,
+      "stored_word_count": 1,
+      "parent_source_path": "act-2/ch-2/sc-1"
+    }
+  ],
+  "net_delta": -46,
+  "row_count": 7,
+  "queried_at": "2026-09-12T11:54:56.510298+00:00",
+  "stored_sum": 8,
+  "computed_sum": 54
+}

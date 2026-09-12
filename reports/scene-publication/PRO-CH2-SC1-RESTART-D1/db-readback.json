@@ -1,0 +1,433 @@
+{
+  "version": "PRO-CH2-SC1-RESTART-D1",
+  "committed_transaction_started_at": "2026-09-05T16:53:37.962708+00:00",
+  "committed_transaction_started_at_kst": "2026-09-06 01:53:37.962708 KST",
+  "commit_result": {
+    "sha256": "938981045391f26bc4fcdad392346f650a87799e883bbd9c38f77ca0941a8dac",
+    "version": "PRO-CH2-SC1-RESTART-D1",
+    "backup_code": "PRE_PRO_CH2_SC1_RESTART_D1",
+    "new_versions": 69,
+    "reader_scene": "3b301af5",
+    "target_scene": "d08d2485-7457-522e-b928-e4067b535080",
+    "excluded_maps": 68,
+    "lineage_edges": 123,
+    "reader_sha256": "938981045391f26bc4fcdad392346f650a87799e883bbd9c38f77ca0941a8dac",
+    "content_blocks": 139,
+    "backup_snapshot": "2c195b0d-79e4-4093-a2e1-835b5b515870",
+    "new_version_ids": [
+      {
+        "id": "37a23e73-fd44-493a-9a53-2b177e9ee37d",
+        "unit_id": "e2d8c221-1273-53ad-8a8d-cde5802d3c75",
+        "position": 1
+      },
+      {
+        "id": "0d108918-490a-4ae4-ad93-13d570dfdb47",
+        "unit_id": "8469df05-2fd3-564f-b058-1be82a4e5d1b",
+        "position": 2
+      },
+      {
+        "id": "be900612-22af-4449-9a91-c6d172650251",
+        "unit_id": "92a7d7de-c11c-5eac-a5b1-1a06745d49cc",
+        "position": 3
+      },
+      {
+        "id": "faa863b3-1e46-4451-9ba9-ab19073652f4",
+        "unit_id": "75879085-5f9b-5cb4-9195-044fd2ef9c35",
+        "position": 4
+      },
+      {
+        "id": "e410a412-a71d-4d93-9142-f26d1cdd3713",
+        "unit_id": "50ebc40c-5179-5979-b131-ac249592ef05",
+        "position": 5
+      },
+      {
+        "id": "e4e0f413-a460-4f95-b187-7cd756c9e902",
+        "unit_id": "da40963d-9ca4-536f-a0ee-e382139a27fd",
+        "position": 6
+      },
+      {
+        "id": "fae7132c-33fa-4193-9d2b-58375ffcb3cf",
+        "unit_id": "bc2e4913-50db-584e-9662-9302597e49c9",
+        "position": 7
+      },
+      {
+        "id": "1f29a395-072d-4167-9a8e-5a9fb4fc931f",
+        "unit_id": "06b3a7f9-0aa3-5406-8341-0e30002ce742",
+        "position": 11
+      },
+      {
+        "id": "f9889465-bc71-4cd9-ba92-af470f9d951b",
+        "unit_id": "5525a190-c96d-57d5-976b-f96f57763f54",
+        "position": 12
+      },
+      {
+        "id": "c4d03ac4-1385-4454-87fa-8973cba4004c",
+        "unit_id": "e7f3173c-4f1c-5539-bcae-1e02b5237c70",
+        "position": 13
+      },
+      {
+        "id": "c30281eb-7171-42b6-9fad-0260e0677fd9",
+        "unit_id": "e89ef2d8-c11a-5499-a86d-53a5b1bc637a",
+        "position": 14
+      },
+      {
+        "id": "985828d5-1d48-4e9a-ac95-7807e69799d3",
+        "unit_id": "cf689f16-9f11-58f1-b03d-74d21a287fb0",
+        "position": 15
+      },
+      {
+        "id": "7bcd77bc-a817-405b-9c58-a325bdd54f6e",
+        "unit_id": "b2a45689-a65b-50d7-b708-67a40f3e95a7",
+        "position": 18
+      },
+      {
+        "id": "593c8692-70a4-416c-81e6-075eb7864b3a",
+        "unit_id": "e96b4274-ebb5-5740-9d70-f47acf780c0b",
+        "position": 20
+      },
+      {
+        "id": "54c2fcfe-5023-4e3b-af75-ead0b28f9f00",
+        "unit_id": "993426e1-032f-590d-b3f3-88c78adc602a",
+        "position": 21
+      },
+      {
+        "id": "33124027-aa6b-4117-9471-8aafb0d36895",
+        "unit_id": "fc2321ba-cfca-5225-990b-9139085a4019",
+        "position": 22
+      },
+      {
+        "id": "b94216c8-85d9-4eda-aa86-490dfc35ede7",
+        "unit_id": "c905f711-d7af-59ee-8e58-e254f3c6bbe2",
+        "position": 23
+      },
+      {
+        "id": "041e3eeb-f6eb-4a16-9383-25f0b590b43a",
+        "unit_id": "8bec0da1-a183-5d1c-9077-9537fad99010",
+        "position": 24
+      },
+      {
+        "id": "b67d9bb7-2c4f-4c20-8d4a-229f2a1d47c0",
+        "unit_id": "a0d667ad-3b17-54f2-ad0f-87bb94440428",
+        "position": 25
+      },
+      {
+        "id": "93948ac3-9cb2-47cf-b1ea-625ed556f6c5",
+        "unit_id": "e850e9f0-c8f8-5fd8-a857-d0831c4e91b2",
+        "position": 29
+      },
+      {
+        "id": "f3bd664b-cd07-439e-be6a-5954608ef403",
+        "unit_id": "db396574-c54e-5183-8a9f-a0ad49d3e664",
+        "position": 30
+      },
+      {
+        "id": "8fb264ca-74f5-40a4-8ca2-40fa0ae14f45",
+        "unit_id": "8bde5c23-b6fc-54e6-b5bd-5d58a0aaf9b4",
+        "position": 32
+      },
+      {
+        "id": "f18f7e95-1683-402c-bb04-dc05636b08fa",
+        "unit_id": "59239949-82d1-5df0-8bf6-7f330fbc8525",
+        "position": 36
+      },
+      {
+        "id": "0135699e-a540-453b-91a4-d3814e74e8df",
+        "unit_id": "87ce324b-30e7-5b02-b2b1-83414e6b1918",
+        "position": 40
+      },
+      {
+        "id": "346be33e-90fd-4a17-b0ce-bcd32f704c40",
+        "unit_id": "3680e3e3-8a08-51cf-994f-31d6a33baa10",
+        "position": 41
+      },
+      {
+        "id": "e1436cc8-5b5e-4abb-b106-7190d8c0e803",
+        "unit_id": "e2d21a4f-e9b8-5ffb-be26-8a9c07210ae3",
+        "position": 44
+      },
+      {
+        "id": "6e2e4502-c5b4-4cca-b41e-b80b54fa342a",
+        "unit_id": "5fa80b77-6dff-59b4-b564-ce7826daa3eb",
+        "position": 45
+      },
+      {
+        "id": "a70d03ea-5fed-4033-a847-fe7609cd195e",
+        "unit_id": "c97461e4-c47a-5a49-aa32-33ec822b3219",
+        "position": 49
+      },
+      {
+        "id": "b97d7a25-a2b3-4bb7-bda6-7e622f5f4b21",
+        "unit_id": "88d9cac3-bc05-5815-86c5-7d16ee404ac1",
+        "position": 50
+      },
+      {
+        "id": "d21aa849-e6c8-4919-acb4-4ab651e86d7f",
+        "unit_id": "cd9ba3bd-269c-5832-b083-926b13396b67",
+        "position": 51
+      },
+      {
+        "id": "2fa0da44-6088-40f6-9f69-dcdbb29ccc01",
+        "unit_id": "538e12b0-37df-551a-9b15-aa74d8e10183",
+        "position": 52
+      },
+      {
+        "id": "772edde4-24d4-48cf-a275-ec4f04677978",
+        "unit_id": "da698e59-47a0-5126-a514-dbdd819057d0",
+        "position": 53
+      },
+      {
+        "id": "eb26234b-3a94-4569-94d2-6a4d1e234cc7",
+        "unit_id": "340483c1-8485-51dc-b691-a3bd2aa92ada",
+        "position": 55
+      },
+      {
+        "id": "ee863d36-7336-4dc2-a9a3-f429541a79ca",
+        "unit_id": "99f6acf1-bf8d-58eb-afa4-4839f5daf0d5",
+        "position": 56
+      },
+      {
+        "id": "6c575ef4-2ac3-44f3-b126-a8f777d71340",
+        "unit_id": "d9cc3487-dea6-537c-b57e-d7b5d644304a",
+        "position": 61
+      },
+      {
+        "id": "19664652-2cea-4296-82b9-273c555279f1",
+        "unit_id": "10440da5-c285-5bdd-b1f9-fd58dd4cd5a4",
+        "position": 63
+      },
+      {
+        "id": "282f325a-6e4a-430e-8328-beb6aef92059",
+        "unit_id": "1b3a517d-045a-5ade-945b-77c73fbece3f",
+        "position": 64
+      },
+      {
+        "id": "70e9fcfa-aeab-4a6d-97b3-4fc66a305b91",
+        "unit_id": "0d70065f-16f6-53ad-a9cc-9df4b4288711",
+        "position": 66
+      },
+      {
+        "id": "5847c736-af55-4e59-98e7-0b4395af219d",
+        "unit_id": "22faa3e5-aebc-5736-89ac-6d1798a03be4",
+        "position": 69
+      },
+      {
+        "id": "5c3f39d6-b01d-4e1f-a4c9-427b1d61add0",
+        "unit_id": "9b09ec2e-21c3-5296-9c61-e59ffb49c3d9",
+        "position": 72
+      },
+      {
+        "id": "5874ef5d-cada-4ba5-9b7e-4e00bac26f1b",
+        "unit_id": "a581f762-75f1-5d1f-b255-42548ccaa9a3",
+        "position": 75
+      },
+      {
+        "id": "767e17cf-518f-46ce-b0d0-41cac321292a",
+        "unit_id": "360d1c1e-df1e-5dc4-af12-823adb0c9129",
+        "position": 76
+      },
+      {
+        "id": "9877a801-c64a-4724-addc-fad4fc85d256",
+        "unit_id": "ac3f254f-d781-5fa1-a837-e5ef7b7d63b3",
+        "position": 80
+      },
+      {
+        "id": "bb872edb-d77d-4a56-989e-9b9a043dff73",
+        "unit_id": "f0918931-911a-5fff-ad1e-8bc94aa3c44c",
+        "position": 81
+      },
+      {
+        "id": "f1def3c8-f1db-4443-9eb6-ad47d6566ec2",
+        "unit_id": "0917218e-f7ec-5500-b51b-729c50208fa2",
+        "position": 82
+      },
+      {
+        "id": "b7d67349-eeff-40ad-8075-54c1c1467a5f",
+        "unit_id": "9ee1ddc7-54a4-5d4d-91d4-428ceed3b008",
+        "position": 85
+      },
+      {
+        "id": "91cfa08a-bd20-4d9e-8256-13d229eef434",
+        "unit_id": "c7a604f2-f710-5c40-9f9f-5f356735f7b8",
+        "position": 88
+      },
+      {
+        "id": "19ae81d3-2c1f-4b46-8023-9bd005ec0ad1",
+        "unit_id": "e3a0873d-60f4-516c-948a-406bf647639b",
+        "position": 89
+      },
+      {
+        "id": "2c73cbe0-3ac9-41ad-bc71-cd6a9700d640",
+        "unit_id": "47b6131a-ce7d-5950-bf06-d1039fc1aad6",
+        "position": 90
+      },
+      {
+        "id": "e2a9b622-d3df-4575-a0c3-5765d71d7af4",
+        "unit_id": "a1c68ba2-a448-5a7c-a29a-d67d9d2bafae",
+        "position": 91
+      },
+      {
+        "id": "3edcc2fb-afca-4f9a-b5a6-8b4664ab5495",
+        "unit_id": "95e483b4-a81e-58cf-98fe-fa19fb679744",
+        "position": 92
+      },
+      {
+        "id": "c55ee2b6-3122-4334-bb5c-db0f2fcc2703",
+        "unit_id": "a4c382d3-78e5-5a12-98f6-a57ac6e23876",
+        "position": 93
+      },
+      {
+        "id": "74837466-bda3-4291-a799-a099570468e9",
+        "unit_id": "ea0d93aa-9749-5fab-887c-2458aeb98b2c",
+        "position": 94
+      },
+      {
+        "id": "aa839375-fa70-453b-8e13-c42702a0ade9",
+        "unit_id": "ee0a34e7-7a48-5bd1-8f96-c5590642f8b6",
+        "position": 95
+      },
+      {
+        "id": "5266e1cd-8859-4afd-b645-b5e66bb401ce",
+        "unit_id": "f54ceef2-7b16-5791-b245-c0b194399cf1",
+        "position": 96
+      },
+      {
+        "id": "4611b79a-6cb7-4050-b4e3-bc5729ee9755",
+        "unit_id": "5e9fa83d-43a4-572c-96ae-9ee18a3dbd6d",
+        "position": 97
+      },
+      {
+        "id": "ee986cc6-a08b-4b12-a500-8402b41fb92c",
+        "unit_id": "f6f9d8db-1adb-59f1-b899-ad1adbb543d1",
+        "position": 98
+      },
+      {
+        "id": "83cf229b-5e1f-43b2-97e1-e8fd22ce7286",
+        "unit_id": "022f22e1-9086-5175-a18b-286203eee62a",
+        "position": 100
+      },
+      {
+        "id": "197d5642-5873-442b-a663-ec4404b845d7",
+        "unit_id": "cdc250cc-3d18-57c1-9b41-087831565508",
+        "position": 103
+      },
+      {
+        "id": "d5b7d3f2-1cb3-4436-8cfe-2b84411e6645",
+        "unit_id": "6e879226-b380-5434-bc3e-e27dfc5abfbb",
+        "position": 106
+      },
+      {
+        "id": "b7abbe95-c25a-42a0-827d-5e6ec0594a40",
+        "unit_id": "3146a530-09a9-5add-b78b-df64f643ac82",
+        "position": 112
+      },
+      {
+        "id": "26380519-7028-4e1e-8661-67b1c415aace",
+        "unit_id": "b5f1ffcd-1fe4-5678-912c-f548b333de17",
+        "position": 114
+      },
+      {
+        "id": "0344d8a4-d8ac-4396-8f0d-bd09453175f3",
+        "unit_id": "bc13f63b-a50d-59f8-8cb9-f70f1eff9516",
+        "position": 118
+      },
+      {
+        "id": "4fb219d8-26b9-4e79-b726-987df07de76b",
+        "unit_id": "8fbccc16-8431-5fc2-ab8d-9a271180fa65",
+        "position": 119
+      },
+      {
+        "id": "db2e3de1-7456-420b-94e7-0c132727b232",
+        "unit_id": "f3864309-1542-5919-9a5e-a4bfeb5674c0",
+        "position": 126
+      },
+      {
+        "id": "38be4ce7-8bc1-4da2-a632-a5180b0763c9",
+        "unit_id": "10d3b404-63c6-5b93-bde3-bad8825d0465",
+        "position": 129
+      },
+      {
+        "id": "1e6f2b04-0ef9-4048-ad75-02949a8fcca0",
+        "unit_id": "6686ffd4-0186-5447-b9fe-981162922f35",
+        "position": 131
+      },
+      {
+        "id": "216c31cb-b4a5-4cee-94cd-9ef5f1119865",
+        "unit_id": "f2c4c976-2157-5bf9-8e69-299a4a0c38df",
+        "position": 134
+      },
+      {
+        "id": "e4596041-ef6a-4169-bd37-4aa66fab1076",
+        "unit_id": "becb2f3b-bb8c-589d-a310-6d59dfb388a4",
+        "position": 139
+      }
+    ],
+    "reused_versions": 70,
+    "manuscript_match": true,
+    "working_snapshot": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "display_equations": 0,
+    "other_documents_md5": "59a25e9ca51c9f78baaa32988736d62d",
+    "outside_scene_changes": 0,
+    "previous_map_copy_md5": "cdc07d279cba97ef12cc0863b2d7f447",
+    "transaction_started_at": "2026-09-05T16:53:37.962708+00:00",
+    "outside_working_map_md5": "ab21967a1a6b460af4ba9d7f885c1008",
+    "lineage_unreferenced_units": 14,
+    "locked_baselines_preserved": true,
+    "existing_versions_preserved": true
+  },
+  "independent_verification": {
+    "checkpoint": {
+      "id": "2c195b0d-79e4-4093-a2e1-835b5b515870",
+      "state": "locked",
+      "map_hash": "cdc07d279cba97ef12cc0863b2d7f447",
+      "locked_at": "2026-09-05T16:53:37.962708+00:00",
+      "map_count": 45647,
+      "created_at": "2026-09-05T16:53:37.962708+00:00",
+      "updated_at": "2026-09-05T16:53:37.962708+00:00",
+      "is_canonical": false,
+      "snapshot_kind": "audit",
+      "is_current_release": false,
+      "is_primary_working": false
+    },
+    "last_block": "Beside the machinery they could no longer reliably reach.",
+    "first_block": "For the first four hundred milliseconds, the available data stayed within Arthur Sterling's predicted operating envelope.",
+    "display_math": 0,
+    "new_versions": 69,
+    "reader_bytes": 8968,
+    "lineage_total": 234,
+    "reader_blocks": 139,
+    "reader_sha256": "938981045391f26bc4fcdad392346f650a87799e883bbd9c38f77ca0941a8dac",
+    "working_bytes": 8968,
+    "working_blocks": 139,
+    "working_sha256": "938981045391f26bc4fcdad392346f650a87799e883bbd9c38f77ca0941a8dac",
+    "reader_scene_id": "3b301af5",
+    "new_lineage_edges": 123,
+    "reader_updated_at": "2026-09-05T16:53:37.962708+00:00",
+    "target_total_maps": 207,
+    "content_units_hash": "8ec369ffab0b257d17d4a6f7f5d1ca43",
+    "reader_scene_title": "[Scene 1: The Accumulating Residual]",
+    "content_units_total": 45647,
+    "snapshot_updated_at": "2026-09-05T16:53:37.962708+00:00",
+    "history_scene_sha256": "80abccb48640d26ee4c1e22d843e326c2fcc06af36796d6a3575ae8f4584ba79",
+    "other_documents_hash": "59a25e9ca51c9f78baaa32988736d62d",
+    "target_excluded_maps": 68,
+    "target_included_maps": 139,
+    "working_reader_equal": true,
+    "backup_equals_history": true,
+    "locked_snapshot_count": 4,
+    "transaction_timestamp": "2026-09-05T16:53:37.962708+00:00",
+    "checkpoint_scene_sha256": "80abccb48640d26ee4c1e22d843e326c2fcc06af36796d6a3575ae8f4584ba79",
+    "outside_working_map_hash": "ab21967a1a6b460af4ba9d7f885c1008",
+    "paragraph_versions_total": 45753,
+    "reader_editorial_version": "PRO-CH2-SC1-RESTART-D1",
+    "reader_literal_escape_blocks": 0,
+    "working_literal_escape_blocks": 0
+  },
+  "local_exact_comparison": {
+    "working_equals_approved": true,
+    "reader_equals_approved": true,
+    "comparison": "JavaScript string equality after full DB readback; no normalization",
+    "approved_sha256": "938981045391f26bc4fcdad392346f650a87799e883bbd9c38f77ca0941a8dac",
+    "bytes": 8968
+  }
+}
+

@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE",
+  "completed_by": "2026-09-11T23:05:30+09:00",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-52902ef2",
+  "method": "Existing logged-in Chrome, native CUA; refreshed after commit; no auth copying or new login",
+  "observed": [
+    "Menu and heading [v1] Scene 3: The Causal Limit",
+    "Previous approved ending and current first/second blocks; G/R/O/X and Which arrow have you measured?",
+    "Independent math 34/39: fraction, subscripts, absolute-value bars, less-than sign; no raw $$ in observed formulas",
+    "Conditional statement; G→R and R→G; FIRST DETECTABLE STATE ≠ PHYSICAL ONSET",
+    "Measurements 5, model-inferred 4, unknown 8 items",
+    "Denver objective heading, OBJECTIVE 1–4, No planetary architecture sentence",
+    "Two final notebook statements, final sentence, ACT 2 / Chapter 1 / The Man Who Owns Delay and first sentence",
+    "Paragraph spacing in observed sections"
+  ],
+  "chapter_counter": 8187,
+  "counter_basis": "2340 + 3321 + 2526 raw whitespace tokens",
+  "left_at_scene_start": true,
+  "screenshots": "Observed tool screenshots; not saved as separate image files",
+  "limits": "Not full visual proof of all characters; full manuscript independently verified by DB byte comparison. External readers, caches, other API paths not audited.",
+  "user_final_acceptance": "PENDING"
+}

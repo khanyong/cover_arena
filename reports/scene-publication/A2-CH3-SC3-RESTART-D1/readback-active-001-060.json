@@ -1,0 +1,3731 @@
+[
+  {
+    "map": {
+      "unit_id": "fe4bd6e1-53ba-5833-991f-af64736eb2b3",
+      "position": 1,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8539b6c2-fae0-52ac-af1d-1935551c5918"
+    },
+    "bytes": 48,
+    "is_new": false,
+    "reader": {
+      "id": "fe4bd6e1-53ba-5833-991f-af64736eb2b3",
+      "content": "The tungsten cylinder weighed 19.61 kilonewtons.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "8539b6c2-fae0-52ac-af1d-1935551c5918"
+    },
+    "sha256": "d42b339fedb3d541c6f3647c973d0cd9a4b9e22e9e80aa05f14acfc90e2846df",
+    "lineage": [],
+    "version": {
+      "id": "8539b6c2-fae0-52ac-af1d-1935551c5918",
+      "body_hash": "666864fa39a7c16191901077077995a1",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "The tungsten cylinder weighed 19.61 kilonewtons.",
+      "base_version_id": null,
+      "paragraph_unit_id": "fe4bd6e1-53ba-5833-991f-af64736eb2b3"
+    },
+    "position": 1,
+    "actual_tokens": 6
+  },
+  {
+    "map": {
+      "unit_id": "e8e5cf38-5a60-5c6c-abf6-5969a9e1f994",
+      "position": 2,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "310b63b8-7339-5a50-8d12-10a810874f55"
+    },
+    "bytes": 51,
+    "is_new": false,
+    "reader": {
+      "id": "e8e5cf38-5a60-5c6c-abf6-5969a9e1f994",
+      "content": "That was the first number they agreed not to trust.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "310b63b8-7339-5a50-8d12-10a810874f55"
+    },
+    "sha256": "b4b439dcfa18e1674b82b73c85a49d9df75822f092dff9d33207f6d4b224d484",
+    "lineage": [],
+    "version": {
+      "id": "310b63b8-7339-5a50-8d12-10a810874f55",
+      "body_hash": "886f044743beca0b361b80dc98d68b2b",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 10,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "That was the first number they agreed not to trust.",
+      "base_version_id": null,
+      "paragraph_unit_id": "e8e5cf38-5a60-5c6c-abf6-5969a9e1f994"
+    },
+    "position": 2,
+    "actual_tokens": 10
+  },
+  {
+    "map": {
+      "unit_id": "51c5997e-b674-5562-9596-f726f76b00e2",
+      "position": 3,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c281ca86-ddc1-424d-8eb9-cf77f934b01b"
+    },
+    "bytes": 345,
+    "is_new": true,
+    "reader": {
+      "id": "51c5997e-b674-5562-9596-f726f76b00e2",
+      "content": "At 06:08 on Monday morning, the nominal two-ton mass hung thirty centimeters above a reinforced cradle in Denver's high bay. A six-axis load cell carried the primary suspension through a low-magnetic yoke. Two instrumented safety chains led to separate beams. Lightly preloaded, neither was meant to carry a significant share during measurement.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "c281ca86-ddc1-424d-8eb9-cf77f934b01b"
+    },
+    "sha256": "5a4d5f0eae97ef3396c5a53540dd393970a8bd80a234b973ef054d9664f4f23b",
+    "lineage": [
+      {
+        "id": "31952fc0-0f9f-41c1-8513-f43b44aa13e1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "c281ca86-ddc1-424d-8eb9-cf77f934b01b",
+        "parent_version_id": "feb5ac27-1171-5958-9eeb-7a691c8a8316"
+      },
+      {
+        "id": "b21a9574-77d6-45c5-9e24-1927ebb1229d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "c281ca86-ddc1-424d-8eb9-cf77f934b01b",
+        "parent_version_id": "a0971f28-3626-5fdf-8237-31751934b5a3"
+      },
+      {
+        "id": "45ae1623-d61f-4ffd-8304-947df010f188",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "c281ca86-ddc1-424d-8eb9-cf77f934b01b",
+        "parent_version_id": "bceb678a-39b1-5364-a5b7-2534df574086"
+      },
+      {
+        "id": "e5a8fbf7-221c-4464-9f55-4cf3ad950f5a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "c281ca86-ddc1-424d-8eb9-cf77f934b01b",
+        "parent_version_id": "8bc60eec-f82a-5f07-bcbe-ddb4076032cb"
+      },
+      {
+        "id": "b4cb1fdf-2a3c-415e-902d-2289cb8ede0e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "c281ca86-ddc1-424d-8eb9-cf77f934b01b",
+        "parent_version_id": "0ad33911-0ea0-5e4d-a9ef-0a5ebb19a820"
+      }
+    ],
+    "version": {
+      "id": "c281ca86-ddc1-424d-8eb9-cf77f934b01b",
+      "body_hash": "cebad9864540f3e24ae41dbf52bf1e4d",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 52,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "At 06:08 on Monday morning, the nominal two-ton mass hung thirty centimeters above a reinforced cradle in Denver's high bay. A six-axis load cell carried the primary suspension through a low-magnetic yoke. Two instrumented safety chains led to separate beams. Lightly preloaded, neither was meant to carry a significant share during measurement.",
+      "base_version_id": "feb5ac27-1171-5958-9eeb-7a691c8a8316",
+      "paragraph_unit_id": "51c5997e-b674-5562-9596-f726f76b00e2"
+    },
+    "position": 3,
+    "actual_tokens": 52
+  },
+  {
+    "map": {
+      "unit_id": "25d8c59a-9dc3-5239-8984-a27e2435e810",
+      "position": 4,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ad5b5f10-b4b9-4115-aba5-37cc2c18a744"
+    },
+    "bytes": 114,
+    "is_new": true,
+    "reader": {
+      "id": "25d8c59a-9dc3-5239-8984-a27e2435e810",
+      "content": "Aris would not place two thousand kilograms inside an experimental field with only one mechanical way to catch it.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "ad5b5f10-b4b9-4115-aba5-37cc2c18a744"
+    },
+    "sha256": "bfc0b8df670dec246d10f4df4e5d3be2b3d687ebdb42e4e8d4fb18dee9c4dc14",
+    "lineage": [
+      {
+        "id": "129311ac-43bb-47ca-b2b6-02df66530fcf",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "ad5b5f10-b4b9-4115-aba5-37cc2c18a744",
+        "parent_version_id": "c284eecf-7918-5536-97db-45b6fc54760c"
+      }
+    ],
+    "version": {
+      "id": "ad5b5f10-b4b9-4115-aba5-37cc2c18a744",
+      "body_hash": "b39c07c3113ba427a89c6f5007d38516",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 19,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "Aris would not place two thousand kilograms inside an experimental field with only one mechanical way to catch it.",
+      "base_version_id": "c284eecf-7918-5536-97db-45b6fc54760c",
+      "paragraph_unit_id": "25d8c59a-9dc3-5239-8984-a27e2435e810"
+    },
+    "position": 4,
+    "actual_tokens": 19
+  },
+  {
+    "map": {
+      "unit_id": "40a91e16-ee0c-5254-81f5-ff39f2d5e65a",
+      "position": 5,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "6a48aa04-0460-4ba0-914f-a6d2564e8e87"
+    },
+    "bytes": 45,
+    "is_new": true,
+    "reader": {
+      "id": "40a91e16-ee0c-5254-81f5-ff39f2d5e65a",
+      "content": "\"The load cell calibration passed,\" Ian said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "6a48aa04-0460-4ba0-914f-a6d2564e8e87"
+    },
+    "sha256": "788532bf36c9b8a120e3ae4bd132fbfad446c1853352f3b3d2056e9c12b9808f",
+    "lineage": [
+      {
+        "id": "64ee292f-efa1-4432-afa8-89615ee3df41",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "6a48aa04-0460-4ba0-914f-a6d2564e8e87",
+        "parent_version_id": "62999032-09cd-5cdd-acb8-e9eaa738464e"
+      }
+    ],
+    "version": {
+      "id": "6a48aa04-0460-4ba0-914f-a6d2564e8e87",
+      "body_hash": "27a6e655936262c2317f6a532fabad83",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 7,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"The load cell calibration passed,\" Ian said.",
+      "base_version_id": "62999032-09cd-5cdd-acb8-e9eaa738464e",
+      "paragraph_unit_id": "40a91e16-ee0c-5254-81f5-ff39f2d5e65a"
+    },
+    "position": 5,
+    "actual_tokens": 7
+  },
+  {
+    "map": {
+      "unit_id": "298c4da0-54be-5450-8c03-017822f99cf5",
+      "position": 6,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "39e9c086-bf6a-5d3d-a95f-459548159ecd"
+    },
+    "bytes": 12,
+    "is_new": false,
+    "reader": {
+      "id": "298c4da0-54be-5450-8c03-017822f99cf5",
+      "content": "\"Yesterday.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "39e9c086-bf6a-5d3d-a95f-459548159ecd"
+    },
+    "sha256": "feaf6955f884f768182e164c4a19eeae01caf2076dfcf5953510f5054f781f27",
+    "lineage": [],
+    "version": {
+      "id": "39e9c086-bf6a-5d3d-a95f-459548159ecd",
+      "body_hash": "36f4c8d6fa09513432b8717f3491eda3",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Yesterday.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "298c4da0-54be-5450-8c03-017822f99cf5"
+    },
+    "position": 6,
+    "actual_tokens": 1
+  },
+  {
+    "map": {
+      "unit_id": "9c4ee892-6f23-523a-bd3f-bd832b5ab9c4",
+      "position": 7,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ae1fe73d-eb9e-5c11-a20e-e2382b04f224"
+    },
+    "bytes": 28,
+    "is_new": false,
+    "reader": {
+      "id": "9c4ee892-6f23-523a-bd3f-bd832b5ab9c4",
+      "content": "\"Nothing changed overnight.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "ae1fe73d-eb9e-5c11-a20e-e2382b04f224"
+    },
+    "sha256": "09efdedef0824e7a7fc60d81159ecf670b9845a189e8b3f699d88b2b57816a5c",
+    "lineage": [],
+    "version": {
+      "id": "ae1fe73d-eb9e-5c11-a20e-e2382b04f224",
+      "body_hash": "097ef8f6f65a7ab297b15edd644482bf",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Nothing changed overnight.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "9c4ee892-6f23-523a-bd3f-bd832b5ab9c4"
+    },
+    "position": 7,
+    "actual_tokens": 3
+  },
+  {
+    "map": {
+      "unit_id": "ea1ddf9b-5ba9-5578-ba2e-fa6d9b00dfbf",
+      "position": 8,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e10c162f-1c94-5da9-8c12-dc87eff78ff4"
+    },
+    "bytes": 44,
+    "is_new": false,
+    "reader": {
+      "id": "ea1ddf9b-5ba9-5578-ba2e-fa6d9b00dfbf",
+      "content": "\"Good. Then today's calibration will agree.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "e10c162f-1c94-5da9-8c12-dc87eff78ff4"
+    },
+    "sha256": "f920d01ebd4573dc8f81a4f2deddb4bbb345a0d085c21515510404f8207a8714",
+    "lineage": [],
+    "version": {
+      "id": "e10c162f-1c94-5da9-8c12-dc87eff78ff4",
+      "body_hash": "2fa5904596b0b580f6f06ee4cc7a1ed1",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 6,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Good. Then today's calibration will agree.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "ea1ddf9b-5ba9-5578-ba2e-fa6d9b00dfbf"
+    },
+    "position": 8,
+    "actual_tokens": 6
+  },
+  {
+    "map": {
+      "unit_id": "008b0b3a-ab53-5d45-b8aa-afe290ab2e73",
+      "position": 9,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b1cbc960-091e-4d6c-ba43-26887c5579bc"
+    },
+    "bytes": 198,
+    "is_new": true,
+    "reader": {
+      "id": "008b0b3a-ab53-5d45-b8aa-afe290ab2e73",
+      "content": "They lowered the cylinder into the cradle. Ian watched the metal meet the supports. Aris watched the trace and asked for another transfer: up five centimeters, down, primary cell unloaded, up again.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "b1cbc960-091e-4d6c-ba43-26887c5579bc"
+    },
+    "sha256": "01947b1bb116288318b547f767549870d9902d4304e3e3166aab0de700ab1afb",
+    "lineage": [
+      {
+        "id": "6cd6ca12-6e9a-4b0b-af4d-b22f4904672e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "b1cbc960-091e-4d6c-ba43-26887c5579bc",
+        "parent_version_id": "6d5c659e-ccf2-5a58-bbf6-504f24816e2f"
+      },
+      {
+        "id": "003a18f1-278a-45c5-b363-066b6b63ee17",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "b1cbc960-091e-4d6c-ba43-26887c5579bc",
+        "parent_version_id": "7523eab2-2475-59ae-902a-aa23f38dccc8"
+      },
+      {
+        "id": "3dcb9406-7174-4f92-8b05-f836596fa9ca",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "b1cbc960-091e-4d6c-ba43-26887c5579bc",
+        "parent_version_id": "940ecbb0-9769-5296-9b4b-978dda760fe1"
+      },
+      {
+        "id": "116c5bb1-285a-4dba-b310-009db87dd87a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "b1cbc960-091e-4d6c-ba43-26887c5579bc",
+        "parent_version_id": "5ee6bad2-1de7-5086-83ea-9c99bfdf821b"
+      }
+    ],
+    "version": {
+      "id": "b1cbc960-091e-4d6c-ba43-26887c5579bc",
+      "body_hash": "128189087be1326079593d5b7474ca05",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 32,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "They lowered the cylinder into the cradle. Ian watched the metal meet the supports. Aris watched the trace and asked for another transfer: up five centimeters, down, primary cell unloaded, up again.",
+      "base_version_id": "6d5c659e-ccf2-5a58-bbf6-504f24816e2f",
+      "paragraph_unit_id": "008b0b3a-ab53-5d45-b8aa-afe290ab2e73"
+    },
+    "position": 9,
+    "actual_tokens": 32
+  },
+  {
+    "map": {
+      "unit_id": "dd605d99-b6f6-5b98-b5f7-a4bd643e9456",
+      "position": 10,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e8302225-1fc9-4a96-adf7-bcb3f6057a03"
+    },
+    "bytes": 166,
+    "is_new": true,
+    "reader": {
+      "id": "dd605d99-b6f6-5b98-b5f7-a4bd643e9456",
+      "content": "Ian kept yesterday's calibration open beside the new one. The second transfer cost time; it also gave them a baseline that belonged to the apparatus in front of them.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "e8302225-1fc9-4a96-adf7-bcb3f6057a03"
+    },
+    "sha256": "7dc0b37ff89d2e7ba4303f173391846e775f8b6e84599fe7d045da90803dc72e",
+    "lineage": [
+      {
+        "id": "6f9356a4-2bfd-4e8e-9bf9-6271b02dc4b6",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "e8302225-1fc9-4a96-adf7-bcb3f6057a03",
+        "parent_version_id": "e17dc253-0211-534b-923b-cf059bf7abe6"
+      },
+      {
+        "id": "5f0a5ed0-57a0-40cf-9702-5cbc945c48af",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "e8302225-1fc9-4a96-adf7-bcb3f6057a03",
+        "parent_version_id": "e8940780-69cc-5343-b0a9-6ad9b1cc4d89"
+      },
+      {
+        "id": "deb37d64-a956-4f2b-9695-bd7b91228969",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "e8302225-1fc9-4a96-adf7-bcb3f6057a03",
+        "parent_version_id": "0f953b37-3f93-5dbe-bfad-d7f38b2be9fa"
+      },
+      {
+        "id": "523cffed-fd71-46f8-b825-53121b85ae17",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "e8302225-1fc9-4a96-adf7-bcb3f6057a03",
+        "parent_version_id": "fed78233-13b5-5b9c-8d31-9bf0756f9e0e"
+      }
+    ],
+    "version": {
+      "id": "e8302225-1fc9-4a96-adf7-bcb3f6057a03",
+      "body_hash": "b35e074460cecd729f239691423ba096",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 29,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Ian kept yesterday's calibration open beside the new one. The second transfer cost time; it also gave them a baseline that belonged to the apparatus in front of them.",
+      "base_version_id": "e17dc253-0211-534b-923b-cf059bf7abe6",
+      "paragraph_unit_id": "dd605d99-b6f6-5b98-b5f7-a4bd643e9456"
+    },
+    "position": 10,
+    "actual_tokens": 29
+  },
+  {
+    "map": {
+      "unit_id": "019c0094-c6cf-5b2c-b061-173885bb305d",
+      "position": 11,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "17272bd6-dc88-4fae-8d8c-fd3c2a5df450"
+    },
+    "bytes": 34,
+    "is_new": true,
+    "reader": {
+      "id": "019c0094-c6cf-5b2c-b061-173885bb305d",
+      "content": "For an ordinary static comparison:",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "17272bd6-dc88-4fae-8d8c-fd3c2a5df450"
+    },
+    "sha256": "92ebe30526f0daf473467994651a7b540df2ef549fbe6887f120a16728f0ef94",
+    "lineage": [
+      {
+        "id": "2ecf4358-7400-4475-93a5-bb79d3f71a47",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "17272bd6-dc88-4fae-8d8c-fd3c2a5df450",
+        "parent_version_id": "5d7258fd-1e17-5e99-b244-de6f05475a21"
+      },
+      {
+        "id": "8efbac63-096a-4325-bcdc-58f233f0d25c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "17272bd6-dc88-4fae-8d8c-fd3c2a5df450",
+        "parent_version_id": "03fce673-d6a7-5f3c-b20b-fba1b472d645"
+      }
+    ],
+    "version": {
+      "id": "17272bd6-dc88-4fae-8d8c-fd3c2a5df450",
+      "body_hash": "7715eecd64837e61b837b8b7a02e5298",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 5,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "For an ordinary static comparison:",
+      "base_version_id": "5d7258fd-1e17-5e99-b244-de6f05475a21",
+      "paragraph_unit_id": "019c0094-c6cf-5b2c-b061-173885bb305d"
+    },
+    "position": 11,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "2dfdd5bf-536d-5908-97b2-2c5425bd1280",
+      "position": 12,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "286a6958-f132-4449-b416-bf55aea45834"
+    },
+    "bytes": 37,
+    "is_new": true,
+    "reader": {
+      "id": "2dfdd5bf-536d-5908-97b2-2c5425bd1280",
+      "content": "$$\nF_{\\mathrm{support}} \\approx mg\n$$",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "286a6958-f132-4449-b416-bf55aea45834"
+    },
+    "sha256": "b126b5c402c9f7970353914e3680c3588028f97d72beb8cd51d418087fb1a1a3",
+    "lineage": [
+      {
+        "id": "5887c88a-53de-4cf6-aaa8-2546f39431af",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "286a6958-f132-4449-b416-bf55aea45834",
+        "parent_version_id": "14f65af8-4171-59e8-87a8-f17dd1964cda"
+      }
+    ],
+    "version": {
+      "id": "286a6958-f132-4449-b416-bf55aea45834",
+      "body_hash": "54988ab95bdfd70a37966e99cda6cdd5",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 5,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "$$\nF_{\\mathrm{support}} \\approx mg\n$$",
+      "base_version_id": "14f65af8-4171-59e8-87a8-f17dd1964cda",
+      "paragraph_unit_id": "2dfdd5bf-536d-5908-97b2-2c5425bd1280"
+    },
+    "position": 12,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "bcdb7def-fb91-5245-84b3-fe06e48490f5",
+      "position": 13,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a3bc75ce-ea83-4504-8e9a-ec6de8912673"
+    },
+    "bytes": 27,
+    "is_new": true,
+    "reader": {
+      "id": "bcdb7def-fb91-5245-84b3-fe06e48490f5",
+      "content": "The characterized mass was:",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "a3bc75ce-ea83-4504-8e9a-ec6de8912673"
+    },
+    "sha256": "62a3c7793bc66b810ce002a98e5ed1b911feae99537121cd94ebb022d2934ce6",
+    "lineage": [
+      {
+        "id": "12f1968a-7458-432a-8a24-2be45d83a157",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "a3bc75ce-ea83-4504-8e9a-ec6de8912673",
+        "parent_version_id": "0cef1b16-c216-5b9d-ab99-a61fee13e6fe"
+      }
+    ],
+    "version": {
+      "id": "a3bc75ce-ea83-4504-8e9a-ec6de8912673",
+      "body_hash": "5cda9562160674d68b3a3269b8bff697",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 4,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "The characterized mass was:",
+      "base_version_id": "0cef1b16-c216-5b9d-ab99-a61fee13e6fe",
+      "paragraph_unit_id": "bcdb7def-fb91-5245-84b3-fe06e48490f5"
+    },
+    "position": 13,
+    "actual_tokens": 4
+  },
+  {
+    "map": {
+      "unit_id": "4bc2ec0b-397f-57c8-ac7d-f73661ebaf56",
+      "position": 14,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f87dac0c-348f-4539-bc37-5fa556eb1972"
+    },
+    "bytes": 29,
+    "is_new": true,
+    "reader": {
+      "id": "4bc2ec0b-397f-57c8-ac7d-f73661ebaf56",
+      "content": "$$\nm = 1999.6\\,\\mathrm{kg}\n$$",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "f87dac0c-348f-4539-bc37-5fa556eb1972"
+    },
+    "sha256": "4892e7275e54a060b5cf49c2a5cc05ec73afdec2892f0b94231d6e56aae6ec1b",
+    "lineage": [
+      {
+        "id": "05036409-2c8d-4e46-826a-e48f61bf5b8f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "f87dac0c-348f-4539-bc37-5fa556eb1972",
+        "parent_version_id": "c43a36e9-8687-5117-a363-2b38dcfebbc2"
+      }
+    ],
+    "version": {
+      "id": "f87dac0c-348f-4539-bc37-5fa556eb1972",
+      "body_hash": "7a1b181174a435da82e00ead75ab7c06",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 5,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "$$\nm = 1999.6\\,\\mathrm{kg}\n$$",
+      "base_version_id": "c43a36e9-8687-5117-a363-2b38dcfebbc2",
+      "paragraph_unit_id": "4bc2ec0b-397f-57c8-ac7d-f73661ebaf56"
+    },
+    "position": 14,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "f6dcf7fd-4011-5512-b5f3-30ed41d7834b",
+      "position": 15,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "da8b6b93-f654-4cf9-b529-661ee96293b7"
+    },
+    "bytes": 50,
+    "is_new": true,
+    "reader": {
+      "id": "f6dcf7fd-4011-5512-b5f3-30ed41d7834b",
+      "content": "The site-survey value used in the calculation was:",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "da8b6b93-f654-4cf9-b529-661ee96293b7"
+    },
+    "sha256": "d119e847668eb153b6b0970ef5ceebe976bb14b299bb448626c321ec62b25cce",
+    "lineage": [
+      {
+        "id": "190d5740-3f78-42d4-a2cc-df609626e1c5",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "da8b6b93-f654-4cf9-b529-661ee96293b7",
+        "parent_version_id": "a21acb85-f396-5037-924d-9bbd21414927"
+      }
+    ],
+    "version": {
+      "id": "da8b6b93-f654-4cf9-b529-661ee96293b7",
+      "body_hash": "35c750b5a7612db30529b15c44e4b5a6",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 8,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "The site-survey value used in the calculation was:",
+      "base_version_id": "a21acb85-f396-5037-924d-9bbd21414927",
+      "paragraph_unit_id": "f6dcf7fd-4011-5512-b5f3-30ed41d7834b"
+    },
+    "position": 15,
+    "actual_tokens": 8
+  },
+  {
+    "map": {
+      "unit_id": "7e9f3802-575e-5a79-b3b1-05c1b2751675",
+      "position": 16,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "48c3edc2-2bc8-4ff6-a72d-8d561c207ee2"
+    },
+    "bytes": 37,
+    "is_new": true,
+    "reader": {
+      "id": "7e9f3802-575e-5a79-b3b1-05c1b2751675",
+      "content": "$$\ng \\approx 9.806\\,\\mathrm{m/s^2}\n$$",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "48c3edc2-2bc8-4ff6-a72d-8d561c207ee2"
+    },
+    "sha256": "97e1e6d382a74e548e8549b045946b52aaa6f8d016f3eb1a84a2ff44588dade8",
+    "lineage": [
+      {
+        "id": "8e5de070-719c-43e3-afc6-3fafad4eb07d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "48c3edc2-2bc8-4ff6-a72d-8d561c207ee2",
+        "parent_version_id": "f27d6c1d-42f3-51b5-aa64-ef3b2bbff851"
+      }
+    ],
+    "version": {
+      "id": "48c3edc2-2bc8-4ff6-a72d-8d561c207ee2",
+      "body_hash": "1317e1d41839cd59968e2d299e11297c",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 5,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "$$\ng \\approx 9.806\\,\\mathrm{m/s^2}\n$$",
+      "base_version_id": "f27d6c1d-42f3-51b5-aa64-ef3b2bbff851",
+      "paragraph_unit_id": "7e9f3802-575e-5a79-b3b1-05c1b2751675"
+    },
+    "position": 16,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "45e1394f-da50-534c-bec2-feaf24a4b67d",
+      "position": 17,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7ecd0a8f-2843-459f-8afe-54ae3da2a099"
+    },
+    "bytes": 7,
+    "is_new": true,
+    "reader": {
+      "id": "45e1394f-da50-534c-bec2-feaf24a4b67d",
+      "content": "giving:",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "7ecd0a8f-2843-459f-8afe-54ae3da2a099"
+    },
+    "sha256": "8f4266150419fb894e0f371781e2697352e3d888f543529acf8cd2dc2fafbbe9",
+    "lineage": [
+      {
+        "id": "3003b509-47a8-418c-a7ce-44bf8a145ece",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "7ecd0a8f-2843-459f-8afe-54ae3da2a099",
+        "parent_version_id": "8c7f8b7e-282a-520c-8974-b2886f864c43"
+      }
+    ],
+    "version": {
+      "id": "7ecd0a8f-2843-459f-8afe-54ae3da2a099",
+      "body_hash": "7e82537d1aa4ca2481a6e5ddf88f7059",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 1,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "giving:",
+      "base_version_id": "8c7f8b7e-282a-520c-8974-b2886f864c43",
+      "paragraph_unit_id": "45e1394f-da50-534c-bec2-feaf24a4b67d"
+    },
+    "position": 17,
+    "actual_tokens": 1
+  },
+  {
+    "map": {
+      "unit_id": "c92b2e98-aadf-549b-881d-81033a53237f",
+      "position": 18,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e5cbe468-f650-45a5-868c-3cc4fa75d82a"
+    },
+    "bytes": 34,
+    "is_new": true,
+    "reader": {
+      "id": "c92b2e98-aadf-549b-881d-81033a53237f",
+      "content": "$$\nF \\approx 19.61\\,\\mathrm{kN}\n$$",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "e5cbe468-f650-45a5-868c-3cc4fa75d82a"
+    },
+    "sha256": "a8f4820aa76f7d8538bfa4d5badb48ac57eecb72864d3a06b1b4c8ef8d6292f4",
+    "lineage": [
+      {
+        "id": "3a60cf5a-a1b9-41da-af27-b654fa5462cb",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "e5cbe468-f650-45a5-868c-3cc4fa75d82a",
+        "parent_version_id": "4c856348-41c8-57d8-a10a-5d4839fccb9a"
+      }
+    ],
+    "version": {
+      "id": "e5cbe468-f650-45a5-868c-3cc4fa75d82a",
+      "body_hash": "dda56f18816a9dcc64f7461f61d36b94",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 5,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "$$\nF \\approx 19.61\\,\\mathrm{kN}\n$$",
+      "base_version_id": "4c856348-41c8-57d8-a10a-5d4839fccb9a",
+      "paragraph_unit_id": "c92b2e98-aadf-549b-881d-81033a53237f"
+    },
+    "position": 18,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "b6ef1937-320f-5518-99d8-2f3648a5ba62",
+      "position": 19,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8553fbd3-4870-4711-80ef-f74b36fca87a"
+    },
+    "bytes": 301,
+    "is_new": true,
+    "reader": {
+      "id": "b6ef1937-320f-5518-99d8-2f3648a5ba62",
+      "content": "Their support display read 19.606 kN. It represented the net upward mechanical reaction on the cylinder, combining the primary path and both chains on the same vertical, tare-corrected basis. The chains contributed 0.038 kN to that total. Their share was not another thirty-eight newtons to add to it.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "8553fbd3-4870-4711-80ef-f74b36fca87a"
+    },
+    "sha256": "9793f888406d6177680b2bf4ba9794820b64fe87d07b8bbe59cdffe710fac3ba",
+    "lineage": [
+      {
+        "id": "09188017-1d81-48eb-a045-319effd42500",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "8553fbd3-4870-4711-80ef-f74b36fca87a",
+        "parent_version_id": "f37408ae-7b87-5ba2-85a8-4d38eb92945f"
+      },
+      {
+        "id": "02adda01-b95f-4ed7-b0a7-04a44c01309f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "8553fbd3-4870-4711-80ef-f74b36fca87a",
+        "parent_version_id": "7ea54862-cc84-58c1-ba73-01003e0146a5"
+      },
+      {
+        "id": "d14bd7f3-9327-4a38-ac69-3453eadf80fc",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "8553fbd3-4870-4711-80ef-f74b36fca87a",
+        "parent_version_id": "5d517f9f-092e-5dc2-9e8e-a7c90c938bd2"
+      },
+      {
+        "id": "25a8f9f4-e02b-4be3-a5da-6d4c754cafa1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "8553fbd3-4870-4711-80ef-f74b36fca87a",
+        "parent_version_id": "8a821102-cad9-5759-929d-ad199f755b4a"
+      }
+    ],
+    "version": {
+      "id": "8553fbd3-4870-4711-80ef-f74b36fca87a",
+      "body_hash": "2ae405e795c355b01ac295af71229847",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 48,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Their support display read 19.606 kN. It represented the net upward mechanical reaction on the cylinder, combining the primary path and both chains on the same vertical, tare-corrected basis. The chains contributed 0.038 kN to that total. Their share was not another thirty-eight newtons to add to it.",
+      "base_version_id": "f37408ae-7b87-5ba2-85a8-4d38eb92945f",
+      "paragraph_unit_id": "b6ef1937-320f-5518-99d8-2f3648a5ba62"
+    },
+    "position": 19,
+    "actual_tokens": 48
+  },
+  {
+    "map": {
+      "unit_id": "91f04b11-44c4-51fb-b71c-0b0397f77dba",
+      "position": 20,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c"
+    },
+    "bytes": 259,
+    "is_new": true,
+    "reader": {
+      "id": "91f04b11-44c4-51fb-b71c-0b0397f77dba",
+      "content": "Sarah kept the individual channels visible below the sum. A load transferred between them could fool a single trace without changing what held the cylinder up. The cradle channel was unloaded; the frame strain and floor channels matched their baseline states.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "c819da0a-f0e2-4a3b-8170-c8b485fd320c"
+    },
+    "sha256": "4bfeb696b229070487dafafec5c04ec35107255ec251795954015f09dee5e598",
+    "lineage": [
+      {
+        "id": "cc317511-2690-4d79-b1ea-9dcb2c6ea213",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+        "parent_version_id": "c6be7ea1-a144-57be-a3e1-34363bcc30a3"
+      },
+      {
+        "id": "a2015ffa-4170-43aa-bb8e-c5445416dd9b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+        "parent_version_id": "6b0653c1-4ce0-533d-92b4-853412968366"
+      },
+      {
+        "id": "c056dc83-9a2f-4f43-a79d-d98aba9f18a6",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+        "parent_version_id": "00054ec3-59d0-5a59-b4f6-c7875b3f2950"
+      },
+      {
+        "id": "386baa16-0057-4886-b13c-422b1e1a17a9",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+        "parent_version_id": "5653732f-1113-564c-a53c-1f3f20fb9076"
+      },
+      {
+        "id": "c89cbb94-e379-4e87-8b56-70b6ed7121f4",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+        "parent_version_id": "a2258aed-0daa-569b-aa06-aeae800e7950"
+      },
+      {
+        "id": "8d78366a-ac3e-4b53-a515-48bf5e3aa28e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+        "parent_version_id": "7b9deaa1-600c-5dfe-8906-98a7e9466cf2"
+      },
+      {
+        "id": "189e9dfd-a93e-41ab-a55e-46cc9bc5519d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+        "parent_version_id": "583e8f63-f363-54e6-8685-7b98c7814985"
+      },
+      {
+        "id": "fa1ca962-f5dc-41c9-a806-381e0e0c5778",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+        "parent_version_id": "bf0631e0-e033-5051-94d3-fa4f8150d887"
+      },
+      {
+        "id": "fe047c8d-c869-4e5e-962d-80d86b56639e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+        "parent_version_id": "3781a92c-6bd8-5999-8738-3a8217b4b528"
+      }
+    ],
+    "version": {
+      "id": "c819da0a-f0e2-4a3b-8170-c8b485fd320c",
+      "body_hash": "18a6751dcbbd3140f0a1b3669982b3b3",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 41,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Sarah kept the individual channels visible below the sum. A load transferred between them could fool a single trace without changing what held the cylinder up. The cradle channel was unloaded; the frame strain and floor channels matched their baseline states.",
+      "base_version_id": "c6be7ea1-a144-57be-a3e1-34363bcc30a3",
+      "paragraph_unit_id": "91f04b11-44c4-51fb-b71c-0b0397f77dba"
+    },
+    "position": 20,
+    "actual_tokens": 41
+  },
+  {
+    "map": {
+      "unit_id": "3d05e6e4-ca14-579f-b6f3-616df5d25f84",
+      "position": 21,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f833356f-1f32-4a75-a772-2ca86f12f3ff"
+    },
+    "bytes": 64,
+    "is_new": true,
+    "reader": {
+      "id": "3d05e6e4-ca14-579f-b6f3-616df5d25f84",
+      "content": "\"Now we know the building still believes in gravity,\" Aris said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "f833356f-1f32-4a75-a772-2ca86f12f3ff"
+    },
+    "sha256": "1384f2dbaa516389079431001143b7da5591dd39ecd8146c01b92e175cfa8acf",
+    "lineage": [
+      {
+        "id": "676adfc8-de0d-4438-8d70-29d9ee1d0922",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "f833356f-1f32-4a75-a772-2ca86f12f3ff",
+        "parent_version_id": "3b82e447-3d67-5b28-8e92-56f7c490166d"
+      },
+      {
+        "id": "a3a8aab7-022e-45a8-b1e0-0c689f62399d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "f833356f-1f32-4a75-a772-2ca86f12f3ff",
+        "parent_version_id": "8771fa13-a532-5286-a22a-1bb3c0f38d9a"
+      }
+    ],
+    "version": {
+      "id": "f833356f-1f32-4a75-a772-2ca86f12f3ff",
+      "body_hash": "e2203779410a7885c2a16d56d15e84b2",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 11,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "\"Now we know the building still believes in gravity,\" Aris said.",
+      "base_version_id": "3b82e447-3d67-5b28-8e92-56f7c490166d",
+      "paragraph_unit_id": "3d05e6e4-ca14-579f-b6f3-616df5d25f84"
+    },
+    "position": 21,
+    "actual_tokens": 11
+  },
+  {
+    "map": {
+      "unit_id": "bd21beae-7260-574e-b160-b136910987e7",
+      "position": 22,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "40aeebe6-0643-52f6-b128-46c5901c1cb0"
+    },
+    "bytes": 39,
+    "is_new": false,
+    "reader": {
+      "id": "bd21beae-7260-574e-b160-b136910987e7",
+      "content": "\"The building isn't measuring gravity.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "40aeebe6-0643-52f6-b128-46c5901c1cb0"
+    },
+    "sha256": "b29d29ad813ec10d74a0d01df16f6c83457a478f518c17e265f6951766db3bc5",
+    "lineage": [],
+    "version": {
+      "id": "40aeebe6-0643-52f6-b128-46c5901c1cb0",
+      "body_hash": "c9472b7c5780e5cb79acd033ef750781",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"The building isn't measuring gravity.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "bd21beae-7260-574e-b160-b136910987e7"
+    },
+    "position": 22,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "951ea023-1549-5621-bf26-a187766c0aed",
+      "position": 23,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "703ec313-3557-5eb4-8d75-93c10af6ffe6"
+    },
+    "bytes": 27,
+    "is_new": false,
+    "reader": {
+      "id": "951ea023-1549-5621-bf26-a187766c0aed",
+      "content": "\"No. It's paying the bill.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "703ec313-3557-5eb4-8d75-93c10af6ffe6"
+    },
+    "sha256": "5225c1dfc63b3637f98b4ccab931acafc4c5f3e87ef7d5b9601c8eb84c24487b",
+    "lineage": [],
+    "version": {
+      "id": "703ec313-3557-5eb4-8d75-93c10af6ffe6",
+      "body_hash": "049a30af83b1e805220de17ec717cfe8",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"No. It's paying the bill.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "951ea023-1549-5621-bf26-a187766c0aed"
+    },
+    "position": 23,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "0914b5dc-83a7-56f2-a1ef-3182c38e04c9",
+      "position": 24,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb"
+    },
+    "bytes": 299,
+    "is_new": true,
+    "reader": {
+      "id": "0914b5dc-83a7-56f2-a1ef-3182c38e04c9",
+      "content": "Characterizing the tungsten had taken four days: mass, center of mass, bulk density, temperature, residual magnetization, susceptibility, conductivity, surface geometry, and an ultrasonic survey of the interior. High purity reduced the unknown constituents. It did not make the cylinder nonmagnetic.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "77bf3aad-81cc-44bd-843b-e322a7059fdb"
+    },
+    "sha256": "26993226e2bc2f64bec32c48bf4e0b870c3cb725573fa4689c36b19f3267133c",
+    "lineage": [
+      {
+        "id": "811a0a20-8c3d-4b63-9098-72db47e9b09c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "bce10e62-b51c-579c-8506-e1c718f3e2b7"
+      },
+      {
+        "id": "f6816d42-9a58-4e9e-927d-90e96c773313",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "4e551a14-c181-51f4-9e2a-312a74cba70f"
+      },
+      {
+        "id": "5ce96e1d-11b8-43ea-8382-ca9dfbf5089b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "45073372-3dce-5df9-95e0-8b0dd0451d5d"
+      },
+      {
+        "id": "1f28a1cb-a038-4df8-9da0-1d755793670b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "7eb77067-6e2e-5a8d-b459-82d289e55cfa"
+      },
+      {
+        "id": "002054cf-83e1-4798-88d7-2922774d87aa",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "988bdcb4-4d66-586e-9f3e-2838ca4b6483"
+      },
+      {
+        "id": "7fe05cd3-20b2-4192-89f0-9a8f6edc2d6e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "0964adee-22dd-581d-8ae0-3aeb4976607c"
+      },
+      {
+        "id": "749972e6-3dd9-43a6-9448-4de7ae8fd61e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "7febd736-2801-59e2-a768-51865ba4c685"
+      },
+      {
+        "id": "9631d817-c815-48e5-a983-d7544296a92c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "e78b04cf-9f02-5313-9188-13f94cbec188"
+      },
+      {
+        "id": "0e916143-204d-45a6-8826-f263e4b656bb",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "1a371ea9-e315-5bbc-a9b7-c2d9297bfb35"
+      },
+      {
+        "id": "c144c512-c70f-433f-a0be-43017a5edfa3",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 10,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "9c08e1ad-a13f-578c-b18d-62dbdbf8a8c9"
+      },
+      {
+        "id": "7710a8cc-3160-4f8c-b066-be94bcf5c50c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 11,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "aded3dca-3467-5d21-b3c7-972aa2bb0859"
+      },
+      {
+        "id": "b2725162-5397-4a57-ad27-bdab5cf6cb41",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 12,
+        "relation_type": "merged_from",
+        "child_version_id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+        "parent_version_id": "8c2f890c-660d-58fd-a748-75d55218a5dd"
+      }
+    ],
+    "version": {
+      "id": "77bf3aad-81cc-44bd-843b-e322a7059fdb",
+      "body_hash": "d46da057814460c82c05c8687fe5af41",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 40,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Characterizing the tungsten had taken four days: mass, center of mass, bulk density, temperature, residual magnetization, susceptibility, conductivity, surface geometry, and an ultrasonic survey of the interior. High purity reduced the unknown constituents. It did not make the cylinder nonmagnetic.",
+      "base_version_id": "bce10e62-b51c-579c-8506-e1c718f3e2b7",
+      "paragraph_unit_id": "0914b5dc-83a7-56f2-a1ef-3182c38e04c9"
+    },
+    "position": 24,
+    "actual_tokens": 40
+  },
+  {
+    "map": {
+      "unit_id": "b184a8f4-a2db-5731-a1a7-682fd1c97793",
+      "position": 25,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "9cf1cb63-c4b4-4fec-8ecf-995205f0abf8"
+    },
+    "bytes": 204,
+    "is_new": true,
+    "reader": {
+      "id": "b184a8f4-a2db-5731-a1a7-682fd1c97793",
+      "content": "Four Hall probes surrounded it, two fluxgates watched the background, and a gradiometer measured spatial variation. The magnetic estimate used the measured susceptibility and field map. Its shorthand was:",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "9cf1cb63-c4b4-4fec-8ecf-995205f0abf8"
+    },
+    "sha256": "8f241e6709743baaa83fdefbc8d182c3ee52ad73810402fbf84c1ef2dd062e24",
+    "lineage": [
+      {
+        "id": "7f0561e1-4b73-46ef-9938-4e15e61ea499",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "9cf1cb63-c4b4-4fec-8ecf-995205f0abf8",
+        "parent_version_id": "9ebde2ea-c37e-5b96-a9f7-ab9da49788c2"
+      },
+      {
+        "id": "7d86ea74-9c60-4dfc-abd1-da5b9bf0683d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "9cf1cb63-c4b4-4fec-8ecf-995205f0abf8",
+        "parent_version_id": "a2953f19-0d79-5e51-8d69-aa388c2feb50"
+      },
+      {
+        "id": "aaa1c325-0ed0-45b1-83e3-65a3fb970b99",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "9cf1cb63-c4b4-4fec-8ecf-995205f0abf8",
+        "parent_version_id": "0a637720-6e8f-58d6-b401-f747535aede3"
+      },
+      {
+        "id": "2b849552-dabe-4ff7-a92d-ff5d90314857",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "9cf1cb63-c4b4-4fec-8ecf-995205f0abf8",
+        "parent_version_id": "024cf213-5174-55d3-9d3b-c4126fd9028a"
+      },
+      {
+        "id": "b02ef3b2-2f96-47d0-bf00-95f2563a6a5d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "9cf1cb63-c4b4-4fec-8ecf-995205f0abf8",
+        "parent_version_id": "ac777741-d97e-5d1b-8fbe-f27e47e93308"
+      }
+    ],
+    "version": {
+      "id": "9cf1cb63-c4b4-4fec-8ecf-995205f0abf8",
+      "body_hash": "df3cf81b697c5861e5dbb4bbc3c46fba",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 29,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Four Hall probes surrounded it, two fluxgates watched the background, and a gradiometer measured spatial variation. The magnetic estimate used the measured susceptibility and field map. Its shorthand was:",
+      "base_version_id": "9ebde2ea-c37e-5b96-a9f7-ab9da49788c2",
+      "paragraph_unit_id": "b184a8f4-a2db-5731-a1a7-682fd1c97793"
+    },
+    "position": 25,
+    "actual_tokens": 29
+  },
+  {
+    "map": {
+      "unit_id": "e126094b-08f0-5162-9323-ce8a8f6217aa",
+      "position": 26,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "24987e3c-877d-4407-b884-f72a5d0d0fea"
+    },
+    "bytes": 61,
+    "is_new": true,
+    "reader": {
+      "id": "e126094b-08f0-5162-9323-ce8a8f6217aa",
+      "content": "$$\nF_{\\mathrm{mag}} \\approx \\frac{\\chi V}{\\mu_0} B\\nabla B\n$$",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "24987e3c-877d-4407-b884-f72a5d0d0fea"
+    },
+    "sha256": "30b991ed6cce50db6cc01ce867115ebc575af732c36423ac293d28e241bb9519",
+    "lineage": [
+      {
+        "id": "70319de2-c5e2-4685-8c48-4b86c13428e3",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "24987e3c-877d-4407-b884-f72a5d0d0fea",
+        "parent_version_id": "fe599d22-0067-5821-8b87-f74afb58aa1a"
+      }
+    ],
+    "version": {
+      "id": "24987e3c-877d-4407-b884-f72a5d0d0fea",
+      "body_hash": "4a80cba24fc7310acf7d98c66a8ae33c",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 8,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "$$\nF_{\\mathrm{mag}} \\approx \\frac{\\chi V}{\\mu_0} B\\nabla B\n$$",
+      "base_version_id": "fe599d22-0067-5821-8b87-f74afb58aa1a",
+      "paragraph_unit_id": "e126094b-08f0-5162-9323-ce8a8f6217aa"
+    },
+    "position": 26,
+    "actual_tokens": 8
+  },
+  {
+    "map": {
+      "unit_id": "fc5b0a1a-42a5-52c6-af66-9d14531a0f4e",
+      "position": 27,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a722ca9d-e6c9-4ec4-b046-aaa25f536233"
+    },
+    "bytes": 162,
+    "is_new": true,
+    "reader": {
+      "id": "fc5b0a1a-42a5-52c6-af66-9d14531a0f4e",
+      "content": "The calculation integrated over the test volume; the shorthand did not assume the field was uniform there. Its assumptions and uncertainty stayed with the result.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "a722ca9d-e6c9-4ec4-b046-aaa25f536233"
+    },
+    "sha256": "904fc85cde1727c2660a3ffd09bb8fa15fd8148057451cca036ff21447e4623f",
+    "lineage": [
+      {
+        "id": "85807074-aa10-4f1b-a223-c0c52c2a4d5c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "a722ca9d-e6c9-4ec4-b046-aaa25f536233",
+        "parent_version_id": "33f7af58-f93c-5076-99e8-433691b071f5"
+      },
+      {
+        "id": "54d6f0a9-88da-40bb-b965-be8af9c26ce4",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "a722ca9d-e6c9-4ec4-b046-aaa25f536233",
+        "parent_version_id": "05b0e5a0-80a7-5811-9392-732e72742d24"
+      }
+    ],
+    "version": {
+      "id": "a722ca9d-e6c9-4ec4-b046-aaa25f536233",
+      "body_hash": "9ce31bfdd15a617ee69ec20498574ac1",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 25,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "The calculation integrated over the test volume; the shorthand did not assume the field was uniform there. Its assumptions and uncertainty stayed with the result.",
+      "base_version_id": "33f7af58-f93c-5076-99e8-433691b071f5",
+      "paragraph_unit_id": "fc5b0a1a-42a5-52c6-af66-9d14531a0f4e"
+    },
+    "position": 27,
+    "actual_tokens": 25
+  },
+  {
+    "map": {
+      "unit_id": "c1a84ce4-5526-5847-8a71-84fcde2df3c6",
+      "position": 28,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c6085e71-0106-48cb-b287-01b6b8e870b4"
+    },
+    "bytes": 44,
+    "is_new": true,
+    "reader": {
+      "id": "c1a84ce4-5526-5847-8a71-84fcde2df3c6",
+      "content": "\"Maximum upward magnetic force?\" Aris asked.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "c6085e71-0106-48cb-b287-01b6b8e870b4"
+    },
+    "sha256": "a02ef699ebdbe51120106935943a61dd64ed34732c8e150dceca21fd7b1d74d6",
+    "lineage": [
+      {
+        "id": "a7fe6b30-003f-4fa1-bd0a-9e21451d08b4",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "c6085e71-0106-48cb-b287-01b6b8e870b4",
+        "parent_version_id": "c62ab04d-f373-5baf-bc16-20f6e360d019"
+      }
+    ],
+    "version": {
+      "id": "c6085e71-0106-48cb-b287-01b6b8e870b4",
+      "body_hash": "022ee9c19ae340194ee5c3f2905af3ba",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 6,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"Maximum upward magnetic force?\" Aris asked.",
+      "base_version_id": "c62ab04d-f373-5baf-bc16-20f6e360d019",
+      "paragraph_unit_id": "c1a84ce4-5526-5847-8a71-84fcde2df3c6"
+    },
+    "position": 28,
+    "actual_tokens": 6
+  },
+  {
+    "map": {
+      "unit_id": "c064c4bb-4d22-5c87-9f0b-1e68ab9212fc",
+      "position": 29,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c5c79b8b-4fd4-452c-971b-2bc2d6e1b44b"
+    },
+    "bytes": 176,
+    "is_new": true,
+    "reader": {
+      "id": "c064c4bb-4d22-5c87-9f0b-1e68ab9212fc",
+      "content": "\"For these initial mapped states, under eleven newtons with the conservative allowance,\" Sarah said. \"Not a bound we can carry into every later configuration without checking.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "c5c79b8b-4fd4-452c-971b-2bc2d6e1b44b"
+    },
+    "sha256": "e8dd88f9df177752b781decc8ee6f51b4f42f9196a22bdcedd956e7fca8272bb",
+    "lineage": [
+      {
+        "id": "99685d87-cf05-43f6-9c0b-c15920e48356",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "c5c79b8b-4fd4-452c-971b-2bc2d6e1b44b",
+        "parent_version_id": "c89fcddc-6068-55b5-a55b-3d77ed82aea0"
+      },
+      {
+        "id": "4a916c9c-8f1a-4979-a642-091e631a69dd",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "c5c79b8b-4fd4-452c-971b-2bc2d6e1b44b",
+        "parent_version_id": "f17b8ed0-2ad5-5ae0-a8a4-bf37fdd77a8d"
+      }
+    ],
+    "version": {
+      "id": "c5c79b8b-4fd4-452c-971b-2bc2d6e1b44b",
+      "body_hash": "d046bb8472159a523d09a194e366a47b",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 26,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "\"For these initial mapped states, under eleven newtons with the conservative allowance,\" Sarah said. \"Not a bound we can carry into every later configuration without checking.\"",
+      "base_version_id": "c89fcddc-6068-55b5-a55b-3d77ed82aea0",
+      "paragraph_unit_id": "c064c4bb-4d22-5c87-9f0b-1e68ab9212fc"
+    },
+    "position": 29,
+    "actual_tokens": 26
+  },
+  {
+    "map": {
+      "unit_id": "7a5753bb-bfac-5f90-9357-08eb23e4bd8b",
+      "position": 30,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e8934ac9-1ae1-4262-9ee9-d60d5475c075"
+    },
+    "bytes": 64,
+    "is_new": true,
+    "reader": {
+      "id": "7a5753bb-bfac-5f90-9357-08eb23e4bd8b",
+      "content": "\"The signal we want is nineteen thousand six hundred,\" Ian said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "e8934ac9-1ae1-4262-9ee9-d60d5475c075"
+    },
+    "sha256": "ea3444c87b1178184d20be5a1b046fc97a049aca73e517101cfd1d6670fc669a",
+    "lineage": [
+      {
+        "id": "f5e0f763-28e7-4138-8757-a027efea87a7",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "e8934ac9-1ae1-4262-9ee9-d60d5475c075",
+        "parent_version_id": "8dd54bec-738b-539e-80e0-6dfaff75a35d"
+      }
+    ],
+    "version": {
+      "id": "e8934ac9-1ae1-4262-9ee9-d60d5475c075",
+      "body_hash": "7ab4dabd2816487b662ea88d602df52f",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 11,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"The signal we want is nineteen thousand six hundred,\" Ian said.",
+      "base_version_id": "8dd54bec-738b-539e-80e0-6dfaff75a35d",
+      "paragraph_unit_id": "7a5753bb-bfac-5f90-9357-08eb23e4bd8b"
+    },
+    "position": 30,
+    "actual_tokens": 11
+  },
+  {
+    "map": {
+      "unit_id": "17cd8a07-4eb7-539c-a574-dfb9f37f707d",
+      "position": 31,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f1f2af13-5a54-5e70-9ba1-e7f3633b15ac"
+    },
+    "bytes": 9,
+    "is_new": false,
+    "reader": {
+      "id": "17cd8a07-4eb7-539c-a574-dfb9f37f707d",
+      "content": "\"I know.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "f1f2af13-5a54-5e70-9ba1-e7f3633b15ac"
+    },
+    "sha256": "188a97b3576a4290c278e655eb9d3e9930da22842e8bd5adc21c035989cd7aeb",
+    "lineage": [],
+    "version": {
+      "id": "f1f2af13-5a54-5e70-9ba1-e7f3633b15ac",
+      "body_hash": "c69a1586e1efcc33b419a1ce4d5442fe",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"I know.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "17cd8a07-4eb7-539c-a574-dfb9f37f707d"
+    },
+    "position": 31,
+    "actual_tokens": 2
+  },
+  {
+    "map": {
+      "unit_id": "f841b059-8099-5c30-b112-db1e80e40664",
+      "position": 32,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "dfb337f3-228a-5244-8057-6538109d6076"
+    },
+    "bytes": 7,
+    "is_new": false,
+    "reader": {
+      "id": "f841b059-8099-5c30-b112-db1e80e40664",
+      "content": "\"Good.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "dfb337f3-228a-5244-8057-6538109d6076"
+    },
+    "sha256": "3dee2d1c304565d21a973e3704323ba0e6af29472010108269c1e132182c5b5f",
+    "lineage": [],
+    "version": {
+      "id": "dfb337f3-228a-5244-8057-6538109d6076",
+      "body_hash": "6f421b663074e4d758db5c4b57d44da9",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Good.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "f841b059-8099-5c30-b112-db1e80e40664"
+    },
+    "position": 32,
+    "actual_tokens": 1
+  },
+  {
+    "map": {
+      "unit_id": "7e8c65de-e270-5c81-aa03-29ffbe3bd503",
+      "position": 33,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "d97636ee-64a3-49bb-b286-02af147fcbcd"
+    },
+    "bytes": 55,
+    "is_new": true,
+    "reader": {
+      "id": "7e8c65de-e270-5c81-aa03-29ffbe3bd503",
+      "content": "She looked at him. He recognized her word in his mouth.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "d97636ee-64a3-49bb-b286-02af147fcbcd"
+    },
+    "sha256": "0f2ec41ad43088da9fc3688ba2ccbf70f0a7e5ca45ac7d2262fdcea8860e5c89",
+    "lineage": [
+      {
+        "id": "5c788d8a-b2e7-4f61-b1f6-55a906bdd7a0",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "d97636ee-64a3-49bb-b286-02af147fcbcd",
+        "parent_version_id": "a15eba45-bb7d-5cee-b2ac-fe18a024ce28"
+      },
+      {
+        "id": "0f2f8141-6cc7-4332-9148-34adfb303185",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "d97636ee-64a3-49bb-b286-02af147fcbcd",
+        "parent_version_id": "55abe60c-2c67-52fd-8430-d91f8e736c41"
+      }
+    ],
+    "version": {
+      "id": "d97636ee-64a3-49bb-b286-02af147fcbcd",
+      "body_hash": "af34b5afbd68e638ce8896031a27b061",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 11,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "She looked at him. He recognized her word in his mouth.",
+      "base_version_id": "a15eba45-bb7d-5cee-b2ac-fe18a024ce28",
+      "paragraph_unit_id": "7e8c65de-e270-5c81-aa03-29ffbe3bd503"
+    },
+    "position": 33,
+    "actual_tokens": 11
+  },
+  {
+    "map": {
+      "unit_id": "9e9cf397-92c7-5731-8838-d5deab5fa5f2",
+      "position": 34,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "404b45a6-e862-566c-b0f9-a16a6b3e814a"
+    },
+    "bytes": 8,
+    "is_new": false,
+    "reader": {
+      "id": "9e9cf397-92c7-5731-8838-d5deab5fa5f2",
+      "content": "\"Don't.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "404b45a6-e862-566c-b0f9-a16a6b3e814a"
+    },
+    "sha256": "82cc31fe7dff4e43eccb8fa6d94c1bc1bc6c3b8df5ee843a5580689e4c3bda5d",
+    "lineage": [],
+    "version": {
+      "id": "404b45a6-e862-566c-b0f9-a16a6b3e814a",
+      "body_hash": "cf31b419992d62f25878a07c5b8db22a",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Don't.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "9e9cf397-92c7-5731-8838-d5deab5fa5f2"
+    },
+    "position": 34,
+    "actual_tokens": 1
+  },
+  {
+    "map": {
+      "unit_id": "5483e2f3-b95e-565f-aeca-043de78c7513",
+      "position": 35,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8f66ec04-eeb1-4f14-879c-f4e74d48c2c7"
+    },
+    "bytes": 119,
+    "is_new": true,
+    "reader": {
+      "id": "5483e2f3-b95e-565f-aeca-043de78c7513",
+      "content": "She smiled and opened the sequence. Twenty-seven steps. The first energized test would keep the tungsten on the cradle.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "8f66ec04-eeb1-4f14-879c-f4e74d48c2c7"
+    },
+    "sha256": "a31612f97aae1d5ca23ec0cc1185b3c3f3d66141fb6222063a7e1639dbfefb10",
+    "lineage": [
+      {
+        "id": "7b049d75-61f1-4985-892b-11d6138a431e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "8f66ec04-eeb1-4f14-879c-f4e74d48c2c7",
+        "parent_version_id": "b2c92452-810e-5d59-ad4b-0e5b05cc4218"
+      },
+      {
+        "id": "37d31322-34aa-4fb9-a3f6-7055101fe955",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "8f66ec04-eeb1-4f14-879c-f4e74d48c2c7",
+        "parent_version_id": "d767bcf8-1def-5213-b760-18f61ab1b3b4"
+      },
+      {
+        "id": "4fa6e5db-18c2-42f1-ab58-9a99d57d3a59",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "8f66ec04-eeb1-4f14-879c-f4e74d48c2c7",
+        "parent_version_id": "6bf92d6c-2893-5804-be81-05eea83ca2e8"
+      }
+    ],
+    "version": {
+      "id": "8f66ec04-eeb1-4f14-879c-f4e74d48c2c7",
+      "body_hash": "c8670e9aacc064bc49dd046a5e2ab04f",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 19,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "She smiled and opened the sequence. Twenty-seven steps. The first energized test would keep the tungsten on the cradle.",
+      "base_version_id": "b2c92452-810e-5d59-ad4b-0e5b05cc4218",
+      "paragraph_unit_id": "5483e2f3-b95e-565f-aeca-043de78c7513"
+    },
+    "position": 35,
+    "actual_tokens": 19
+  },
+  {
+    "map": {
+      "unit_id": "333aa013-c2bf-5bc0-bfb7-3609787e9cf7",
+      "position": 36,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ee95bbb8-0e2f-4cc9-ba57-09f707fd02fe"
+    },
+    "bytes": 36,
+    "is_new": true,
+    "reader": {
+      "id": "333aa013-c2bf-5bc0-bfb7-3609787e9cf7",
+      "content": "\"We've qualified Mark II,\" Ian said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "ee95bbb8-0e2f-4cc9-ba57-09f707fd02fe"
+    },
+    "sha256": "8ce0367dcdd90b38c99ee0bfbcf68058652f5991eee34cb15763d1bc9943c0e0",
+    "lineage": [
+      {
+        "id": "8da78159-5c7c-4abc-96af-0fa6a204f74e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "ee95bbb8-0e2f-4cc9-ba57-09f707fd02fe",
+        "parent_version_id": "da695ab3-eeb7-54cd-84c7-23f71167b7bd"
+      },
+      {
+        "id": "35e4681e-2f3c-454a-ad83-56e75194249b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "ee95bbb8-0e2f-4cc9-ba57-09f707fd02fe",
+        "parent_version_id": "3a1928f1-1f5d-5210-a508-b9274e3538e2"
+      },
+      {
+        "id": "257934f8-ca82-4be3-9826-7db43ff3217e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "ee95bbb8-0e2f-4cc9-ba57-09f707fd02fe",
+        "parent_version_id": "cccbb5ea-c1de-545e-ab21-3f0900c2697d"
+      },
+      {
+        "id": "80108db8-014e-4ad9-bb2f-5070e99fe93b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "ee95bbb8-0e2f-4cc9-ba57-09f707fd02fe",
+        "parent_version_id": "1fe39b2e-4b01-5217-8d27-ac0ed2dde025"
+      },
+      {
+        "id": "cb1dbba2-0b72-452e-b125-7d49addf2405",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "ee95bbb8-0e2f-4cc9-ba57-09f707fd02fe",
+        "parent_version_id": "7e63d9be-5125-5f29-ab1d-f07ea0eeb279"
+      },
+      {
+        "id": "ae2b7bc5-aa8b-420d-ba2a-8431a01b04b8",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "ee95bbb8-0e2f-4cc9-ba57-09f707fd02fe",
+        "parent_version_id": "87c7cb67-ddbb-5c00-b8fd-89255c0e247a"
+      }
+    ],
+    "version": {
+      "id": "ee95bbb8-0e2f-4cc9-ba57-09f707fd02fe",
+      "body_hash": "8eb4e215f6fdfd1c79683ce43f1cb4b2",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 6,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "\"We've qualified Mark II,\" Ian said.",
+      "base_version_id": "da695ab3-eeb7-54cd-84c7-23f71167b7bd",
+      "paragraph_unit_id": "333aa013-c2bf-5bc0-bfb7-3609787e9cf7"
+    },
+    "position": 36,
+    "actual_tokens": 6
+  },
+  {
+    "map": {
+      "unit_id": "a4d86b05-d0d5-5e09-9645-a54b34d98809",
+      "position": 37,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2ac96d80-4fe1-5063-a306-875632ee3d20"
+    },
+    "bytes": 50,
+    "is_new": false,
+    "reader": {
+      "id": "a4d86b05-d0d5-5e09-9645-a54b34d98809",
+      "content": "\"Not with two tons of conductive metal inside it.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "2ac96d80-4fe1-5063-a306-875632ee3d20"
+    },
+    "sha256": "25e07f912b5aa44146b7a1f57c249a59cf7f7f0badc519d9ad4879332804c376",
+    "lineage": [],
+    "version": {
+      "id": "2ac96d80-4fe1-5063-a306-875632ee3d20",
+      "body_hash": "52cf73395552d723feff51f050c2e9d5",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 9,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Not with two tons of conductive metal inside it.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "a4d86b05-d0d5-5e09-9645-a54b34d98809"
+    },
+    "position": 37,
+    "actual_tokens": 9
+  },
+  {
+    "map": {
+      "unit_id": "928a65c3-8de0-5933-b30b-1eded36dfaf1",
+      "position": 38,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "4b2c4497-f353-44e5-86d8-98e4f6c5e66f"
+    },
+    "bytes": 211,
+    "is_new": true,
+    "reader": {
+      "id": "928a65c3-8de0-5933-b30b-1eded36dfaf1",
+      "content": "He looked from the cylinder to the measured field map. Eddy currents, expansion, gradients, coupling. The added mass was not merely something the apparatus would act on; it could change the apparatus's response.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "4b2c4497-f353-44e5-86d8-98e4f6c5e66f"
+    },
+    "sha256": "13cf16ecfc4cb4719aef5f6a2929d3ded2ebfe16c71e439428b5d1c9d3a72204",
+    "lineage": [
+      {
+        "id": "8e46a8db-7000-40c9-81d2-2ef0eff5cb8b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "4b2c4497-f353-44e5-86d8-98e4f6c5e66f",
+        "parent_version_id": "49387380-da5a-569e-aa76-0e2a6053b246"
+      },
+      {
+        "id": "c60f80fe-9cff-48f7-a33d-569c2bdd58c1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "4b2c4497-f353-44e5-86d8-98e4f6c5e66f",
+        "parent_version_id": "b6a0c0cb-7e58-514e-84c7-6330c3e08d61"
+      },
+      {
+        "id": "8a1c8e7d-987e-4df1-b2d9-bc6329d13d14",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "4b2c4497-f353-44e5-86d8-98e4f6c5e66f",
+        "parent_version_id": "939b981b-d2ed-5279-af9c-e8037a720e01"
+      },
+      {
+        "id": "544e6c17-d8fa-4244-9552-15631ccb3d0b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "4b2c4497-f353-44e5-86d8-98e4f6c5e66f",
+        "parent_version_id": "56ee719d-ce6a-5a21-baf8-4ad0aef884f7"
+      },
+      {
+        "id": "f01c5658-4344-434d-9ac6-9f360290178e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "4b2c4497-f353-44e5-86d8-98e4f6c5e66f",
+        "parent_version_id": "f62f10a1-d886-5d1a-a714-6e870de80bdb"
+      }
+    ],
+    "version": {
+      "id": "4b2c4497-f353-44e5-86d8-98e4f6c5e66f",
+      "body_hash": "f9212b3984efb134fa64c22bcf130e0f",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 33,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "He looked from the cylinder to the measured field map. Eddy currents, expansion, gradients, coupling. The added mass was not merely something the apparatus would act on; it could change the apparatus's response.",
+      "base_version_id": "49387380-da5a-569e-aa76-0e2a6053b246",
+      "paragraph_unit_id": "928a65c3-8de0-5933-b30b-1eded36dfaf1"
+    },
+    "position": 38,
+    "actual_tokens": 33
+  },
+  {
+    "map": {
+      "unit_id": "5a392465-6f9a-505c-9007-3f93aa1665e4",
+      "position": 39,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "4013f715-b507-5485-a72d-684c031caa59"
+    },
+    "bytes": 15,
+    "is_new": false,
+    "reader": {
+      "id": "5a392465-6f9a-505c-9007-3f93aa1665e4",
+      "content": "\"Twenty-seven.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "4013f715-b507-5485-a72d-684c031caa59"
+    },
+    "sha256": "a93d3f83d6e445af87bc15762f1925af7a1604843bcfe8f0d82fb15a40348641",
+    "lineage": [],
+    "version": {
+      "id": "4013f715-b507-5485-a72d-684c031caa59",
+      "body_hash": "548366d5fbd5698330b933424f06f3f6",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Twenty-seven.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "5a392465-6f9a-505c-9007-3f93aa1665e4"
+    },
+    "position": 39,
+    "actual_tokens": 1
+  },
+  {
+    "map": {
+      "unit_id": "5aec556c-86c8-5d09-9cab-53fc063ddb82",
+      "position": 40,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865"
+    },
+    "bytes": 412,
+    "is_new": true,
+    "reader": {
+      "id": "5aec556c-86c8-5d09-9cab-53fc063ddb82",
+      "content": "Test Forty-One established the bias slowly with the cylinder supported. Without auxiliary modulation, the corrected cradle-load change remained below six newtons. With +P, the load shifted by nine; the conventional estimate was six to ten. With -P, the reading differed by three newtons from +P, still within that configuration's estimate. Reversing the phase pattern had not reversed the ordinary magnetic load.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "206db4a2-14f2-4c0a-ad81-70273a33b865"
+    },
+    "sha256": "746e77d27a98416a707ade3b9c211a7c0efc39f49368bd976833089f895b06bc",
+    "lineage": [
+      {
+        "id": "deaa0945-937e-4051-9c6b-2d2fce0683c6",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "52a969ba-dc5e-5b9a-a891-ad4c17e881cd"
+      },
+      {
+        "id": "dfc9e33f-d638-466d-ba46-a4ce5504609d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "ed7a42d4-dd24-5d45-ac26-3ecead94ee70"
+      },
+      {
+        "id": "9357bbaa-1cbb-4c46-bae1-2b28364be22c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "a21792a9-100a-5cbc-9ee2-438169de0339"
+      },
+      {
+        "id": "16c3094b-dc04-49a4-8df6-2d258bf981ca",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "bdca3a5f-00c8-545d-93a1-031d07349457"
+      },
+      {
+        "id": "df85d214-5987-4729-aa18-396e5c930a4d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "ba865254-80a4-5940-b098-1495772f4e1e"
+      },
+      {
+        "id": "57954e84-1884-447c-be75-d7f257d43ef9",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "c6cdaa70-9933-5359-b067-e36a70d7510c"
+      },
+      {
+        "id": "1043dfae-f63b-4951-bf47-b58bbf1f8ca3",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "4dfdcb11-0872-5860-ab96-da13681418d2"
+      },
+      {
+        "id": "1f89e3c0-9370-4425-9780-80b854119da6",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "10bec430-772d-5e0f-b7f9-f639097e876a"
+      },
+      {
+        "id": "7168f5af-dfa3-4496-8364-c58af6fe3f45",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "f5d61f6b-6218-5ddd-8493-2179dd04d9e3"
+      },
+      {
+        "id": "dc6f2586-ed0a-4111-bba4-91c376b65bf5",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 10,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "7dbefd4b-e86f-506f-b915-ee18503c0b6a"
+      },
+      {
+        "id": "9ee9bc07-c72f-4a54-bd38-2d82ae13e533",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 11,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "843c60d4-acbd-57c7-947e-ca3dab8261a6"
+      },
+      {
+        "id": "3246e555-7b2d-4d44-a202-7a4af30428ec",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 12,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "bc6d3af3-5a21-5029-8542-3ff3d46f493d"
+      },
+      {
+        "id": "2be2877f-3314-4197-85ee-158e292378dd",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 13,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "7b12a951-887b-5eb6-8304-f57d03b260c2"
+      },
+      {
+        "id": "42746351-dcd1-4f53-aff0-d322c705c4a2",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 14,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "ac3b39f9-84dc-5764-95ad-0f4d9f8a799d"
+      },
+      {
+        "id": "055cf6bf-aa5b-4bbf-81a6-fb8ca69deb92",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 15,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "f9c6a56d-8bc9-5187-9924-35390e604043"
+      },
+      {
+        "id": "fda8d157-5c5b-4e61-a741-7b523a343a28",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 16,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "ceae8723-5c66-595f-88ba-8d79be703f1e"
+      },
+      {
+        "id": "1ce84706-d7a9-4ca4-9090-17abf9c0d6b1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 17,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "fbd829e4-d67e-59f2-8f1d-1b337c0fc3bd"
+      },
+      {
+        "id": "bd0b9f0f-b24f-4964-8b55-19c67bdadf77",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 18,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "31619b3d-b128-5f42-9265-0aef9becfb68"
+      },
+      {
+        "id": "8349bcc7-ce90-4495-ae88-b57fd91bea65",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 19,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "d45777db-ca19-582f-a870-f7b90abed9d7"
+      },
+      {
+        "id": "b9d24369-743e-4124-9a9f-c67f78848372",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 20,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "166f12a6-cea6-577d-a485-fdc72107b8a7"
+      },
+      {
+        "id": "c9534af7-2cf6-4cb5-b6e8-be85441d5d03",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 21,
+        "relation_type": "merged_from",
+        "child_version_id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+        "parent_version_id": "a1e55f31-148b-5634-a3ec-e3fe053ec452"
+      }
+    ],
+    "version": {
+      "id": "206db4a2-14f2-4c0a-ad81-70273a33b865",
+      "body_hash": "9ca73e88dd4ca6826a0da94d882aecd2",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 61,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Test Forty-One established the bias slowly with the cylinder supported. Without auxiliary modulation, the corrected cradle-load change remained below six newtons. With +P, the load shifted by nine; the conventional estimate was six to ten. With -P, the reading differed by three newtons from +P, still within that configuration's estimate. Reversing the phase pattern had not reversed the ordinary magnetic load.",
+      "base_version_id": "52a969ba-dc5e-5b9a-a891-ad4c17e881cd",
+      "paragraph_unit_id": "5aec556c-86c8-5d09-9cab-53fc063ddb82"
+    },
+    "position": 40,
+    "actual_tokens": 61
+  },
+  {
+    "map": {
+      "unit_id": "06415745-673f-5044-98fc-283e31c07283",
+      "position": 41,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "8f755945-54e1-4a87-9c0f-9bd3ed3cd779"
+    },
+    "bytes": 34,
+    "is_new": true,
+    "reader": {
+      "id": "06415745-673f-5044-98fc-283e31c07283",
+      "content": "\"No geometric response,\" Ian said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "8f755945-54e1-4a87-9c0f-9bd3ed3cd779"
+    },
+    "sha256": "f1d567bfad4c8b8741e337adacac942cc8c0c07c119beb3252d67a80b93c5bcf",
+    "lineage": [
+      {
+        "id": "df375502-29a4-4d61-98e5-ecaabb27107b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "8f755945-54e1-4a87-9c0f-9bd3ed3cd779",
+        "parent_version_id": "e6575231-79ea-538e-8152-72997f41994c"
+      }
+    ],
+    "version": {
+      "id": "8f755945-54e1-4a87-9c0f-9bd3ed3cd779",
+      "body_hash": "3bfd2bf614ab94881f53e825365da141",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 5,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"No geometric response,\" Ian said.",
+      "base_version_id": "e6575231-79ea-538e-8152-72997f41994c",
+      "paragraph_unit_id": "06415745-673f-5044-98fc-283e31c07283"
+    },
+    "position": 41,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "c5906567-d388-57e3-9bfb-95f0dca6427e",
+      "position": 42,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f48e8d37-a491-47da-a6b3-2783b06af753"
+    },
+    "bytes": 57,
+    "is_new": true,
+    "reader": {
+      "id": "c5906567-d388-57e3-9bfb-95f0dca6427e",
+      "content": "\"No resolved unexplained response in this configuration.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "f48e8d37-a491-47da-a6b3-2783b06af753"
+    },
+    "sha256": "dea71f13130c45f5f93130bfa309f4e91eb291f9c27501cbee13f3386df12d4d",
+    "lineage": [
+      {
+        "id": "c67d6486-51c2-4728-98b7-977a6091adf0",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "f48e8d37-a491-47da-a6b3-2783b06af753",
+        "parent_version_id": "2b97a00c-8f86-5a33-8a49-45aa06491873"
+      }
+    ],
+    "version": {
+      "id": "f48e8d37-a491-47da-a6b3-2783b06af753",
+      "body_hash": "fc246d882ddc2bc68b9b5a9e46074b38",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 7,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"No resolved unexplained response in this configuration.\"",
+      "base_version_id": "2b97a00c-8f86-5a33-8a49-45aa06491873",
+      "paragraph_unit_id": "c5906567-d388-57e3-9bfb-95f0dca6427e"
+    },
+    "position": 42,
+    "actual_tokens": 7
+  },
+  {
+    "map": {
+      "unit_id": "0dc4ce48-df10-5bf5-abfd-782623250a97",
+      "position": 43,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "347942fa-b4c7-4596-ae22-5acd2e14d90c"
+    },
+    "bytes": 256,
+    "is_new": true,
+    "reader": {
+      "id": "0dc4ce48-df10-5bf5-abfd-782623250a97",
+      "content": "A supported cylinder could still unload its cradle. Contact was a changed boundary condition, not a reason to discard a null result. Ian kept the cradle run beside the suspended-test plan. Any account of the next result would also have to explain this one.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "347942fa-b4c7-4596-ae22-5acd2e14d90c"
+    },
+    "sha256": "b2bbdc5d11d427524998a6922329dfb8cae5cfc9f684125d71e20ddb743293f4",
+    "lineage": [
+      {
+        "id": "afbf9ce9-0d7e-495c-a2db-a791e7b55264",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "347942fa-b4c7-4596-ae22-5acd2e14d90c",
+        "parent_version_id": "172203c2-1c2d-5a24-b21c-b94f6472c528"
+      },
+      {
+        "id": "dd343722-483f-4226-85b9-288e10bdb6f1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "347942fa-b4c7-4596-ae22-5acd2e14d90c",
+        "parent_version_id": "732dcbdd-01d1-55f2-8ea2-513ff9f03fdd"
+      },
+      {
+        "id": "b7e84015-f48c-481f-b967-cf59d7817239",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "347942fa-b4c7-4596-ae22-5acd2e14d90c",
+        "parent_version_id": "9e11a2d8-a533-5c12-adb6-a4a733167a9d"
+      },
+      {
+        "id": "c369e1bb-23f5-487e-ba18-d79542cab326",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "347942fa-b4c7-4596-ae22-5acd2e14d90c",
+        "parent_version_id": "c75c9c51-dac5-5c2f-9c7b-bb864e952ee6"
+      }
+    ],
+    "version": {
+      "id": "347942fa-b4c7-4596-ae22-5acd2e14d90c",
+      "body_hash": "92f69d032e2cc3a2a1ab35234f1986d0",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 44,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "A supported cylinder could still unload its cradle. Contact was a changed boundary condition, not a reason to discard a null result. Ian kept the cradle run beside the suspended-test plan. Any account of the next result would also have to explain this one.",
+      "base_version_id": "172203c2-1c2d-5a24-b21c-b94f6472c528",
+      "paragraph_unit_id": "0dc4ce48-df10-5bf5-abfd-782623250a97"
+    },
+    "position": 43,
+    "actual_tokens": 44
+  },
+  {
+    "map": {
+      "unit_id": "2704746b-557e-5010-af9c-0c96116d563b",
+      "position": 44,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "42276578-f385-43f3-8179-5d271427f865"
+    },
+    "bytes": 304,
+    "is_new": true,
+    "reader": {
+      "id": "2704746b-557e-5010-af9c-0c96116d563b",
+      "content": "They raised the cylinder to the measurement position, twenty centimeters above the cradle rather than the thirty used during the initial handling check. Three laser channels agreed within tens of micrometers. The summed support returned to 19.606 kN, including the thirty-eight-newton chain contribution.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "42276578-f385-43f3-8179-5d271427f865"
+    },
+    "sha256": "57776989ea67a6d6401a8d5ffb375452c2319f2deaba320b994ff7a36707ea43",
+    "lineage": [
+      {
+        "id": "8a8f373c-c6c0-43d6-9649-8283d8eba82e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "42276578-f385-43f3-8179-5d271427f865",
+        "parent_version_id": "0c3d2982-6f3f-5072-a003-d78ae4d53971"
+      },
+      {
+        "id": "6e9f71bc-9400-46dc-888c-0a77bc4ba7af",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "42276578-f385-43f3-8179-5d271427f865",
+        "parent_version_id": "07f5a4bf-1960-5c3f-be6e-cc2c00227701"
+      },
+      {
+        "id": "5d28a84e-3e38-4cb6-a703-e7ea4b3931ef",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "42276578-f385-43f3-8179-5d271427f865",
+        "parent_version_id": "aa28fe92-ef98-5d2c-98e6-04b43e792ef1"
+      },
+      {
+        "id": "2cda5af7-106f-4ec8-9930-3cb9d4c59893",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "42276578-f385-43f3-8179-5d271427f865",
+        "parent_version_id": "5d442e16-9195-5d0d-8531-0561b206323c"
+      },
+      {
+        "id": "47d010bf-92b2-4a8e-829b-ecbcd5bdc6e4",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "42276578-f385-43f3-8179-5d271427f865",
+        "parent_version_id": "872df988-e929-5614-bb3b-fe205c5ef7ed"
+      }
+    ],
+    "version": {
+      "id": "42276578-f385-43f3-8179-5d271427f865",
+      "body_hash": "d36eb5ba1c8f491ba0d00c751533f613",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 43,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "They raised the cylinder to the measurement position, twenty centimeters above the cradle rather than the thirty used during the initial handling check. Three laser channels agreed within tens of micrometers. The summed support returned to 19.606 kN, including the thirty-eight-newton chain contribution.",
+      "base_version_id": "0c3d2982-6f3f-5072-a003-d78ae4d53971",
+      "paragraph_unit_id": "2704746b-557e-5010-af9c-0c96116d563b"
+    },
+    "position": 44,
+    "actual_tokens": 43
+  },
+  {
+    "map": {
+      "unit_id": "fed0e560-ddf9-5247-b27e-d83222afa572",
+      "position": 45,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a4d53640-508f-458d-a17e-2e920d01764a"
+    },
+    "bytes": 58,
+    "is_new": true,
+    "reader": {
+      "id": "fed0e560-ddf9-5247-b27e-d83222afa572",
+      "content": "\"If support force decreases, it rises or stays,\" Ian said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "a4d53640-508f-458d-a17e-2e920d01764a"
+    },
+    "sha256": "33757b62f4318f8272e9fabf9311f67e5eaec841e22070216d3ef9ba3f1d8b97",
+    "lineage": [
+      {
+        "id": "316edda6-08cd-400b-b17a-a9cc391b440b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "a4d53640-508f-458d-a17e-2e920d01764a",
+        "parent_version_id": "6da8d989-b2b3-582b-a56a-69731ebedfa3"
+      }
+    ],
+    "version": {
+      "id": "a4d53640-508f-458d-a17e-2e920d01764a",
+      "body_hash": "08db6496a033289e97de0f558c151069",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 10,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"If support force decreases, it rises or stays,\" Ian said.",
+      "base_version_id": "6da8d989-b2b3-582b-a56a-69731ebedfa3",
+      "paragraph_unit_id": "fed0e560-ddf9-5247-b27e-d83222afa572"
+    },
+    "position": 45,
+    "actual_tokens": 10
+  },
+  {
+    "map": {
+      "unit_id": "cafe1e83-2440-54e6-8ea5-f23e97bd2a50",
+      "position": 46,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c1c6edaa-f63c-5859-90ad-9b514632c661"
+    },
+    "bytes": 68,
+    "is_new": false,
+    "reader": {
+      "id": "cafe1e83-2440-54e6-8ea5-f23e97bd2a50",
+      "content": "\"If your model is wrong in an interesting direction, it might fall.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "c1c6edaa-f63c-5859-90ad-9b514632c661"
+    },
+    "sha256": "248fac6508a15b5914b9ded77649cdea2d1b5441ce65cf7141b2028fd22d17a4",
+    "lineage": [],
+    "version": {
+      "id": "c1c6edaa-f63c-5859-90ad-9b514632c661",
+      "body_hash": "27b1e8adc5408514bc59b24d9f41f44c",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 12,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"If your model is wrong in an interesting direction, it might fall.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "cafe1e83-2440-54e6-8ea5-f23e97bd2a50"
+    },
+    "position": 46,
+    "actual_tokens": 12
+  },
+  {
+    "map": {
+      "unit_id": "f5aa1c55-f7ae-51e7-bf3b-3bf7592d8e33",
+      "position": 47,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a73d8ea0-866c-53ce-8a0a-3c20b1f4ed13"
+    },
+    "bytes": 70,
+    "is_new": false,
+    "reader": {
+      "id": "f5aa1c55-f7ae-51e7-bf3b-3bf7592d8e33",
+      "content": "\"Twenty centimeters doesn't save anything if it accelerates normally.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "a73d8ea0-866c-53ce-8a0a-3c20b1f4ed13"
+    },
+    "sha256": "5c7be7bdc2a46abbff5260471a4f369c43110349867e5058fb23c26d82434fea",
+    "lineage": [],
+    "version": {
+      "id": "a73d8ea0-866c-53ce-8a0a-3c20b1f4ed13",
+      "body_hash": "9d1f56c53e29748381842bb030fc7444",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 9,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Twenty centimeters doesn't save anything if it accelerates normally.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "f5aa1c55-f7ae-51e7-bf3b-3bf7592d8e33"
+    },
+    "position": 47,
+    "actual_tokens": 9
+  },
+  {
+    "map": {
+      "unit_id": "34dfdb4b-0523-50f5-854d-a8b347d3ef34",
+      "position": 48,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "72601f86-7285-4d87-9bdb-687a8cc0a133"
+    },
+    "bytes": 108,
+    "is_new": true,
+    "reader": {
+      "id": "34dfdb4b-0523-50f5-854d-a8b347d3ef34",
+      "content": "\"No.\" Aris pointed to the crush structure and hydraulic damping. \"That's why the cradle isn't just a plate.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "72601f86-7285-4d87-9bdb-687a8cc0a133"
+    },
+    "sha256": "6fe2035b9d73422a8f726aa897f9932cf51c6936c11e83bcab6f8f8cc7eeda4f",
+    "lineage": [
+      {
+        "id": "4b165f16-db2d-4982-8683-3a9ced1df6d2",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "72601f86-7285-4d87-9bdb-687a8cc0a133",
+        "parent_version_id": "91ffc068-ba8a-5e52-85af-b4ca6c2fb96e"
+      },
+      {
+        "id": "620af109-0329-4801-9c04-e88fcb8fa36a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "72601f86-7285-4d87-9bdb-687a8cc0a133",
+        "parent_version_id": "6c45dc44-bb8d-5a14-824f-d1c4b405b19d"
+      }
+    ],
+    "version": {
+      "id": "72601f86-7285-4d87-9bdb-687a8cc0a133",
+      "body_hash": "6a0a4469b8d709a25dc3561dd4688786",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 18,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "\"No.\" Aris pointed to the crush structure and hydraulic damping. \"That's why the cradle isn't just a plate.\"",
+      "base_version_id": "91ffc068-ba8a-5e52-85af-b4ca6c2fb96e",
+      "paragraph_unit_id": "34dfdb4b-0523-50f5-854d-a8b347d3ef34"
+    },
+    "position": 48,
+    "actual_tokens": 18
+  },
+  {
+    "map": {
+      "unit_id": "ede2ec88-77ab-5e3f-a9c1-384275404d03",
+      "position": 49,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136"
+    },
+    "bytes": 298,
+    "is_new": true,
+    "reader": {
+      "id": "ede2ec88-77ab-5e3f-a9c1-384275404d03",
+      "content": "The capture assembly had been sized for the stated low-height drop case. It was not protection against every motion an unknown effect might produce. Sarah cleared the bay. Cameras, microphones, lasers, thermal and magnetic channels, load and strain now reached them through the acquisition systems.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "2aa1270b-88a1-4cd9-8a67-38725b0a6136"
+    },
+    "sha256": "060e06ad7b902e7b1f68e1ab89012a2204d222e120fbe481c52c219e31bb4470",
+    "lineage": [
+      {
+        "id": "394d5f3a-f41c-4071-bcba-9470ec28759a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "3b70086e-40f2-5dde-8d2a-a700973f3d84"
+      },
+      {
+        "id": "6c6ccde9-cd01-45e7-a996-da9835c447e8",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "2dd5f9ac-9c2c-5f86-8ae3-981c15a3622a"
+      },
+      {
+        "id": "dfff6f45-0a6d-4bc2-90cd-84c57cb53a9f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "d9e53b41-76ca-5330-b720-421e9c71e5d0"
+      },
+      {
+        "id": "5e806253-2abb-4e9b-99bf-413b3fc06ffb",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "6e4f4736-94e6-53eb-b46e-44b47837c797"
+      },
+      {
+        "id": "8f480b0d-b375-40e9-bf83-3f1cdc68493f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "d337e8b9-4e3e-561e-a3d4-128ad5720671"
+      },
+      {
+        "id": "987e6e12-19ee-4d95-a9c3-3be28c23f2d9",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "fee181d3-aa37-58fa-ac06-98b2e658d486"
+      },
+      {
+        "id": "874be99c-5a63-439c-90cf-0449a96752b6",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "132013b4-8c6b-5d85-83bc-88977ab8ba0a"
+      },
+      {
+        "id": "14b2875c-01ae-476b-8d80-94e4cc37e150",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "2f4bf27f-2918-5402-bab3-8c5d60e0a73e"
+      },
+      {
+        "id": "5c803c7f-4f9a-4c48-90ef-0c7a8aa5fe1c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "f267b356-cd03-5066-abc2-14421706c052"
+      },
+      {
+        "id": "9b5328f0-841a-4edb-b0d8-7cf2e104bbcc",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 10,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "e55052d5-26f1-54a7-bb6b-5e7590e2d022"
+      },
+      {
+        "id": "015f5fc8-7f81-4a47-98f9-685a9b68fdc3",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 11,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "c3d3a607-d86e-5328-b0ac-1e194de63a5b"
+      },
+      {
+        "id": "78bf2f05-04e5-4422-825a-a7d2681c5677",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 12,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "b2715da4-0ac5-58ac-98c1-7955f58f8357"
+      },
+      {
+        "id": "414c7907-4ffe-45eb-9a8f-755f6a7a12e3",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 13,
+        "relation_type": "merged_from",
+        "child_version_id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+        "parent_version_id": "56f623c8-0e9c-5dc2-9f96-781bc857c245"
+      }
+    ],
+    "version": {
+      "id": "2aa1270b-88a1-4cd9-8a67-38725b0a6136",
+      "body_hash": "c2d7ebe2076ab153cd9614c298866176",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 45,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "The capture assembly had been sized for the stated low-height drop case. It was not protection against every motion an unknown effect might produce. Sarah cleared the bay. Cameras, microphones, lasers, thermal and magnetic channels, load and strain now reached them through the acquisition systems.",
+      "base_version_id": "3b70086e-40f2-5dde-8d2a-a700973f3d84",
+      "paragraph_unit_id": "ede2ec88-77ab-5e3f-a9c1-384275404d03"
+    },
+    "position": 49,
+    "actual_tokens": 45
+  },
+  {
+    "map": {
+      "unit_id": "1a7f21b3-98ec-5c18-9668-bb73f6868fe7",
+      "position": 50,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e75e2bbb-bc6a-425f-988e-be7c4c8f03f7"
+    },
+    "bytes": 49,
+    "is_new": true,
+    "reader": {
+      "id": "1a7f21b3-98ec-5c18-9668-bb73f6868fe7",
+      "content": "From the gallery, Vance asked for abort criteria.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "e75e2bbb-bc6a-425f-988e-be7c4c8f03f7"
+    },
+    "sha256": "5a48401fd996a098451abdab74b1f4886e1b5e86fe914f6875ff502c3c53d4cb",
+    "lineage": [
+      {
+        "id": "592ee391-0a1d-4e85-a65f-aa3630524a05",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "e75e2bbb-bc6a-425f-988e-be7c4c8f03f7",
+        "parent_version_id": "32d01344-3faa-535d-8571-a9b75d166783"
+      }
+    ],
+    "version": {
+      "id": "e75e2bbb-bc6a-425f-988e-be7c4c8f03f7",
+      "body_hash": "df8486d28887677ce814688a2208558a",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 8,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "From the gallery, Vance asked for abort criteria.",
+      "base_version_id": "32d01344-3faa-535d-8571-a9b75d166783",
+      "paragraph_unit_id": "1a7f21b3-98ec-5c18-9668-bb73f6868fe7"
+    },
+    "position": 50,
+    "actual_tokens": 8
+  },
+  {
+    "map": {
+      "unit_id": "569ab59d-6ce9-53ca-9e37-bf92dbf00445",
+      "position": 51,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d"
+    },
+    "bytes": 259,
+    "is_new": true,
+    "reader": {
+      "id": "569ab59d-6ce9-53ca-9e37-bf92dbf00445",
+      "content": "\"Uncommanded vertical displacement above three millimeters,\" Sarah said. \"Load rate has its own threshold. Unexpected tension above five hundred newtons in either chain. Margin outside the permitted profile. The qualified conductor protections remain active.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "08b964c9-b283-4a8b-898a-14b6dbe81a1d"
+    },
+    "sha256": "9172100a26c6cdd109b6cc1d22d0b86da7f7cd9931f0b6c6d5e30cb197130ded",
+    "lineage": [
+      {
+        "id": "49b1ec25-db6c-4cf7-b962-1a8306b3585f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d",
+        "parent_version_id": "49b52153-2f25-54e5-bef4-06f07938d51f"
+      },
+      {
+        "id": "68542e0b-ba1f-473c-9bdc-3bce13d332a8",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d",
+        "parent_version_id": "d9fd4e2e-b8ea-539e-b93a-703595dc3c0c"
+      },
+      {
+        "id": "2f9999b5-d6f2-4e3f-833f-b06bef476fca",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d",
+        "parent_version_id": "e73d388b-09bd-54a9-a324-316b80db6c6a"
+      },
+      {
+        "id": "5efa9ad0-40e2-4c97-b47e-cee9720b146f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d",
+        "parent_version_id": "1002ac8f-b5e9-58b4-b2fc-8db1e0761fee"
+      },
+      {
+        "id": "fc99b607-b507-4340-adae-70030e3160e2",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d",
+        "parent_version_id": "2ccd85bd-557c-5eb7-87ee-5d8fb79dfb0b"
+      },
+      {
+        "id": "b388fdd7-f293-4a42-b953-2d76859ac933",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d",
+        "parent_version_id": "19d88134-d7cc-5659-9f0c-7513cca05bae"
+      },
+      {
+        "id": "ca7b9e1d-c113-490f-b0f2-46a7ec0b1a66",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d",
+        "parent_version_id": "e3ea9a42-2d42-512b-b7d4-93017c8a62a5"
+      },
+      {
+        "id": "010e16c8-ae0f-490e-a36d-c93364f4df7c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d",
+        "parent_version_id": "89511e1b-f372-5fd4-a863-d5956320b4af"
+      }
+    ],
+    "version": {
+      "id": "08b964c9-b283-4a8b-898a-14b6dbe81a1d",
+      "body_hash": "017e75eb3b7566dcd9004beb037ae5da",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 34,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "\"Uncommanded vertical displacement above three millimeters,\" Sarah said. \"Load rate has its own threshold. Unexpected tension above five hundred newtons in either chain. Margin outside the permitted profile. The qualified conductor protections remain active.\"",
+      "base_version_id": "49b52153-2f25-54e5-bef4-06f07938d51f",
+      "paragraph_unit_id": "569ab59d-6ce9-53ca-9e37-bf92dbf00445"
+    },
+    "position": 51,
+    "actual_tokens": 34
+  },
+  {
+    "map": {
+      "unit_id": "4d8e03c0-ef43-5f42-9130-f7cd686ec0b7",
+      "position": 52,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "be19d26c-81e2-5fcc-a410-9817008dbe92"
+    },
+    "bytes": 17,
+    "is_new": false,
+    "reader": {
+      "id": "4d8e03c0-ef43-5f42-9130-f7cd686ec0b7",
+      "content": "\"Human override?\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "be19d26c-81e2-5fcc-a410-9817008dbe92"
+    },
+    "sha256": "0bb7c7a417cedddf413631115b2a399dfe591268bce2247b9816a0541e77db86",
+    "lineage": [],
+    "version": {
+      "id": "be19d26c-81e2-5fcc-a410-9817008dbe92",
+      "body_hash": "9f7a4b1ef68ce4de4899d93c25740fda",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Human override?\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "4d8e03c0-ef43-5f42-9130-f7cd686ec0b7"
+    },
+    "position": 52,
+    "actual_tokens": 2
+  },
+  {
+    "map": {
+      "unit_id": "a7aba774-b6da-5bff-a524-2cea976beac0",
+      "position": 53,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "88c06b1c-64b0-50f9-b190-142a1c5030cf"
+    },
+    "bytes": 35,
+    "is_new": false,
+    "reader": {
+      "id": "a7aba774-b6da-5bff-a524-2cea976beac0",
+      "content": "\"Abort only. No continue override.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "88c06b1c-64b0-50f9-b190-142a1c5030cf"
+    },
+    "sha256": "a0bba0b1053de17a3d8b9785f72c88a52526fa0bc9096705f50085222b26d663",
+    "lineage": [],
+    "version": {
+      "id": "88c06b1c-64b0-50f9-b190-142a1c5030cf",
+      "body_hash": "798dc2a951d8c0b6ff1ef29f70a613d3",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Abort only. No continue override.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "a7aba774-b6da-5bff-a524-2cea976beac0"
+    },
+    "position": 53,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "17d17da3-7504-5f3f-b38f-67bb6743a367",
+      "position": 54,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f4df1067-a30f-46d6-83d4-aff868d2b9f9"
+    },
+    "bytes": 245,
+    "is_new": true,
+    "reader": {
+      "id": "17d17da3-7504-5f3f-b38f-67bb6743a367",
+      "content": "She checked the loaded-article conditions, not merely Mark II's earlier status. Ian left both requested and executed states on his screen. A protected, altered execution would not become the requested one because the load trace looked promising.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "f4df1067-a30f-46d6-83d4-aff868d2b9f9"
+    },
+    "sha256": "7cf420ea3648288fd3b787a5f8c181727e812555cf90087e15f14ab6a17a1543",
+    "lineage": [
+      {
+        "id": "7bd96f19-070e-4fe5-b776-11c5114c76d2",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "f4df1067-a30f-46d6-83d4-aff868d2b9f9",
+        "parent_version_id": "1f7ce03e-9f6b-52d4-9f1d-f10d1cb75373"
+      },
+      {
+        "id": "a7a6209e-6c7e-470b-8385-fb67576aebb1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "f4df1067-a30f-46d6-83d4-aff868d2b9f9",
+        "parent_version_id": "1ad9a54c-1d6c-51f2-bb01-996a1d27edff"
+      }
+    ],
+    "version": {
+      "id": "f4df1067-a30f-46d6-83d4-aff868d2b9f9",
+      "body_hash": "2c5cd331034237762bbea81ea6424b09",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 37,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "She checked the loaded-article conditions, not merely Mark II's earlier status. Ian left both requested and executed states on his screen. A protected, altered execution would not become the requested one because the load trace looked promising.",
+      "base_version_id": "1f7ce03e-9f6b-52d4-9f1d-f10d1cb75373",
+      "paragraph_unit_id": "17d17da3-7504-5f3f-b38f-67bb6743a367"
+    },
+    "position": 54,
+    "actual_tokens": 37
+  },
+  {
+    "map": {
+      "unit_id": "8023c7ce-d49a-580d-ab08-2aa51bf461d1",
+      "position": 55,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c53ab89a-dca5-5947-b14b-92beb6fa54f2"
+    },
+    "bytes": 39,
+    "is_new": false,
+    "reader": {
+      "id": "8023c7ce-d49a-580d-ab08-2aa51bf461d1",
+      "content": "\"Test Forty-Two. Baseline acquisition.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "c53ab89a-dca5-5947-b14b-92beb6fa54f2"
+    },
+    "sha256": "d65fa16ffc1239a171b5fa17986efa8eefc3494612d59e065af5bee8deae64ee",
+    "lineage": [],
+    "version": {
+      "id": "c53ab89a-dca5-5947-b14b-92beb6fa54f2",
+      "body_hash": "c69dfb49682fa1c6997076ef2e21f885",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 4,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Test Forty-Two. Baseline acquisition.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "8023c7ce-d49a-580d-ab08-2aa51bf461d1"
+    },
+    "position": 55,
+    "actual_tokens": 4
+  },
+  {
+    "map": {
+      "unit_id": "81a2b361-fedd-5884-a17c-89da36797e85",
+      "position": 56,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e"
+    },
+    "bytes": 251,
+    "is_new": true,
+    "reader": {
+      "id": "81a2b361-fedd-5884-a17c-89da36797e85",
+      "content": "For sixty seconds the cylinder hung. One laser drifted twelve micrometers; the thermal correction and uncorrected trace were retained. Background field varied by less than a microtesla. Distant equipment moved the floor within its characterized range.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "d710db96-a792-4d02-bd59-5afbd1cbb48e"
+    },
+    "sha256": "879cd3171d779927a622c546e13c625e5cbd92d95990bb8d6a4842ab41da812d",
+    "lineage": [
+      {
+        "id": "7ee01ae1-1ece-42c6-a18a-327956e439d6",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+        "parent_version_id": "e602757f-215b-582e-a7fa-ef1fffd0ceb2"
+      },
+      {
+        "id": "6b5334b9-9b89-4883-8b60-79cbaba6d16c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+        "parent_version_id": "d0abac08-7862-5660-8a43-0a800aca11fc"
+      },
+      {
+        "id": "b53f359f-b09e-4537-b29d-806650ebce40",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+        "parent_version_id": "cd74dca4-885d-5466-9dd5-f00ac73da2ec"
+      },
+      {
+        "id": "ea7d666c-9d34-412f-ac9d-0831f195fb42",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+        "parent_version_id": "84d20c92-35ec-553c-a5b8-dbf5cc931451"
+      },
+      {
+        "id": "5a5c1026-e755-46c2-a864-aa388709ab0b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+        "parent_version_id": "15058921-80fe-50e0-bbf8-5f485f900750"
+      },
+      {
+        "id": "c106bb54-6457-4ead-abc2-e9fcec2c1c4f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+        "parent_version_id": "b9ceca1c-b0c0-500c-b35a-034ed6e8664d"
+      },
+      {
+        "id": "5a8fc9e5-5f76-4564-ae0a-d6326709d7fb",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+        "parent_version_id": "8f2fea57-0c3d-5a65-8434-55ea47d84d62"
+      },
+      {
+        "id": "1b162ae4-e362-4622-805c-a5a844204d80",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+        "parent_version_id": "b2606dbb-7ba6-5c3c-9c0d-487343195611"
+      },
+      {
+        "id": "23952c7e-7283-440a-83a0-da0ad3c6f117",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+        "parent_version_id": "59749a0d-6408-5ecd-9653-f3add3e435d7"
+      }
+    ],
+    "version": {
+      "id": "d710db96-a792-4d02-bd59-5afbd1cbb48e",
+      "body_hash": "a5cbb6d164edcc9b61977852034b0f59",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 36,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "For sixty seconds the cylinder hung. One laser drifted twelve micrometers; the thermal correction and uncorrected trace were retained. Background field varied by less than a microtesla. Distant equipment moved the floor within its characterized range.",
+      "base_version_id": "e602757f-215b-582e-a7fa-ef1fffd0ceb2",
+      "paragraph_unit_id": "81a2b361-fedd-5884-a17c-89da36797e85"
+    },
+    "position": 56,
+    "actual_tokens": 36
+  },
+  {
+    "map": {
+      "unit_id": "a3605343-ad3c-556c-9099-a5bfae3a82cb",
+      "position": 57,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "34ef5c71-6ccc-4b69-9ffe-9883b89ae710"
+    },
+    "bytes": 146,
+    "is_new": true,
+    "reader": {
+      "id": "a3605343-ad3c-556c-9099-a5bfae3a82cb",
+      "content": "The main bias rose over minutes. The CICC winding was not a microsecond actuator. The support display passed 19.602 and 19.599 kN before reaching:",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "34ef5c71-6ccc-4b69-9ffe-9883b89ae710"
+    },
+    "sha256": "3cfa3f74711ed4efe0f471e26bd61753fe56126134d1b9d7968046a21f34578e",
+    "lineage": [
+      {
+        "id": "ddfe3e0e-3730-463e-9b22-816526467526",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "34ef5c71-6ccc-4b69-9ffe-9883b89ae710",
+        "parent_version_id": "6c5ae1a2-dfbc-5e75-b8e8-115d208a8487"
+      },
+      {
+        "id": "e05221be-6e1d-4001-88d2-f9495caacd8b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "34ef5c71-6ccc-4b69-9ffe-9883b89ae710",
+        "parent_version_id": "29faa6cb-9ba4-5022-b922-9ab898ceee70"
+      },
+      {
+        "id": "53cf0892-d2ef-43b2-b38b-a1399030fbb8",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "34ef5c71-6ccc-4b69-9ffe-9883b89ae710",
+        "parent_version_id": "c6ad006e-21c6-5b0a-8792-5b004c12cf76"
+      },
+      {
+        "id": "5c7aa692-cc0a-41c6-99ab-f0933a934373",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "34ef5c71-6ccc-4b69-9ffe-9883b89ae710",
+        "parent_version_id": "6b18e500-dc71-5a0a-a781-0227c4af2cd4"
+      }
+    ],
+    "version": {
+      "id": "34ef5c71-6ccc-4b69-9ffe-9883b89ae710",
+      "body_hash": "9cc0ff9524b69bae03a3f5809df39e17",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 24,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "The main bias rose over minutes. The CICC winding was not a microsecond actuator. The support display passed 19.602 and 19.599 kN before reaching:",
+      "base_version_id": "6c5ae1a2-dfbc-5e75-b8e8-115d208a8487",
+      "paragraph_unit_id": "a3605343-ad3c-556c-9099-a5bfae3a82cb"
+    },
+    "position": 57,
+    "actual_tokens": 24
+  },
+  {
+    "map": {
+      "unit_id": "cd2b0c3a-48bc-5648-b431-a8c06009f62d",
+      "position": 58,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5ad5c363-9bcf-5cf7-8111-f87327230761"
+    },
+    "bytes": 9,
+    "is_new": false,
+    "reader": {
+      "id": "cd2b0c3a-48bc-5648-b431-a8c06009f62d",
+      "content": "19.597 kN",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "5ad5c363-9bcf-5cf7-8111-f87327230761"
+    },
+    "sha256": "2f9ee104e4225b1f3da5eebe8e47e5b4ef0188d6232c27b13ad8a164cd7d22dc",
+    "lineage": [],
+    "version": {
+      "id": "5ad5c363-9bcf-5cf7-8111-f87327230761",
+      "body_hash": "e0d8f030f94c23e6f2289d9faea2173c",
+      "created_at": "2026-09-03T01:57:07.747938+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "19.597 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "cd2b0c3a-48bc-5648-b431-a8c06009f62d"
+    },
+    "position": 58,
+    "actual_tokens": 2
+  },
+  {
+    "map": {
+      "unit_id": "69cf49e1-b122-56ce-8778-fe85349e3071",
+      "position": 59,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "fad34101-44dc-4e44-a258-6111684baccf"
+    },
+    "bytes": 78,
+    "is_new": true,
+    "reader": {
+      "id": "69cf49e1-b122-56ce-8778-fe85349e3071",
+      "content": "Nine newtons below the no-bias baseline. The conventional estimate covered it.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "fad34101-44dc-4e44-a258-6111684baccf"
+    },
+    "sha256": "06bc97d233004a345a07198d40cd1f3a3e62acaedea7338bd466374e04831f4e",
+    "lineage": [
+      {
+        "id": "9d863bad-cff6-45d4-969c-540bcce28f31",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "fad34101-44dc-4e44-a258-6111684baccf",
+        "parent_version_id": "151b6253-003b-5518-80d2-389599f7b0b2"
+      }
+    ],
+    "version": {
+      "id": "fad34101-44dc-4e44-a258-6111684baccf",
+      "body_hash": "0ae409aa856a51de40e5b9ea08701204",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 11,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "Nine newtons below the no-bias baseline. The conventional estimate covered it.",
+      "base_version_id": "151b6253-003b-5518-80d2-389599f7b0b2",
+      "paragraph_unit_id": "69cf49e1-b122-56ce-8778-fe85349e3071"
+    },
+    "position": 59,
+    "actual_tokens": 11
+  },
+  {
+    "map": {
+      "unit_id": "1059b305-c87b-560e-9c81-9fec7fc0c387",
+      "position": 60,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373"
+    },
+    "bytes": 179,
+    "is_new": true,
+    "reader": {
+      "id": "1059b305-c87b-560e-9c81-9fec7fc0c387",
+      "content": "At ten percent of the scheduled auxiliary-control range, the fiber monitor registered a small phase response. Support read 19.594 kN: three newtons lower, against a predicted 2.6.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "b5150fe2-25a8-4fc0-93d9-07e46c45f373"
+    },
+    "sha256": "f605c829b45eb07385dacc3d5ca41db8150eee0af6803be75256c44e89402787",
+    "lineage": [
+      {
+        "id": "3b4b232d-e541-458b-a232-34c246a02eac",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "49d036ae-0a5b-5c90-a538-a050bfecdb3c"
+      },
+      {
+        "id": "738364de-1b89-40f4-952c-9ad7aa263787",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "24b83d6e-8d92-54bc-82e0-b31cfa065493"
+      },
+      {
+        "id": "9a7583fd-1925-46e1-942f-2cacfa2d81bc",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "72a8371f-681c-5974-b1b2-6e31cb79916a"
+      },
+      {
+        "id": "59f8a3f3-f9ed-433e-92b3-a00848761cb7",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "38fb7359-7329-5f98-80dc-ad8b50d8093d"
+      },
+      {
+        "id": "bc8c1779-d9a0-4b92-8c63-f4679791743d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "d4c9b40f-241d-5a28-9f0b-b4c33082c502"
+      },
+      {
+        "id": "fe0e689b-42f3-4f46-9772-47617bd5a358",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "13b3062d-205b-5eb6-b001-1b4a306b9aac"
+      },
+      {
+        "id": "9209a412-42b5-49be-91e4-7aa3c2043de3",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "ef365ef1-107e-5bb2-b3b3-8daea280a294"
+      },
+      {
+        "id": "b1df5481-f57e-44c3-be52-3e9c07d9e1a8",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "0fee6397-948f-5913-95d4-94ac4d2a4221"
+      },
+      {
+        "id": "5825b9b8-d880-4467-8a8e-12ecbb42320b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "cc2bfbd0-c229-59f0-95cc-d31b4cec247a"
+      },
+      {
+        "id": "b489705e-b28e-4445-88b2-3ba5bcec4c7d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 10,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "00ee098f-8fa4-5349-9d3d-cde311e06833"
+      },
+      {
+        "id": "5f2c2d90-e702-4ad0-9655-79403c550cbe",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 11,
+        "relation_type": "merged_from",
+        "child_version_id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+        "parent_version_id": "add3b1a2-fb90-5293-98e9-a711303c6155"
+      }
+    ],
+    "version": {
+      "id": "b5150fe2-25a8-4fc0-93d9-07e46c45f373",
+      "body_hash": "c2fd301e04584984b3ad18ea3644ba9a",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 27,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "At ten percent of the scheduled auxiliary-control range, the fiber monitor registered a small phase response. Support read 19.594 kN: three newtons lower, against a predicted 2.6.",
+      "base_version_id": "49d036ae-0a5b-5c90-a538-a050bfecdb3c",
+      "paragraph_unit_id": "1059b305-c87b-560e-9c81-9fec7fc0c387"
+    },
+    "position": 60,
+    "actual_tokens": 27
+  }
+]

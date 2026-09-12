@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "queried_at": "2026-09-12T16:24:56.673096+00:00",
+  "preexisting_lineages_count": 11181,
+  "preexisting_lineages_hash": "65c018741f37588b387457722df127cb",
+  "other_documents_hash": "39cf91b8bd2cccc8c81a060c780a40e1",
+  "other_snapshots_hash": "3762ddfe828c5fecfc0b77ecb23291b0",
+  "matrices_hash": "d0e07891a5c201ccfd7f70c9414f1fb5",
+  "default_reader_target_md5": "ba751d09e278fc87f0205de568b6373e",
+  "default_reader_target_title": "[Scene 3: Test Forty-Two]",
+  "new_versions_outside_target_units": 0,
+  "new_lineage_parents_outside_target": 0,
+  "new_content_units": 0
+}

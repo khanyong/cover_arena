@@ -1,0 +1,329 @@
+【영문 Scene 최종 승인본 / 승인·반영 지시·본문 통합 전달 파일】
+
+문안 버전: PRO-CH3-SC2-RESTART-D1
+작성일: 2026-09-06 KST
+문안 확정일: 2026-09-06 KST
+승인 근거: 이 대화에서 사용자가 “최종승인안으로 다시 txt를 제공해줘”라고 명시적으로 요청함.
+현재 상태: APPROVED — FINAL
+현재 효력: 아래 영문 본문은 사용자 최종 승인본이며, 지정 Scene의 작업본 저장 및 기존 Reader 원격 DB 반영 지시를 포함한다. 별도 배포·main 병합·접근 권한 변경은 포함하지 않는다.
+실행 상태: 이 전달 파일을 작성하는 과정에서는 사이트·운영 DB를 조회하거나 변경하지 않았다. 저장·반영 완료를 의미하지 않는다.
+
+1. 대상과 적용 범위
+작품: The Resonance of Space: Architects of Spacetime — English
+구간: PROLOGUE: THE NODE
+Chapter: Chapter 3 — The Interpretive Monopoly
+Scene: Scene 2 — Exile and the Geometric Boundary
+대상 Scene 영구 ID: a91813d6-bc60-56b8-86d7-114fee4c761e
+위 Scene ID는 이전 대화의 인계값이다. 이번에 운영 DB를 독립 조회한 값은 아니다.
+작업 Snapshot: B1_v1.1_STRUCT_DRAFT / 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+Reader 문서: quantum-vibration-novel-en-act-2
+Reader Scene ID와 JSON 위치: 기술 담당자가 제목·계층·현재 원문을 함께 대조하여 확정한다. 배열 인덱스를 추정하여 적용하지 않는다.
+적용 범위: 아래 본문의 첫 문장부터 마지막 문장까지 해당 Scene 전체.
+첫 문장: The formal suspension arrived forty-eight hours later.
+마지막 문장: The cartridge could not tell him whether anything had propagated beyond the stabilized interaction region.
+직전 Scene: Chapter 3, Scene 1 — The Official Record (변경 금지)
+후속 구간: ACT 0: THE BROKEN VARIABLE / Chapter 1: The Architectural Flaw / Scene 1: The Silver Compass (변경 금지)
+
+2. 확정 승인 및 반영 지시 — 효력 있음
+PRO-CH3-SC2-RESTART-D1의 아래 영문 본문을 최종 승인본으로 확정한다.
+- 문안 확정: APPROVED.
+- B1_v1.1_STRUCT_DRAFT 작업본 저장: APPROVED — 이 Scene에 한정.
+- 기존 Reader 원격 DB 반영: APPROVED — 이 Scene에 한정.
+- 별도 배포·main 병합·접근 권한 변경: NOT AUTHORIZED.
+이 파일에 승인 문구, 대상 위치, 저장 규칙, 검증 기준, 영문 본문 전체가 포함되어 있다. 별도 본문 파일을 요구하지 않는다.
+이 문안 버전과 아래 본문 SHA-256으로 승인 대상을 식별한다. 이전 파일명의 검토안 표시나 별도 승인서 부재를 이유로 동일한 문안·반영 승인을 반복 요청하지 않는다.
+반영 전 원문 불일치나 대상 식별 충돌이 있으면 아래 사전 대조 규칙에 따라 해당 반영을 중단하고 보고한다.
+본문은 직전 검토 파일의 원고 구간과 바이트 단위로 동일하다. 이번 최종 승인 파일에서 바뀐 것은 원고 밖의 승인 상태와 반영 지시뿐이다.
+
+3. 편집 원천과 사전 대조 기준
+원천 파일: [EN] The Resonance of Space_ Architects of Spacetime_PROLOGUE_ THE NODE-4.txt
+원문 범위: 위 Scene 제목 다음부터 프롤로그 마지막 영문 문장까지.
+원문 첫 문장: The formal suspension arrived forty-eight hours later.
+원문 마지막 문장: And no instrument in the NGC had been configured to ask whether anything had propagated beyond the stabilized interaction region.
+첨부 TXT 말미의 독립 블록 '(새로운 단락 내용을 입력하세요)'는 원고가 아닌 입력 안내문으로 분류했다. 이번 새 본문에는 포함하지 않는다. 이 한 블록 외의 한글·공백·문장부호를 자동 제거하는 일반 규칙으로 확대하지 않는다.
+아래 원문 해시는 첨부 TXT에서 제목을 제외하고 블록 사이 LF LF, 끝 LF 1개로 재구성한 값이다. 원격 DB의 현재 상태를 조회한 증적이 아니다.
+- 입력 안내문 제외 서사 원문: 1,998단어 / 292블록 / 수식 1개 / 13,309 bytes
+- 서사 원문 SHA-256: 9a419b63ae7ddb1bf076a4896c7dea895f0c629b3f5110bde898b4668749414c
+- 입력 안내문 포함 추출 구간: 2,002단어 / 293블록 / 13,355 bytes
+- 입력 안내문 포함 SHA-256: 65517f546a4e21187c45997b2a125a8fede1cf57b5a0debfdf62e22ab9773613
+현재 저장본과 비교할 때 입력 안내문 유무는 별도 보고하고, 그 밖의 차이가 있으면 임의로 맞추지 말고 해당 Scene 반영을 중단한다.
+
+4. 새 본문 검증 기준
+본문 인코딩: UTF-8 / BOM 없음 / LF
+블록 구분: LF LF 1회
+본문 끝: LF 1개
+전체 콘텐츠 블록: 126
+산문·대화·상태 표시 블록: 125
+독립 수식: 1개 / 본문 94번째 블록
+단어 수: 1,519 — 공백 구분, 수식 내용 포함, 독립 토큰 $$ 제외
+본문 크기: 9,999 bytes
+본문 SHA-256: 736bde54debb1d88844e8b43282d361d6fced3b8baed582b40e631e547dec72b
+문자형 문단 구분자 \n\n: 0개
+수식은 원천 Scene의 수식과 정확히 동일하다.
+
+5. 기술 담당자 적용 규칙
+- 독립된 줄의 BEGIN MANUSCRIPT 다음 줄부터 END MANUSCRIPT 직전까지를 본문으로 추출한다. 마커와 이 지시문은 원고에 저장하지 않는다.
+- 문장·철자·따옴표·문장부호·LaTeX·문단 경계·대문자 상태 표시를 교정하지 않는다. 서술 또는 수식의 대체안을 만들지 않는다.
+- 적용 전 대상과 현행 원문을 재대조한다. 이미 새 본문과 동일하면 중복 Version·중복 적용을 만들지 않고 그 상태만 보고한다.
+- 반영 전 작업 상태와 기존 Reader Scene을 보존한다. 잠긴 기준본, 기존 Version·계보, 다른 Scene을 덮어쓰지 않는다.
+- 동일한 블록의 Version은 재사용하며, 실제 변경에 필요한 새 Version과 계보만 만든다. 새 블록 수를 신규 Version 생성 수로 간주하지 않는다.
+- 병합·제외·순서 이동이 필요한 경우 적용 계획에 기록하되, 승인 본문을 기존 데이터 구조에 맞추어 다시 분할·병합하거나 문장을 바꾸지 않는다.
+- Chapter·Scene 제목과 에피그래프는 유지한다. 앞선 승인 Scene, 다른 Act, 부록은 변경하지 않는다.
+- 커밋 후 작업본·Reader에서 포함 블록을 실제 순서대로 다시 읽어 LF LF로 연결하고 끝 LF 1개를 붙인다. 비교 전 내용 정규화 없이 위 본문 SHA-256 및 바이트 동일성을 검증한다.
+- 화면의 첫 문장·수식·마지막 문장·다음 구간 경계를 별도 확인한다. 화면 표시 확인으로 원문 바이트 검증을 대신하지 않는다.
+- 작업본 저장, 기존 Reader 원격 반영, 로그인 화면, 외부 공개 표시 결과를 구분해 보고한다. 별도 배포를 하지 않았다는 이유로 독자에게 비공개라고 추정하지 않는다.
+- 보안·Gateway·Migration·다른 원고 변경은 이 문안의 승인 범위에 포함하지 않는다.
+
+BEGIN MANUSCRIPT
+The formal suspension arrived forty-eight hours later.
+
+Ian Yoo read it on a secure institutional terminal in a windowless conference room three levels above the NGC control floor.
+
+Twelve pages. His experimental access was revoked pending the safety review. His control-network credentials were disabled, his entry to restricted infrastructure suspended indefinitely. He could contact the incident-review panel only at scheduled interviews.
+
+The notice accused him of neither sabotage nor causing the failure. It did not call the emergency activation unauthorized. Sterling had authorized that.
+
+It cited undeclared control software, unauthorized retention of an executable solver in a protected sandbox, and participation in an intervention whose operating envelope had never passed institutional validation.
+
+Ian read the notice again. The emergency permission had not given the sandbox retroactive approval. The notice gave him no date on which he could return.
+
+Across the table, Sarah Hayes held a paper cup of cold coffee between both hands. She had spent two days in engineering review rooms, reconstructing the failure for committees that wanted certainty where the machine had provided none.
+
+"You knew this was coming."
+
+"I knew they would remove me."
+
+"That's not what I said. You knew I had kept the executable build after Sterling refused deployment."
+
+"Yes."
+
+"Keeping the build was my decision. You knew it violated protocol."
+
+"Yes. Without it, we would have lost the last local control option."
+
+"That doesn't make the earlier decision authorized."
+
+"No."
+
+He left the notice open. He could acknowledge the violation without accepting that the decision had been wrong.
+
+"The board will ask whether you planned for central control to fail," Sarah said.
+
+"I planned for any architecture with a single supervisory frame to fail eventually."
+
+"You didn't predict these signal-path failures."
+
+"No. I built local autonomy because control should remain where the measurement is made."
+
+Sarah gave a tired laugh.
+
+"That sounds less like engineering and more like government."
+
+A notification appeared on the wall display.
+
+ACCESS STATUS UPDATED
+
+YOO, IAN — RESTRICTED
+
+NGC EXPERIMENTAL AUTHORITY: REVOKED
+
+His name disappeared from the active roster. Sarah watched the change propagate.
+
+"This is temporary."
+
+"You don't believe that."
+
+"No."
+
+She set down the cup.
+
+"Independent reproduction could bring you back. Without it, no one should pretend we understand what happened."
+
+"How do we reproduce it if the people who can test the model cannot reach the data?"
+
+Sarah did not answer immediately.
+
+"The local counter-field worked," Ian said. "The residual survived. They are restricting the people who predicted the failure."
+
+"Your model predicted one part. Not the network collapse, the quench, or the finite residual."
+
+"It predicted the singular structure."
+
+"Then stop talking as if they buried a completed theory."
+
+"They buried the only question that matters."
+
+"No. Sterling buried access."
+
+Sarah pointed at the notice.
+
+"Do not make the same mistake in reverse. You are treating uncertainty as corruption because he controls the evidence."
+
+Ian's hand moved toward his coat pocket. He stopped before touching the compass. Sarah noticed. Neither mentioned it.
+
+A second notification appeared.
+
+ENGINEERING MATERIAL RETURN — REQUIRED
+
+SECTOR 4A LOCAL EXECUTION CARTRIDGE
+
+"The safety copy," Sarah said.
+
+"Where is it?"
+
+"Still in engineering custody."
+
+"For how long?"
+
+"The copies remain under my chain until hardware reconstruction is complete. This says they want it returned."
+
+She glanced at the clock.
+
+"Maybe a day. Maybe less."
+
+Ian looked from the notice to her equipment case.
+
+"I am not giving you the NGC archive," she said. "No full event record. No calorimetry, global detector reconstruction, or central timing reference."
+
+"I know."
+
+"It cannot prove your theory. What do you want it for?"
+
+"To preserve what the local machine actually experienced."
+
+Sarah looked toward the opaque glass. Beyond the conference room, committees convened and press officers drafted statements. Crews drained damaged sectors. Forensic engineers photographed burned insulation and displaced supports.
+
+The collider was silent. The institution was not. The machine had become evidence, and the evidence was passing into the review process.
+
+She reached into the case beneath her chair and placed the diagnostic cartridge on the table.
+
+SECTOR 4A — LOCAL EXECUTION / ENGINEERING
+
+The label was in her handwriting. Both copies had been logged. She kept her hand on the case.
+
+"This is not an exoneration. It is not proof of causation."
+
+Ian waited.
+
+"And if you publish from this as though it were a complete independent dataset, I will contradict you publicly."
+
+"You should."
+
+She released the cartridge.
+
+Ian put it inside his coat. A few gigabytes of local machine memory barely changed the shape of the pocket. It was not a full experiment. It was the record Sarah could still put in his hands.
+
+"Where will you go?" Sarah asked.
+
+"Somewhere I can work without asking permission to calculate."
+
+"That's not a place."
+
+"It will be."
+
+Three weeks later, winter rain crossed western Scotland almost horizontally. Through the train window, Paisley was wet stone, gray roofs, and sodium streetlights beneath a low Atlantic sky.
+
+Ian stepped onto the platform with a suitcase, a canvas equipment bag, and the Sector Four cartridge.
+
+He had refused two university affiliations. One offered an honorary position without experimental infrastructure. The other offered laboratory space, provided all work on the NGC event passed prior legal review.
+
+Ian accepted neither.
+
+At Coats Observatory, the public entrance was shuttered. The nineteenth-century building had reopened after restoration, then lost its municipal funding, maintenance contracts, and educational program. The main telescope remained intact beneath the dome. The auxiliary rooms smelled of dust, cold masonry, oxidized steel, and old electrical insulation.
+
+Ian did not need the telescope.
+
+He needed the walls.
+
+The former instrument workshop became his laboratory. He cleared the display cabinets, installed two second-hand GPU racks and custom FPGA boards, and ran shielded fiber between the benches. A compact cryogenic test stand occupied the far wall. A filtered air-to-air heat exchanger vented the compute cluster through an old maintenance opening, keeping the electronics isolated from the damp outside air.
+
+There was no external network connection. No cloud authentication, institutional license server, or remote patch authority. He was removing administrative dependencies, not shielding a passive cartridge from remote interrogation.
+
+The observatory had a network footprint of zero.
+
+It did not have an economic footprint of zero.
+
+Electricity came from the municipal grid. Parts arrived by commercial freight. Helium cylinders came through Glasgow. He could disconnect the computers. He still needed the deliveries.
+
+At the center workbench, Ian placed the cartridge in an enclosure that suppressed local electromagnetic interference and connected it to an isolated reader.
+
+ACTUATOR COMMAND STREAM
+
+LOCAL PHASE METROLOGY
+
+PROTECTION TELEMETRY
+
+FINAL LOCAL RING BUFFER
+
+No particle-event archive. No full detector record. Nothing that established what had happened beyond Sector Four.
+
+He opened the final phase trace and replayed the recorded interval. The residual appeared again. Small. Finite. Persistent.
+
+Ian reconstructed the last connected local field state and compared it with his solver. The fitted leading terms still matched.
+
+$$ Q_s(r) + C_s(r) = (q_0 + c_0) + \mathcal{O}(r^2) $$
+
+In the matched model, the divergent terms canceled. The finite term remained. The measured trace still carried an offset his closure condition did not explain.
+
+He changed the numerical regularization.
+
+The residual persisted.
+
+He changed the interpolation window. It persisted again. With one metrology channel removed, the same structure remained.
+
+None of those changes gave him another experiment.
+
+Ian leaned back. For months he had believed that sufficiently exact mathematics would make ambiguity collapse. Here was a result that survived changes to the calculation without yielding its cause.
+
+The NGC had selected a control law.
+
+It had not selected an ontology.
+
+Rain struck the windows. Above him, the dome creaked under the wind. He opened a notebook and wrote:
+
+OBSERVATION
+
+Growth in the local optical and timing residuals stopped after counter-field activation.
+
+A finite residual persisted after beam extraction.
+
+He paused before the next line.
+
+CAUSE UNKNOWN.
+
+The pen stayed in his hand. He hated the sentence. He left it there.
+
+Below a horizontal line, he listed hypotheses.
+
+Instrumental hysteresis.
+
+Unmodeled local stress relaxation.
+
+Residual electromagnetic coupling.
+
+Failure of the MSV closure condition.
+
+Propagation beyond the instrumented region.
+
+The last possibility held his attention. He did not circle it or write correct beside it.
+
+TEST REQUIRED.
+
+He closed the notebook.
+
+His father's silver drafting compass lay on the workbench beside it. The metal had darkened, but the knurled adjustment wheel still turned smoothly.
+
+Ian opened the legs and placed the steel point at the center of a clean sheet of graph paper. The circle closed exactly where it had begun. He looked at it for a long time.
+
+His father had told him to choose the center before the line could mean anything. Ian had spent years hearing certainty in that instruction.
+
+Perhaps the center was not truth.
+
+Perhaps it was only the point from which one chose to measure.
+
+He tightened the compass. The radius narrowed. He drew another circle, then another, each smaller than the last.
+
+Outside, the storm moved east across Scotland. On the isolated screen, the Sector Four trace replayed.
+
+The cartridge could not tell him whether anything had propagated beyond the stabilized interaction region.
+END MANUSCRIPT

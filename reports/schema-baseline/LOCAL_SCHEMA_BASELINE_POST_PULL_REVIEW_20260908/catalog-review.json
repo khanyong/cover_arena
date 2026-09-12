@@ -1,0 +1,799 @@
+{
+  "project_ref": "iklsghevdtqqkjuaympc",
+  "evidence_source": "Independent read-only catalog SELECT via Supabase MCP; business rows not queried",
+  "roles": [
+    {
+      "name": "anon",
+      "inherit": true,
+      "can_login": false,
+      "superuser": false,
+      "bypass_rls": false
+    },
+    {
+      "name": "authenticated",
+      "inherit": true,
+      "can_login": false,
+      "superuser": false,
+      "bypass_rls": false
+    },
+    {
+      "name": "authenticator",
+      "inherit": false,
+      "can_login": true,
+      "superuser": false,
+      "bypass_rls": false
+    },
+    {
+      "name": "postgres",
+      "inherit": true,
+      "can_login": true,
+      "superuser": false,
+      "bypass_rls": true
+    },
+    {
+      "name": "service_role",
+      "inherit": true,
+      "can_login": false,
+      "superuser": false,
+      "bypass_rls": true
+    },
+    {
+      "name": "supabase_admin",
+      "inherit": true,
+      "can_login": true,
+      "superuser": true,
+      "bypass_rls": true
+    }
+  ],
+  "tables": [
+    {
+      "acl": [
+        "postgres=arwdDxt/postgres",
+        "service_role=arwdDxt/postgres"
+      ],
+      "rls": true,
+      "name": "public.agent_access_tokens",
+      "owner": "postgres",
+      "policies": [],
+      "force_rls": false,
+      "column_acl": [],
+      "role_privileges": {
+        "anon": {
+          "delete": false,
+          "insert": false,
+          "select": false,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": false,
+          "any_column_update": false,
+          "any_column_references": false
+        },
+        "service_role": {
+          "delete": true,
+          "insert": true,
+          "select": true,
+          "update": true,
+          "trigger": true,
+          "truncate": true,
+          "references": true,
+          "any_column_insert": true,
+          "any_column_select": true,
+          "any_column_update": true,
+          "any_column_references": true
+        },
+        "authenticated": {
+          "delete": false,
+          "insert": false,
+          "select": false,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": false,
+          "any_column_update": false,
+          "any_column_references": false
+        }
+      },
+      "public_privileges": []
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/postgres",
+        "service_role=arwdDxt/postgres",
+        "anon=r/postgres",
+        "authenticated=r/postgres"
+      ],
+      "rls": true,
+      "name": "public.novel_documents",
+      "owner": "postgres",
+      "policies": [
+        {
+          "name": "novel_documents_public_read",
+          "check": null,
+          "roles": [
+            "anon",
+            "authenticated"
+          ],
+          "using": "true",
+          "command": "r",
+          "permissive": true
+        }
+      ],
+      "force_rls": false,
+      "column_acl": [],
+      "role_privileges": {
+        "anon": {
+          "delete": false,
+          "insert": false,
+          "select": true,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": true,
+          "any_column_update": false,
+          "any_column_references": false
+        },
+        "service_role": {
+          "delete": true,
+          "insert": true,
+          "select": true,
+          "update": true,
+          "trigger": true,
+          "truncate": true,
+          "references": true,
+          "any_column_insert": true,
+          "any_column_select": true,
+          "any_column_update": true,
+          "any_column_references": true
+        },
+        "authenticated": {
+          "delete": false,
+          "insert": false,
+          "select": true,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": true,
+          "any_column_update": false,
+          "any_column_references": false
+        }
+      },
+      "public_privileges": []
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/postgres",
+        "service_role=arwdDxt/postgres"
+      ],
+      "rls": true,
+      "name": "public.paragraph_version_lineage",
+      "owner": "postgres",
+      "policies": [],
+      "force_rls": false,
+      "column_acl": [],
+      "role_privileges": {
+        "anon": {
+          "delete": false,
+          "insert": false,
+          "select": false,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": false,
+          "any_column_update": false,
+          "any_column_references": false
+        },
+        "service_role": {
+          "delete": true,
+          "insert": true,
+          "select": true,
+          "update": true,
+          "trigger": true,
+          "truncate": true,
+          "references": true,
+          "any_column_insert": true,
+          "any_column_select": true,
+          "any_column_update": true,
+          "any_column_references": true
+        },
+        "authenticated": {
+          "delete": false,
+          "insert": false,
+          "select": false,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": false,
+          "any_column_update": false,
+          "any_column_references": false
+        }
+      },
+      "public_privileges": []
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/postgres",
+        "anon=r/postgres",
+        "authenticated=r/postgres",
+        "service_role=arwdDxt/postgres"
+      ],
+      "rls": true,
+      "name": "public.paragraph_versions",
+      "owner": "postgres",
+      "policies": [
+        {
+          "name": "paragraph_versions_owner_select",
+          "check": null,
+          "roles": [
+            "PUBLIC"
+          ],
+          "using": "(EXISTS ( SELECT 1\n   FROM content_units cu\n  WHERE ((cu.id = paragraph_versions.paragraph_unit_id) AND fn_is_project_owner(cu.project_id))))",
+          "command": "r",
+          "permissive": true
+        }
+      ],
+      "force_rls": false,
+      "column_acl": [],
+      "role_privileges": {
+        "anon": {
+          "delete": false,
+          "insert": false,
+          "select": true,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": true,
+          "any_column_update": false,
+          "any_column_references": false
+        },
+        "service_role": {
+          "delete": true,
+          "insert": true,
+          "select": true,
+          "update": true,
+          "trigger": true,
+          "truncate": true,
+          "references": true,
+          "any_column_insert": true,
+          "any_column_select": true,
+          "any_column_update": true,
+          "any_column_references": true
+        },
+        "authenticated": {
+          "delete": false,
+          "insert": false,
+          "select": true,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": true,
+          "any_column_update": false,
+          "any_column_references": false
+        }
+      },
+      "public_privileges": []
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/postgres",
+        "anon=r/postgres",
+        "authenticated=r/postgres",
+        "service_role=arwdDxt/postgres"
+      ],
+      "rls": true,
+      "name": "public.revision_content_map",
+      "owner": "postgres",
+      "policies": [
+        {
+          "name": "revision_content_map_owner_select",
+          "check": null,
+          "roles": [
+            "PUBLIC"
+          ],
+          "using": "(EXISTS ( SELECT 1\n   FROM revision_snapshots rs\n  WHERE ((rs.id = revision_content_map.snapshot_id) AND fn_is_project_owner(rs.project_id))))",
+          "command": "r",
+          "permissive": true
+        }
+      ],
+      "force_rls": false,
+      "column_acl": [],
+      "role_privileges": {
+        "anon": {
+          "delete": false,
+          "insert": false,
+          "select": true,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": true,
+          "any_column_update": false,
+          "any_column_references": false
+        },
+        "service_role": {
+          "delete": true,
+          "insert": true,
+          "select": true,
+          "update": true,
+          "trigger": true,
+          "truncate": true,
+          "references": true,
+          "any_column_insert": true,
+          "any_column_select": true,
+          "any_column_update": true,
+          "any_column_references": true
+        },
+        "authenticated": {
+          "delete": false,
+          "insert": false,
+          "select": true,
+          "update": false,
+          "trigger": false,
+          "truncate": false,
+          "references": false,
+          "any_column_insert": false,
+          "any_column_select": true,
+          "any_column_update": false,
+          "any_column_references": false
+        }
+      },
+      "public_privileges": []
+    }
+  ],
+  "history": {
+    "schema_exists": false,
+    "seed_table_exists": false,
+    "migration_table_exists": false
+  },
+  "functions": [
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "owner": "postgres",
+      "language": "plpgsql",
+      "signature": "clone_revision_snapshot(uuid,text,text,text)",
+      "source_md5": "02a056156ab2da79dad0ec515e1336e4",
+      "search_path": null,
+      "role_execute": {
+        "anon": false,
+        "service_role": true,
+        "authenticated": false
+      },
+      "public_execute": false,
+      "security_definer": true,
+      "identity_arguments": "p_source_snapshot_id uuid, p_new_code text, p_new_name text, p_description text"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "owner": "postgres",
+      "language": "plpgsql",
+      "signature": "create_paragraph_checkpoint(uuid,uuid,uuid,text,text,text)",
+      "source_md5": "09364a18c6edd88f9e1ecfe0b81c3194",
+      "search_path": null,
+      "role_execute": {
+        "anon": false,
+        "service_role": true,
+        "authenticated": false
+      },
+      "public_execute": false,
+      "security_definer": true,
+      "identity_arguments": "p_snapshot_id uuid, p_paragraph_unit_id uuid, p_expected_current_version_id uuid, p_new_body_markdown text, p_change_type text, p_change_note text"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "owner": "postgres",
+      "language": "plpgsql",
+      "signature": "fn_complete_snapshot_copy(text,text)",
+      "source_md5": "ccba59a211d069afaf3fc804fb302acc",
+      "search_path": null,
+      "role_execute": {
+        "anon": false,
+        "service_role": true,
+        "authenticated": false
+      },
+      "public_execute": false,
+      "security_definer": true,
+      "identity_arguments": "p_source_code text, p_target_code text"
+    },
+    {
+      "acl": [
+        "=X/postgres",
+        "postgres=X/postgres",
+        "anon=X/postgres",
+        "authenticated=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "owner": "postgres",
+      "language": "plpgsql",
+      "signature": "fn_is_project_owner(uuid)",
+      "source_md5": "5c037ab346bd7d21821bbc552037bf4c",
+      "search_path": null,
+      "role_execute": {
+        "anon": true,
+        "service_role": true,
+        "authenticated": true
+      },
+      "public_execute": true,
+      "security_definer": true,
+      "identity_arguments": "p_project_id uuid"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "owner": "postgres",
+      "language": "plpgsql",
+      "signature": "lock_revision_snapshot(uuid)",
+      "source_md5": "aa0b34e9c64b7bcc9a2f84006c472bfa",
+      "search_path": null,
+      "role_execute": {
+        "anon": false,
+        "service_role": true,
+        "authenticated": false
+      },
+      "public_execute": false,
+      "security_definer": true,
+      "identity_arguments": "p_snapshot_id uuid"
+    }
+  ],
+  "observed_at_utc": "2026-09-07T16:36:47.502079+00:00",
+  "postgres_version": "15.8",
+  "role_memberships": [
+    {
+      "role": "pg_monitor",
+      "member": "postgres",
+      "admin_option": true
+    },
+    {
+      "role": "pg_monitor",
+      "member": "supabase_read_only_user",
+      "admin_option": false
+    },
+    {
+      "role": "pg_read_all_settings",
+      "member": "pg_monitor",
+      "admin_option": false
+    },
+    {
+      "role": "pg_read_all_stats",
+      "member": "pg_monitor",
+      "admin_option": false
+    },
+    {
+      "role": "pg_stat_scan_tables",
+      "member": "pg_monitor",
+      "admin_option": false
+    },
+    {
+      "role": "pg_signal_backend",
+      "member": "postgres",
+      "admin_option": true
+    },
+    {
+      "role": "pg_read_all_data",
+      "member": "postgres",
+      "admin_option": true
+    },
+    {
+      "role": "pg_read_all_data",
+      "member": "supabase_read_only_user",
+      "admin_option": false
+    },
+    {
+      "role": "anon",
+      "member": "postgres",
+      "admin_option": true
+    },
+    {
+      "role": "anon",
+      "member": "authenticator",
+      "admin_option": false
+    },
+    {
+      "role": "authenticated",
+      "member": "postgres",
+      "admin_option": true
+    },
+    {
+      "role": "authenticated",
+      "member": "authenticator",
+      "admin_option": false
+    },
+    {
+      "role": "service_role",
+      "member": "postgres",
+      "admin_option": true
+    },
+    {
+      "role": "service_role",
+      "member": "authenticator",
+      "admin_option": false
+    },
+    {
+      "role": "authenticator",
+      "member": "postgres",
+      "admin_option": true
+    },
+    {
+      "role": "authenticator",
+      "member": "supabase_storage_admin",
+      "admin_option": false
+    },
+    {
+      "role": "supabase_privileged_role",
+      "member": "postgres",
+      "admin_option": false
+    }
+  ],
+  "default_privileges": [
+    {
+      "acl": [
+        "postgres=rwU/postgres",
+        "anon=rwU/postgres",
+        "authenticated=rwU/postgres",
+        "service_role=rwU/postgres"
+      ],
+      "owner": "postgres",
+      "schema": "public",
+      "object_type": "S"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "anon=X/postgres",
+        "authenticated=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "owner": "postgres",
+      "schema": "public",
+      "object_type": "f"
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/postgres",
+        "anon=arwdDxt/postgres",
+        "authenticated=arwdDxt/postgres",
+        "service_role=arwdDxt/postgres"
+      ],
+      "owner": "postgres",
+      "schema": "public",
+      "object_type": "r"
+    },
+    {
+      "acl": [
+        "postgres=rwU/postgres",
+        "anon=rwU/postgres",
+        "authenticated=rwU/postgres",
+        "service_role=rwU/postgres"
+      ],
+      "owner": "postgres",
+      "schema": "storage",
+      "object_type": "S"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "anon=X/postgres",
+        "authenticated=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "owner": "postgres",
+      "schema": "storage",
+      "object_type": "f"
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/postgres",
+        "anon=arwdDxt/postgres",
+        "authenticated=arwdDxt/postgres",
+        "service_role=arwdDxt/postgres"
+      ],
+      "owner": "postgres",
+      "schema": "storage",
+      "object_type": "r"
+    },
+    {
+      "acl": [
+        "postgres=r*w*U*/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "extensions",
+      "object_type": "S"
+    },
+    {
+      "acl": [
+        "postgres=X*/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "extensions",
+      "object_type": "f"
+    },
+    {
+      "acl": [
+        "postgres=a*r*w*d*D*x*t*/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "extensions",
+      "object_type": "r"
+    },
+    {
+      "acl": [
+        "postgres=rwU/supabase_admin",
+        "anon=rwU/supabase_admin",
+        "authenticated=rwU/supabase_admin",
+        "service_role=rwU/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "graphql",
+      "object_type": "S"
+    },
+    {
+      "acl": [
+        "postgres=X/supabase_admin",
+        "anon=X/supabase_admin",
+        "authenticated=X/supabase_admin",
+        "service_role=X/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "graphql",
+      "object_type": "f"
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/supabase_admin",
+        "anon=arwdDxt/supabase_admin",
+        "authenticated=arwdDxt/supabase_admin",
+        "service_role=arwdDxt/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "graphql",
+      "object_type": "r"
+    },
+    {
+      "acl": [
+        "postgres=rwU/supabase_admin",
+        "anon=rwU/supabase_admin",
+        "authenticated=rwU/supabase_admin",
+        "service_role=rwU/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "graphql_public",
+      "object_type": "S"
+    },
+    {
+      "acl": [
+        "postgres=X/supabase_admin",
+        "anon=X/supabase_admin",
+        "authenticated=X/supabase_admin",
+        "service_role=X/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "graphql_public",
+      "object_type": "f"
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/supabase_admin",
+        "anon=arwdDxt/supabase_admin",
+        "authenticated=arwdDxt/supabase_admin",
+        "service_role=arwdDxt/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "graphql_public",
+      "object_type": "r"
+    },
+    {
+      "acl": [
+        "postgres=rwU/supabase_admin",
+        "anon=rwU/supabase_admin",
+        "authenticated=rwU/supabase_admin",
+        "service_role=rwU/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "public",
+      "object_type": "S"
+    },
+    {
+      "acl": [
+        "postgres=X/supabase_admin",
+        "anon=X/supabase_admin",
+        "authenticated=X/supabase_admin",
+        "service_role=X/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "public",
+      "object_type": "f"
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/supabase_admin",
+        "anon=arwdDxt/supabase_admin",
+        "authenticated=arwdDxt/supabase_admin",
+        "service_role=arwdDxt/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "public",
+      "object_type": "r"
+    },
+    {
+      "acl": [
+        "postgres=rwU/supabase_admin",
+        "dashboard_user=rwU/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "realtime",
+      "object_type": "S"
+    },
+    {
+      "acl": [
+        "postgres=X/supabase_admin",
+        "dashboard_user=X/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "realtime",
+      "object_type": "f"
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/supabase_admin",
+        "dashboard_user=arwdDxt/supabase_admin"
+      ],
+      "owner": "supabase_admin",
+      "schema": "realtime",
+      "object_type": "r"
+    },
+    {
+      "acl": [
+        "postgres=rwU/supabase_auth_admin",
+        "dashboard_user=rwU/supabase_auth_admin"
+      ],
+      "owner": "supabase_auth_admin",
+      "schema": "auth",
+      "object_type": "S"
+    },
+    {
+      "acl": [
+        "postgres=X/supabase_auth_admin",
+        "dashboard_user=X/supabase_auth_admin"
+      ],
+      "owner": "supabase_auth_admin",
+      "schema": "auth",
+      "object_type": "f"
+    },
+    {
+      "acl": [
+        "postgres=arwdDxt/supabase_auth_admin",
+        "dashboard_user=arwdDxt/supabase_auth_admin"
+      ],
+      "owner": "supabase_auth_admin",
+      "schema": "auth",
+      "object_type": "r"
+    }
+  ]
+}

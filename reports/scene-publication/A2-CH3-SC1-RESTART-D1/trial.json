@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "snapshot": {
+    "id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "code": "B1_v1.1_STRUCT_DRAFT",
+    "name": "Book 1 v1.1 Structural Revision Draft",
+    "state": "draft",
+    "locked_at": null,
+    "locked_by": null,
+    "created_at": "2026-09-03T03:51:20.430952+00:00",
+    "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+    "updated_at": "2026-09-12T10:38:25.772931+00:00",
+    "word_count": 202505,
+    "description": "Working draft cloned from B1_v1.0_LOCKED",
+    "is_canonical": true,
+    "manifest_hash": "9669613d93d1ea15475ca96c0f606e36a65af07d28b072baee9b325d44ce05a2",
+    "snapshot_kind": "formal",
+    "base_snapshot_id": "1f54a517-1921-5d5d-8a16-048597a41a93",
+    "is_current_release": false,
+    "is_primary_working": true
+  },
+  "new_versions": 171,
+  "checkpoint_id": "c30fc189-a9ac-4e58-972e-ecf03abe2770",
+  "lineage_edges": 508,
+  "reused_versions": 99,
+  "transaction_started_at": "2026-09-12T10:38:25.772931+00:00"
+}

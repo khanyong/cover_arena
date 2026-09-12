@@ -1,0 +1,26 @@
+{
+  "status": "PARTIAL",
+  "confirmedURL": "http://localhost:3000/novel/quantum-vibration-novel/en",
+  "confirmedSceneAnchor": "#scene-605986cc",
+  "existingSession": "Logged-in Google Chrome, full continuous Reader",
+  "preRefreshObserved": "Old v_en paragraph beginning At 16:09, the government stopped calling Kim Ji-man a material witness.",
+  "reloadAttempts": 3,
+  "reloadCompleted": false,
+  "toolError": "The user changed '/Applications/Google Chrome.app'. Re-query the latest state with `get_app_state` before sending more actions.",
+  "recovery": "Re-read latest AX tree twice including full snapshot; both keyboard reload attempts and Reload button action were blocked. No application edit controls used.",
+  "postCommitDisplayVerified": false,
+  "remaining": [
+    "Refresh Reader",
+    "D3 first and last sentences",
+    "clinical encounter",
+    "notes/time blocks",
+    "four independent arrows",
+    "paragraph gaps",
+    "adjacent boundaries"
+  ],
+  "dbAppliedAndVerified": true,
+  "automaticRollback": false,
+  "userLocalhostReview": "PENDING",
+  "sceneFinalAcceptance": "PENDING",
+  "externalViews": "NOT_TESTED_THIS_TASK"
+}

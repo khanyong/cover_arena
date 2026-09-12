@@ -1,0 +1,31 @@
+{
+  "completed_at_utc": "2026-09-06T08:49:27Z",
+  "surface": "Existing authenticated Google Chrome session",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en",
+  "method": "Page reload, table-of-contents navigation, native accessibility-tree and screenshot observations; no editor/save actions",
+  "observations": {
+    "chapter_title": "Chapter 3: The Interpretive Monopoly",
+    "scene_title": "[Scene 1: The Official Record]",
+    "first_paragraph": "The NGC did not return to normal operation.",
+    "last_paragraph": "Access to its meaning did not.",
+    "separate_paragraph_spacing": true,
+    "literal_backslash_n_not_visible_in_checked_sections": true,
+    "approved_equations_at_blocks": [
+      28,
+      30
+    ],
+    "both_equations_mathematically_rendered": true,
+    "previous_scene_boundary": "[Scene 2: Local Execution]",
+    "next_scene_boundary": "[Scene 2: Exile and the Geometric Boundary]",
+    "next_scene_first_paragraph": "The formal suspension arrived forty-eight hours later.",
+    "chapter_counter_words": 3969,
+    "approved_scene_words_excluding_delimiter_tokens": 1961
+  },
+  "limitations": [
+    "Visual sampling is not full manuscript equality verification; independent DB raw readback equality is recorded separately.",
+    "Screenshots were observed in tool responses; no image evidence files were saved.",
+    "Chapter counter includes other Scene content and counts $$ delimiters; not the approved Scene-only word count.",
+    "External unauthenticated access was checked separately before and after COMMIT; see external-check.json. Authenticated external-domain rendering was not tested.",
+    "No deployment, access-control change, or public Reader token test was performed."
+  ]
+}

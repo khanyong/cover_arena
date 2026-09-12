@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { NovelDetails, NovelParagraph, getParagraphText, getSceneTitle } from './novelData';
 import { NovelDiffViewer } from './NovelDiffViewer';
+import { SceneRevisionBadge } from './SceneRevisionBadge';
 import ReactMarkdown from 'react-markdown';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
@@ -607,6 +608,7 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                             }}
                             title={onUpdateSceneMetadata ? "클릭하여 씬 제목 수정" : ""}
                           >
+                            <SceneRevisionBadge scene={scene} />
                             {getSceneTitle(scene, customVersionMap)}
                           </h4>
                         )}

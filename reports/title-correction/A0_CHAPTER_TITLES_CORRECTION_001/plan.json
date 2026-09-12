@@ -1,0 +1,52 @@
+[
+  {
+    "map": {
+      "unit_id": "9f8b0f62-8374-53e6-80bc-83bdd13d8ca9",
+      "position": 2,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "7cbd322d-d91d-5d02-986f-03a7725af816",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": null
+    },
+    "unit": {
+      "id": "9f8b0f62-8374-53e6-80bc-83bdd13d8ca9",
+      "title": "Chapter 1: The Architectural Flaw",
+      "unit_type": "chapter",
+      "created_at": "2026-09-03T01:56:54.495151+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:3:ch:2",
+      "source_path": "act-3/ch-2",
+      "original_position": 2,
+      "original_parent_id": "7cbd322d-d91d-5d02-986f-03a7725af816"
+    },
+    "newTitle": "Chapter 2: The Shadow Quarantine",
+    "index": 1
+  },
+  {
+    "map": {
+      "unit_id": "9ac87f38-b75d-5357-b9c0-674dc3ba1b2b",
+      "position": 3,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "7cbd322d-d91d-5d02-986f-03a7725af816",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": null
+    },
+    "unit": {
+      "id": "9ac87f38-b75d-5357-b9c0-674dc3ba1b2b",
+      "title": "Chapter 2: The Shadow Quarantine",
+      "unit_type": "chapter",
+      "created_at": "2026-09-03T01:56:55.276721+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:3:ch:3",
+      "source_path": "act-3/ch-3",
+      "original_position": 3,
+      "original_parent_id": "7cbd322d-d91d-5d02-986f-03a7725af816"
+    },
+    "newTitle": "Chapter 3: The Contradictions of the Ledger",
+    "index": 2
+  }
+]

@@ -1,0 +1,139 @@
+{
+  "checked_at_utc": "2026-09-12T05:46:50.566Z",
+  "files": [
+    {
+      "name": "apply.sql",
+      "bytes": 1056643,
+      "sha256": "c67ccc714b0db35c51719a51e130c4e11a0a805a7ab2e378043fce16602f0b58"
+    },
+    {
+      "name": "approved.md",
+      "bytes": 19375,
+      "sha256": "eab6063f30b70bf22fb905a85e07117cdba34070fdfa163ab66a2935bec5457a"
+    },
+    {
+      "name": "authorization.md",
+      "bytes": 1165,
+      "sha256": "b7ec439e3227bfb64140c272b20fb05698c669e10a902f6e7c0b306f00c07050"
+    },
+    {
+      "name": "commit.json",
+      "bytes": 973,
+      "sha256": "060e3e308a41983f03e861e6ddf3d511c233b14670e35ea37a31a87244383e26"
+    },
+    {
+      "name": "db-reader-readback.md",
+      "bytes": 19375,
+      "sha256": "eab6063f30b70bf22fb905a85e07117cdba34070fdfa163ab66a2935bec5457a"
+    },
+    {
+      "name": "db-working-readback.md",
+      "bytes": 19375,
+      "sha256": "eab6063f30b70bf22fb905a85e07117cdba34070fdfa163ab66a2935bec5457a"
+    },
+    {
+      "name": "identity-scope.sql",
+      "bytes": 1461,
+      "sha256": "e5930a2d49182794242e9a182680d7b65ef8cac4321218d4d8e4de1bc99935f2"
+    },
+    {
+      "name": "independent-review.json",
+      "bytes": 574,
+      "sha256": "043c0f1e09984550c620c8f81553dea80c6fd8bfd8f043ed37031a84dadb0ce6"
+    },
+    {
+      "name": "local-verification.json",
+      "bytes": 669,
+      "sha256": "a6eb68dff7e848f463aa6c17b2f0f9a14cba5cb70a5532cd3aeaa8deacc3e359"
+    },
+    {
+      "name": "mapping-review.json",
+      "bytes": 2697,
+      "sha256": "8a4fbb90b8f92e34e9fb20f1c099076ff02145264db27ae5571edc5eb8540f58"
+    },
+    {
+      "name": "plan.json",
+      "bytes": 149596,
+      "sha256": "683b27c4a137d8ee9bbd51496b025a386bc08fd9d9d1d61bea011648f0947157"
+    },
+    {
+      "name": "preflight.json",
+      "bytes": 989121,
+      "sha256": "4a4e011f404edf86eba7e145dea250173160b7323327102fccd9a4dd344b7c84"
+    },
+    {
+      "name": "preflight.sql",
+      "bytes": 3181,
+      "sha256": "a1372a30c405f21ec65282fd93f1bbe60072dd0d2b5e13844374b76d7d699209"
+    },
+    {
+      "name": "prepare-plan.py",
+      "bytes": 4012,
+      "sha256": "6282ebbc479fcd63999f35eb360960eecd3b070a60ed50ff6caa648c587780bb"
+    },
+    {
+      "name": "readback.json",
+      "bytes": 1244026,
+      "sha256": "a4e72f32d21023e62d2ef148652a32baadd846e299443944e3544eaf1ff49768"
+    },
+    {
+      "name": "readback.sql",
+      "bytes": 4149,
+      "sha256": "be819a7dd10bbfb339ec4b9123a57c72f3c8244e670fe00b3470875686592862"
+    },
+    {
+      "name": "reader-identity.json",
+      "bytes": 1544,
+      "sha256": "0cbd320c3dd7e0cfc5c97202e8b33c1720c9fa0b93654bb3467bc823a72a8ad5"
+    },
+    {
+      "name": "result.md",
+      "bytes": 16346,
+      "sha256": "5c8c32964ee40f736b58731e8ee84fd69bc901ca3854ca6f0a205d70c75b65c2"
+    },
+    {
+      "name": "rollback-check.json",
+      "bytes": 221,
+      "sha256": "a207ed393e46fd2bdc23c5d2182f15aad200e64aa6fd5ab3c0a4d9b9840ba3c8"
+    },
+    {
+      "name": "scope-preflight.json",
+      "bytes": 176714,
+      "sha256": "98e92d635d409ee7e60a61663ef5a1c7e793d5593665962f63350a6c8b42a9e2"
+    },
+    {
+      "name": "source-handoff.txt",
+      "bytes": 79399,
+      "sha256": "ca07104b75d3841fae876a006208417748368e1a087c6e489935d84cd897d5aa"
+    },
+    {
+      "name": "trial.json",
+      "bytes": 975,
+      "sha256": "0a18e2b3249a75a99b393bbfab2f646340990f1fe8cfa4eb7f6020ccc641bc01"
+    },
+    {
+      "name": "ui-check.json",
+      "bytes": 1587,
+      "sha256": "c9c694401edbcc7e1888b3a2fc30ba0698ca47a6f347204e9ac1af909e62ff6a"
+    },
+    {
+      "name": "verify-local.cjs",
+      "bytes": 8757,
+      "sha256": "7b6070d83543ec53d054ab698a3ba6d7742bd58265758732668b9c845f9d9f42"
+    }
+  ],
+  "sql_stored_for_audit_only": true,
+  "sql_sha256": "c67ccc714b0db35c51719a51e130c4e11a0a805a7ab2e378043fce16602f0b58",
+  "local_verifier": "PASS",
+  "full_file_bytes_equal": {
+    "working": true,
+    "reader": true
+  },
+  "limited_secret_pattern_scan": {
+    "findings": [],
+    "scope": "Current report directory only; not a proof all secrets are absent"
+  },
+  "git_status": " M components/NovelPlatform/NovelFullReader.tsx\n M components/NovelPlatform/novelData.ts\n M next-env.d.ts\n M pages/novel/[...slug].tsx\n M pages/temsco/index.tsx\n?? components/NovelPlatform/SceneRevisionBadge.tsx\n?? components/NovelPlatform/sceneRevision.ts\n?? components/TemscoV3/\n?? pages/temsco/deck-v3.tsx\n?? projects/temsco/DESIGN-BASELINE.md\n?? projects/temsco/v3/\n?? public/images/temsco/\n?? reports/scene-publication/A0-CH1-SC1-RESTART-D1/\n?? reports/scene-publication/A0-CH1-SC2-RESTART-D1/\n?? reports/scene-publication/A0-CH2-SC1-RESTART-D1/\n?? reports/scene-publication/A0-CH2-SC2-RESTART-D3/\n?? reports/scene-publication/A0-CH3-SC1-RESTART-D1/\n?? reports/scene-publication/A0-CH3-SC2-RESTART-D1/\n?? reports/scene-publication/A0-CH4-SC1-RESTART-D1/\n?? reports/scene-publication/A0-CH4-SC2-RESTART-D1/\n?? reports/scene-publication/A1-CH1-SC1-RESTART-D1/\n?? reports/scene-publication/A1-CH1-SC2-RESTART-D1/\n?? reports/scene-publication/A1-CH2-SC1-RESTART-D1/\n?? reports/scene-publication/A1-CH2-SC2-RESTART-D1/\n?? reports/scene-publication/A1-CH3-SC1-RESTART-D1/\n?? reports/scene-publication/A1-CH3-SC2-RESTART-D1/\n?? reports/scene-publication/A1-CH3-SC3-RESTART-D1/\n?? reports/scene-publication/A1-CH4-SC1-RESTART-D1/\n?? reports/scene-publication/A1-CH4-SC2-RESTART-D1/\n?? reports/scene-publication/A1-CH4-SC3-RESTART-D1/\n?? reports/scene-publication/A2-CH1-SC1-RESTART-D1/\n?? reports/scene-publication/A2-CH1-SC2-RESTART-D1/\n?? reports/scene-publication/A2-CH2-SC1-RESTART-D1/\n?? reports/scene-publication/PRO-CH2-SC1-RESTART-D1/\n?? reports/scene-publication/PRO-CH3-SC1-RESTART-D1/\n?? reports/scene-publication/PRO-CH3-SC2-RESTART-D1/\n?? reports/schema-baseline/\n?? reports/temsco-ir-status-2026-09-08.md\n?? reports/title-correction/\n?? scripts/test-scene-revision.cjs\n?? supabase/migrations/",
+  "task_local_write_scope": "reports/scene-publication/A2-CH2-SC1-RESTART-D1/",
+  "git_commit_push_deployment": "NOT_PERFORMED"
+}

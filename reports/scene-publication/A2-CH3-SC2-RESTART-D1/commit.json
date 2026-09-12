@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "transaction_started_at": "2026-09-12T11:30:12.358334+00:00",
+  "checkpoint_id": "4ca3882a-2d13-4232-b26f-e91014ae2a03",
+  "new_versions": 147,
+  "reused_versions": 83,
+  "lineage_edges": 514,
+  "snapshot": {
+    "id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "code": "B1_v1.1_STRUCT_DRAFT",
+    "state": "draft",
+    "word_count": 200000,
+    "manifest_hash": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f",
+    "is_canonical": true,
+    "is_primary_working": true,
+    "is_current_release": false,
+    "updated_at": "2026-09-12T11:30:12.358334+00:00"
+  }
+}

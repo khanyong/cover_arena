@@ -1,0 +1,12 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"error\":{\"name\":\"HttpException\",\"message\":\"Failed to run sql query: ERROR:  42702: column reference \\\"ord\\\" is ambiguous\\nDETAIL:  It could refer to either a PL/pgSQL variable or a table column.\\nQUERY:  SELECT string_agg(x#>>ARRAY['versions',x->>'activeVersion','content'],E'\\\\n\\\\n' ORDER BY ord)||E'\\\\n'           FROM jsonb_array_elements(newscene->'paragraphs') WITH ORDINALITY z(x,ord)\\nCONTEXT:  PL/pgSQL function inline_code_block line 67 at SQL statement\\n\"}}"
+    }
+  ],
+  "structuredContent": {
+    "error_code": "INVALID_ARGUMENT"
+  },
+  "isError": true
+}

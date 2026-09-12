@@ -1,0 +1,535 @@
+[
+  {
+    "position": 26,
+    "proposed": [
+      56,
+      57
+    ],
+    "reviewed": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 28,
+    "proposed": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "reviewed": [
+      60
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 35,
+    "proposed": [
+      97
+    ],
+    "reviewed": [
+      97,
+      99
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 41,
+    "proposed": [
+      128
+    ],
+    "reviewed": [
+      120,
+      128
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 52,
+    "proposed": [
+      148,
+      149
+    ],
+    "reviewed": [
+      148
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 53,
+    "proposed": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156
+    ],
+    "reviewed": [
+      149
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 55,
+    "proposed": [
+      158,
+      159
+    ],
+    "reviewed": [
+      151,
+      153
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 56,
+    "proposed": [
+      160
+    ],
+    "reviewed": [
+      154,
+      155,
+      156
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 57,
+    "proposed": [
+      161
+    ],
+    "reviewed": [
+      158
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 58,
+    "proposed": [
+      162
+    ],
+    "reviewed": [
+      159,
+      162
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 68,
+    "proposed": [
+      191
+    ],
+    "reviewed": [
+      190
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 80,
+    "proposed": [
+      232
+    ],
+    "reviewed": [
+      207
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 81,
+    "proposed": [
+      235
+    ],
+    "reviewed": [
+      208
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 82,
+    "proposed": [
+      237
+    ],
+    "reviewed": [
+      209
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 83,
+    "proposed": [
+      238,
+      239,
+      240
+    ],
+    "reviewed": [
+      210,
+      211
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 84,
+    "proposed": [
+      241,
+      242
+    ],
+    "reviewed": [
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 87,
+    "proposed": [
+      246
+    ],
+    "reviewed": [
+      246,
+      248
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 89,
+    "proposed": [
+      248
+    ],
+    "reviewed": [
+      253
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 101,
+    "proposed": [
+      278
+    ],
+    "reviewed": [
+      276,
+      278
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 103,
+    "proposed": [
+      281
+    ],
+    "reviewed": [
+      277,
+      281
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 105,
+    "proposed": [
+      288
+    ],
+    "reviewed": [
+      285,
+      288
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 107,
+    "proposed": [
+      290
+    ],
+    "reviewed": [
+      290,
+      294
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 109,
+    "proposed": [
+      295
+    ],
+    "reviewed": [
+      295,
+      297
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 117,
+    "proposed": [
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320
+    ],
+    "reviewed": [
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 126,
+    "proposed": [
+      342
+    ],
+    "reviewed": [
+      340,
+      342
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 130,
+    "proposed": [
+      351
+    ],
+    "reviewed": [
+      354
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 131,
+    "proposed": [
+      353
+    ],
+    "reviewed": [
+      355
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 132,
+    "proposed": [
+      354
+    ],
+    "reviewed": [
+      357
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 133,
+    "proposed": [
+      355
+    ],
+    "reviewed": [
+      358
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 145,
+    "proposed": [
+      386,
+      387
+    ],
+    "reviewed": [
+      386,
+      387,
+      403,
+      409,
+      410
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 157,
+    "proposed": [
+      427
+    ],
+    "reviewed": [
+      414,
+      416,
+      418,
+      420
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 160,
+    "proposed": [
+      431
+    ],
+    "reviewed": [
+      421,
+      427,
+      428
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 179,
+    "proposed": [
+      506
+    ],
+    "reviewed": [
+      505
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 180,
+    "proposed": [
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518
+    ],
+    "reviewed": [
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 181,
+    "proposed": [
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528
+    ],
+    "reviewed": [
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 182,
+    "proposed": [
+      531,
+      532,
+      533
+    ],
+    "reviewed": [
+      531
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 183,
+    "proposed": [
+      534,
+      535,
+      536
+    ],
+    "reviewed": [
+      532,
+      533,
+      534,
+      535,
+      536
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 196,
+    "proposed": [
+      585
+    ],
+    "reviewed": [
+      585,
+      588
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 197,
+    "proposed": [
+      586,
+      587
+    ],
+    "reviewed": [
+      586
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  },
+  {
+    "position": 198,
+    "proposed": [
+      588
+    ],
+    "reviewed": [
+      587
+    ],
+    "reason": "Reviewed against source scene context and approved ordering; moved/merged references corrected. New connective details record replacement location, not direct literary derivation."
+  }
+]

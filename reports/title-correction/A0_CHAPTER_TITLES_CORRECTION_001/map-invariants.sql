@@ -1,0 +1,4 @@
+BEGIN READ ONLY; SET LOCAL statement_timeout='30s'; SELECT jsonb_build_object(
+'map_invariant_hash',(select md5(string_agg(md5((case when snapshot_id='66cda81f-6a3a-4c8b-a226-c7169ffd2710' and unit_id in ('9f8b0f62-8374-53e6-80bc-83bdd13d8ca9','9ac87f38-b75d-5357-b9c0-674dc3ba1b2b') then to_jsonb(m)-'title_override' else to_jsonb(m) end)::text),'|' order by snapshot_id,unit_id)) from public.revision_content_map m),
+'children',(select jsonb_agg(jsonb_build_object('chapter',m.parent_unit_id,'id',u.id,'title',u.title,'source_path',u.source_path,'position',m.position) order by m.parent_unit_id,m.position) from public.revision_content_map m join public.content_units u on u.id=m.unit_id where m.snapshot_id='66cda81f-6a3a-4c8b-a226-c7169ffd2710' and m.parent_unit_id in ('9f8b0f62-8374-53e6-80bc-83bdd13d8ca9','9ac87f38-b75d-5357-b9c0-674dc3ba1b2b')),
+'queried_at',now()) as invariants; COMMIT;

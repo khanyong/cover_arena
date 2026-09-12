@@ -1,0 +1,29 @@
+{
+  "version": "PRO-CH3-SC2-RESTART-D1",
+  "verificationScope": "Post-COMMIT anonymous external route access in an independent clean browser session",
+  "requestedUrl": "https://khanyong-portfolio.vercel.app/novel/quantum-vibration-novel/en",
+  "checkedAtUtc": "2026-09-06T10:34:08.981Z",
+  "finalUrl": "https://khanyong-portfolio.vercel.app/auth",
+  "title": "로그인 - Cover Battle Arena 100",
+  "visibleHeading": "🔐 로그인",
+  "visibleControls": [
+    {"type": "email", "placeholder": "이메일을 입력하세요"},
+    {"type": "password", "placeholder": "비밀번호를 입력하세요"},
+    {"type": "submit", "text": "로그인"},
+    {"type": "button", "text": "계정이 없으신가요? 회원가입"},
+    {"type": "link", "text": "← 메인 페이지로 돌아가기"}
+  ],
+  "manuscriptVisible": false,
+  "result": "REDIRECTED_TO_SIGN_IN",
+  "browserSession": "proch3-sc2-postcommit",
+  "browserSessionClosed": true,
+  "credentialsUsed": false,
+  "limitations": [
+    "This records the observed anonymous page route after COMMIT, not a comprehensive access-control or API security audit.",
+    "Authenticated external manuscript rendering, paragraph boundaries, equations and cache state were not tested in this clean session.",
+    "No credentials were entered, cookies or authentication state were not copied, and no token Reader route was visited.",
+    "No deployment, authentication change, access-control change, manuscript mutation or database write was performed by this verification.",
+    "The existing user browser, previous Scene verification sessions and localhost development server were not controlled or closed.",
+    "The final URL, page title and visible sign-in content were read from the browser; no screenshot file was saved."
+  ]
+}

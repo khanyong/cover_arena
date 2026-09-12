@@ -1,0 +1,21 @@
+{
+  "status": "PARTIAL",
+  "checked_at": "2026-09-09T09:06:13.165Z",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en",
+  "method": "Existing logged-in native Google Chrome; refresh; accessibility tree",
+  "observed": [
+    "Reader remained logged in and displayed full continuous reader after refresh",
+    "ACT 1 / Chapter 1: Atmospheric Exile navigation",
+    "Sidebar [v1] [Scene 2: The Six-Month Correlation] link #scene-e1ea29cd",
+    "Chapter 1 counter 5087"
+  ],
+  "not_verified": [
+    "Target body visible on screen",
+    "Six equation rendering",
+    "Target first/last paragraphs and adjacent screen boundaries"
+  ],
+  "blocker": "Two target Scene navigation attempts rejected: user changed Google Chrome; refreshed accessibility state between attempts. Further UI actions stopped.",
+  "auth_manipulation": false,
+  "body_edit_controls_used": false,
+  "screenshots_saved": false
+}

@@ -1,0 +1,60 @@
+{
+  "status": "EXPLAINED_PREIMAGE_DIFFERENCE",
+  "queried_at": "2026-09-06T11:59:39.307241+00:00",
+  "approved_sha256": "cfd969990aed3881603d823aac0a77452e65bf9764d65249f2603cb39ca06094",
+  "current_working_sha256": "32944e775ef1b4cc68e26c45749e1ec688c83e5149738fdff996fdbfda1448c7",
+  "current_reader_sha256": "6734f3b3bfa164f818f3931ebe432d30dce4f40f62a36f5a4d71718ae16e1bb2",
+  "blocks": 404,
+  "words": 2589,
+  "working_bytes": 16572,
+  "reader_bytes": 16571,
+  "differences": [
+    {
+      "position": 8,
+      "reader": "Kim Ji-man had brought home a roll of structural drawings from the office because a design review had run long and he had promised his wife he would not spend another Sunday downtown.",
+      "working": "Yoo Ji-man had brought home a roll of structural drawings from the office because a design review had run long and he had promised his wife he would not spend another Sunday downtown.",
+      "working_version": {
+        "id": "25dcda0f-76c1-44fb-90ae-8df68d0981aa",
+        "body_hash": "63a9b83f1137c6cdfc58ed0e536716d5",
+        "created_at": "2026-09-03T14:40:15.550213+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 33,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "Yoo Ji-man had brought home a roll of structural drawings from the office because a design review had run long and he had promised his wife he would not spend another Sunday downtown.",
+        "base_version_id": "4d44c23e-16ee-542a-af68-0acf65fed841",
+        "paragraph_unit_id": "c54655c2-aba3-57d0-b8f6-17ff17e848f6"
+      }
+    },
+    {
+      "position": 236,
+      "reader": "Yoo Seo-yeon set the bags on the kitchen counter.",
+      "working": "Jeon Seo-yeon set the bags on the kitchen counter.",
+      "working_version": {
+        "id": "a52f4dce-575e-43e0-9824-595b98b12494",
+        "body_hash": "ee5d2724ec88b35c06d2079ba4874eff",
+        "created_at": "2026-09-03T14:40:14.761917+00:00",
+        "created_by": null,
+        "version_no": 3,
+        "word_count": 9,
+        "change_note": "Pass 2A: Family name canon normalization under CANON_DECISION_FAMILY_NAMES_001",
+        "change_type": "canon_normalization",
+        "body_markdown": "Jeon Seo-yeon set the bags on the kitchen counter.",
+        "base_version_id": "600dd038-5a9c-5cdf-8e2e-143ea0d2902b",
+        "paragraph_unit_id": "60dff5a8-dd26-503a-be48-55727a9c124d"
+      }
+    }
+  ],
+  "unexplained_differences": 0,
+  "source_evidence": [
+    "exports/B1_v1.0_LOCKED.clean.md",
+    "exports/B1_v1.0_LOCKED.scene-hashes.json",
+    "reports/pass-1-act-0-audit.json",
+    "exports/B1_PASS2A_CANON_NORMALIZATION_001.execution.json",
+    "reports/pass2a-baseline-vs-checkpoint-authorized-diff.json",
+    "reports/pass2a-checkpoint-vs-working-zero-diff.json"
+  ],
+  "preservation": "Working checkpoint preserves normalized names; Reader publicationHistory preserves entire original Reader with historic names. Comparison-only reconstruction; no automatic normalization writes.",
+  "pdf_limit": "PDF restoration metrics match historic baseline; PDF text is not treated as byte-identical DB preimage."
+}

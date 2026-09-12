@@ -1,0 +1,2803 @@
+{
+  "plan": [
+    {
+      "position": 1,
+      "body": "Three years after Geneva, Ian Yoo had reduced his life to systems that could fail independently.",
+      "unit_id": "ca4790b0-04c8-5ae4-88b9-b797160f55d9",
+      "previous_version_id": "d99df315-2575-5859-98fd-02c9ee49c465",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        1
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 2,
+      "body": "At Coats Observatory, Atlantic weather passed over Paisley in layers of cloud, rain, and brief clear intervals. The old dome still dominated the building. Ian rarely opened it. Most of the sky he studied arrived on removable storage.",
+      "unit_id": "7932d136-1379-5ad2-99f2-e528c65daea0",
+      "previous_version_id": "81f362b6-487e-5d3a-9f36-d9804b33ea2f",
+      "parent_version_ids": [
+        "81f362b6-487e-5d3a-9f36-d9804b33ea2f",
+        "eece7091-dc8c-57b4-87d6-a83f1ee06ddd"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        3,
+        4
+      ],
+      "similarity": 0.5909,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 3,
+      "body": "In the former instrument workshop, two second-hand GPU racks had become six. FPGA boards occupied a shielded cabinet; storage arrays filled a frame bolted to the masonry. Behind a safety partition stood the compact cryogenic test rig. He had rebuilt the power conditioning, clock distribution, and environmental monitoring twice.",
+      "unit_id": "38edbd98-7511-5e19-b529-05fb5512770a",
+      "previous_version_id": "be9dd2b3-e0da-59b4-ba5c-a74dbb627219",
+      "parent_version_ids": [
+        "be9dd2b3-e0da-59b4-ba5c-a74dbb627219"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        6
+      ],
+      "similarity": 0.7934,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 4,
+      "body": "The network terminal remained downstairs in the old public office. Downloads passed through checksums, removable media, and an isolated staging machine before entering the laboratory. No cloud compute, remote administration, or automatic updates. No license server that could end a calculation when somebody else's contract expired.",
+      "unit_id": "ced9a735-09e3-5ab8-8016-727d2224f40a",
+      "previous_version_id": "442bc7cf-8213-5ab0-8f16-ac7caf3eb5fc",
+      "parent_version_ids": [
+        "442bc7cf-8213-5ab0-8f16-ac7caf3eb5fc",
+        "50804e21-63cd-5de3-a1a3-595c4c19b0e8",
+        "f5ed6b9d-50b2-5015-8dec-a232ead4b34f",
+        "983286d7-c54e-5495-94a7-6f6baacd358a",
+        "a13cd0e1-4c46-5494-95f9-f5fc71246c73"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "similarity": 0.5926,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 5,
+      "body": "Ian called it independence.",
+      "unit_id": "741e1671-d80c-5c52-945e-686e7159e48a",
+      "previous_version_id": "2710407c-606a-5009-98f6-acc872225165",
+      "parent_version_ids": [
+        "2710407c-606a-5009-98f6-acc872225165"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        13
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 6,
+      "body": "Sarah Hayes had sent two messages during the first year. In the first she wrote:",
+      "unit_id": "d1280c4a-6cc5-5a52-a24e-19ecf0317238",
+      "previous_version_id": "9728e531-10ec-574c-baa7-5e85dff7a77b",
+      "parent_version_ids": [
+        "9728e531-10ec-574c-baa7-5e85dff7a77b",
+        "5670e627-712e-51b5-8fb3-02e893c9ccb4"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        14,
+        15
+      ],
+      "similarity": 0.7778,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 7,
+      "body": "You have built a bunker with a telescope on the roof.",
+      "unit_id": "087c890b-029d-5312-bbbf-4d071cd3c2fc",
+      "previous_version_id": "64b92535-b93b-5cfb-b8c2-90ca1656430f",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        16
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 8,
+      "body": "Six months later:",
+      "unit_id": "f44822f8-547c-5f6b-84e4-b4357e85d87c",
+      "previous_version_id": "fb4cf021-471a-5717-a930-43ef63a9c102",
+      "parent_version_ids": [
+        "fb4cf021-471a-5717-a930-43ef63a9c102"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        17
+      ],
+      "similarity": 0.75,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 9,
+      "body": "Isolation is not the same thing as independence. Eventually you will need another instrument.",
+      "unit_id": "da8cb635-d24a-5694-9023-b09c58e38748",
+      "previous_version_id": "1420d79e-4bd4-5dce-be48-d1a059cb62d5",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        18
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 10,
+      "body": "He had answered neither. Both remained in his correspondence archive. Keeping them had been easier than deciding what he would say. A failed calculation could be run again with one assumption changed. He had no equivalent procedure for reopening a conversation.",
+      "unit_id": "7ea81875-dd22-579f-8c36-1a6544b86e9f",
+      "previous_version_id": "cf961c17-2f30-5540-b638-13a5456bc908",
+      "parent_version_ids": [
+        "cf961c17-2f30-5540-b638-13a5456bc908",
+        "8e8ff568-4bf4-5966-8d8e-b22c5de244bd"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        19,
+        20
+      ],
+      "similarity": 0.1961,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 11,
+      "body": "At 02:14 local time, the cluster completed another pass through fourteen months of archival astrometric data.",
+      "unit_id": "883fabb6-6a14-5f5f-99fe-f103790a620d",
+      "previous_version_id": "a348086c-b771-507f-91b1-b70e2a6497e3",
+      "parent_version_ids": [
+        "a348086c-b771-507f-91b1-b70e2a6497e3"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        22
+      ],
+      "similarity": 0.9189,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 12,
+      "body": "CANDIDATE RESIDUALS: 18,441",
+      "unit_id": "64df718e-fffb-521c-8a2a-d51e74ce3fa4",
+      "previous_version_id": "2de569ee-feb7-53a3-b913-3eb2a6137080",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        28
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 13,
+      "body": "Ian drank cold coffee. Rain tapped the western windows; a stronger gust worked through the building as small sounds of timber and metal. He kept reading.",
+      "unit_id": "a26bd395-ae6d-5ae9-8020-d1f5d35e0c73",
+      "previous_version_id": "9ed5958a-5533-5500-bdac-6692abc9d2aa",
+      "parent_version_ids": [
+        "9ed5958a-5533-5500-bdac-6692abc9d2aa",
+        "ab4078a1-7bf5-5db7-b3de-cdc1d5f48935"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        29,
+        30
+      ],
+      "similarity": 0.2941,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 14,
+      "body": "Most candidates would disappear under detector artifacts, cosmic-ray contamination, persistence, point-spread-function mismatch, or failed registration. Others would resolve into proper motion, parallax, extended source structure, or uncertainty the model had understated.",
+      "unit_id": "ebc88076-7c60-57bd-8614-5cb9bb9371ea",
+      "previous_version_id": "1cf86a4d-d8de-537a-874a-0a7f8d8471c2",
+      "parent_version_ids": [
+        "1cf86a4d-d8de-537a-874a-0a7f8d8471c2",
+        "5da326a6-a759-5657-b221-d1abfbe4042c",
+        "f4a4dc0d-dd55-5a1f-a382-0d7823caab6e",
+        "d5a1b4bd-a761-53b1-afed-a7e2d618e58f",
+        "f441b4ac-7e7b-5dee-b427-de1a51428766",
+        "b1ccdec0-19c9-55ec-a3fb-536ef669babf",
+        "8dca3926-6c40-5e40-8d1e-a40238885e86",
+        "e889dba0-3940-5343-8c86-e382d72ed546",
+        "9dd38d25-a7d4-5316-adea-6bb5bba417a7",
+        "b483eae6-4300-52ec-8cdb-30730b098f43"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 15,
+      "body": "The remaining hazard was his own recognition of a pattern.",
+      "unit_id": "7bf9b8e9-d760-5755-bb52-b05a2a73fac4",
+      "previous_version_id": "f54a9373-9234-5c47-a547-f39f53c29a92",
+      "parent_version_ids": [
+        "f54a9373-9234-5c47-a547-f39f53c29a92",
+        "663cdcef-3476-5310-b504-843fee8a2add",
+        "79cc6dab-5482-515d-a6d2-ae511a8aacbf"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        41,
+        42,
+        43
+      ],
+      "similarity": 0.32,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 16,
+      "body": "He had built the pipeline to distrust him.",
+      "unit_id": "20571bb7-2288-506b-a7bd-e806ec05bc47",
+      "previous_version_id": "8c70d898-86fc-5f1e-8a2e-059a96a3e203",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        44
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 17,
+      "body": "Catalog positions and observatory metadata supplied the expected apparent motion across imaging epochs. Measured source centroids were compared with a forward model for each instrument. He was not trying to make a JWST image look like an HST image. Their apertures, wavelength responses, detectors, and distortion models differed.",
+      "unit_id": "cf0dcc1f-53a2-5c1f-ac19-3ba00a7a9fd3",
+      "previous_version_id": "0f94eb35-794e-5ced-b9e1-068946d7dc0e",
+      "parent_version_ids": [
+        "0f94eb35-794e-5ced-b9e1-068946d7dc0e",
+        "adfb0b76-2770-5d17-b778-414ce2b54bb8",
+        "94dda65c-c663-5495-9c41-3c503bc87130",
+        "2aadc031-b5a5-505f-9cb0-dbbc423d4cbb",
+        "10f8eb58-47db-5ba1-b5c8-0139e8ccd9f3",
+        "1fae2fec-18cc-501e-b0b1-7152cf730dfc",
+        "54cc0913-92d1-5463-8823-dcc3286f4d96",
+        "9f7e319b-d9c1-5e6c-ae4f-a6ce09029b94",
+        "150fd48d-af1f-5fbd-a0fb-6ccff012612f"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 18,
+      "body": "Each solution retained the source identity, observation time, observer's barycentric position, centroid vector, covariance, wavelength band, and calibration state. The difference he wanted was simple to write:",
+      "unit_id": "2b40b47c-72c9-514d-b42e-b6b51ea5c4d4",
+      "previous_version_id": "9f85d873-578d-5329-80d8-e261c4558b75",
+      "parent_version_ids": [
+        "9f85d873-578d-5329-80d8-e261c4558b75",
+        "94c15ce0-93f5-5208-9c83-b4dea123036a",
+        "2d330f54-b2d7-5a63-9ab5-e2add324fbe1",
+        "64c018a7-4016-587d-8941-fd4f98afc6fa",
+        "c8441c67-381c-50c1-a57a-45c3f2d781ae",
+        "17e087c4-32ea-561a-ab3b-65247c9756aa",
+        "0ebcdf68-1867-5b00-9c18-f423d4287032",
+        "90735aef-9d2f-5e9f-86a1-c308c0902edc"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "similarity": 0.6957,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 19,
+      "body": "$$ \\Delta\\theta_i = \\theta_{\\mathrm{observed},i} - \\theta_{\\mathrm{model},i} $$",
+      "unit_id": "0edd2cf7-e305-5248-88aa-fd2fd8ceae2a",
+      "previous_version_id": "a35ae268-7f87-560f-b2ed-bdb7de4dc783",
+      "parent_version_ids": [
+        "a35ae268-7f87-560f-b2ed-bdb7de4dc783"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        63
+      ],
+      "similarity": 0.56,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 20,
+      "body": "Everything difficult was hidden inside the word model.",
+      "unit_id": "05e1362e-1902-57cb-a9f9-7b8d5d9f31ed",
+      "previous_version_id": "921db401-8348-5132-b1d7-9efa0e7b75d5",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        64
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 21,
+      "body": "By 02:47, the screening had reduced the list to 312. Detector-position correlations cut it to 147; persistence flags to 81; extended morphology to 43. Catalog uncertainty absorbed another twenty-four. Removing known binaries left twelve.",
+      "unit_id": "13176180-6ccf-5c03-b604-c3c8690793fa",
+      "previous_version_id": "d05be762-9c44-59ba-84f3-841d876c826e",
+      "parent_version_ids": [
+        "d05be762-9c44-59ba-84f3-841d876c826e",
+        "76db2b1b-5ca5-5086-a5a7-8b7e0ab58708",
+        "a2b465b5-0ead-5dac-bae4-2f5b9ac5fb45",
+        "97128898-97e0-5c6e-9335-049497cd5e84",
+        "d918e608-ee74-5d5d-8dac-03b111968923",
+        "9e4da6be-dc82-5fa4-af5c-7d73512e97c6",
+        "5e412784-1477-56b6-9a44-248109c649fe",
+        "d7230e67-5e6c-5608-b8e6-fff230301078",
+        "3728bfc3-1f59-5a6b-82d1-00067f148599",
+        "78750ffc-08d1-595d-b5b1-2f4a7175315e",
+        "a6508073-e0fb-51fe-963c-73efa046d204",
+        "7e84d0e8-b2c7-5ae6-9e95-5d19b4f8513c"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "similarity": 0.396,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 22,
+      "body": "He opened the first survivor. A compact quasar field, two JWST epochs, an apparent displacement that resolved into residual distortion near the detector edge. He recorded the rejection. The next failed under a color-dependent centroid shift, the third under guide-star reconstruction. The fourth was not the same source in both epochs.",
+      "unit_id": "860db55e-e919-5991-8573-57c18e2fd84b",
+      "previous_version_id": "efff2bad-7e46-5898-a3ea-3ee7bdc079b9",
+      "parent_version_ids": [
+        "efff2bad-7e46-5898-a3ea-3ee7bdc079b9",
+        "e6531a3e-732f-5655-a2e6-0569912e2a10",
+        "50d4bab0-d4a5-5534-ad54-2018176f9f89",
+        "a3c37818-e8af-57cb-94be-7369bd38e957",
+        "d8c76196-5a82-5a11-8fc3-1cb326212d3a",
+        "821fd1cd-db35-5b5a-95b6-efbf53081743",
+        "401ad9eb-f6f8-5408-872f-9ebff96de341",
+        "6e0797ee-1600-5869-8342-a3871710c9b9",
+        "a309aaf6-d4c8-52d8-85d2-ecaabd0e4403"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 23,
+      "body": "The rejected entries stayed in the run history with their reasons. He removed them from the active list, not from the record of what the search had tried.",
+      "unit_id": "2a4400fd-31c3-55f4-8f72-e616c9c46c15",
+      "previous_version_id": "d1b81beb-629a-5c71-b9de-b1521627983b",
+      "parent_version_ids": [
+        "d1b81beb-629a-5c71-b9de-b1521627983b",
+        "ba7d5b4b-3321-5dbc-b2c5-f8de2995c76c",
+        "94aa58d7-71ab-5b3b-aa1e-795fee7c3ddb"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        88,
+        89,
+        90
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 24,
+      "body": "He worked through the list. By 03:31, four candidates remained. One was a sparse extragalactic field projected toward Perseus, archived by a team studying a distant galaxy population. Ian had selected it for its compact background references, not for anything expected to happen there.",
+      "unit_id": "c195a6c0-e2e7-5de9-b0e0-7375c1ccf2aa",
+      "previous_version_id": "35687bce-24a8-5ec8-8dab-e8e05f909278",
+      "parent_version_ids": [
+        "35687bce-24a8-5ec8-8dab-e8e05f909278",
+        "1e3c8e93-747b-51b0-ba6e-a89b4706c411",
+        "7f519c3f-f36b-581b-a906-4e867146b3e1",
+        "df0564a7-6c46-5177-bee9-f1cb95d85803",
+        "58025ae6-bfbe-53ba-8caf-bccfe6aacdea",
+        "27deb17e-961f-5dc9-a487-9ff09149bcdb"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 25,
+      "body": "The two JWST epochs were separated by one hundred and seventy-nine days.",
+      "unit_id": "f754df8b-7372-5c04-9062-6e5f077901c6",
+      "previous_version_id": "76db83bc-f5fa-5aa1-980a-94eaf235cc7c",
+      "parent_version_ids": [
+        "76db83bc-f5fa-5aa1-980a-94eaf235cc7c",
+        "4169881e-ea1d-52b0-b19b-39804de4f093",
+        "20d6a378-f744-5a8b-8ac5-8f20eb5b8d40"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        97,
+        98,
+        99
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 26,
+      "body": "The barycentric correction and observer ephemeris checked out. The distortion solution was current; the guide-star state was nominal. One compact source had an offset. So did a second and a third.",
+      "unit_id": "14e7c883-0ce2-5ef5-aad7-d8f935b0b7f6",
+      "previous_version_id": "81339903-df98-5167-90aa-f0612972d9cb",
+      "parent_version_ids": [
+        "81339903-df98-5167-90aa-f0612972d9cb",
+        "a4a6b8ea-e0a0-556a-9f1f-5707cf7cebee",
+        "1ab14759-1345-59b8-ad1e-c3a29bb24243",
+        "985f6353-3c3c-5652-a81a-9d781000f46f",
+        "650ca1dd-6b37-5a1f-9a7c-093110323b15",
+        "96bde795-0184-59df-98db-6c979e166b90",
+        "8f239dc3-3e94-5dce-a153-cc404d896252",
+        "b8ec3a15-a631-53c6-8382-63ef564c3f5f",
+        "02660523-fbc3-5217-88c7-a11e59f0e089",
+        "f7ffba64-b1ed-53d0-994e-4df2f4d8597b",
+        "69bd0339-95ba-5114-a56d-a9660494e39d"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "similarity": 0.7213,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 27,
+      "body": "Ian sat straighter but left the vector scale unchanged. He printed the numerical table beside the plot. The sources occupied different detector positions and had different brightnesses. Their displacement directions agreed within the stated covariance.",
+      "unit_id": "1d1507d9-c0ef-5b52-a9d9-91806148e46f",
+      "previous_version_id": "fcba796a-8962-5753-9bad-1d046c155f72",
+      "parent_version_ids": [
+        "fcba796a-8962-5753-9bad-1d046c155f72",
+        "2342be03-52bc-570d-8757-e06e83027a5d",
+        "a9f296a4-ca1d-5735-9751-8617cb2faa3a",
+        "509c7257-ff40-508e-adcd-60cd2f63ee59",
+        "ec4c5bc1-3b8d-5fb0-8f64-4d75a68caf76",
+        "baed60a0-a68d-5b93-bc1b-4428cdc273c6",
+        "e5dd7d49-f5f2-557b-bb5a-0988d57e5afa",
+        "7f9f56d2-7676-5299-a039-b6ba9ad58ce9"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 28,
+      "body": "Three sources were not three independent instruments. All had passed through the same telescope and reduction family.",
+      "unit_id": "62f72f19-d57b-50fa-b472-0db439b45443",
+      "previous_version_id": "aec10828-3f16-56c3-909a-6c02b7594042",
+      "parent_version_ids": [
+        "aec10828-3f16-56c3-909a-6c02b7594042"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        142
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 29,
+      "body": "He checked for a common detector axis and solar-elongation dependence. Neither gave an obvious explanation. Aberration and parallax were included in the forward model; ordinary proper motion of these extragalactic references was negligible at the working precision.",
+      "unit_id": "cf30fd21-8523-5360-929b-7d4e34a442b4",
+      "previous_version_id": "a2e35f6c-fcda-53ea-906a-b6004284393d",
+      "parent_version_ids": [
+        "a2e35f6c-fcda-53ea-906a-b6004284393d",
+        "bdcee52f-c263-549c-9f51-a7c3555b4637",
+        "90d3078b-e7e6-5828-86f8-67ff0f0904a1",
+        "933d12b8-b70e-5016-8d00-c792ba99b7b3",
+        "8ceeba81-8648-5173-8089-261fd411aebb",
+        "9fa7edc7-9523-5e06-9750-bff784a01426",
+        "9d300019-423a-5c3d-8909-21fe5c541e2f",
+        "d5d4e3ae-c930-5b5d-9057-3e30372b28e8",
+        "623c0562-5eef-517b-ae6c-e0c90cd02767",
+        "3b87ed46-0c17-5b58-82e6-13e43f989373"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "similarity": 0.6286,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 30,
+      "body": "In the calibrated exposures he found no obvious corruption, cosmic-ray event, persistence trail, or saturation. That inspection did not establish that the calibration was right. It left him without a visible reason to reject the result.",
+      "unit_id": "16f40bca-4212-5172-b049-71a723cc098b",
+      "previous_version_id": "ab3bd0e4-2550-5059-bcdc-20bff4c0b5f8",
+      "parent_version_ids": [
+        "ab3bd0e4-2550-5059-bcdc-20bff4c0b5f8",
+        "3cef5e51-7770-5eb7-988a-1be0301f2794",
+        "da05ce38-848d-5897-8ac6-c1d666ade145",
+        "386bffda-11db-5cba-9559-e50cc5bffd89",
+        "78ee8a4d-ac01-5f7c-a492-790cac035d09",
+        "6b7c4d16-8155-5dbc-a223-3026a96ea7df",
+        "80b65e81-e30c-5a3e-adea-77990e977780",
+        "7c673c92-f436-5af7-a3e4-fd1ced8e7112"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "similarity": 0.4932,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 31,
+      "body": "The displacement was small enough to disappear into an accommodating calibration model. He wrote beneath the candidate ID:",
+      "unit_id": "be3ea4e5-2e92-50d6-ad4c-42355969f2db",
+      "previous_version_id": "69f1246c-c8fc-5375-8d76-eb213f0fbdf3",
+      "parent_version_ids": [
+        "69f1246c-c8fc-5375-8d76-eb213f0fbdf3",
+        "67c9a353-e6c5-5566-a110-6072fa32bd15",
+        "09120e0d-7848-50fa-8386-9f8d81fc70fa"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        139,
+        140,
+        141
+      ],
+      "similarity": 0.439,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 32,
+      "body": "DO NOT INTERPRET.",
+      "unit_id": "ca2cad6f-b8ff-5a8e-8f78-400f1b16346a",
+      "previous_version_id": "27e59297-d50b-5a6d-a78c-43ba2e0951fd",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        145
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 33,
+      "body": "An earlier distortion calibration weakened the residual; a later one strengthened it slightly. Removing one source left the directional solution. Removing another widened the uncertainty. He kept the less convenient reductions beside the first.",
+      "unit_id": "eb8ce299-1537-57f2-acc1-9ad0d5acffc1",
+      "previous_version_id": "bfa71894-0069-539c-a267-efee4f3a4035",
+      "parent_version_ids": [
+        "bfa71894-0069-539c-a267-efee4f3a4035",
+        "9c532619-02e0-57c1-9b16-80f381892e5b",
+        "e94cc3b2-4add-500b-9a63-a88d6746312c",
+        "1a178570-9485-5ee7-935c-773e029c1359",
+        "7b1e28b0-5d26-5bd4-96f4-ebad13839a61",
+        "2cdf7b3b-6a13-57b0-98a1-d33b60ab0060",
+        "61e005e9-2e56-5a0f-abec-06c9b8fed969",
+        "1799c9af-a9a6-56cc-873c-b2847628c29f",
+        "70fd7dfd-d4df-57d4-9713-7f06140a804b",
+        "36431d7e-eb2d-5bd9-9640-989a27c2028d"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 34,
+      "body": "Across the room, the Sector Four cartridge remained in its case.",
+      "unit_id": "5ac34ffb-9288-5ae0-8f54-cf5e8f09ac0c",
+      "previous_version_id": "fb6ebcb6-3031-5ebc-a6ac-c7682906d484",
+      "parent_version_ids": [
+        "fb6ebcb6-3031-5ebc-a6ac-c7682906d484"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        156
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 35,
+      "body": "He knew the trace it contained. If he used it now, every later choice of calibration, reference, and fitting window could become an attempt to recover a resemblance he already wanted. Leaving the cartridge closed could not erase his memory. It could keep that memory out of the next fit.",
+      "unit_id": "32991462-0a48-5e07-afe9-d97d82469c9c",
+      "previous_version_id": "b2759708-f495-5deb-a717-c6b87dfbe5d8",
+      "parent_version_ids": [
+        "b2759708-f495-5deb-a717-c6b87dfbe5d8",
+        "3fd5b636-f345-5dc8-8811-58de80449fae",
+        "d4a99367-0612-5300-85b3-3957a409e11a",
+        "b77cb247-3029-5263-89da-3fe12badee6b",
+        "0bfdf689-853c-5320-906b-008b59eb0533",
+        "02ca34e7-33ee-54cf-b80e-67bfeec47845",
+        "7bea747c-c140-5e6e-93ee-07d983e31bc8"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163
+      ],
+      "similarity": 0.3269,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 36,
+      "body": "He went to the whiteboard.",
+      "unit_id": "4f3c208c-49f1-5d30-9372-4ac0b914c63f",
+      "previous_version_id": "f5668edf-c415-5db8-811b-75eb40a7dd71",
+      "parent_version_ids": [
+        "f5668edf-c415-5db8-811b-75eb40a7dd71",
+        "ca5c6453-ff40-5ee9-8d76-1a1d9d4258f0",
+        "9afb2029-e2ff-55e7-8f10-461ef30fee1a"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        165,
+        166,
+        167
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 37,
+      "body": "ASTROMETRIC CANDIDATE A-173",
+      "unit_id": "b64e7c81-a7b5-503f-8c66-076150bc3016",
+      "previous_version_id": "23d38815-f0df-5779-a686-b11b8e5dee9c",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        168
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 38,
+      "body": "Independent of Geneva analysis until external replication.",
+      "unit_id": "4ef3fee1-93f9-5c74-9fc2-6d8079a048b1",
+      "previous_version_id": "e130900d-4bfa-5046-b41f-47296ad01e21",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        170
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 39,
+      "body": "He underlined external. So far he had one telescope, one reduction family, and one field.",
+      "unit_id": "1c7e1d60-91ea-5b70-b499-c6aa8818b1ad",
+      "previous_version_id": "61d31226-fa53-5795-8717-14b6dcee9fb7",
+      "parent_version_ids": [
+        "61d31226-fa53-5795-8717-14b6dcee9fb7",
+        "1cf8113b-f8a0-5c48-9dac-a83c9ff5c403",
+        "a79afa76-bb27-5a5d-863e-0a12ab05d4a6",
+        "df05cc56-3e3a-5d8a-8fc7-24ab3cbcaa61",
+        "c91b32a6-3aa0-5c5a-8f58-937ba2847bc1",
+        "b6218ac2-5bc7-5dba-814b-0c03497b4592"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176
+      ],
+      "similarity": 0.6486,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 40,
+      "body": "At 04:06, he went downstairs to search for the same field at another observatory and an earlier epoch. The public office was colder than the lab. He pulled his sleeves over his hands while the archive returned its matches.",
+      "unit_id": "91c162a4-ebc9-5318-b564-66aa24611b2c",
+      "previous_version_id": "2750c053-1ac7-5d5d-9eca-8571258160e9",
+      "parent_version_ids": [
+        "2750c053-1ac7-5d5d-9eca-8571258160e9",
+        "f368007f-dfb8-5912-bb9a-ac955ad8ede9",
+        "4121eee1-5a34-5831-adb5-5c6edeb586c8",
+        "dce9abaa-092d-5d59-a340-47c06c8f1b29",
+        "3613b379-f252-5b93-9e5e-d82fda17dfff",
+        "f7fd5a95-3beb-576a-92e6-5c7d143a7e63",
+        "773f0573-7fbf-5b65-9190-ba039c3856cf"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184
+      ],
+      "similarity": 0.4773,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 41,
+      "body": "Hubble had observed a partly overlapping region eleven years earlier. Different filters, resolution, and pointing geometry; several references remained visible.",
+      "unit_id": "08ff81a2-d1e2-5af9-80ef-c0f1177e5911",
+      "previous_version_id": "f50b731e-9c16-5783-8a09-8cc36a21ede3",
+      "parent_version_ids": [
+        "f50b731e-9c16-5783-8a09-8cc36a21ede3",
+        "6e4cd409-9c93-5a33-b43c-d486b7fbad91",
+        "11b9ee6c-ab00-548a-86e9-58752baf1caa",
+        "1e393da7-b06f-509c-9e5f-898cdc00223a",
+        "b6a06304-9894-5af1-a396-aaf90a089aeb"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        185,
+        186,
+        187,
+        188,
+        189
+      ],
+      "similarity": 0.5926,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 42,
+      "body": "The download estimate was twenty-three minutes. Ian went upstairs rather than watch it. He washed the coffee mug, attended to Rack Four's coolant-filter warning, and checked the cryogenic stand. When he returned, the files had arrived.",
+      "unit_id": "9162989d-ee05-5472-a7ac-dcc0efa9c537",
+      "previous_version_id": "fe705d47-f402-5053-adb1-618378d4d371",
+      "parent_version_ids": [
+        "fe705d47-f402-5053-adb1-618378d4d371",
+        "a4ffbc62-6dad-54d9-8fc8-9bb84f95d9ac",
+        "bf82ade6-3d24-5ed0-b495-33d6e66a6d14",
+        "d1266356-0d1e-5c8f-bad8-cf587a9587bc",
+        "026a09f3-163e-5165-864d-2dd857348bf3",
+        "efee67d1-a629-5b94-a05d-232777df6fd8",
+        "c3d0f201-4765-5bf9-92ea-c8c838033501",
+        "9ae9313e-f26d-5c6c-aa8e-b18857926399"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "similarity": 0.6076,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 43,
+      "body": "Checksums, removable storage, staging. He carried the data up through the building instead of connecting the machines. The procedure added delay. At least he could account for where that delay came from.",
+      "unit_id": "d9fb1a2f-b187-5c8c-955e-89639bff1656",
+      "previous_version_id": "5b5e8824-bb52-562b-8bfe-864e81ac8f44",
+      "parent_version_ids": [
+        "5b5e8824-bb52-562b-8bfe-864e81ac8f44",
+        "7b9dab98-e21f-56d5-8917-1e90ea5ba4ac",
+        "2e735e30-2148-5dba-aafe-4edbe5fde08f",
+        "4dabc62a-d3e0-5d02-80e9-bbb13c9b8d23",
+        "c2b3898e-6308-532b-a7eb-310c34a229b8"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        204,
+        205,
+        206,
+        207,
+        208
+      ],
+      "similarity": 0.3019,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 44,
+      "body": "By 05:02, the HST field was reconstructed in its native astrometric frame. He modeled the instruments separately and brought the resulting positions and uncertainties into a common reference frame, keeping their calibration assumptions visible.",
+      "unit_id": "5af07850-98d1-5953-83dd-4d73b1c27951",
+      "previous_version_id": "9b0a35ea-c827-5a2f-8040-054a1d55098d",
+      "parent_version_ids": [
+        "9b0a35ea-c827-5a2f-8040-054a1d55098d",
+        "08721490-438d-5d87-87ac-d52de7146d35",
+        "3c1f69c7-eda3-5eaa-842f-b1649cf34691"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        214,
+        215,
+        216
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 45,
+      "body": "The older sources were faint. One was unusable; two survived with wider covariance. The first JWST epoch remained compatible with their long-baseline positions under ordinary motion and parallax. The second did not. Changing the weighting and removing a reference preserved the sign of the discrepancy.",
+      "unit_id": "079fb0a3-4139-5889-8b1a-36a63f0eac42",
+      "previous_version_id": "111d9321-29e6-5183-9b60-39a847722f7f",
+      "parent_version_ids": [
+        "111d9321-29e6-5183-9b60-39a847722f7f",
+        "10f99213-f2d7-5946-ae27-dfd30b52b3ac",
+        "248a35a0-2e1f-5729-8785-be0ec038929b",
+        "a1c23cdd-f39d-5622-80de-dd05e52f778b",
+        "88b8d939-f94b-5c48-a202-d98382b05a8c",
+        "d5fafbf0-2e5b-59cb-a244-bcdccf28ae6c",
+        "1f6cc146-c2d0-510f-9063-7a6535a88fce",
+        "c4678657-51e4-55a4-b59b-13500b45d60c",
+        "e2cd5db1-f706-50a7-ad44-ab5f4dba8c46",
+        "19849adb-0169-56c2-a1d4-ba1e280c9224",
+        "cb283f3f-7cc0-54cd-90a9-1bf967f808a1",
+        "4e5b28cc-ee50-5e60-8181-59e5fe0a5bd4",
+        "55f97f21-6519-5e64-b23a-a3e8ef7bc0a5",
+        "20d57d85-805c-572d-a6ee-8067a63d8b7e",
+        "10cb3957-86b2-5b08-b772-9bd094e89f16",
+        "d2d2ba52-fe42-5029-b22a-e883ef8df700",
+        "cfa19579-e31a-55a8-9858-3d20b75865eb",
+        "8cb4d032-2ba5-5167-a32f-a2d812c00006",
+        "3d5dac6d-1cc2-5d02-a7d3-99e615360a76",
+        "6bbe77b8-6949-5619-96d1-f5661c87c300"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 46,
+      "body": "At 05:41, he wrote:",
+      "unit_id": "9a768517-7bdd-510d-a805-1505f6724205",
+      "previous_version_id": "2999b92e-3183-5468-9950-f39f65edea3c",
+      "parent_version_ids": [
+        "2999b92e-3183-5468-9950-f39f65edea3c"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        238
+      ],
+      "similarity": 0.5714,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 47,
+      "body": "HST archival baseline: compatible with JWST epoch 1.",
+      "unit_id": "7967e6b6-80bf-5771-aa00-ae976596c527",
+      "previous_version_id": "049c0c51-155c-51d9-9583-edcccf0518cf",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        241
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 48,
+      "body": "JWST epoch 2: coherent residual across multiple compact sources.",
+      "unit_id": "d882dabe-01ba-5330-9fc5-edfa61a3d56c",
+      "previous_version_id": "3bc52220-3a22-566f-881a-0d2529422652",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        243
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 49,
+      "body": "Instrument-independent confirmation: NOT YET.",
+      "unit_id": "c7a50910-c7d3-500f-b35b-ff281f45d8fb",
+      "previous_version_id": "a4e811e2-9687-5c70-8b2e-229bbdd71c53",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        245
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 50,
+      "body": "HST supplied a history. It had not observed the recent deviation. The absence of that displacement in an older exposure did not tell him when, or why, anything had changed.",
+      "unit_id": "406352da-0d86-5462-bdf8-68143b1c954b",
+      "previous_version_id": "d0ac69f1-9a12-5af8-8342-e3adcf5bd6ba",
+      "parent_version_ids": [
+        "d0ac69f1-9a12-5af8-8342-e3adcf5bd6ba",
+        "4cb11beb-0458-5af0-9e60-667779db70e9",
+        "e7c8544e-fec6-5d33-954e-0d6dc55c871b",
+        "5be6e45d-51a6-52f5-97c8-61acf84fdf69"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        246,
+        247,
+        248,
+        249
+      ],
+      "similarity": 0.3333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 51,
+      "body": "At 06:03, he searched radio astrometry. Most optical references were unsuitable for very long baseline interferometry. Expanding the search found one compact radio source nearby on the sky, observed repeatedly for geodetic calibration. It was not one of his three optical sources.",
+      "unit_id": "93684656-dab4-56a4-95e1-af102b49b5ad",
+      "previous_version_id": "86148299-5c41-503c-bd51-66c0056b513d",
+      "parent_version_ids": [
+        "86148299-5c41-503c-bd51-66c0056b513d",
+        "88fb694b-fede-5134-80f7-a77c40346764",
+        "e3374a73-a38f-5cfa-b9cc-d60807309064",
+        "4a005655-9776-576d-9d54-2df6068d5b00",
+        "506f3842-ddf2-5d92-bd6f-35a0880d8480",
+        "cb159a1e-bb7e-502d-84bf-8818dc52984c",
+        "29219776-7c52-52d0-b009-080a00f8cdd6",
+        "d53e563f-82aa-56ad-9ed9-42e3fab14831",
+        "a7a0ee39-cd29-55ef-ac9a-528337ab29e0",
+        "f5838f26-269d-5564-8071-5cd822d410b1"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259
+      ],
+      "similarity": 0.5686,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 52,
+      "body": "The public metadata showed three useful epochs: one before the JWST deviation, two after.",
+      "unit_id": "f7f3068a-f1c8-5fed-97e3-14d048e41a89",
+      "previous_version_id": "dfabb785-dcf7-5dcc-b29b-3b1657a1b8cc",
+      "parent_version_ids": [
+        "dfabb785-dcf7-5dcc-b29b-3b1657a1b8cc",
+        "67862264-bf95-5651-96c7-d66fbb14f049",
+        "5a61c0a6-a774-5c52-8dd3-fedaa13a027d",
+        "0212ecd8-3c8d-5bfe-91a2-c3f7b763dbd6",
+        "e81ed6b0-2edd-5df0-a948-578cfe70d8f8",
+        "28b5f9c0-ff20-597b-a7aa-3fed2be704d9",
+        "54960192-331d-5018-8893-5e0dc3323ef3"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 53,
+      "body": "Radio telescopes on continental baselines offered different receivers, signal paths, and calibration problems. A compatible radio result would make an explanation confined to JWST optics less persuasive. It would not make the two sources identical, or turn every error into an independent one.",
+      "unit_id": "399a483e-b2e2-512f-a91a-573cc46caf5f",
+      "previous_version_id": "390460a4-c1f3-5459-beb5-8cfd79db50be",
+      "parent_version_ids": [
+        "390460a4-c1f3-5459-beb5-8cfd79db50be",
+        "8857f7d6-b0de-55e7-bc44-de6c7475a5a6",
+        "f713043d-c6e0-5e5f-ad1e-c4b889114c25",
+        "5a19490d-120d-5655-ac23-d29293027aad",
+        "e0939c8d-0015-58cc-b6a9-06f33154293f",
+        "185163da-de8b-5b41-8b17-83d0b702f5bd",
+        "1155dc3b-34a8-504e-80b0-39ddbe392357",
+        "59652aa9-59fb-5afa-9536-1a90a548150d"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 54,
+      "body": "Ian felt his pulse quicken. He took his hand off the download control and opened the notebook.",
+      "unit_id": "6ecd417c-9e24-508a-9571-f895e2a7cc62",
+      "previous_version_id": "f92336ea-0128-509d-85b6-10d72233d2d1",
+      "parent_version_ids": [
+        "f92336ea-0128-509d-85b6-10d72233d2d1",
+        "26ac545f-f4f9-5078-bdc7-5639b784c536",
+        "29e83eae-cff8-5eb4-ad56-76a49f75b3a2",
+        "1be2dd95-92f2-5ee9-b32d-210aeba68434"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        277,
+        278,
+        279,
+        280
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 55,
+      "body": "Excitement changes thresholds. Freeze analysis criteria before opening values.",
+      "unit_id": "5ad02571-e134-5481-a146-bf10f4409bc2",
+      "previous_version_id": "b15c277d-d4a2-50e6-be31-e2dcf9114b77",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        281
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 56,
+      "body": "He wrote the test:",
+      "unit_id": "bc8ffd5f-8611-5a55-ba1d-8de3e3989217",
+      "previous_version_id": "619638df-cc53-538b-9457-690951bb70fa",
+      "parent_version_ids": [
+        "619638df-cc53-538b-9457-690951bb70fa"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        282
+      ],
+      "similarity": 0.4615,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 57,
+      "body": "Fit the VLBI source under its established proper-motion/parallax model.",
+      "unit_id": "454633d9-3260-5807-9da6-187d447ce456",
+      "previous_version_id": "d036008f-7b9b-570c-973b-02edf4194d4d",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        287
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 58,
+      "body": "Compute post-fit residual vectors.",
+      "unit_id": "6b86b1b2-55cc-5991-938d-2151082049b6",
+      "previous_version_id": "a803dd31-6182-50ba-8a25-135fa09c1c2a",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        288
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 59,
+      "body": "Do not rotate or rescale to match optical data.",
+      "unit_id": "1fb14819-6135-5d8f-bc04-41c47db8e077",
+      "previous_version_id": "0136fe86-fa5e-51bf-a395-4f4f08e3b4b2",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        289
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 60,
+      "body": "Test whether the later residual direction is statistically compatible with the optical anomaly direction within combined covariance.",
+      "unit_id": "5d986dfc-90db-5059-a3f3-b6cf9accced5",
+      "previous_version_id": "88713794-f0c5-5083-92d0-620094e48fee",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        290
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 61,
+      "body": "Record failure if not.",
+      "unit_id": "2678da17-d6be-56cc-aa44-e71383cb83af",
+      "previous_version_id": "4ed27c93-e755-59d3-8c86-1e9d0bb0d9eb",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        291
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 62,
+      "body": "He saved and timestamped the criteria before opening the solutions.",
+      "unit_id": "0b2f5900-ad37-51f8-8cc7-146f42b7898f",
+      "previous_version_id": "95a5074d-6ee2-5d8d-b38d-30041ca8bcd6",
+      "parent_version_ids": [
+        "95a5074d-6ee2-5d8d-b38d-30041ca8bcd6",
+        "92e2b6bc-99b2-5faa-b701-5fdba6b3ea63"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        292,
+        293
+      ],
+      "similarity": 0.5556,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 63,
+      "body": "The first epoch was nominal. The second showed an offset. The third showed another in the same quadrant. Their amplitudes differed from the optical values, but the later directions remained compatible within the combined uncertainty.",
+      "unit_id": "0bae100a-f631-528f-96f4-f2e739628558",
+      "previous_version_id": "616bff75-2289-5bea-986e-8d9bf6791157",
+      "parent_version_ids": [
+        "616bff75-2289-5bea-986e-8d9bf6791157",
+        "8f92291c-e022-5f4a-8341-1a5e26432f20",
+        "3d988de5-d026-5f7b-b942-7b9121df08ef",
+        "5cb30a24-7bf4-5855-a03d-b2b563b2be3d",
+        "3a64c215-fea8-57e8-84fd-952fe1739b5c",
+        "513e2e26-1b2a-5d56-ade7-e1cdeea82c9c",
+        "61ea2f77-ac91-5505-a19f-24adf4bae9ac",
+        "b6656210-a988-594f-8c18-b93056957c87",
+        "04fb9b22-3d66-5cf9-984a-7140ec18c516",
+        "66c6b4a9-94d6-542a-8f1a-a103a28feef7",
+        "ffb98b6e-33c9-5a41-af39-e88224e8d82e",
+        "54b9c01e-e32e-5d9c-9f40-02a76dc1cd2c",
+        "3f73c8b5-6b2e-5a32-b640-cb5aee5cff77",
+        "36367516-3ebd-54bb-a2bb-972238759bce",
+        "62186470-d8bd-59a1-898d-6f6a138cd855",
+        "302cbe8b-e2ae-58cd-9f78-d97b15907c2d",
+        "af7af114-93a2-5f07-b672-2bacb0c85cb3",
+        "6af4c970-fbaa-5c3a-9f8f-a86391fd6fd7",
+        "7644fe0a-d755-591b-9451-89b41312673b",
+        "1b335b31-90c5-5567-825d-1b184086f6b6"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315
+      ],
+      "similarity": 0.2936,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 64,
+      "body": "He had not tested identical amplitude, equal phase, or a common cause. A neighboring source with a compatible direction was support for another investigation, not a duplicate measurement of the same event.",
+      "unit_id": "65bc4962-0170-5b08-ae72-e8a52f535ee3",
+      "previous_version_id": "d8965add-8a36-5351-8d2c-00ef72435bb9",
+      "parent_version_ids": [
+        "d8965add-8a36-5351-8d2c-00ef72435bb9",
+        "39845425-bec9-5d0a-b66e-5632425dd388",
+        "0daefc5c-df24-5db6-b09c-67f075942b2b",
+        "64a33d91-54a8-52e5-8241-630d9306965d",
+        "25802c1d-d0a3-58f5-9740-cf36a87086ea"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        316,
+        317,
+        318,
+        319,
+        320
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 65,
+      "body": "At 06:47, the heating came on. A pipe clicked behind the whiteboard. Ian flinched, then looked at the three names he had written there: JWST, HST, VLBI.",
+      "unit_id": "0e9803d3-1e94-5e37-b06b-0526dc6569cc",
+      "previous_version_id": "6d79cc59-ceb5-5064-adc6-9b47b1ce3f3a",
+      "parent_version_ids": [
+        "6d79cc59-ceb5-5064-adc6-9b47b1ce3f3a",
+        "f0403d0b-139b-524c-b810-1f4d8f69956a",
+        "8ec0baf1-3e23-5f9b-a857-85d1b59a624d",
+        "9f95b535-1eab-597c-a17a-56ea0b6a6281",
+        "8504ee86-06a0-580b-893f-7c2760810c66",
+        "aa621a5f-0377-5bcf-957b-6a1fefdfd378",
+        "b0fcb744-4cfa-55d2-bcce-216c8d768a36"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327
+      ],
+      "similarity": 0.6182,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 66,
+      "body": "He could already arrange them into a persuasive sentence. He opened a new file instead.",
+      "unit_id": "9cf8d9ab-5c78-58b1-bfcf-1882950fc2e2",
+      "previous_version_id": "33fa64a7-2ea4-5213-b465-a6b9f780f0f9",
+      "parent_version_ids": [
+        "33fa64a7-2ea4-5213-b465-a6b9f780f0f9"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        330
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 67,
+      "body": "NULL ENSEMBLE.",
+      "unit_id": "7c09a6bb-4417-57f4-b93d-b74c401a57d8",
+      "previous_version_id": "31a2cf32-3fb4-5c72-9754-71e6e4b4d33b",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        331
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 68,
+      "body": "The search had begun with thousands of candidates. He needed to know how often a search that extensive could find an alignment at least as convincing under ordinary residuals. Testing only the final field would forget how many opportunities he had given himself to find it.",
+      "unit_id": "8d26ebe2-84b4-54c2-b3aa-5d416aafc473",
+      "previous_version_id": "9684c6cc-09c0-58c3-8bca-99090663ce6d",
+      "parent_version_ids": [
+        "9684c6cc-09c0-58c3-8bca-99090663ce6d",
+        "c371369c-9938-5388-bd36-ea0ed0eba6ff"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        332,
+        333
+      ],
+      "similarity": 0.2985,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 69,
+      "body": "He built controls matched in source density, astrometric uncertainty, epoch spacing, and detector-position distribution. The selection procedure had to search those controls too.",
+      "unit_id": "0ae49ef6-baf2-540d-aff2-d09fcb617226",
+      "previous_version_id": "93d62016-6fba-5fcb-98dc-d4f98544b440",
+      "parent_version_ids": [
+        "93d62016-6fba-5fcb-98dc-d4f98544b440",
+        "b172af9c-ca52-53ab-a9a7-5af2d40b025c",
+        "5f820339-9b72-5976-896b-6e7549090f1c",
+        "255cb237-80ac-5b01-ac3d-fc85ecaccad4"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        336,
+        337,
+        338,
+        339
+      ],
+      "similarity": 0.4865,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 70,
+      "body": "The computation would take hours. He tried to stay awake for it.",
+      "unit_id": "d042434f-55d4-5ae8-8e44-b269e99b52ad",
+      "previous_version_id": "ba810d90-212e-5c1b-8b5a-d0aa5a7d4053",
+      "parent_version_ids": [
+        "ba810d90-212e-5c1b-8b5a-d0aa5a7d4053",
+        "aba6d3f2-3457-5d29-8b10-cfb95b7ee285",
+        "372bc784-067f-5810-b692-1b9a2a298c42"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        349,
+        350,
+        351
+      ],
+      "similarity": 0.2857,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 71,
+      "body": "At 08:12, he woke with his head on the desk and a painful neck. The cluster was still running. For several seconds he could not remember why the monitors held covariance matrices. Then the reason returned, followed by the excitement.",
+      "unit_id": "caf092fe-e8a7-575a-9e33-f3ef018818b0",
+      "previous_version_id": "25f1064f-7d7e-5b80-923e-64c9d834cfeb",
+      "parent_version_ids": [
+        "25f1064f-7d7e-5b80-923e-64c9d834cfeb",
+        "dd509f4a-0404-5c8f-b3c6-253ba620fa43",
+        "591ee06a-b3d6-518d-8f77-2d4e994d7258",
+        "1db6b289-4da4-5b1f-8c0d-9e0de7a8f6b0",
+        "0b8ba375-0cac-5268-a54e-41f647d873df",
+        "0a9af60e-06f6-55b1-8cef-64693e25b45d",
+        "60016c8b-85d8-517c-9efa-79f9a6fe3b38",
+        "7baaccaa-901b-5b8e-84f4-a7341d502da7",
+        "f0385fa2-48c7-55cc-8cfb-7f2aa0480102"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360
+      ],
+      "similarity": 0.6875,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 72,
+      "body": "Rack Four reported a temperature warning. He dealt with that before sitting down again.",
+      "unit_id": "39ba9616-eb32-5cd4-bdd5-e5c18534af6c",
+      "previous_version_id": "ad056b46-4d4d-5840-bc37-c40ee8d13de6",
+      "parent_version_ids": [
+        "ad056b46-4d4d-5840-bc37-c40ee8d13de6",
+        "555561c6-d5ec-5ef7-8713-eef57dd4a223"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        362,
+        363
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 73,
+      "body": "At 09:26, the ensemble completed.",
+      "unit_id": "3abd1e79-ab98-59d5-8570-224b44bc70ee",
+      "previous_version_id": "8ff0ac3c-65d3-5cb5-8ce6-85e67ef7f667",
+      "parent_version_ids": [
+        "8ff0ac3c-65d3-5cb5-8ce6-85e67ef7f667"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        364
+      ],
+      "similarity": 0.9231,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 74,
+      "body": "CONTROL REALIZATIONS: 100,000",
+      "unit_id": "fd3e6de4-4b65-5c06-9e1f-c8cb9bfc0ac3",
+      "previous_version_id": "dfa2258f-abdd-5826-b88f-ea0dcac80f8e",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        367
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 75,
+      "body": "ALIGNMENTS >= CANDIDATE A-173: 417",
+      "unit_id": "01fe10e8-e086-52e0-b894-41534bc61f0d",
+      "previous_version_id": "78f7e494-ad20-5964-bcca-1a1dd4501a76",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        368
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 76,
+      "body": "About four cases in a thousand, under the selection model he had constructed. Not the probability that A-173 was an illusion, and not the probability that his preferred explanation was true. Errors missing from the controls were missing from the answer.",
+      "unit_id": "3405f203-04c3-5f36-8835-cc582af2551f",
+      "previous_version_id": "745b9c52-ad04-5659-9328-7f067037de75",
+      "parent_version_ids": [
+        "745b9c52-ad04-5659-9328-7f067037de75",
+        "3bec6d03-1af5-5cdc-a637-2cc5d4e85f90",
+        "1bdee581-7a43-5b1e-9a46-7ec7541e1596"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        369,
+        370,
+        371
+      ],
+      "similarity": 0.2353,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 77,
+      "body": "He felt relief before disappointment. A result this qualified did not yet require him to bring Geneva out of its cabinet. The damaged machine, the restricted archive, the reason he was here could remain a separate problem a little longer.",
+      "unit_id": "e487be6e-dd53-54f0-a119-e36a9dfc7e77",
+      "previous_version_id": "93c6bb3c-5ca6-58f8-9acb-e12155bde797",
+      "parent_version_ids": [
+        "93c6bb3c-5ca6-58f8-9acb-e12155bde797",
+        "1946e142-9341-5b66-acc0-bc08c4625b7e",
+        "518b0b0a-b878-5736-bcc3-65d956ca079c",
+        "54f0eda2-aa91-5e0e-8b12-1b5afebe5a6e",
+        "919c6d32-d7d7-522e-b5b0-6a67f5c6a5ff",
+        "7c248708-5506-538c-be84-6defdd8eab1d",
+        "a7985782-e19d-55e1-8be8-0ea938d30336"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379
+      ],
+      "similarity": 0.4384,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 78,
+      "body": "He saved the output and wrote:",
+      "unit_id": "c8b2382d-99c9-519f-a2be-4249d712d203",
+      "previous_version_id": "8b0e751a-ed58-5801-b851-5b445a622fb1",
+      "parent_version_ids": [
+        "8b0e751a-ed58-5801-b851-5b445a622fb1"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        383
+      ],
+      "similarity": 0.4,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 79,
+      "body": "False-alignment rate ~4.2 x 10^-3 under current selection model.",
+      "unit_id": "1face709-26a6-5887-9192-000203c7de01",
+      "previous_version_id": "8bd14737-ca1f-59f2-8486-3187c6e3bfba",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        385
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 80,
+      "body": "$$ p_{\\mathrm{null}} \\approx 4.2\\times10^{-3} $$",
+      "unit_id": "456cf8f7-8255-586c-a827-597875132312",
+      "previous_version_id": "b0423cf7-0d08-5d30-900d-2c68aec4348b",
+      "parent_version_ids": [
+        "b0423cf7-0d08-5d30-900d-2c68aec4348b"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        386
+      ],
+      "similarity": 0.8235,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 81,
+      "body": "NOT DISCOVERY.",
+      "unit_id": "076df531-6768-5405-bed6-824a97d64b7e",
+      "previous_version_id": "1ab3b2d4-d61a-51df-b7e7-97515e37a45d",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        388
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 82,
+      "body": "Three weeks passed. He reprocessed lower-level calibrated products, changed centroid estimators and reference catalogs, excluded detector regions, modeled chromatic terms, and injected synthetic shifts to check recovery bias.",
+      "unit_id": "86c4ad17-3ba2-57bb-bdc1-e1434bf0cbef",
+      "previous_version_id": "dba30264-6d3f-52ba-874c-41425be6cf83",
+      "parent_version_ids": [
+        "dba30264-6d3f-52ba-874c-41425be6cf83",
+        "0ca958e4-98ca-593e-899e-447d819d756f",
+        "a0941377-959e-5dcb-9ed1-aa4f4c1caa7e",
+        "f3330913-f446-5b19-8287-c561fab57f36",
+        "97258045-973f-5bfc-b57e-4620267dd133",
+        "06368370-9788-578c-9b9a-c2e8b788c543"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        394,
+        395,
+        396,
+        397,
+        398,
+        399
+      ],
+      "similarity": 0.7333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 83,
+      "body": "One implementation bug briefly doubled the apparent significance. Correcting it weakened the result without removing it. He kept the failed implementation's output with the correction note. The more attractive number no longer belonged in his summary. He changed the whiteboard before making coffee. Leaving the stronger result visible for another hour would make it no more defensible, but he knew how easily a number became familiar.",
+      "unit_id": "31b95a13-add8-5f77-b0f8-f4b6c5882e35",
+      "previous_version_id": "fb7ae0dc-8bb5-5713-ab1f-4e00f6bffa18",
+      "parent_version_ids": [
+        "fb7ae0dc-8bb5-5713-ab1f-4e00f6bffa18",
+        "c45132ec-1f42-5d0c-b9d9-3a89b22edb44",
+        "a7b0b881-f301-5246-8a16-1426ec15c02f",
+        "ea7834ac-4d75-5f70-a436-c8c9c2f970ad",
+        "1a974a8a-176e-532a-bfc4-c8416403f362"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        400,
+        401,
+        402,
+        403,
+        404
+      ],
+      "similarity": 0.3256,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 84,
+      "body": "Meanwhile he searched for future observations. The field's position relative to the Sun restricted JWST's access; he could not order continuous monitoring. HST might supply some epochs, VLBI others. Comparing nonsimultaneous measurements would depend on how slowly the residual evolved.",
+      "unit_id": "a869d253-96dd-543e-8046-65002d00ab08",
+      "previous_version_id": "be887bbd-7c33-5898-80e1-a993fd8b0afe",
+      "parent_version_ids": [
+        "be887bbd-7c33-5898-80e1-a993fd8b0afe",
+        "ea57c2a5-0bfb-5844-ad47-aa5be0f7a006",
+        "146a8269-ba45-50ae-a4a0-b44391f6aa94",
+        "dc7528f4-bd77-54bd-a673-d002cd5c2399",
+        "2ccfae8b-c796-522b-b2a3-c3afdfb02b6b"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        406,
+        407,
+        408,
+        409,
+        410
+      ],
+      "similarity": 0.4783,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 85,
+      "body": "He saved a trajectory from the simplest phenomenological fit. At the next accessible optical epoch, it predicted a larger displacement along the same projected direction. A return to baseline would fail that prediction, not erase every earlier measurement.",
+      "unit_id": "4a3c7022-5d24-584f-bbbd-3ffe4e32bcff",
+      "previous_version_id": "28e20fa0-06e8-56e3-a1f4-55fed3bfda82",
+      "parent_version_ids": [
+        "28e20fa0-06e8-56e3-a1f4-55fed3bfda82",
+        "144a4618-247d-5350-a396-244fd26dde31",
+        "456bfc7f-2f08-5559-bec5-51c0a9bcdcbf",
+        "24d6436b-fc7c-52ed-8a47-cdb74311512f",
+        "9e9437d8-3dc6-524a-9f21-8f1ddf48c3c6"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        412,
+        413,
+        414,
+        415,
+        416
+      ],
+      "similarity": 0.5581,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 86,
+      "body": "One observing request was rejected, another queued, a third unanswered. He submitted again without Geneva or spacetime in the description:",
+      "unit_id": "b60defee-5600-549c-bc03-9a5eb045e5c6",
+      "previous_version_id": "37af210b-1353-5da9-916d-d9b8fe3a022f",
+      "parent_version_ids": [
+        "37af210b-1353-5da9-916d-d9b8fe3a022f",
+        "572ea9a4-b483-5db9-938e-8a22fbda8b20",
+        "dd488d47-1800-5dcb-be7b-783a6cac6709",
+        "63be2861-687d-56db-8d1f-13472c5cbb6c",
+        "f3189096-928b-5fcc-9eaf-94cea342a127",
+        "12700df5-ef5f-542d-aebb-ffe2847794e5",
+        "d57e0a39-ca1d-5bf3-82a1-5a1586a34358",
+        "c0aca812-2be8-5a8b-a9b0-45583853dc9c"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 87,
+      "body": "Unexpected coherent astrometric residual across compact background references; independent epoch requested for calibration discrimination.",
+      "unit_id": "42a3035d-db04-5ecc-9883-31f47475350d",
+      "previous_version_id": "fa9f209a-cb77-5605-aef3-a5e0fb2c184f",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        425
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 88,
+      "body": "It described the work he could defend. He disliked how much easier it was to send once he had removed why it mattered to him.",
+      "unit_id": "7e8e7336-0184-5dac-9295-0f14bac1ea64",
+      "previous_version_id": "3bc53e63-78ff-5a80-88d6-b4b840f09042",
+      "parent_version_ids": [
+        "3bc53e63-78ff-5a80-88d6-b4b840f09042"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        427
+      ],
+      "similarity": 0.1765,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 89,
+      "body": "Two months after A-173 survived the first screening, an email arrived from Dr. Elena Marovic, an astrometrist in Leiden.",
+      "unit_id": "dbf41d54-d939-52ea-a7be-7a814b3f9c7d",
+      "previous_version_id": "aa325938-0653-593c-a0f0-1263eae4d6c5",
+      "parent_version_ids": [
+        "aa325938-0653-593c-a0f0-1263eae4d6c5"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        428
+      ],
+      "similarity": 0.5263,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 90,
+      "body": "Dr. Yoo,",
+      "unit_id": "1be3a57f-ac85-515c-bcad-461891886caf",
+      "previous_version_id": "5ccff340-4ae8-54ec-8e48-a3ff06b45cdb",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        429
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 91,
+      "body": "Your reduction notes are irritatingly thorough.",
+      "unit_id": "28bc613d-6d18-5aad-8861-1002bd783bac",
+      "previous_version_id": "23bbecf0-33f9-5ddb-b82b-4d0eca29ee5d",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        430
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 92,
+      "body": "He read on.",
+      "unit_id": "8cd657d4-8753-5818-9f8f-1a1b3726d5ed",
+      "previous_version_id": "b443e3b2-4dfb-5da1-80bc-115ac6b6f876",
+      "parent_version_ids": [
+        "b443e3b2-4dfb-5da1-80bc-115ac6b6f876"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        431
+      ],
+      "similarity": 0.25,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 93,
+      "body": "We repeated the centroid extraction from the publicly available frames without using your residual vectors as priors. We see something in the same direction, but our significance is lower. Before you become excited: I still think this is probably calibration.",
+      "unit_id": "7d257b3e-4e34-5b75-972f-d2dea1872d96",
+      "previous_version_id": "9f32f50a-eed6-5ef6-acb1-0d663da7d4d5",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        433
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 94,
+      "body": "Her software, reference selection, and centroid method differed. The sign survived with larger uncertainty. These were still the same archived exposures, not another observation. She had tested his reduction without inheriting its answer.",
+      "unit_id": "930373ea-5907-5321-a645-a5488106eb57",
+      "previous_version_id": "87af7c6a-9690-5f29-ba07-76054a456403",
+      "parent_version_ids": [
+        "87af7c6a-9690-5f29-ba07-76054a456403",
+        "7744ca35-8588-5e81-b311-3819675f5609",
+        "19a5f43f-85c9-5b91-a287-08a955e1a5f5",
+        "2bd37d1c-d122-5914-96d5-0c741d5bb4dc",
+        "e26d70da-f646-5fef-b168-de1873dbc795",
+        "53f146d7-bd7e-5053-b6b4-e9e89f483bc4",
+        "fdea9ce4-e226-5d49-aded-056c772fa09e",
+        "b74d985f-1485-5c1e-a085-8e5386ad14b2",
+        "58edd456-ed7a-5a51-9fea-ec9127d5c72f"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444
+      ],
+      "similarity": 0.4407,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 95,
+      "body": "He wanted to send the trajectory. Instead he replied:",
+      "unit_id": "0848c794-9c53-5ec2-bec8-c216f4f291fe",
+      "previous_version_id": "10b33af1-273f-5a55-aab6-e6f2dfcb3119",
+      "parent_version_ids": [
+        "10b33af1-273f-5a55-aab6-e6f2dfcb3119",
+        "d21daeed-4023-5e4a-97b3-8263a498e287"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        447,
+        448
+      ],
+      "similarity": 0.4286,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 96,
+      "body": "Please do not compare against my modeled trajectory yet. Send only your centroid vectors, timestamps, covariance matrices, and calibration exclusions.",
+      "unit_id": "08c36a01-fba8-5449-9c6d-c148b8d16053",
+      "previous_version_id": "2a29fee3-ca85-5f59-b4a4-8e80da47d84b",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        449
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 97,
+      "body": "Three minutes later:",
+      "unit_id": "d6a72975-8fc9-54fb-8f49-b5840d64b943",
+      "previous_version_id": "b13fd875-f200-523e-b560-9ffc7474d22d",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        450
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 98,
+      "body": "That was already my plan.",
+      "unit_id": "99e60525-f18a-50ea-aecb-d21beb753f0b",
+      "previous_version_id": "124c4e0a-b0dd-5dca-a7a5-301fea0ae2da",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        451
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 99,
+      "body": "Ian almost smiled. Her disagreement had arrived with data he could use. He reread the last sentence of her first message. Probably calibration. He wanted her to be wrong, but she had attached the work that could let him find out. He left her wording intact beside the result.",
+      "unit_id": "45f597b4-adcc-5eb0-9232-5359ae3e7966",
+      "previous_version_id": "eff4d06c-c3c4-54f7-8190-3121f1f2f6f0",
+      "parent_version_ids": [
+        "eff4d06c-c3c4-54f7-8190-3121f1f2f6f0"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        452
+      ],
+      "similarity": 0.1154,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 100,
+      "body": "That afternoon he added to the whiteboard:",
+      "unit_id": "d515785e-bc14-5fc0-a99b-5d6a5d5f2404",
+      "previous_version_id": "b7cea66a-f8a9-5468-bedc-a838c57e7972",
+      "parent_version_ids": [
+        "b7cea66a-f8a9-5468-bedc-a838c57e7972"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        453
+      ],
+      "similarity": 0.5882,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 101,
+      "body": "FIRST EXTERNAL REDUCTION",
+      "unit_id": "cfce0150-0365-500a-9599-717084d50252",
+      "previous_version_id": "18b60fd1-8251-5c85-bc09-135db909fc9e",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        454
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 102,
+      "body": "Compatible. Not decisive.",
+      "unit_id": "12666129-994e-5bc9-b7e2-449d6694cce7",
+      "previous_version_id": "02914f54-98e4-5c37-b4d6-22a2673b1f7a",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        456
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 103,
+      "body": "Next requirement: temporal evolution.",
+      "unit_id": "079451da-8b7c-5e6b-afcd-daadaa948ba7",
+      "previous_version_id": "becbe630-431e-513c-8bf8-2770b2411313",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        458
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 104,
+      "body": "Four months after identifying A-173, another JWST observing opportunity opened. One visit was delayed; another executed. Part of the data remained under the observing team's exclusive access.",
+      "unit_id": "0ab2444a-f818-5418-9b68-ce9ba442b026",
+      "previous_version_id": "21b158bf-f4ec-5e78-b93c-057c7efd8d3a",
+      "parent_version_ids": [
+        "21b158bf-f4ec-5e78-b93c-057c7efd8d3a",
+        "6a2d5829-181b-52a1-b207-ae61bb3ed0be",
+        "8102b0e4-c24d-579f-9374-4bae1323d127",
+        "e9c13ad8-46ff-5f16-b26e-8bcf0b12e1d5",
+        "f633c102-14ff-5a29-9e92-b7f7a526b8a3"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        461,
+        469,
+        470,
+        471,
+        472
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed moved/replaced contextual passage; approved ordering preserved."
+    },
+    {
+      "position": 105,
+      "body": "Ian requested access and received no answer. He contacted Marovic. She knew someone on the program who could reach the principal investigator. Messages passed through people whose schedules did not match the timetable on his wall. A week passed without the packet he needed.",
+      "unit_id": "5309036e-0c7b-5046-b2fa-498228303a00",
+      "previous_version_id": "5c0211aa-e0c7-5fec-9cf3-d1b2cf91147c",
+      "parent_version_ids": [
+        "5c0211aa-e0c7-5fec-9cf3-d1b2cf91147c",
+        "254da967-a053-56d6-bf85-df09a1a0b8b6",
+        "9d49f6e1-b423-52fb-bc00-0c94b4b02967",
+        "c05e5277-0460-59a6-a1e0-effc86957db6",
+        "bafedc59-9a7a-57e8-b458-09d8434e737a",
+        "75bb3b0b-cd96-56b8-8395-e274d6384110",
+        "aa5e5d3e-b24f-5909-bfcc-ae18438d4126",
+        "63b339ce-4415-5c70-b488-7aec835db555"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480
+      ],
+      "similarity": 0.5676,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 106,
+      "body": "His laboratory could finish a calculation while a request remained unread. None of the equipment he had installed could turn that calculation into another exposure.",
+      "unit_id": "99b3a2f7-b680-5d82-b099-9cd69558e948",
+      "previous_version_id": "70fea577-0d79-5fa3-bce8-7ef13dfb887f",
+      "parent_version_ids": [
+        "70fea577-0d79-5fa3-bce8-7ef13dfb887f",
+        "91adb975-4dc5-5c4f-9400-f63adefdae61"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        482,
+        483
+      ],
+      "similarity": 0.2424,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 107,
+      "body": "He could build compute and control electronics. He could preserve what entered the room. He could not build another JWST.",
+      "unit_id": "c7ec3b7a-7b18-58cd-83bf-869a2a4c6179",
+      "previous_version_id": "41b7290e-b664-5998-a61b-412f68c775a5",
+      "parent_version_ids": [
+        "41b7290e-b664-5998-a61b-412f68c775a5",
+        "712648a8-0f86-5b05-a74e-68b79dbd7120",
+        "d7ca86f7-9f39-55da-89b3-53419a970ce8"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        484,
+        485,
+        486
+      ],
+      "similarity": 0.7778,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 108,
+      "body": "Sarah's message was still downstairs.",
+      "unit_id": "4ed0b23b-2451-576b-88d7-4cbbd74253fd",
+      "previous_version_id": "730da9f6-9300-5370-a353-b4d0781a1abc",
+      "parent_version_ids": [
+        "730da9f6-9300-5370-a353-b4d0781a1abc"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        487
+      ],
+      "similarity": 0,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 109,
+      "body": "Eventually you will need another instrument.",
+      "unit_id": "1a8f366c-d5b6-5d6f-aa94-9fd5154fdf76",
+      "previous_version_id": "aadb3245-7351-591b-a084-9a94c7e09f8d",
+      "parent_version_ids": [
+        "aadb3245-7351-591b-a084-9a94c7e09f8d"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        488
+      ],
+      "similarity": 0.5455,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 110,
+      "body": "He left the request open rather than withdraw it. There was no alternative instrument waiting behind his refusal.",
+      "unit_id": "4a3f24d9-d191-5aab-82d0-5b792e24a1db",
+      "previous_version_id": "1b7cfe22-edc1-5a57-b50f-4dade09f028b",
+      "parent_version_ids": [
+        "1b7cfe22-edc1-5a57-b50f-4dade09f028b",
+        "02baf6f9-a3aa-5d19-a4ba-c83884488c87",
+        "3b3bac5c-abe5-5825-bd3e-5078dacc11a9"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        466,
+        467,
+        468
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed moved/replaced contextual passage; approved ordering preserved."
+    },
+    {
+      "position": 111,
+      "body": "On the one hundred and seventy-sixth day after he first identified A-173, Marovic sent the agreed packet: centroid vectors, observation epochs, covariance, and calibration exclusions. No causal interpretation.",
+      "unit_id": "fb60b6af-7878-5fab-a3ae-e6dccf1f5406",
+      "previous_version_id": "eee6cb3c-f642-56c0-9e4a-9d8abc142ba6",
+      "parent_version_ids": [
+        "eee6cb3c-f642-56c0-9e4a-9d8abc142ba6",
+        "d708f275-7a4b-5419-af41-8e0f2ddf6434",
+        "a90106f1-a991-58dc-8004-4d691f64ff5a",
+        "8c459d53-41d6-5303-a24d-9a7f7c3e8cf0",
+        "34696ffd-a3c8-5f36-9921-84aa3c749b0c",
+        "464805b1-bcbc-56ec-a9b2-9e92c7f35c65",
+        "0c06b851-832c-5df7-8925-a02ac260de75"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed moved/replaced contextual passage; approved ordering preserved."
+    },
+    {
+      "position": 112,
+      "body": "Ian brought it through staging. He kept the earlier predicted curve closed while processing the new positions. He remembered its direction; this was not blindness. The saved prediction could at least prevent him from quietly changing what he had asked the next epoch to do.",
+      "unit_id": "5fa729d8-fbcb-52e3-8929-708536a63110",
+      "previous_version_id": "c0a2345f-605f-53b1-8ef3-f8d2a4fcbc82",
+      "parent_version_ids": [
+        "c0a2345f-605f-53b1-8ef3-f8d2a4fcbc82",
+        "2ce7c985-173d-5757-9b3f-e2d014ceff3e",
+        "ba2bea99-cfa1-564a-a910-a8177e2b4adf",
+        "a040b50a-7965-5277-a39a-65b60bed7c39",
+        "79ad10cc-13a8-5708-a3d2-4d43e892f573",
+        "37745777-8608-5312-9df1-a22062aef7c2"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        496,
+        497,
+        498,
+        499,
+        500,
+        501
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 113,
+      "body": "The three optical references showed offsets. Their combined uncertainty narrowed, and the displacement had increased along the direction suggested by the earlier epochs.",
+      "unit_id": "ac3e12c2-0479-56ba-92c4-b91cb5851a93",
+      "previous_version_id": "ecd093a8-8344-5d9d-ab73-33b7ab9a3378",
+      "parent_version_ids": [
+        "ecd093a8-8344-5d9d-ab73-33b7ab9a3378",
+        "a1fb848d-ca43-5c08-a432-c2e230f33cbb",
+        "e5ba1548-c002-5bb7-91ac-509d05c84c5b",
+        "6f85abce-bec2-5385-b164-69daf510a4ab",
+        "76790271-2f01-5a00-86d4-6fe7f0b12786",
+        "ada218fc-7891-53de-9178-ec915efb0d68",
+        "96c1f8fd-5b51-57dd-8c5d-b87b70396ebf",
+        "122c176f-f238-5ad8-b139-7558248612ad",
+        "99ecb369-f36f-525d-ace3-a1b75d2fce87",
+        "f87c721d-1d99-5691-be04-520985e26b5c",
+        "cb6f2ba8-4063-50a7-9eb0-ee204b8c3c96"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 114,
+      "body": "He opened the saved prediction. The new result lay close to it, not exactly on it. He kept the difference in the fit.",
+      "unit_id": "0991d4ac-bdb1-549d-bffb-48a774d8aa27",
+      "previous_version_id": "7ce3b999-b0fc-5657-8f3c-c393c3274309",
+      "parent_version_ids": [
+        "7ce3b999-b0fc-5657-8f3c-c393c3274309",
+        "73262e56-f8e2-52d0-8b30-a90ee7348ee3",
+        "fcbcfaef-02de-53f5-b2b6-dce32ee2cdb2",
+        "c2dc61b9-58d7-55f9-aa68-3c9e5d7c04fb",
+        "1c75dd8a-d96c-555d-88d3-ef3f803bbd8c",
+        "29f16b03-baff-5180-a65d-4ce445ed919f",
+        "4dbbcc7e-759b-592d-97be-153060b67573",
+        "b737018a-bd67-500f-8912-a0f8342f3406"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520
+      ],
+      "similarity": 0.3846,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 115,
+      "body": "Across the accumulated epochs, a periodic component was now supported under the fitted time-series model:",
+      "unit_id": "735af575-96ff-5234-b91c-f710a5435579",
+      "previous_version_id": "d2d7cd75-fd86-59ab-b472-141136e58228",
+      "parent_version_ids": [
+        "d2d7cd75-fd86-59ab-b472-141136e58228"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        521
+      ],
+      "similarity": 0.3636,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 116,
+      "body": "$$ f \\approx 1.2\\times10^{-7}\\,\\mathrm{Hz} $$",
+      "unit_id": "5ab0f75a-3607-5a87-8a2e-deb7482298cf",
+      "previous_version_id": "6e2f63bd-8219-5883-9828-987081a90d2f",
+      "parent_version_ids": [
+        "6e2f63bd-8219-5883-9828-987081a90d2f"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        523
+      ],
+      "similarity": 0.8235,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 117,
+      "body": "The corresponding period was approximately:",
+      "unit_id": "727d666d-2109-54a0-b454-c8166dcc92eb",
+      "previous_version_id": "ad37658f-9e50-59ae-91b5-83aa2bccea0d",
+      "parent_version_ids": [
+        "ad37658f-9e50-59ae-91b5-83aa2bccea0d"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        524
+      ],
+      "similarity": 0.2857,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 118,
+      "body": "$$ T \\approx 9.6\\times10^{1}\\,\\mathrm{days} $$",
+      "unit_id": "728af401-6ad8-5a00-a6c1-920faf832d87",
+      "previous_version_id": "14f11df6-3740-57cc-aac3-95e8dfb1b38a",
+      "parent_version_ids": [
+        "14f11df6-3740-57cc-aac3-95e8dfb1b38a"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        525
+      ],
+      "similarity": 0.8235,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 119,
+      "body": "Roughly ninety-six days. A timescale inferred from sparse samples, not a clock he had watched complete uninterrupted cycles.",
+      "unit_id": "1f0cf158-8f0a-5956-bf7d-05d18a8a5b03",
+      "previous_version_id": "79e2f606-c1ab-5649-8b26-7c4495d3317f",
+      "parent_version_ids": [
+        "79e2f606-c1ab-5649-8b26-7c4495d3317f",
+        "83e018d5-61be-5c7e-9458-fdb6b5ee7c5b"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        526,
+        527
+      ],
+      "similarity": 0.3704,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 120,
+      "body": "Something in the fitted structure reminded him of Sector Four. It was not the same raw frequency; the local machine record and the astronomical data occupied radically different timescales. Recognition gave him a question. It could not supply the comparison.",
+      "unit_id": "03b0b2f1-2af1-51a8-b33b-a02cbf14730e",
+      "previous_version_id": "66f7d86d-2559-5a99-bbc1-078cef2489f9",
+      "parent_version_ids": [
+        "66f7d86d-2559-5a99-bbc1-078cef2489f9",
+        "946dccb2-7d72-5373-bdd4-4d3fa3bf4f8f",
+        "92401d3a-572c-5913-9df5-d0cd4e3d509c",
+        "5eb416cf-afca-516d-a61a-ae8ec151ecc1",
+        "b3fc3ee1-38b2-5c45-89e4-8d73d250f07a",
+        "fbb35de6-bc2a-5271-b58b-dd1793ea2ce3"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        528,
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "similarity": 0.2821,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 121,
+      "body": "For nearly six months he had kept the Geneva trace out of the astronomical reduction. A-173 now had several optical epochs, an older HST baseline, neighboring radio support, an external reduction, and a temporal fit. Each had a different limitation. Together they justified the next test, not its outcome.",
+      "unit_id": "30eb2d92-e074-5290-86f6-debd1afbfd81",
+      "previous_version_id": "580a99c2-e3fe-5b8e-9804-b97f19c0f943",
+      "parent_version_ids": [
+        "580a99c2-e3fe-5b8e-9804-b97f19c0f943",
+        "b3e9a1af-e4c4-5628-b86b-63181713ca7b",
+        "d4b977f9-e59b-58b8-abda-d2e4477c46f9",
+        "2ce8996a-8510-52f5-9496-d45e7eab8be1",
+        "c2c058fd-c2ce-58ec-9d2b-61c977873909",
+        "825c22bc-5671-5297-abf4-dfc64387cc57",
+        "b4e65173-b8d6-5b30-bf8c-9af7cf7d5377",
+        "8dec67bb-4975-564a-a4cf-29509b7d6524",
+        "e2c72220-8dd1-502c-9997-4075b3a5b72f"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        534,
+        535,
+        536,
+        537,
+        538,
+        539,
+        540,
+        541,
+        542
+      ],
+      "similarity": 0.5333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 122,
+      "body": "He crossed to the cabinet and lifted out the cartridge. Dust marked one edge of the case. He wiped it with his thumb and set it beside the isolated reader.",
+      "unit_id": "7e84edbf-097c-5a4a-bf8a-b68116772809",
+      "previous_version_id": "c9123cfc-0227-5e4f-9508-3226793b55ca",
+      "parent_version_ids": [
+        "c9123cfc-0227-5e4f-9508-3226793b55ca",
+        "22491646-6939-554b-b34c-24df445b2bc2",
+        "1d5dfb63-ed5f-575e-83c6-6a0aebc10c5f",
+        "2a8f9c09-14fc-59c0-8d94-01a351dc93b5",
+        "08b945bd-e88f-5b0f-8dbf-1c551ce21168"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        544,
+        545,
+        546,
+        547,
+        548
+      ],
+      "similarity": 0.6207,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 123,
+      "body": "He knew the directory he would find.",
+      "unit_id": "8d5149f0-462a-5c92-bd2c-af8d5f24e457",
+      "previous_version_id": "e8514161-b4eb-5075-b99b-664e2035ac59",
+      "parent_version_ids": [
+        "e8514161-b4eb-5075-b99b-664e2035ac59"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        556
+      ],
+      "similarity": 0.4,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 124,
+      "body": "ACTUATOR COMMAND STREAM",
+      "unit_id": "0fe4b766-1cdc-51db-83f7-decc05bb610b",
+      "previous_version_id": "dd68781f-0094-5564-b8b0-4deedb531c74",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        557
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 125,
+      "body": "LOCAL PHASE METROLOGY",
+      "unit_id": "6c0396f1-d638-5405-938d-7eca9e3653a4",
+      "previous_version_id": "1a7df051-765f-5e7c-aaea-044cc7b851b0",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        558
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 126,
+      "body": "PROTECTION TELEMETRY",
+      "unit_id": "98d6d374-da72-56c1-95c0-df84a52f58f4",
+      "previous_version_id": "2ebe3278-3bbf-5822-b139-c4c9e00deae2",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        559
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 127,
+      "body": "FINAL LOCAL RING BUFFER",
+      "unit_id": "596cb597-1ff0-5eea-a5e1-27fd38831288",
+      "previous_version_id": "9f4a4d7d-094e-52cb-a620-2bc39b1b697a",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        560
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 128,
+      "body": "Local machine memory. No complete NGC event archive, no independent explanation waiting to be extracted from it.",
+      "unit_id": "f08f086f-fe0a-540f-885e-3272af525b70",
+      "previous_version_id": "1d6ac443-400f-53cc-a3c8-bcf95d0c046b",
+      "parent_version_ids": [
+        "1d6ac443-400f-53cc-a3c8-bcf95d0c046b",
+        "41d553e3-609d-5642-bfc7-c820f8ef6ec3",
+        "344f256f-90d7-50b9-8ab4-6ed83792954c",
+        "3fd7cea8-a06a-553f-8cce-5798426276d5",
+        "b0d32eae-b5f1-5429-b4ff-6804407e58d2"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        549,
+        550,
+        551,
+        552,
+        553
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 129,
+      "body": "He reached for the connector, then opened his notebook instead.",
+      "unit_id": "429842da-628e-56ef-99b7-4cc87d41e82a",
+      "previous_version_id": "da9ef96b-53fc-51ec-a17b-3036480ab803",
+      "parent_version_ids": [
+        "da9ef96b-53fc-51ec-a17b-3036480ab803",
+        "186899f4-6675-5d5b-9f85-eb1b89f8b7b8",
+        "c633877b-b068-5485-a96a-0fe6724fbfb0",
+        "0a327955-6f5a-5528-9ee9-09d6a9e268bf",
+        "d23495e4-9c34-5c38-a0ed-8295669d1184"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        561,
+        562,
+        563,
+        564,
+        565
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 130,
+      "body": "PREDICTION BEFORE COMPARISON",
+      "unit_id": "bcb11406-b09e-5694-a18e-c66114d36857",
+      "previous_version_id": "de3bcc89-66ab-5f36-951d-d11b9aabc5d9",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        566
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 131,
+      "body": "If the astronomical residual and Sector Four share a common dynamical structure, an independently measured frequency ratio and phase relation should survive a single locked global scaling transform.",
+      "unit_id": "a23ccd3b-34db-5ff8-9b1b-f4f7a662ec87",
+      "previous_version_id": "1a86d12b-bd59-525f-a6ab-cf4329591e54",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        568
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 132,
+      "body": "No free time warping.",
+      "unit_id": "e9ce0a2b-34b4-539d-b617-86fb03583787",
+      "previous_version_id": "d1e1988c-5ea1-5cad-8658-bebbbd3a54a7",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        571
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 133,
+      "body": "No local frequency tuning.",
+      "unit_id": "eaafcba9-9174-551c-95d7-afa5eff1c21b",
+      "previous_version_id": "3aa210b6-7e13-5645-b677-759f5d8077ca",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        572
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 134,
+      "body": "Amplitude and constant phase offset only after global scale is fixed.",
+      "unit_id": "930b3ee9-a8a5-5e5d-856b-51f9db022e2a",
+      "previous_version_id": "c931effc-4208-564a-9de1-8fa611eb0acb",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        573
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 135,
+      "body": "Since London, he had wanted enough information to leave no competing account. Tonight he had written conditions under which another account could survive his own. He still intended to reduce those alternatives until only one remained. A test allowed to refuse him was the strongest route he knew toward that end.",
+      "unit_id": "db03dcb1-2b00-5d83-8b72-7c8dc0158554",
+      "previous_version_id": "ba2dcc41-863b-5d34-bb89-73e068437042",
+      "parent_version_ids": [
+        "ba2dcc41-863b-5d34-bb89-73e068437042",
+        "309f2c9a-05b4-5163-8339-67f01c78ff1d",
+        "eaa3286e-6769-5a07-949c-c93ec56fbaeb"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        579,
+        580,
+        581
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    },
+    {
+      "position": 136,
+      "body": "He signed the page, dated it, and left the cartridge disconnected.",
+      "unit_id": "ca2e9cd8-45b5-533a-b183-efb94882fc48",
+      "previous_version_id": "85abb74d-5f81-51a1-906c-71b637792a89",
+      "parent_version_ids": [
+        "85abb74d-5f81-51a1-906c-71b637792a89",
+        "c025e703-7db9-5251-a867-e1f2ffa0c4cf",
+        "fc8d7a02-c1b7-503c-8086-c906a7b69c22"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        574,
+        575,
+        576
+      ],
+      "similarity": null,
+      "mapping_note": "Manually reviewed source-scene context and approved ordering. Storage replacement/merge lineage, not a claim of direct textual derivation."
+    }
+  ],
+  "canon_differences": [],
+  "expected_current_sha256": "969bb488c19aa73cf68f6d3aa87f528a84d1c44ecde08bd2fbca4dd06ecc1c0f",
+  "expected_current_reader_sha256": "969bb488c19aa73cf68f6d3aa87f528a84d1c44ecde08bd2fbca4dd06ecc1c0f",
+  "expected_sha256": "0d4ff84977f54e56ccc1eda7f86ae24ea886b3ea67ee1d3a86bbdfa876e888f3",
+  "expected_new_versions": 94,
+  "expected_reused_versions": 42,
+  "expected_lineage_edges": 443,
+  "expected_excluded_maps": 445,
+  "expected_lineage_unreferenced_units": 96
+}

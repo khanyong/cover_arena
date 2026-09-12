@@ -1,0 +1,18 @@
+{
+  "queried_at": "2026-09-06T14:45:10.043394+00:00",
+  "scene_titles": [
+    "[Scene 1: The Raid]",
+    "[Scene 2: The Official Verdict]"
+  ],
+  "chapter_titles": [
+    "Chapter 1: The Architectural Flaw",
+    "Chapter 1: The Architectural Flaw",
+    "Chapter 2: The Shadow Quarantine",
+    "Chapter 4: Escape Velocity"
+  ],
+  "new_lineage_count": 404,
+  "new_version_count": 187,
+  "document_restored_preimage_md5": "fcc0bb616a78915842515003132341e7",
+  "reader_version_mapping_mismatches": 0,
+  "outside_target_within_document_unchanged": true
+}

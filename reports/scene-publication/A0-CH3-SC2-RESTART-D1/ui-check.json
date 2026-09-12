@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-09-08T08:29:55.738Z",
+  "status": "PASS_WITHIN_TECHNICAL_DISPLAY_SCOPE",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-6e1f0f9c",
+  "method": "Existing logged-in native Google Chrome, CUA accessibility tree and screenshots, reloaded existing Reader",
+  "browser_connector_initial_failure": "No browser is available; native Chrome access succeeded",
+  "first_and_last": true,
+  "previous_and_next_boundaries": true,
+  "insurance_heading_and_broker": true,
+  "chronology_14_entries": true,
+  "eight_source_items": true,
+  "cause_unknown": true,
+  "sidebar_v1": true,
+  "chapter_count": 6768,
+  "scene_words": 3902,
+  "user_final_review": "PENDING",
+  "screenshot_files_saved": false,
+  "editor_controls_used": false
+}

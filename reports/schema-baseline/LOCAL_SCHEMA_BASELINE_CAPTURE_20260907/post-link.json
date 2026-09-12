@@ -1,0 +1,102 @@
+{
+  "phase": "LINK_COMPLETE_CAPTURE_BLOCKED_BY_MISSING_IMAGE",
+  "target_project_ref": "iklsghevdtqqkjuaympc",
+  "link_result": {
+    "command": "supabase link --project-ref iklsghevdtqqkjuaympc",
+    "cli_version": "2.22.6",
+    "exit_code": 0,
+    "database_password_empty_tty_response_sent": true,
+    "finished_link_message_seen": true,
+    "missing_access_token_message_seen": false,
+    "auth_error_seen": false,
+    "network_error_seen": false,
+    "config_diff_warning_seen": true,
+    "stop_reason": null,
+    "raw_output_bytes": 2134,
+    "raw_output_sha256": "d471a41c003d9e3eedfc5d8a31888b360c0e0aa6376b225b030e41205dc6781d",
+    "raw_output_persisted": false,
+    "raw_output_displayed": false,
+    "project_ref_file_exists": true
+  },
+  "link_authentication": "Existing CLI authentication; no token or database password supplied by task.",
+  "database_password_skip": "Actual TTY prompt received an empty Enter; no newline pipe.",
+  "dotenv_review": {
+    "timing": "After link, in addition to pre-link process environment check",
+    "supabase_env": "development",
+    "process_password_environment_present": false,
+    "loaded_file_candidates": {
+      "supabase/.env.development.local": false,
+      "supabase/.env.local": false,
+      "supabase/.env.development": false,
+      "supabase/.env": false,
+      ".env.development.local": false,
+      ".env.local": true,
+      ".env.development": false,
+      ".env": true
+    },
+    "db_password_assignments_in_existing_files": 0,
+    "values_printed": false
+  },
+  "remote_post_link": {
+    "observed_at_utc": "2026-09-07 14:51:28.258327+00",
+    "postgres_version": "15.8",
+    "history_schema_exists": false,
+    "migration_table_exists": false,
+    "seed_history_table_exists": false
+  },
+  "generated_cli_metadata": [
+    {
+      "path": "supabase/.temp/gotrue-version",
+      "bytes": 8,
+      "sha256": "edd7ec89eb825b9b493b8d50c805d706111f50b26f5245657c9cd2cac643cb1d"
+    },
+    {
+      "path": "supabase/.temp/pooler-url",
+      "bytes": 113,
+      "sha256": "74e8353b75dc730990783df784e76349254eb9d0e20bda634c3f40f2306b14cf",
+      "value_not_displayed": true
+    },
+    {
+      "path": "supabase/.temp/postgres-version",
+      "bytes": 10,
+      "sha256": "0145bdbcfd8e10d70c84340a5316b79621514a81786714c78d3daf8497e26f2b",
+      "value": "15.8.1.073"
+    },
+    {
+      "path": "supabase/.temp/project-ref",
+      "bytes": 20,
+      "sha256": "245810e9e05d27e2351d165828650408b35aad4142307dfd8d9f7ef32ccb4ba6",
+      "value": "iklsghevdtqqkjuaympc"
+    }
+  ],
+  "updated_existing_cli_cache": {
+    "path": "supabase/.temp/cli-latest",
+    "before_observed_bytes": 0,
+    "after_bytes": 8,
+    "after_sha256": "777fd6d651101226cf5d67775d803518c5e94912772c3f936a458353b58ec9d1",
+    "ignored_by_git": true,
+    "version_check_network_cache": true
+  },
+  "config_sha256_after_link": "036acf9475213ca71f725ab15fc2605cd17277ced6ba8d19a0aa2a9c748c7a19",
+  "postgres_images_already_present": [
+    "public.ecr.aws/supabase/postgres:15.8.1.069",
+    "public.ecr.aws/supabase/postgres:15.8.1.070"
+  ],
+  "required_image": "public.ecr.aws/supabase/postgres:15.8.1.073",
+  "required_image_inspection": {
+    "chunk_id": "e46261",
+    "wall_time_seconds": 0.000003208,
+    "exit_code": 1,
+    "original_token_count": 22,
+    "output": "\nError response from daemon: No such image: public.ecr.aws/supabase/postgres:15.8.1.073\n"
+  },
+  "new_images_downloaded": 0,
+  "containers_created": 0,
+  "db_pull_executed": false,
+  "migration_list_executed": false,
+  "remote_history_prompt_presented": false,
+  "remote_history_prompt_answer": null,
+  "baseline_file": null,
+  "local_replay": "NOT_PERFORMED",
+  "next_authority_needed": "Explicit approval to download the missing PostgreSQL Docker image, or a separately reviewed existing-tool capture method. No remote schema/ACL/history writes are included."
+}

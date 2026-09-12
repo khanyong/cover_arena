@@ -1,0 +1,154 @@
+{
+  "triggers": [
+    {
+      "name": "trg_prevent_paragraph_version_mutation",
+      "table": "paragraph_versions",
+      "function": "CREATE OR REPLACE FUNCTION public.fn_prevent_paragraph_version_mutation()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nBEGIN\n    RAISE EXCEPTION 'paragraph_versions records are immutable and cannot be updated or deleted. (id: %)', OLD.id;\nEND;\n$function$\n",
+      "definition": "CREATE TRIGGER trg_prevent_paragraph_version_mutation BEFORE DELETE OR UPDATE ON public.paragraph_versions FOR EACH ROW EXECUTE FUNCTION fn_prevent_paragraph_version_mutation()"
+    },
+    {
+      "name": "trg_prevent_locked_content_map_mutation",
+      "table": "revision_content_map",
+      "function": "CREATE OR REPLACE FUNCTION public.fn_prevent_locked_content_map_mutation()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nDECLARE\n    target_snapshot_id UUID;\n    target_state TEXT;\nBEGIN\n    IF TG_OP = 'DELETE' THEN\n        target_snapshot_id := OLD.snapshot_id;\n    ELSE\n        target_snapshot_id := NEW.snapshot_id;\n    END IF;\n\n    SELECT state INTO target_state\n    FROM public.revision_snapshots\n    WHERE id = target_snapshot_id;\n\n    IF target_state IN ('locked', 'archived') THEN\n        RAISE EXCEPTION 'Cannot modify content map for a % revision snapshot (snapshot_id: %)', target_state, target_snapshot_id;\n    END IF;\n\n    IF TG_OP = 'DELETE' THEN\n        RETURN OLD;\n    ELSE\n        RETURN NEW;\n    END IF;\nEND;\n$function$\n",
+      "definition": "CREATE TRIGGER trg_prevent_locked_content_map_mutation BEFORE INSERT OR DELETE OR UPDATE ON public.revision_content_map FOR EACH ROW EXECUTE FUNCTION fn_prevent_locked_content_map_mutation()"
+    },
+    {
+      "name": "trg_prevent_snapshot_unlock",
+      "table": "revision_snapshots",
+      "function": "CREATE OR REPLACE FUNCTION public.fn_prevent_snapshot_unlock()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nBEGIN\n    IF OLD.state = 'locked' AND NEW.state != 'locked' THEN\n        RAISE EXCEPTION 'Snapshot % is permanently locked and cannot be changed back to %.', OLD.code, NEW.state;\n    END IF;\n    RETURN NEW;\nEND;\n$function$\n",
+      "definition": "CREATE TRIGGER trg_prevent_snapshot_unlock BEFORE UPDATE ON public.revision_snapshots FOR EACH ROW EXECUTE FUNCTION fn_prevent_snapshot_unlock()"
+    }
+  ],
+  "queried_at": "2026-09-12T12:42:08.096282+00:00",
+  "constraints": [
+    {
+      "name": "paragraph_version_lineage_child_version_id_fkey",
+      "table": "paragraph_version_lineage",
+      "definition": "FOREIGN KEY (child_version_id) REFERENCES paragraph_versions(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "paragraph_version_lineage_parent_version_id_fkey",
+      "table": "paragraph_version_lineage",
+      "definition": "FOREIGN KEY (parent_version_id) REFERENCES paragraph_versions(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "paragraph_version_lineage_pkey",
+      "table": "paragraph_version_lineage",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "paragraph_version_lineage_relation_type_check",
+      "table": "paragraph_version_lineage",
+      "definition": "CHECK ((relation_type = ANY (ARRAY['rewritten_from'::text, 'split_from'::text, 'merged_from'::text, 'adapted_from'::text])))"
+    },
+    {
+      "name": "uq_lineage_child_parent",
+      "table": "paragraph_version_lineage",
+      "definition": "UNIQUE (child_version_id, parent_version_id)"
+    },
+    {
+      "name": "paragraph_versions_base_version_id_fkey",
+      "table": "paragraph_versions",
+      "definition": "FOREIGN KEY (base_version_id) REFERENCES paragraph_versions(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "paragraph_versions_change_type_check",
+      "table": "paragraph_versions",
+      "definition": "CHECK ((change_type = ANY (ARRAY['import'::text, 'rewrite'::text, 'split'::text, 'merge'::text, 'calibration'::text, 'polish'::text, 'canon_normalization'::text])))"
+    },
+    {
+      "name": "paragraph_versions_created_by_fkey",
+      "table": "paragraph_versions",
+      "definition": "FOREIGN KEY (created_by) REFERENCES auth.users(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "paragraph_versions_paragraph_unit_id_fkey",
+      "table": "paragraph_versions",
+      "definition": "FOREIGN KEY (paragraph_unit_id) REFERENCES content_units(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "paragraph_versions_pkey",
+      "table": "paragraph_versions",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "uq_paragraph_versions_no",
+      "table": "paragraph_versions",
+      "definition": "UNIQUE (paragraph_unit_id, version_no)"
+    },
+    {
+      "name": "revision_content_map_paragraph_version_id_fkey",
+      "table": "revision_content_map",
+      "definition": "FOREIGN KEY (paragraph_version_id) REFERENCES paragraph_versions(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "revision_content_map_parent_unit_id_fkey",
+      "table": "revision_content_map",
+      "definition": "FOREIGN KEY (parent_unit_id) REFERENCES content_units(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "revision_content_map_pkey",
+      "table": "revision_content_map",
+      "definition": "PRIMARY KEY (snapshot_id, unit_id)"
+    },
+    {
+      "name": "revision_content_map_snapshot_id_fkey",
+      "table": "revision_content_map",
+      "definition": "FOREIGN KEY (snapshot_id) REFERENCES revision_snapshots(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "revision_content_map_unit_id_fkey",
+      "table": "revision_content_map",
+      "definition": "FOREIGN KEY (unit_id) REFERENCES content_units(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "uq_content_map_ordering",
+      "table": "revision_content_map",
+      "definition": "UNIQUE (snapshot_id, parent_unit_id, \"position\") DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "revision_snapshots_base_snapshot_id_fkey",
+      "table": "revision_snapshots",
+      "definition": "FOREIGN KEY (base_snapshot_id) REFERENCES revision_snapshots(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "revision_snapshots_locked_by_fkey",
+      "table": "revision_snapshots",
+      "definition": "FOREIGN KEY (locked_by) REFERENCES auth.users(id) ON DELETE SET NULL"
+    },
+    {
+      "name": "revision_snapshots_pkey",
+      "table": "revision_snapshots",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "revision_snapshots_project_id_fkey",
+      "table": "revision_snapshots",
+      "definition": "FOREIGN KEY (project_id) REFERENCES revision_projects(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "revision_snapshots_snapshot_kind_check",
+      "table": "revision_snapshots",
+      "definition": "CHECK ((snapshot_kind = ANY (ARRAY['formal'::text, 'pilot'::text, 'audit'::text])))"
+    },
+    {
+      "name": "revision_snapshots_state_check",
+      "table": "revision_snapshots",
+      "definition": "CHECK ((state = ANY (ARRAY['draft'::text, 'locked'::text, 'archived'::text])))"
+    },
+    {
+      "name": "uq_revision_snapshots_code",
+      "table": "revision_snapshots",
+      "definition": "UNIQUE (project_id, code)"
+    }
+  ],
+  "calibration_precedent": [
+    {
+      "id": "c64e9c05-7355-4197-9a2d-c1b01166f2d5",
+      "change_type": "calibration",
+      "sequence_no": 1,
+      "relation_type": "rewritten_from",
+      "base_version_id": "a1304e55-d23c-5ae5-b4a6-b2a2e3c61dd5"
+    }
+  ]
+}

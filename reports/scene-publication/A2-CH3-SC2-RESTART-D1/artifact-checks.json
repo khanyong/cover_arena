@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "source_copy_equals_original": true,
+  "approved_equals_working_readback": true,
+  "approved_equals_reader_readback": true,
+  "approved_sha256": "759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77",
+  "approved_bytes": 21404,
+  "approved_blocks": 230,
+  "formula_positions": [22, 86, 137],
+  "apply_trial_same_except_terminator": true,
+  "trial_terminator": "ROLLBACK",
+  "apply_terminator": "COMMIT",
+  "trial_status": "PASS",
+  "rollback_check_status": "PASS",
+  "commit_status": "PASS",
+  "post_commit_verification_status": "PASS",
+  "readback": {
+    "queried_at": "2026-09-12T11:31:31.824322+00:00",
+    "blocks": 230,
+    "new_versions": 147,
+    "reused_versions": 83,
+    "lineage_edges": 514,
+    "checkpoint_id": "4ca3882a-2d13-4232-b26f-e91014ae2a03",
+    "working_map_count": 45647,
+    "snapshot_word_count": 200000,
+    "snapshot_manifest": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f"
+  },
+  "localhost_display_status": "PARTIAL"
+}

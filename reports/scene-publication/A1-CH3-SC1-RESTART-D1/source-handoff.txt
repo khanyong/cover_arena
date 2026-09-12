@@ -1,0 +1,754 @@
+THE RESONANCE OF SPACE: ARCHITECTS OF SPACETIME — BOOK I
+A1-CH3-SC1-RESTART-D1 / 최종승인본 및 단일 실행 전달서 H02
+ACT 1: THE RETURNING SIGNATURE
+Chapter 3 — Two Clocks
+Scene 1 — Verification and Decimation
+작성일: 2026-09-09
+파일명: A1-CH3-SC1-RESTART-D1_APPROVED_COPY_ALL.txt
+
+0. 현재 효력 — 최종 문안 승인 및 지정 Scene 실제 반영 지시
+
+문안 식별자: A1-CH3-SC1-RESTART-D1
+문안 상태: APPROVED — USER FINAL APPROVAL
+전달서 버전: H02 — APPROVED / EXECUTION INSTRUCTION INCLUDED
+문안 변경: H01 검토안의 영문 본문과 바이트 단위 동일; 변경 0건.
+문안 최종 확정: 승인됨.
+B1_v1.1_STRUCT_DRAFT 작업본 저장: 이 전달서의 사전조건과 보존 규칙 아래 승인됨.
+localhost가 읽는 기존 Reader 원격 DB의 대상 Scene 반영: 같은 조건 아래 승인됨.
+기술 담당자의 다음 작업: 실제 대상·기존 저장본·기존 적용 여부 확인 후, 승인된 구현 경로로 대상 Scene 반영 및 검증.
+사용자 localhost 최종 정독·수용: DB 반영 이후 단계; 아직 완료되지 않음.
+본 전달서 생성 중 실제 Supabase/Reader 조회·변경: 수행하지 않음.
+이번 작성 중 Notion 갱신·Git commit/push·배포·원격 권한/스키마 변경: 수행하지 않음.
+
+0.1 요청란 — 기술 담당자에게 전달할 실제 실행 지시
+
+「Verification and Decimation」의 A1-CH3-SC1-RESTART-D1 전체 영문을 최종 승인하며, 이 메시지를 명시적 실행 지시로 기록하여 첨부 APPROVED H02의 대상 대조·사전조건·기존본 보존·검증 규칙에 따라 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader의 해당 Scene에 승인 본문을 변경 없이 지금 실제 반영하고, 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 결과를 보고하십시오.
+
+이 요청란은 예시나 비활성 승인 양식이 아니다. 사용자가 이번 대화에서 요청한 최종승인본을 기술 담당자에게 전달하기 위한 실제 지시문이다. 사용자가 이 최종 전달서를 지정 담당자에게 전달한 경우, 문서 검토만 요청받은 것으로 축소하지 않는다. 대화의 명시적 실행 요청 기록이 필요한 업무환경에서는 위 문장도 첨부 메시지에 함께 전달한다.
+실제 대상 불명확, 설명되지 않는 원문 차이, 부분 적용, 보존 불가, 인증/권한 오류 등 실질적인 장애가 없으면 동일 범위의 착수 승인이나 별도 DB용 승인 파일을 반복 요구하지 않는다. 이 문서는 인증·권한·플랫폼의 확인 절차를 우회하라는 지시가 아니다.
+
+0.2 승인 근거와 H01/H02 관계
+
+승인 근거: 사용자가 직전의 Verification and Decimation D1 검토안에 대해 최종 승인문과 기술 담당자에게 전달할 본문을 요청한 이번 대화.
+이 승인은 D1의 영문 문안 전체와 지정 Scene 저장·Reader 반영 범위에 한정한다. 대화의 언어 요청에 따라 안내와 실행 지시는 한국어로 작성하되 소설 영문은 번역·교정하지 않는다.
+H01 원본 파일: A1-CH3-SC1-RESTART-D1_COPY_ALL.txt
+H01 전체 크기: 56,666 bytes
+H01 전체 SHA-256: e78c083a7492313dad209b69bbac32d465e750c4aec9315d6219a8bab2a53bf9
+H01의 영문 본문 SHA-256: a413171d56787c6e08bceb02b8bc5bb735429cf6aad57b2e46da1afbf809a0aa
+H01 원본은 변경하지 않고 보존한다. H01의 DRAFT/미승인 표기는 당시 상태이며, 현행 승인·실행 효력은 이 H02를 따른다. 원고의 내용이 바뀌지 않았으므로 문안 버전을 D2로 올리지 않는다. 별도의 변형된 DB 전용 원고를 만들지 않는다.
+
+H01의 2~5절(출처·전사 이력·편집 기록·과학적 한계·외부 참고문헌)은 아래에 원문 그대로 보존했다. 해당 구역의 proposal/proposed/draft 표현은 승인 이전에 어떤 편집을 제안했는지 설명하는 이력이다. 이번에 그 제안을 문안으로 승인하였다는 사실과, 실제 관측·계산·공학 구현을 독립 검증했다는 주장은 다르다. 과학적 한계와 후속 장면 검토 사항은 승인 후에도 유지한다.
+그 이력에 적힌 과거 PDF 열람·웹 참고·렌더링·검증은 H01의 작성 기록이며, H02 작성 중 같은 조사를 다시 했다는 뜻이 아니다. 이번 직접 검증의 범위는 9절에 기록한다.
+
+0.3 실제 저장할 부분
+
+이 파일 끝의 독립된 BEGIN MANUSCRIPT 행 다음부터 독립된 END MANUSCRIPT 행 직전까지의 영문 본문만 저장한다. 본문은 이 파일에 한 번만 들어 있다.
+마커·승인문·지시문·출처·편집 해설·장면 제목을 소설 본문에 삽입하지 않는다. 본문 안에 이미 있는 서신·화면 표제·수식은 승인 본문의 일부이므로 보존한다.
+
+1. 적용 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+구간: ACT 1: THE RETURNING SIGNATURE
+Chapter: Chapter 3: Two Clocks
+Scene: Scene 1: Verification and Decimation
+승인 첫 문장: The first cross-domain solve did not converge.
+승인 마지막 문장: The second clock still had to earn its independence.
+대상: 지정 Scene 전체 영문 본문만 교체. Act/Chapter/Scene 제목·에피그래프·순서·소속·앞뒤 Scene 본문은 변경하지 않는다.
+
+직전 승인본:
+A1-CH2-SC2-RESTART-D1 — Arrival and the Hidden Node / APPROVED H02
+직전 승인 파일: A1-CH2-SC2-RESTART-D1_APPROVED_COPY_ALL.txt
+직전 승인 본문 SHA-256: 026da5d88335cb54a36a62ff7c415307018d8d460e49bf3bb339264bfb7464b4
+직전 승인 마지막 문장: For this run, at least, the center would stay fixed.
+01:37 실행 제출과 06:12 예상 종료는 이번 06:14 진단의 배경이다. 예상 완료와 결과를 읽은 시각을 같은 사건으로 바꾸지 않는다.
+직전 승인본은 화면을 닫은 상태이며, 이번 문안은 화면을 닫는 것과 비교에 쓰는 적합·보간 구조를 줄이는 것을 구분한다. 직전 장면이 고유한 공통 변환이나 공통 원인을 확립한 것으로 바꾸지 않는다.
+
+다음 장면 — H01에서 대조한 역사적 원문 기준:
+ACT 1 / Chapter 3: Two Clocks / Scene 2: The Second Clock
+첫 문장: The pulsars did not know Geneva existed.
+다음 문장: That was why Sarah trusted them.
+도입 시각: 다음 아침 08:16.
+다음 장면은 PTA가 물려받은 지구 시계·천문력·전파/수신기/펄서 의존성을 더 검사한다. 이번 새 결말은 그 과제를 남긴다. Scene 3 — The Third Clock and Decomposition의 제네바 재비교 결과를 이번에 적용하거나 앞당기지 않는다.
+실제 DB의 앞뒤 원문이 이 기준과 다르면 현재 승인 이력으로 설명 가능한지 확인하고, 설명되지 않는 차이를 보고한다. 현재 파일의 경계 정보만으로 타 Scene을 교체하지 않는다.
+
+저장 계층 식별의 참조값 — 이번에 새로 조회한 값이 아님:
+Supabase project: khanyong_projects / iklsghevdtqqkjuaympc
+Working snapshot: B1_v1.1_STRUCT_DRAFT / 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+이전 Act 1 보고에서 사용한 Reader 문서 후보: quantum-vibration-novel-en-act-4
+현재 대상 관계형 Scene UUID: NOT QUERIED
+현재 Reader Scene ID·실제 JSON 경로: NOT QUERIED
+현재 source_path·Chapter container·매핑·활성 Version·원문 해시·집계값: NOT QUERIED
+기술 담당자는 실제 제목·부모 계층·ID·저장 원문·앞뒤 경계를 함께 대조한다. Chapter 번호나 PDF 페이지 순서로 UUID·배열 인덱스를 추정하지 않는다. 직전 Scene ID·실행 SQL을 복사하여 이번 대상에 적용하지 않는다.
+
+[H01에서 보존한 출처·편집·한계 기록: 다음 2~5절은 원문 그대로이며 새 원격 실행 지시가 아님]
+
+2. SOURCE BASIS AND READING-COPY PROVENANCE
+
+2.1 Historical scene source
+File: The Resonance of Space20260828_1559(1).pdf.
+Original PDF SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b
+PDF length: 1,487 pages.
+Target printed pages: 336-355.
+Target PDF file pages: 337-356 (one-based).
+Scope: after [Scene 1: Verification and Decimation], through its final sentence and before [Scene 2: The Second Clock].
+Original first sentence: The first cross-domain solve did not converge.
+Original final sentence: And now Geneva would have to survive the same treatment.
+The complete target text was read; the target pages were also rendered for visual review, with the equations inspected in their page context. No OCR was used. This is not a claim of a new read or validation of every page of the entire novel.
+
+2.2 Reading transcription, not a DB preimage
+Raw layout block count: 605.
+Raw blocks joined for inspection: 20,896 bytes.
+Raw inspection-copy SHA-256: 4efba6b0a9f15a47aede88a67191357c8ef930c4f6f72d94e6fe7c89e3498c30
+Reading-comparison copy: 2,826 words, excluding standalone display delimiters and including LaTeX equation content.
+Reading-comparison copy: 21,075 bytes.
+Reading-comparison SHA-256: 66abc3948846321134eb407cd57438649d2458a1a143e422678b1cc481727c38
+The 605 source units are PDF layout extraction blocks, not verified authorial paragraphs or database mapping rows.
+
+Reading-only handling:
+- Joined layout line-break hyphenation in eigen-modes, differ-ent, localiza-tion, OPTI-CAL, sys-tematics, and COMPATI-BILITY to their unbroken words.
+- Preserved the lexical hyphen in discrete-data while removing the layout newline.
+- Joined within-block line wrapping with spaces and expanded typography ligatures in the reading copy only.
+- Transcribed six standalone mathematical displays to LaTeX after visual comparison. The comma rendered between scientific-notation values and Hz was represented as mathematical spacing, not as an added parameter or unit.
+- No OCR, spelling sweep, or source PDF mutation.
+These reading transformations are disclosed editorial preparation, not evidence that the PDF and a current stored DB preimage are byte-identical.
+The original reading comparison and the draft use the same whitespace-counting convention. Actual DB word-count change is NOT KNOWN from this comparison.
+
+2.3 Governing material and authority
+The current user-approved prose and explicit continuity decisions govern this revision. The historical scene supplies its events, numerical outcomes, dialogue purposes, and order. The author's English Manuscript Validation Guide supplies the hierarchy: scientific validity, epistemic validity, continuity, character integrity, narrative function, prose quality.
+Relevant source-model ideas are treated as the characters' hypotheses, not as new experimental proof. No MSV paper is claimed to determine these particular optical/PTA numerical results. No new particle, rupture, source, propagation speed, or causal mechanism is introduced.
+Old operational reports, rejected SQL, earlier alternate drafts, and later-book sketches are not execution instructions or substitutes for this scene's original.
+A complete current locked protected-asset export was not retrieved. The anchors listed below are retained or explicitly revised on the basis of the source reading and current approval context; this is not a claim that a live protected-asset registry was independently audited.
+
+3. EDITORIAL RECORD — SOURCE RETENTION VS PROPOSED CHANGES
+
+3.1 Overall event sequence retained
+06:14 non-identifiable all-domain solve; reduction of the comparison representation; explicit input tables; historical/recent HST separation and separate VLBI reduction; 09:18 rules; optical amplitude-model failure; broadened optical temporal fit; wider PTA direction; 13:04 Kovacs review and direction-only controls; a weak empirical lag diagnostic; 17:32 Marovic review; next-morning separate operator rerun; 68%/95% region result; direction-and-frequency null ensemble; 100,000 trials with 63 exceedances; extension to one million overnight; renewed desire to bring Geneva into the comparison; ordinary-looking sky without arrows.
+No whole-scene merger, relocation, or deletion is proposed. Repetitive Good/Yes/No exchanges and fragmented technical lists are compressed while outcome-changing corrections and the narrower conclusions remain.
+The emotional progression is not defeat followed by certainty. Ian accepts a smaller test but still wants a single comprehensive account.
+
+3.2 The first failure stays failed
+Retained: 06:14, seventeen diagnostic pages, two unstable eigenmodes, and SOLUTION NOT IDENTIFIABLE UNDER CURRENT PARAMETERIZATION.
+The failure belongs to the three-domain parameterization set up in the preceding scene. A later optical/PTA compatibility result does not identify the failed transform.
+The statement about identifiability is inherited narrative diagnostics, not a theorem independently established by an optimizer failing to converge. Real validation would require the objective, parameterization, and diagnostic methods; none was supplied.
+New literary action: Ian saves the failure and places a fresh specification beside the old one; Sarah makes room. The new run is not silently relabeled as a continuation of a passed test.
+
+3.3 Reduction, not unsupported sufficiency or sample destruction
+Source: Ian calls the packet a decimated field and describes reducing sampling density; Sarah types INSTRUMENT-INDEPENDENT SUFFICIENT STATISTICS.
+D1 proposal: no actual observations are discarded merely to make a smaller comparison. The representation is reduced. Sarah's ambitious original heading appears, Ian challenges which model it is sufficient for, and she changes it to REDUCED CROSS-INSTRUMENT OBSERVABLES.
+This changes the scientific claim: no statistical sufficiency theorem or instrument independence is asserted. A lossy summary can miss a real signal. The scene now acknowledges that rather than making survival of every compression a universal criterion of reality.
+All eight original optical packet fields remain. Native images, PSF diagnostics, distortion products, and calibration provenance remain necessary archival evidence for checking extraction. They are not extra independent measurements in the common comparison. D1 rejects the original closing implication that native images become only presentation from then on.
+Literary addition: Sarah accepts Ian's criticism of her label, so methodological authority is reciprocal rather than a sequence of her infallible corrections.
+
+3.4 Instrument separation does not erase shared errors
+Source: separate VLBI/optical reductions, radio uncertainties, and a dispute about a giant covariance matrix.
+D1 proposal: identify shared celestial references and preserve established covariance; explicitly leave unknown dependencies unresolved. Neither independence nor an honest full covariance follows from file organization.
+The HST historical/recent label correction is retained. An older baseline constrains source motion but does not establish the physical onset time of the deviation. No new HST observation is added.
+The revised wording clarifies the intended distinction without inventing actual covariance entries or performing any reanalysis.
+
+3.5 Rules restrict choices, not human memory
+Retained 09:18 and the rule functions: no fitted rotation to improve overlap; declared coordinate transforms; no amplitude adjustment before direction comparison; no invented observations between epochs; saved choices before exchange of new outputs.
+D1 proposal: recorded prior knowledge is explicit. There is no assertion of full blinding. Hiding maps or changing operator order cannot make already-known sky directions unknown. Both direction and frequency products are saved together before the new comparison, continuing the preceding approval's safeguard against choosing a spectrum after seeing a favorable sky overlap.
+A frozen reanalysis of already-seen data is not a new prospective observation. The phrase SEPARATE RE-REDUCTION replaces an unqualified independent/blind-success declaration at the end.
+
+3.6 Amplitude failure retained; wider frequency explanation reconciled openly
+Retained: the smooth amplitude morphology fails while directions remain coherent within uncertainty; no source is rescaled simply to fix the visual field.
+Retained numerical sequence: earlier (1.20 +/- 0.03) x 10^-7 Hz; revised (1.19 +/- 0.06) x 10^-7 Hz; corresponding approximately 97 +/- 5 days. PTA remains (1.1 +/- 0.2) x 10^-7 Hz.
+Continuity issue: earlier APPROVED scenes already evaluate models at observed epochs and do not count interpolated samples as extra measurements. The historical source here attributes the changed precision to removing the smooth curve, which could undo that earlier correction.
+D1's explicit methodological proposal: compare a broader admitted low-frequency model family and propagate its sensitivity through sparse observed epochs. The familiar curve no longer stands in for that range of fits. This is a proposed explanation for an inherited fictional outcome, not a recovered analysis detail from the original and not a computation performed in this task.
+The narrower historical output remains documented, not erased or called a secretly falsified observation. A larger uncertainty is not automatically correct; it is linked to the declared family being admitted.
+The 96.5-day phrase remains a descriptive label, not an exact PTA measurement. Two duplicated standalone optical-frequency displays are simplified: the earlier narrow value is now prose and the later repeat refers to the saved broader posterior.
+
+3.7 Kovacs, preprint chronology, and scope of controls
+Retained: Kovacs joins from Budapest at 13:04, shows 10,000 direction-only control realizations, and concedes these are not yet the joint direction/frequency test. No numeric overlap fraction is added.
+Changed earlier 'your preprint implies' to 'your earlier summary suggests' because the approved order does not establish that the optical preprint already contained the later PTA analysis. This is a conservative continuity edit, not evidence of a newly found document.
+The draft heading 'two clocks pointing to the same place' is removed within the story, as in the source. Common direction remains supporting evidence, not source identification.
+
+3.8 Lag diagnostic clarified, not promoted to propagation time
+Retained: one global lag, broad nonzero preferred value, zero inside the source's quoted two-sigma interval, and NO UNIQUE PHASE RELATION YET.
+D1 proposal: compare measured optical displacements with their covariance against the PTA-only predictive component at the actual optical epochs. The source's phrasing about epochs occurring at phases could be read as a test of observing schedules without displacement values; the revision removes that ambiguity.
+No local time stretching, MSV-chosen phase relationship, new lag value, prior range, covariance kernel, or calibrated significance is invented. The lag diagnostic is recorded separately and not silently included in the later direction-plus-frequency score.
+The source's 'two sigma' is left as a quoted interval description. Its construction and distribution were not supplied; it is not silently converted to a Gaussian 95% confidence statement.
+
+3.9 Marovic's review and conditional parallax scale
+Retained: 17:32, her complaint about information loss, troubled third-source amplitude, reproducibility of the reduced analysis, source's strongest signed statement, refusal to sign 'geometric disturbance', and shared laughter with Sarah.
+D1 clarifies that reproducing the reduced comparison without Ian's rendered fields is not reconstructing raw centroids without native images.
+Near 1.08 arcseconds replaces the unnecessary spoken 1.080 precision. The closing roughly three-light-year interpretation stays explicitly conditional. No combined 0.004-arcsecond error, 3.020-light-year precision, material-object identification, or source-origin timestamp is restored.
+The signed statement's independent reduction pipelines do not mean independent duplicate observations. This limitation and the merely directional radio support immediately follow the quote.
+New literary action: Ian can briefly leave the third source wrong for his model without being alone with it. His agreement with Marovic's restrictions is not complete agreement with her preferred explanation.
+
+3.10 68%/95% support regions and empirical null fraction
+Retained exactly: optical point outside the PTA 68% support region and inside its 95% support region. That weaker overlap is not concealed.
+D1 replaces the source's 'it survived blind reduction' or binary success interpretation with a distinction: membership in the 95% region is not a 95% probability that two signals have a common origin. Contour membership is a display diagnostic, not by itself a discovery criterion or a full joint-posterior calculation.
+Retained: 100,000 controls, three-hour computation, 63 outcomes meeting or exceeding the stated direction-plus-frequency compatibility, and one million overnight with a rate of the same order. These counts and runtime are inherited fictional story outcomes, NOT new analyses conducted here.
+Substantive notation proposal: original p_joint is replaced by an explicitly empirical exceedance fraction r-hat_null = 63 / 100000 = 6.3 x 10^-4. No new probability is created. A valid calibrated Monte Carlo p-value could be constructed under a fully specified scheme, but that scheme and its selective-inference treatment were not supplied. The retained count alone does not establish such calibration.
+Original control components remain: field selection, pulsar phases, red-noise realizations, ephemeris variations, and searched bands. Added procedural requirements: preserve observing cadence and recorded selection; vary established shared-reference effects jointly; do not smuggle the separate lag diagnostic into the score.
+These additions express the proposed procedure's intended safeguards. They do not prove that an actual implementation meets them or that 63 would persist under every such implementation. The score, region definition, search rules, lag ranges, full input covariance, and null generator remain unspecified. Do not call the number an experimentally verified detection probability, the probability that coincidence is true, or the probability that MSV is true.
+More simulated trials do not supply a new astronomical observation. Further systematics are explicitly left for the next scene.
+
+3.11 A real handoff to the next scene, not a repeated finish
+The historical final line promises Geneva immediately next, but the next actual scene is The Second Clock and further PTA validation. D1 preserves Ian's desire to return to the Geneva release while Sarah names the remaining Earth-inherited timing checks.
+The final image/arrows contrast remains, but the unqualified dismissal of raw images is removed. The source image stays available for inspecting centroid extraction; it simply cannot make unobserved intervals into observations.
+New final sentence: The second clock still had to earn its independence.
+This replaces, rather than preserves verbatim, the historical final sentence. The next scene's detailed results and the later third-record comparison are not disclosed here.
+
+3.12 Literary additions and compression inventory
+New actions/interiority proposed in D1 include: the fresh specification beside the failed one; Sarah making room and accepting a revised label; Ian tracking discrepant source rows with the cursor; writing a narrower description of Kovacs's control while she concedes its scope; leaving the disagreeing third source unresolved after the shared laugh; turning the monitor and checking one's own packet instead of asking about the other's output; two printed records set side by side; Ian saying 'If it does' while waiting upstairs; opening the control specification instead of requesting a stronger word for 63/100000; leaving smaller summaries with missing parts visible.
+These are literary additions consistent with the existing people and setting, not recovered historical events, new equipment capabilities, additional observations, or new third-party messages.
+Ian still wants one account and remains willing to say 'geometric disturbance' before Marovic will. This scene improves his method without resolving his truth-to-control character arc into final humility.
+Sarah remains a systems/safety/data-integrity professional who can also be corrected. Kovacs and Marovic remain distinct reviewers, not additional copies of Sarah's voice.
+
+4. TECHNICAL AND EPISTEMIC LIMITS TO CARRY FORWARD
+
+Established within the story's limited records: a failed all-domain solve; narrower optical/PTA summaries; failure of a simple amplitude pattern; persistent directional residuals under the tested reductions; broader temporal/localization uncertainty; weakly constrained lag; an uncommon direction/frequency score under the specified simulated controls.
+Inferences/models: centroid residuals, fitted frequencies, directional posteriors, conditional parallax-like scale, and the empirical control comparison. They depend on instrumental reduction and statistical assumptions.
+Not established: a common physical source; a source bearing equal to a deformation axis; exact phase equality; measured inter-domain propagation delay; material object at three light-years; onset time at that distance; cause or direction of causation involving Geneva; MSV as the correct explanation; a topological invariant match; an incoming rupture front; a velocity/arrival forecast; complete independent clocks; later-book technologies.
+No astronomical images, PTA raw arrival times, clock calibration histories, covariance arrays, implementation, or new experiments were executed or reproduced in this editorial task. No synthetic research outcome was generated to justify the inherited fictional values.
+The original nonconvergence and later non-identifiability label are source diagnostics, not a general inference that every optimizer failure proves structural non-identifiability.
+Sufficiency, independence, covariance completeness, null calibration, and prospective confirmation are not certified merely by changing labels.
+
+Next-scene editorial checks, not edits performed here:
+- Maintain the broader optical posterior, no exact 96.5-day PTA period, and conditional approximately three-light-year scale.
+- Do not revive an unsupported tiny shared-systematic parallax error envelope.
+- Treat 'independent clock' as the question to test, not the conclusion already earned.
+- Retain future ephemeris sensitivities and failed/weak pulsar exclusions when that scene is edited; do not duplicate them here.
+- Reconcile elapsed-time wording with the approved multi-stage A-173 timeline; do not reset accumulated months to exactly three years after Geneva.
+- Future phase/derivative/feature comparisons need their own conventions and evidence. No universal waveform equivalence is granted by this scene.
+
+5. LIMITED OUTSIDE TECHNICAL REFERENCES
+
+These references informed specific qualifications. They do not verify the novel's measurements, characters' work, numerical outcomes, or invented MSV phenomena. No outside example is substituted for a missing fictional result.
+
+R1. Will Fithian, University of California, Berkeley, 'Sufficiency' (2023).
+https://www.stat.berkeley.edu/~wfithian/courses/stat210a/sufficiency.html
+Use: statistical sufficiency is defined relative to a model and its parameters, not by listing useful columns or removing instrument-specific presentation.
+
+R2. Ruediger Kessel and Raghu N. Kacker, NIST, 'Correlation in Uncertainty of Measurement — A Discussion of State of the Art Techniques' (2009).
+https://www.nist.gov/publications/correlation-uncertainty-measurement-discussion-state-art-techniques
+Use: covariance/correlation and their treatment in uncertainty and simulations cannot be replaced by a claim that distinct instrument families have no shared errors.
+
+R3. Olmo van den Akker et al., 'Preregistration of secondary data analysis: A template and tutorial,' Meta-Psychology 5 (2021), DOI 10.15626/MP.2020.2625.
+https://open.lnu.se/index.php/metapsychology/article/view/2625
+Use: existing-data analysis can record prior knowledge and limit future choices; such a plan does not erase what the analysts already know.
+
+R4. Ronald L. Wasserstein and Nicole A. Lazar, 'The ASA Statement on p-Values: Context, Process, and Purpose,' The American Statistician 70(2), 129–133 (2016), DOI 10.1080/00031305.2016.1154108.
+https://doi.org/10.1080/00031305.2016.1154108
+Use: a result conditional on a statistical model is not a probability that a hypothesis is true; full analysis/selection context matters. Here the fictional 63/100000 is conservatively labeled as the empirical fraction it directly reports.
+
+[H01 출처·편집·한계 기록 끝]
+
+6. 승인 본문 검증 기준과 추출 계약
+
+승인 첫 문장: The first cross-domain solve did not converge.
+승인 마지막 문장: The second clock still had to earn its independence.
+전체 콘텐츠 블록: 183개
+산문·대화·표시 블록: 179개
+독립 수식: 4개
+독립 수식의 1부터 시작하는 블록 위치: 66·68·142·156번
+승인 단어 수: 2,361개 — 공백으로 분리한 토큰 중 정확히 $$인 토큰만 제외; LaTeX 내용은 포함.
+전체 공백 토큰: 2,369개
+독립 $$ 구분자 토큰: 8개
+본문 크기: 16,284 bytes
+본문 SHA-256: a413171d56787c6e08bceb02b8bc5bb735429cf6aad57b2e46da1afbf809a0aa
+인코딩: UTF-8, BOM 없음.
+개행: LF만 사용.
+블록 경계: LF LF, 즉 빈 줄 1개.
+본문 끝: LF 정확히 1개.
+문자형 역슬래시-n 두 개로 저장된 문단 구분자: 없음.
+독립 수식은 단일 블록 안에서 여는 $$와 닫는 $$를 각각 한 행으로 유지한다. 수식 내부에 새 빈 줄을 넣거나 일반 산문과 합치지 않는다.
+
+추출 방법:
+1) 파일에서 정확히 BEGIN MANUSCRIPT인 독립 행 하나와 이후 정확히 END MANUSCRIPT인 독립 행 하나를 찾는다.
+2) 시작 마커 뒤 LF 다음 바이트부터 종료 마커의 E 바로 앞 바이트까지 추출한다.
+3) 마지막 영문 문장 다음 LF는 본문에 속한다. strip/trim, Unicode 정규화, 개행 변환, 스마트 따옴표 변환, escape 해석을 수행하지 않는다.
+4) 저장 후 실제 포함 블록을 승인 순서대로 LF LF로 연결하고 마지막 LF 1개를 붙여 재구성한다.
+5) 승인 원본문·작업본 재구성·Reader 재구성을 바이트 단위와 SHA-256으로 각각 대조한다. 렌더링된 HTML·접근성 텍스트를 바이트 기준 원문으로 대신 쓰지 않는다.
+
+전달 파일 전체 해시는 위 본문 해시와 다르다. H01/H02의 지시문 변경은 본문 변경이 아니다. 자기참조를 피하기 위해 이 파일은 자신의 전체 해시를 내부에 싣지 않는다. 실제 생성 후 전체 해시는 별도 결과 보고에 제공한다.
+원문 독해 비교는 2,826→2,361단어(465 감소, 약 16.45%)이며 실제 DB 감소량은 아직 미확인이다. 역사적 PDF의 605개 추출 블록을 DB 문단 수로 사용하지 않는다.
+
+다음 수식·표시 인덱스는 H01에서 보존했고 H02의 실제 본문 블록과 대조했다. 'actual draft'는 인덱스 작성 당시 D1을 뜻하며, 아래 문구는 이제 같은 바이트의 승인 본문에 속한다.
+
+Equation index — copied from the actual draft, not from PDF layout indices:
+066 | f_{\mathrm{astro,discrete}} \approx (1.19 \pm 0.06)\times10^{-7}\,\mathrm{Hz}
+068 | T \approx 97 \pm 5\,\mathrm{days}
+142 | f_{\mathrm{PTA}} \approx (1.1 \pm 0.2)\times10^{-7}\,\mathrm{Hz}
+156 | \widehat{r}_{\mathrm{null}} = \frac{63}{100\,000} = 6.3\times10^{-4}
+
+Anchor index — one-based D1 content-block positions:
+003 | SOLUTION NOT IDENTIFIABLE UNDER CURRENT PARAMETERIZATION
+026 | REDUCED CROSS-INSTRUMENT OBSERVABLES
+028 | source identifier,
+029 | observatory,
+030 | barycentric timestamp,
+031 | centroid displacement vector,
+032 | full covariance matrix,
+033 | wavelength band,
+034 | calibration family,
+035 | observer barycentric state vector.
+048 | No fitted rotation chosen to improve overlap.
+049 | All vectors transformed only through declared celestial-frame transformations.
+050 | No amplitude normalization before directional comparison.
+051 | No interpolated point counted as an additional measurement.
+052 | Model and comparison choices fixed before the new outputs were exchanged.
+061 | DIRECTIONAL COHERENCE SURVIVES. SIMPLE AMPLITUDE MORPHOLOGY DOES NOT.
+077 | PTA LOCALIZATION BROADENS UNDER CONSERVATIVE NOISE MODEL. OPTICAL REGION REMAINS INSIDE HIGH-PROBABILITY SUPPORT.
+094 | DIRECTION = SUPPORTING EVIDENCE
+095 | TIME STRUCTURE = POTENTIALLY STRONGER
+098 | PTA frequency does not "measure 96.5 days."
+099 | It supports a low-frequency component compatible with the optical band.
+109 | EMPIRICAL LAG WEAKLY CONSTRAINED. NO UNIQUE PHASE RELATION YET.
+133 | CALCULATING SPHERICAL OVERLAP...
+134 | OPTICAL DIRECTION INSIDE PTA 68% SUPPORT REGION: NO
+136 | INSIDE PTA 95% SUPPORT REGION: YES
+140 | The data did not owe him one.
+153 | JOINT NULL REALIZATIONS: 100,000
+154 | REALIZATIONS WITH >= OBSERVED DIRECTIONAL + FREQUENCY COMPATIBILITY: 63
+163 | CROSS-DOMAIN CORRESPONDENCE SURVIVES SEPARATE RE-REDUCTION AND THE SPECIFIED JOINT NULL TEST.
+164 | PHYSICAL CAUSE UNDETERMINED.
+183 | The second clock still had to earn its independence.
+
+The four original HH:mm times in this scene remain 06:14, 09:18, 13:04, and 17:32. The next-morning operator exchange, three-hour 100,000-trial computation, ten-minute return, and overnight million-trial extension are narrative relative intervals, not newly invented precise calendar timestamps.
+'Half the information' is Marovic's colloquial complaint, not a measured information-theoretic loss percentage. The 68% and 95% support labels are retained display outputs, not probabilities of a common cause. The two-sigma lag interval is not silently equated to either support region.
+
+7. 기술 담당자 실행 지침 — 승인 범위에서 발효
+
+7.1 대상·현재 상태·중복 적용 확인
+실제 대상의 제목·계층·ID·현행 원문·앞뒤 경계와 기존 적용 여부를 먼저 읽기 전용으로 확인한다. 관계형 작업본과 실제 Reader의 원문 사전 해시·포함 매핑·전체 대상 Reader Scene JSON을 각각 기록한다. PDF 독해 전사본이나 원고 초안의 해시를 현행 DB 사전 해시로 대신 사용하지 않는다.
+작업본과 Reader의 차이가 과거 승인된 Canon 변경으로 설명되면 해당 위치의 이전 Version·승인 근거를 확인하고 각 원문을 따로 보존한다. 차이를 없애려고 현재 저장본이나 과거 이력을 자동 정규화하지 않는다.
+대상이 모호하거나 설명되지 않는 차이·부분 적용·보존 불가가 있으면 해당 변경 전에 중단하고 구체적인 문제를 보고한다. 이 문서가 자동 Recovery나 재적용으로 불일치를 덮는 승인은 아니다.
+양쪽에 동일한 승인 본문과 올바른 Version 연결이 이미 정확히 반영되어 있다면 새 Version·lineage·체크포인트를 중복 생성하지 않고 독립 재조회·화면 확인만 한다. 어느 한쪽만 같거나 메타데이터/연결 상태가 불일치하면 차이를 분리 보고하고 검토되지 않은 복구를 하지 않는다.
+
+7.2 변경 전 보존
+반영 전 작업본 매핑을 기존에 검증된 체크포인트 방식으로 보존하고, 실제 기존 Reader Scene 전체 JSON도 publicationHistory 등의 검증된 이력 구조에 그대로 보존한다. 기존 사전값이 다르면 각각 다른 원문을 보존한다.
+체크포인트의 보존 범위가 매핑이면 매핑 보존본으로 보고한다. 전체 DB·시스템·scene_matrices 백업이라고 확대하지 않는다. 기존 publicationHistory·잠긴 기준본·기존 Version·기존 lineage를 소급 수정하지 않는다.
+이번 보존을 위한 별도 audit 체크포인트의 잠금과 승인 Scene/작업 Snapshot 자체의 자동 잠금을 구분한다. 후자는 승인하지 않는다. 인증·보안 제어를 우회하거나 잠긴 기존 Snapshot을 열지 않는다.
+
+7.3 원문 저장·Version·계보
+본문·문체·인물·과학적 해석·철자·문장부호·공백·대시·대소문자·수식·문단 경계는 기술 담당자의 수정 대상이 아니다. 승인 원고만 기존 데이터 구조와 표시 형식에 맞게 저장한다.
+183개는 포함되어 표시할 승인 블록 수이지 신규 paragraph Version을 183개 생성하라는 명령이 아니다. 정확한 문자와 문맥상의 단위 식별이 모두 맞으면 기존 Version을 재사용하고 필요한 변경에만 새 Version과 순서 있는 부모/병합 관계를 기록한다.
+다른 발화 위치의 동일한 Yes/No/Good 같은 문자열을 자동으로 같은 단위로 취급하지 않는다. 계보가 불명확한 위치 교체는 저장 이력상의 선택임을 기록하며 문학적 직접 유래로 단정하지 않는다. 다른 Scene의 Unit·부모 Version을 가져오지 않는다.
+제외 매핑은 삭제하지 않고 기존 Version을 보존한다. 필요한 현행 정렬 조정은 기존본에 남긴 이전 순서와 구분하고, 충돌 방지 방식과 대상을 보고한다. 승인 순서를 역사적 순서에 맞춰 되돌리지 않는다.
+수식은 66·68·142·156번의 독립 블록으로 보존한다. 그 외 상태 표시·광학 packet의 여덟 필드·규칙·카운터·결론도 승인 경계 그대로 저장한다.
+
+7.4 제한된 실행과 사전조건
+현재 검토된 구현 경로로 작업본과 해당 Reader Scene을 하나의 대상 제한적 원자 작업으로 반영한다. 본 전달서는 새 RPC/스키마/Gateway 설치나 이전 Scene apply.sql 재실행을 승인하지 않는다.
+대상 ID·원문·전체 대상 Reader 사전값·보존 상태·중복 적용 여부와 실제 SQL/API payload의 승인 본문 동일성을 실행 전 검사한다. 코드 생성의 문자열 치환 과정에서 $$·역슬래시·따옴표·수식이 바뀌지 않았는지 검사한다. 생성한 구현을 맞추기 위해 원고를 교정하지 않는다.
+제한된 잠금·적절한 timeout·사전조건 실패 시 중단을 사용한다. ROLLBACK 시험을 수행할 때는 부수효과가 평가된, 되돌릴 수 있는 DB 작업만 포함한다. 외부 호출·트리거의 비가역 부수효과가 ROLLBACK으로 취소된다고 가정하지 않는다.
+시험 통과와 최종 COMMIT은 별도 단계로 기록한다. 시험 후 독립 조회로 실제 사전 상태와 미반영 상태를 확인하고, 최신 사전조건이 충족될 때 최종 적용한다. 실제 장애 없이 계획이나 시험 보고만 반복하고 반영을 끝내지 않는 방식으로 진행하지 않는다.
+시간 기록은 실행 시작·COMMIT 근거·후속 독립 재조회·화면 확인을 구분한다. 트랜잭션 시작 시각을 정확한 커밋 완료 시각으로 표현하지 않는다.
+
+7.5 독립 사후 재조회
+커밋 뒤 별도 읽기로 작업본과 localhost가 실제로 사용하는 Reader의 포함 본문을 각각 재구성한다. 6절의 본문 bytes·SHA-256·183개 순서·경계·수식 위치·문구·Reader의 실제 Version 연결을 검증한다.
+보존한 기존본의 동일성, 같은 Reader 문서의 대상 밖 내용·제목, 다른 Reader 문서, 작업본 대상 밖 매핑, 기존 Version·lineage·잠긴 이력의 보존 범위를 확인한다. 실행하지 못한 전역 과거 해시 검사를 전체 무결성 PASS라고 쓰지 않는다.
+대상 Scene의 publication/반영 메타데이터, 승인 범위의 보존 이력, 기존 저장 절차가 요구하는 작업 Snapshot 집계·manifest 갱신만 부수 변경으로 허용한다. 집계 알고리즘·포함/제외 범위·null-Version 처리·$$ 토큰 계수법은 실제 사용값을 보고한다. 계수에 맞추기 위해 본문을 바꾸지 않는다. canonical/current-release/primary-working 지정은 바꾸지 않는다.
+
+7.6 localhost 기술 확인과 사용자 정독
+순서는 Supabase 작업본·Reader 반영 → 독립 재조회 → localhost 기술 확인 → 사용자 localhost 최종 정독이다. 사용자 정독은 화면을 보이게 하는 DB 반영보다 앞선 조건이 아니다.
+현재 허용된 기존 로그인 세션에서 실제 Reader를 새로고침하고 제목·첫 문장·마지막 문장·앞뒤 Scene 경계·여덟 필드·규칙·68%/95% 결과·100,000/63 카운터·네 수식·마지막 결론을 확인한다. 승인 마커·편집 해설·문자형 문단 구분자·원시 수식 구분자 노출 여부를 확인한다.
+수식 렌더링과 저장된 LaTeX의 바이트 동일성은 별개의 확인이다. 화면 확인이 전체 원문 대조를 대신하지 않고, DB 대조도 실제 화면 표시 확인을 대신하지 않는다.
+로그인 세션/브라우저 도구 문제가 있으면 정확한 화면 검수 범위와 PARTIAL/NOT VERIFIED 사유를 기록한다. 인증 상태 복사·토큰 생성·권한 확대를 하지 않고, 정확히 저장된 원고를 자동 복원·중복 반영하지 않는다.
+사용자가 직접 정독할 수 있는 실제 localhost 경로와 Scene 위치를 보고한다. 아직 조회하지 않은 Reader ID로 주소를 만들어 내지 않는다. [v1] 등의 표시는 기존 시스템의 의미로 설명하되 사용자 최종 수용 표시로 승격하지 않는다.
+기술 반영 성공 후 상태: 기술 반영 완료 / 사용자 localhost 최종 검수 대기.
+사용자 정독 완료는 사용자 확인 후에만 기록한다. 이 문안 승인이나 기술 완료 보고가 그 확인을 대신하지 않는다.
+원격 Reader는 공유 저장소이므로 localhost용 반영이라는 이유만으로 localhost에서만 보인다고 주장하지 않는다. 외부 공개 범위·인증·캐시·독자 화면 확인은 이번에 새 권한을 넓히지 않고 별도 미확인 사항으로 남길 수 있다.
+
+7.7 이번 범위에서 제외
+본문 추가 교정, 제목·에피그래프·다른 Scene 변경/이동, 기존 잠긴 이력 덮어쓰기, 새 스키마/RLS/ACL·credential 변경, P0 SQL·Gateway·일반 Migration·baseline 이력 등록, 별도 승인 없는 Recovery/Exact Import, Git commit/push/main 병합, 배포, Notion 갱신, 작품 전체 release/canonical 지정 변경, 승인 Scene·작업 Snapshot 자동 잠금.
+원고 반영을 이유로 관련 없는 보안·플랫폼 재설계까지 확장하지 않는다.
+
+8. 최종 승인 범위와 보고 의무
+
+이 H02의 최종 승인 대상은 6절 검증값의 D1 전체 영문 본문이다. 승인본은 아래에 한 번만 수록되어 있다. 기술 담당자에게 전달할 실행 문장은 0.1절에 이미 발효된 형태로 들어 있다.
+H01의 비활성 승인 양식과 'review only' 운영 지시는 이 최종 전달서에 승계하지 않았다. 대신 출처·문학적/과학적 편집 판단·한계·후속 장면 과제는 그대로 보존했다.
+문안 승인·실제 DB 반영·독립 재조회·localhost 기술 확인·사용자 최종 검수·Notion 저장·Git 보관은 각각 구분한다. 한 단계의 완료를 다른 단계의 완료로 기록하지 않는다.
+신규 Version/lineage/제외 행/체크포인트 수, 실제 Scene UUID·Reader ID·경로·트랜잭션 시각은 실행자가 관찰한 값으로 보고한다. 본문 블록 수나 이전 Scene의 값으로 대신하지 않는다.
+다음 보고는 같은 범위의 승인 여부를 다시 묻는 질문이 아니라, 실제 반영 결과·독립 재조회·화면 확인 또는 실제로 발견된 차단 사유로 제출한다.
+완료된 apply.sql은 실행 증적이며 재실행하지 않는다. 복원이 필요하면 해당 기존본을 이용한 별도 승인 절차를 마련한다.
+
+9. 이번 H02 작성의 로컬 검증 범위
+
+현재 실행 환경에 제공된 H01 원파일의 바이트를 읽어 두 마커 사이 원문을 추출했다. 기존 문안 SHA-256과 단어/블록/수식 위치/bytes/개행을 확인하고 동일한 본문 바이트를 새 H02에 붙였다.
+H02를 저장한 뒤 다시 읽어 H01 본문과 직접 바이트 대조했다. 보존한 2~5절 이력과 수식·앵커 인덱스도 출처와 대조했고, H01 원본 파일의 전체 해시가 전후 같은지 확인했다.
+이번 검증은 파일 작성과 원문 동일성 검증이다. 역사적 PDF 재추출, 외부 참고문헌 새 조사, 실제 천문 분석, 독립 연구 재현, Supabase/Reader 현재 원문·권한·매핑 조회, localhost 화면 확인은 하지 않았다.
+실제 DB 적용·보존 이력·Version 연결·원격 집계의 결과를 이번 문서 작성으로 확정하지 않는다. H01의 과학적 한계와 다음 장면 점검 항목은 계속 유효하다.
+전체 파일 SHA-256은 이 파일에 자기참조로 넣지 않고 생성 후 별도 보고한다. 본문 해시와 전달 파일 해시를 구분한다.
+
+10. 전체 영문 본문 — APPROVED D1
+
+아래 두 독립 마커 사이만 최종 승인된 소설 원고이다. 지시문·제목·마커는 저장 대상이 아니다. D1 원문과 바이트 단위 동일하며 번역·문장 교정·수식 수정 없이 제공한다.
+
+BEGIN MANUSCRIPT
+The first cross-domain solve did not converge.
+
+At 06:14, the Hidden Node produced seventeen pages of diagnostics, two unstable eigenmodes, and a final line Ian disliked on principle.
+
+SOLUTION NOT IDENTIFIABLE UNDER CURRENT PARAMETERIZATION
+
+Sarah read it over his shoulder.
+
+"Good."
+
+"The transform is underconstrained."
+
+"Which means the machine refused to invent one."
+
+Geneva's sub-second waveform admitted too many correspondences with the astronomical time base. Scale, phase, and mode assignment could trade against one another. The irregular PTA sampling and broad noise model added alternatives rather than choosing among them.
+
+Ian had wanted one transformation. The solver had returned a family. He read the diagnostics again, looking for a fault he could repair without changing the question. Nothing there entitled him to select the member he liked.
+
+He saved the failed run before closing it.
+
+The specification from last night lay beside the keyboard. Changing it was still possible. Calling the next run a continuation would be easy too. He put a fresh sheet beside it rather than write over the parameters they had left running. Sarah moved her coffee to give him room.
+
+"What survives if we throw away the pictures?" Sarah asked.
+
+"We already closed the plots."
+
+"The fields behind them. The structure between samples. What can we compare without that?"
+
+"Centroids. Arrival-time residuals. Geneva hardware event times."
+
+"Covariance."
+
+"Always. But reduction can destroy information."
+
+"Yes. A smaller test can miss something. It can also show which part of the detail was carrying your result."
+
+They began with astrometry. Ian called the proposed output a decimated field.
+
+"Which observations are you removing?"
+
+"None. The comparison fields."
+
+"Then say reduction."
+
+Sarah typed INSTRUMENT-INDEPENDENT SUFFICIENT STATISTICS.
+
+"Sufficient for which model?" he asked.
+
+She left her hands on the keyboard, then replaced the heading.
+
+REDUCED CROSS-INSTRUMENT OBSERVABLES
+
+The optical packet retained eight fields:
+
+source identifier,
+
+observatory,
+
+barycentric timestamp,
+
+centroid displacement vector,
+
+full covariance matrix,
+
+wavelength band,
+
+calibration family,
+
+observer barycentric state vector.
+
+The images, PSF diagnostics, and distortion surfaces remained archived. They were needed to check the extraction, but would not enter the shared comparison as extra observations. Calibration dependencies traveled with the table; changing its format did not remove them.
+
+Sarah separated the older HST measurements from the recent epochs. Ian objected to her heading ANOMALY EPOCHS. She changed the pair to HISTORICAL EPOCHS and RECENT EPOCHS without arguing. He watched her do it, then changed his own filename from decimated to reduced.
+
+The older HST data anchored source positions and constrained ordinary motion. They did not date the anomaly's onset. JWST supplied the strongest recent optical measurements; intermediate HST epochs added coverage where available.
+
+The accumulated observations now occupied rows rather than surfaces.
+
+"It looks weaker," Ian said.
+
+Sarah enlarged one covariance entry.
+
+"It is harder to hide what we don't know."
+
+VLBI stayed separate. Its atmospheric delays, station clocks, and source structure belonged in the radio reduction. Ian wanted to carry every nuisance parameter into one shared fit.
+
+"We still need cross-domain covariance."
+
+"Where we can establish it," Sarah said. "Different instruments don't make the errors independent. Neither does putting them in one matrix make the unknown terms known."
+
+They retained the radio group's reduced positions and uncertainty information, with the shared celestial references identified. There would be no forced image registration or common PSF model. Unknown dependencies remained limitations, not zeros inserted for convenience.
+
+At 09:18 they recorded the comparison rules.
+
+No fitted rotation chosen to improve overlap.
+
+All vectors transformed only through declared celestial-frame transformations.
+
+No amplitude normalization before directional comparison.
+
+No interpolated point counted as an additional measurement.
+
+Model and comparison choices fixed before the new outputs were exchanged.
+
+"We already know where some of this overlaps," Ian said.
+
+"Write that too."
+
+The new record could constrain their next choices. It could not make the data unseen again.
+
+The reduced optical table broke Ian's simple amplitude model. One reference source moved less than predicted; another moved more. Their directions remained coherent within uncertainty. The expected smooth amplitude pattern did not.
+
+"Source structure," he said. "Microlensing contamination. Underestimated covariance."
+
+"Possible explanations. Which have you established?"
+
+He looked at the third source. It would have been easy to give it another parameter.
+
+"The amplitude field fails under this model."
+
+DIRECTIONAL COHERENCE SURVIVES. SIMPLE AMPLITUDE MORPHOLOGY DOES NOT.
+
+He saved the result without rescaling the sources into agreement.
+
+The field had looked continuous on his screen. In the table, each source occupied its own row and kept its own discrepancy. He moved between them with the cursor, unable to find a place where the transition could be made smooth without adding something.
+
+Next they revisited the period. Earlier fits had used the observed epochs; there were no invented samples to delete. This time they compared a broader low-frequency model family and propagated its sensitivity through the sparse observations. The familiar smooth curve no longer stood in for that range of solutions.
+
+The earlier frequency estimate, (1.20 ± 0.03) × 10^-7 Hz, broadened to:
+
+$$
+f_{\mathrm{astro,discrete}} \approx (1.19 \pm 0.06)\times10^{-7}\,\mathrm{Hz}
+$$
+
+The corresponding period was:
+
+$$
+T \approx 97 \pm 5\,\mathrm{days}
+$$
+
+"Twice the uncertainty," Ian said.
+
+"For the family we're admitting now."
+
+He replaced the narrower entry in the comparison packet. Ninety-six and a half days could remain a descriptive label. The test would use the broader posterior. He kept the earlier fit beside it, with the changed assumptions attached.
+
+The PTA packet retained each timestamped residual, uncertainty, observing band, noise-model state, observatory identifier, and timing-model version. Its second-stage summary contained low-frequency coefficients, covariance, and the separately fitted directional contribution.
+
+"Ugly," Sarah said.
+
+"Good?"
+
+"No. Actually ugly."
+
+Several pulsars carried most of the directional information. One had large red-noise uncertainty; another shared covariance with an annual term. Accounting more conservatively for those uncertainties broadened the sky region. The optical direction remained compatible with it, less impressively than before.
+
+PTA LOCALIZATION BROADENS UNDER CONSERVATIVE NOISE MODEL. OPTICAL REGION REMAINS INSIDE HIGH-PROBABILITY SUPPORT.
+
+Miriam Kovacs joined from Budapest at 13:04.
+
+"I reviewed your reduced tables. Your astrometry is cleaner than your timing. The localization is less stable than your earlier summary suggests."
+
+"That summary didn't include this reduction."
+
+"Then keep both. Why are you still calling it a direction?"
+
+"The posterior is localized relative to the full sky. Broadly. Not enough to identify a source."
+
+Kovacs shared a control simulation. Synthetic red noise, sampled on the actual PTA schedule, had produced localized patches. One overlapped the optical region.
+
+"Ten thousand realizations," she said.
+
+The displayed overlap rate was higher than Ian wanted.
+
+"Conditioned on frequency compatibility?" Sarah asked.
+
+"Not yet."
+
+"Then it isn't the joint test," Ian said.
+
+"Correct. We're building that now. This tests what your directional overlap is worth by itself."
+
+He had prepared to defend an objection she had already accepted. Sarah waited while he wrote down its narrower scope.
+
+"And stop saying 'two clocks pointing to the same place,'" Kovacs added.
+
+Ian opened his draft heading. The phrase was there. He removed it before closing the call.
+
+On paper beside the workstation, Sarah wrote:
+
+DIRECTION = SUPPORTING EVIDENCE
+
+TIME STRUCTURE = POTENTIALLY STRONGER
+
+The PTA frequency search had not used the optical value as a prior. That was useful. But a broad posterior containing the optical band was not an exact measurement of the same period.
+
+Ian wrote:
+
+PTA frequency does not "measure 96.5 days."
+
+It supports a low-frequency component compatible with the optical band.
+
+Phase was harder. Angular displacement and pulse-arrival residuals were different observables. A common process need not drive them with equal phase. Ian reached for the MSV response equations.
+
+"Later," Sarah said. "First ask whether the residuals are related without making that theory supply the relationship."
+
+"We still need a model."
+
+"A statistical one. Declare it. Don't call it model-independent."
+
+They recorded an empirical lag search. At the actual optical epochs, they compared the measured displacements and their covariance with the PTA-only predictive component. One global lag was allowed, not local stretching or a theory-chosen phase relation. Evaluating a model at an observed time did not create another observation.
+
+The preferred lag was nonzero, but broad.
+
+"Zero?" Sarah asked.
+
+"Inside the quoted two-sigma interval."
+
+He recorded the diagnostic separately from the direction-and-frequency test.
+
+EMPIRICAL LAG WEAKLY CONSTRAINED. NO UNIQUE PHASE RELATION YET.
+
+It did not supply an additional successful test or a measured propagation delay.
+
+At 17:32, Marovic joined them remotely.
+
+"You've thrown away half the information."
+
+"From this comparison," Sarah said. "Not the archive."
+
+"And you allowed it?"
+
+"Eventually," Ian said.
+
+Marovic could reproduce the reduced analysis without his rendered fields. The third source's amplitude still troubled her, but the directional residual remained across both optical pipelines. The historical HST baseline still resisted an ordinary proper-motion explanation under the tested models. The parallax-like coefficient remained near 1.08 arcseconds, conditionally stable, not a new distance measurement.
+
+"What would you sign?" Sarah asked.
+
+Marovic considered the table.
+
+"Multiple compact background references, observed across independent optical reduction pipelines and supported by radio astrometry, exhibit a slowly evolving coherent angular displacement that is not explained by tested calibration, proper-motion, or simple chromatic systematics."
+
+Ian copied her wording. The pipelines shared observations; the radio support was directional. Neither qualification vanished when she put her name to the sentence.
+
+"I would not yet sign 'geometric disturbance,'" she added.
+
+"I would."
+
+"I know."
+
+"Achromatic. Radio compatible. Parallax-like."
+
+"Within sensitivity. Directionally. Model-dependent."
+
+Ian looked from her screen to Sarah.
+
+"Are you both doing this intentionally?"
+
+"Yes," they said together.
+
+He laughed, briefly. The third source was still wrong for his model when he looked back. For a moment he could leave it wrong without being alone with it.
+
+The next morning they exchanged jobs. Sarah took the optical packet; Ian took PTA. Marovic supplied frozen astrometry without the final direction label, and Kovacs supplied timing data without the finished sky map. Both operators remembered earlier results. They concealed the new intermediate outputs from each other, not the history from themselves.
+
+Ian turned his monitor away from Sarah's desk. He wanted to ask how far she had got. Instead he checked the input version on his own screen. Neither packet would be revised to accommodate the other's result.
+
+They saved direction and frequency outputs together, hashed them, and printed the records before exchanging anything. The common-frame transformation used the declared conventions, with no fitted rotation. The numerical comparison finished before either plot appeared.
+
+CALCULATING SPHERICAL OVERLAP...
+
+OPTICAL DIRECTION INSIDE PTA 68% SUPPORT REGION: NO
+
+Ian's stomach tightened.
+
+INSIDE PTA 95% SUPPORT REGION: YES
+
+"At ninety-five percent," he said.
+
+"Inside a broad region. Not a ninety-five-percent probability that the signals are related."
+
+He wanted to call it a pass. He saved both lines instead. He had asked the comparison to disregard his preferred picture; it had done so, and now he wanted the picture back.
+
+The data did not owe him one.
+
+The optical frequency retained its broader discrete-data posterior. The PTA result remained:
+
+$$
+f_{\mathrm{PTA}} \approx (1.1 \pm 0.2)\times10^{-7}\,\mathrm{Hz}
+$$
+
+Their ranges overlapped substantially. The joint test carried those uncertainties rather than replacing either posterior with its best-fitting number.
+
+Sarah placed her printed output beside his. Neither could change a coefficient now without making a different run. Ian checked the recorded versions before reading the values together. The two pages looked less satisfying than an overlay, but another reader could follow the exchange without trusting either of them.
+
+The control ensemble repeated optical field selection, pulsar-phase randomization, alternative red-noise realizations, ephemeris variations, and the searched low-frequency bands. Cadence and the recorded selection process stayed in the procedure. Known shared-reference effects had to be varied together. Geneva was not an input. The lag diagnostic was not included in the direction-plus-frequency score.
+
+One hundred thousand trials took three hours. Sarah went upstairs and returned ten minutes later to find Ian watching.
+
+"Leave."
+
+"I'm not changing anything."
+
+"On the computer, no."
+
+He followed her. Upstairs he began describing the result he hoped would appear. Sarah put the kettle on and let him reach the condition himself.
+
+"If it does," he said.
+
+When they returned, the completed output read:
+
+JOINT NULL REALIZATIONS: 100,000
+
+REALIZATIONS WITH >= OBSERVED DIRECTIONAL + FREQUENCY COMPATIBILITY: 63
+
+The empirical exceedance fraction was:
+
+$$
+\widehat{r}_{\mathrm{null}} = \frac{63}{100\,000} = 6.3\times10^{-4}
+$$
+
+Sixty-three under this control procedure. Not the probability that coincidence was the true explanation, or that MSV was correct. A systematic absent from the controls remained absent from the answer.
+
+"Interesting," Sarah said.
+
+Ian almost asked for a stronger word. Instead he opened the control specification beside the count.
+
+"Yes."
+
+They extended the ensemble to one million realizations overnight. The rate remained of the same order. More simulated trials had not added an observation or turned a reanalysis of known data into a prospective discovery.
+
+Ian wrote:
+
+CROSS-DOMAIN CORRESPONDENCE SURVIVES SEPARATE RE-REDUCTION AND THE SPECIFIED JOINT NULL TEST.
+
+PHYSICAL CAUSE UNDETERMINED.
+
+The failed all-domain solve remained beside this narrower result. It had asked more than these two datasets now answered.
+
+"Now I would show Sterling," Sarah said.
+
+Ian looked toward the limited Geneva release.
+
+"I want the machine in the comparison."
+
+"After we finish testing what the timing result inherits from Earth."
+
+"We've varied the ephemerides."
+
+"And seen the result change. That's a reason to examine the dependence, not cross it off."
+
+He left the drive where it was.
+
+Before closing the workstation, Ian opened an optical image. Sarah turned.
+
+"Not for significance," he said.
+
+Tiny background sources filled the field. He displayed the residual arrows, then removed them. Without the overlay, the sky looked ordinary. Nothing visible announced the failure of his amplitude model or the count they had just obtained.
+
+"Without the centroids, nobody would notice."
+
+"That is often how instruments work."
+
+"About three light-years, under the parallax interpretation."
+
+She did not have to add the condition this time.
+
+"Don't fall in love with the picture."
+
+He closed it. The image remained available to anyone checking how the centroids had been extracted. What he relinquished was its power to make the gaps look measured.
+
+He placed the two reduced summaries side by side. They were smaller than the account he had hoped to give Sterling. He still wanted that account. For now he left the missing parts visible.
+
+The second clock still had to earn its independence.
+END MANUSCRIPT

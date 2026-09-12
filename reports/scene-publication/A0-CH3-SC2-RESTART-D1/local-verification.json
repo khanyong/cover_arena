@@ -1,0 +1,14 @@
+{
+  "preflight": "PASS",
+  "approved_sha256": "fde75311c37b9458d4ad9909b2d9a83dfc707b54813e788a033a3b9b6fa87f30",
+  "blocks": 310,
+  "bytes": 24808,
+  "words": 3902,
+  "post_commit": "PASS",
+  "workingEqualsApproved": true,
+  "readerEqualsApproved": true,
+  "historyEqualsOld": true,
+  "backupEqualsOld": true,
+  "outsideSceneUnchanged": true,
+  "versionLinksVerified": true
+}

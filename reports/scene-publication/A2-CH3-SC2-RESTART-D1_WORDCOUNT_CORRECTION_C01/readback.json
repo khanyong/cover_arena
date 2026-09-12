@@ -1,0 +1,128 @@
+{
+  "mode": "INDEPENDENT READ ONLY AFTER COMMIT",
+  "snapshot": {
+    "id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "code": "B1_v1.1_STRUCT_DRAFT",
+    "name": "Book 1 v1.1 Structural Revision Draft",
+    "state": "draft",
+    "locked_at": null,
+    "locked_by": null,
+    "created_at": "2026-09-03T03:51:20.430952+00:00",
+    "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+    "updated_at": "2026-09-12T12:51:15.896305+00:00",
+    "word_count": 201892,
+    "description": "Working draft cloned from B1_v1.0_LOCKED",
+    "is_canonical": true,
+    "manifest_hash": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f",
+    "snapshot_kind": "formal",
+    "base_snapshot_id": "1f54a517-1921-5d5d-8a16-048597a41a93",
+    "is_current_release": false,
+    "is_primary_working": true
+  },
+  "checkpoint": {
+    "id": "0b8df80e-9bfb-4fdd-8e58-76e27f9c204e",
+    "code": "PRE_A2_CH3_SC2_RESTART_D1_WORDCOUNT_C01",
+    "name": "Pre The Current-Sharing Boundary word_count C01 audit checkpoint",
+    "state": "locked",
+    "locked_at": "2026-09-12T12:51:15.896305+00:00",
+    "locked_by": null,
+    "created_at": "2026-09-12T12:51:15.896305+00:00",
+    "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+    "updated_at": "2026-09-12T12:51:15.896305+00:00",
+    "word_count": 200000,
+    "description": "Preserved B1 working mappings immediately before A2-CH3-SC2 word_count C01; not whole database backup",
+    "is_canonical": false,
+    "manifest_hash": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f",
+    "snapshot_kind": "audit",
+    "base_snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+    "is_current_release": false,
+    "is_primary_working": false
+  },
+  "queried_at": "2026-09-12T12:53:00.245754+00:00",
+  "units_hash": "8ec369ffab0b257d17d4a6f7f5d1ca43",
+  "map_compare": {
+    "changed": 142,
+    "scoped_rows": 816,
+    "excluded_changed": 0,
+    "included_changed": 142,
+    "scene_map_changed": 0,
+    "excluded_unchanged": 585,
+    "included_unchanged": 89
+  },
+  "original_d1": {
+    "lineage_hash": "58b820ece1ad77b816530438d3a69034",
+    "lineage_count": 514,
+    "versions_hash": "88712a3ba02f761d31416ada1674304f",
+    "versions_count": 147
+  },
+  "reader_body": {
+    "bytes": 21404,
+    "blocks": 230,
+    "sha256": "759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77"
+  },
+  "new_versions": {
+    "count": 142,
+    "stored_sum": 2844,
+    "correct_sum": 2844,
+    "base_mismatch": 0,
+    "lineage_count": 142,
+    "lineage_mismatch": 0,
+    "wrong_word_count": 0,
+    "wrong_change_type": 0,
+    "body_or_hash_mismatch": 0
+  },
+  "working_body": {
+    "bytes": 21404,
+    "blocks": 230,
+    "sha256": "759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77"
+  },
+  "lineage_count": 11181,
+  "matrices_hash": "d0e07891a5c201ccfd7f70c9414f1fb5",
+  "target_active": {
+    "rows": 230,
+    "mismatches": 0,
+    "stored_sum": 3183,
+    "correct_sum": 3183,
+    "reused_rows": 83,
+    "correction_stored": 2844,
+    "correction_versions": 142,
+    "unchanged_d1_correct_sum": 13,
+    "unchanged_d1_correct_rows": 5
+  },
+  "versions_count": 49927,
+  "target_preimage": {
+    "rows": 230,
+    "mismatches": 142,
+    "stored_sum": 1291,
+    "correct_sum": 3183
+  },
+  "checkpoint_count": 1,
+  "outside_map_hash": "8722590c2ae5c5b0075446f36bbb882b",
+  "current_map_count": 45647,
+  "outside_aggregate": {
+    "join_rows": 33546,
+    "mismatches": 7,
+    "stored_sum": 198709,
+    "correct_sum": 198755,
+    "included_maps": 33644,
+    "included_null_version_id": 98
+  },
+  "reader_change_scope": {
+    "preimage_md5": "9d8685b330cb9355532803d79d6d622a",
+    "history_count": 2,
+    "last_checkpoint_id": "0b8df80e-9bfb-4fdd-8e58-76e27f9c204e",
+    "last_correction_id": "A2-CH3-SC2-RESTART-D1_WORDCOUNT_CORRECTION_C01",
+    "revision_id_changes": 142,
+    "other_paragraph_changes": 0,
+    "prior_history_preserved": true,
+    "top_level_nonparagraph_nonhistory_changed": false
+  },
+  "checkpoint_map_count": 45647,
+  "other_documents_hash": "39cf91b8bd2cccc8c81a060c780a40e1",
+  "other_snapshots_hash": "b496a8190b415b27ea7e915dd6265254",
+  "reader_link_mismatches": 0,
+  "snapshot_calculated_manifest": "d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f",
+  "checkpoint_normalized_map_hash": "a41575d85ddb3bfffd7aaeff7ffe94f1",
+  "snapshot_calculated_raw_tokens": 201938,
+  "snapshot_calculated_word_count": 201892
+}

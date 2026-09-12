@@ -1,0 +1,2875 @@
+{
+  "next": {
+    "id": "b3d54f9e",
+    "title": "[Scene 2: The Calculus of Rupture]",
+    "number": 2,
+    "paragraphs": [
+      {
+        "id": "b1bbeaf3",
+        "versions": {
+          "v_en": {
+            "author": "Kwang Yong Yoo",
+            "content": "The speed came from an angle.\n\nIan disliked that.\n\nSpeeds were supposed to come from distance and time.\n\nThis one required both, but neither had been measured in the ordinary way.\n\nAt 08:21, he stood in the Hidden Node beneath Coats Observatory and stared at five numbers Sarah had written on separate sheets of paper.\n\n3.020 ± 0.010 ly\n\n1.15° ± 0.09°\n\n97 ± 5 days\n\nT0 + 3.04 years\n\nGENEVA: T0\n\nSarah placed the last sheet on the table.\n\n\"Start again.\"\n\n\"We have done this twice.\"\n\n\"Third time.\"\n\nIan looked at her.\n\n\"Why?\"\n\n\"Because the second time you called something a front.\"\n\n\"It is the simplest model.\"\n\n\"Then you can survive explaining it again without the noun.\"\n\nIan exhaled.\n\nMarovic watched from one screen.\n\nKovacs occupied another.\n\nSterling had declined the first hour of the meeting.\n\nHis message contained six words.\n\nCall me when you have propagation.\n\nIan had found the wording irritating.\n\nSarah had found it funny.\n\nNow Ian pointed to the first sheet.\n\n\"The parallax-like astrometric term maps the disturbance to a characteristic distance of three point zero two light-years, if the geometric interpretation is physical.\"\n\nSarah nodded.\n\n\"Good.\"\n\nHe pointed to the second.\n\n\"The spatial phase gradient across the measured astrometric field gives a characteristic angular scale of approximately one point one five degrees under the lowest-order transport model.\"\n\nMarovic interrupted.\n\n\"Not an observed wavelength.\"\n\n\"I know.\"\n\n\"Say it.\"\n\nIan looked at her image.\n\n\"It is not an observed wavelength.\"\n\n\"Thank you.\"\n\nHe continued.\n\n\"The mapping from angular scale to transverse physical scale is model-dependent.\"\n\n$$ \\lambda_{\\mathrm{model}} \\approx D\\theta $$\n\nSarah nodded.\n\n\"Small-angle approximation.\"\n\n\"Yes.\"\n\nAt three point zero two light-years and an angular scale of roughly two hundredths of a radian, the inferred transverse scale was about six hundredths of a light-year.\n\nIan wrote it.\n\n$$ \\lambda_{\\mathrm{model}} \\approx 0.061\\ \\mathrm{ly} $$\n\nThen he pointed to the third sheet.\n\n\"The discrete astrometric observations support a characteristic temporal period near ninety-seven days.\"\n\n$$ T \\approx 97 \\pm 5\\ \\mathrm{days} $$\n\nKovacs spoke.\n\n\"And the PTA?\"\n\n\"Supports the same low-frequency band with much larger uncertainty. It does not improve the period estimate.\"\n\n\"Good.\"\n\nIan hated how much of science had become people saying good whenever a measurement became less impressive.\n\nHe continued.\n\n\"If the angular structure represents a propagating spatial phase pattern, then the characteristic pattern speed is the spatial scale divided by the temporal scale.\"\n\n$$ v_{\\mathrm{model}} \\approx \\frac{\\lambda_{\\mathrm{model}}}{T} $$\n\nHe entered the values.\n\nThe number appeared.\n\n$$ v_{\\mathrm{model}} \\approx 0.23,c $$\n\nWith propagated uncertainty from the distance, angular scale, temporal fit, and reconstruction family:\n\n$$ v_{\\mathrm{model}} \\approx (0.23 \\pm 0.02),c $$\n\nNo one spoke for several seconds.\n\nSarah finally said:\n\n\"Now tell us what that number is not.\"\n\nIan looked at her.\n\n\"It is not a directly tracked object velocity.\"\n\n\"Good.\"\n\n\"It is not measured radial motion.\"\n\n\"Good.\"\n\n\"It is not proof that anything is physically propagating.\"\n\n\"Good.\"\n\n\"It is the pattern speed implied by a specific propagating-structure model fitted to the observed spatial and temporal scales.\"\n\nSarah nodded.\n\n\"Now I believe you understand your own number.\"\n\nIan looked at the five sheets again.\n\nThe fourth one bothered him more.\n\nT0 + 3.04 years\n\nThat was the first optical epoch in which the anomaly could be distinguished from the historical baseline without relying on later measurements.\n\nNot the first time the phenomenon necessarily existed.\n\nThe first time they could see it.\n\nThey had made that distinction repeatedly.\n\nNow the distance changed its meaning.\n\nIf the three-point-zero-two-light-year distance behaved like an ordinary propagation distance for the photons carrying the astronomical measurement, then the light Ian received at that first anomalous epoch had left the inferred region roughly three point zero two years earlier.\n\nHe wrote:\n\n$$ t_{\\mathrm{emit}} \\approx t_{\\mathrm{obs}} - \\frac{D}{c} $$\n\nSarah watched him.\n\nIan substituted.\n\nFirst robust anomalous optical epoch:\n\napproximately T0 + 3.04 years.\n\nLight-travel correction:\n\napproximately 3.02 years.\n\nRetarded source epoch:\n\napproximately T0 + 0.02 years.\n\nIan did not circle the result.\n\nHe had learned something.\n\nMarovic leaned toward her camera.\n\n\"Uncertainty.\"\n\nIan propagated it.\n\nThe optical onset itself was not known to a few days. Sparse sampling dominated.\n\nThe correct statement was not:\n\nThe distant event occurred 7.3 days after Geneva.\n\nIt was:\n\nThe inferred retarded onset is statistically consistent with the Geneva epoch within the current temporal resolution.\n\nSarah wrote that sentence on the wall.\n\nThen beneath it:\n\nCONSISTENT WITH ≠ SIMULTANEOUS\n\nIan looked at her.\n\n\"I know.\"\n\n\"That one isn't for you.\"\n\n\"Who?\"\n\n\"Future you.\"\n\nKovacs spoke from the timing screen.\n\n\"The PTA archive doesn't give you an earlier onset?\"\n\n\"No.\"\n\n\"Why not?\"\n\nIan answered.\n\n\"Array sensitivity degrades backward. The shared component becomes indistinguishable from red noise and sampling uncertainty.\"\n\n\"So the PTA cannot establish that the phenomenon began at Geneva.\"\n\n\"No.\"\n\n\"Can it establish that it didn't?\"\n\n\"No.\"\n\n\"Good.\"\n\nIan looked at Sarah.\n\n\"Do you have to train everyone?\"\n\n\"No. Some people arrive trained.\"\n\nSarah almost smiled.\n\nThe coincidence remained.\n\nGeneva.\n\nA distant astronomical structure at a model-dependent distance of three point zero two light-years.\n\nAn independently reconstructed geometric fingerprint.\n\nAnd a retarded onset that, within the limitations of sparse observations, mapped back close to the date of the NGC incident.\n\nIan wrote three hypotheses.\n\nA — Geneva seeded the distant disturbance.\n\nB — The distant disturbance produced or triggered Geneva.\n\nC — Geneva and the distant disturbance are both responses to a third process.\n\nSarah looked at the list.\n\n\"Anything else?\"\n\nIan added:\n\nD — Structural correspondence is real, causal relation is not.\n\nMarovic nodded.\n\n\"Keep D.\"\n\nIan stared at it.\n\n\"The temporal coincidence makes D less attractive.\"\n\n\"Less attractive is not eliminated.\"\n\n\"I know.\"\n\nSarah pointed at A.\n\n\"Explain your preferred model.\"\n\nIan remained silent for several seconds.\n\nThen:\n\n\"The simplest causal model is that the Geneva collision seeded the fault.\"\n\nSarah's face changed.\n\nNot because the sentence surprised her.\n\nBecause he had finally said it without qualification.\n\nShe asked:\n\n\"Can you prove the direction of causation?\"\n\nIan looked at the Geneva record.\n\nThen at the astrometric timeline.\n\n\"No.\"\n\nSarah waited.\n\nIan continued.\n\n\"Not from this dataset alone.\"\n\n\"Then your sentence?\"\n\n\"A model.\"\n\n\"Your preferred model.\"\n\n\"Yes.\"\n\n\"Why?\"\n\nIan turned toward the whiteboard.\n\n\"Because Geneva contains the first high-amplitude local manifestation we have instrumented. Its reduced geometry matches the remote anomaly. The remote retarded onset is consistent with the Geneva epoch. And the MSV equations admit a branch transition in which a locally forced configuration can connect to a nonlocal topological state.\"\n\nMarovic frowned.\n\n\"That last part is doing enormous work.\"\n\n\"Yes.\"\n\n\"Did Geneva demonstrate nonlocal connection?\"\n\n\"No.\"\n\n\"Then you don't get it for free.\"\n\n\"I don't.\"\n\nSarah nodded.\n\n\"Good.\"\n\nIan left hypothesis A at the top.\n\nHe did not label it TRUE.\n\nSterling joined at 09:03.\n\nHe appeared without greeting.\n\n\"Do you have propagation?\"\n\nSarah answered.\n\n\"We have a model-dependent pattern speed.\"\n\nSterling looked at Ian.\n\n\"Number?\"\n\n\"Point two three c. Uncertainty approximately point zero two under the current model family.\"\n\nSterling's expression remained neutral.\n\n\"Observed?\"\n\n\"Inferred.\"\n\n\"Radial?\"\n\n\"No.\"\n\n\"Transverse?\"\n\n\"Derived from angular phase scale mapped through the parallax-like distance.\"\n\n\"Then you do not have a front.\"\n\nIan's jaw tightened.\n\n\"We have a propagating-structure solution.\"\n\n\"One of how many?\"\n\n\"Four broad causal classes.\"\n\n\"Then you do not have a front.\"\n\nSarah looked at Ian.\n\nHe did not argue immediately.\n\nSterling continued.\n\n\"What happens in the model?\"\n\nIan brought up the MSV effective branch diagram.\n\nNot the astronomical data.\n\nThe equations.\n\nThe ordinary solution occupied one stable region of parameter space.\n\nSmall perturbations propagated as finite-energy disturbances and decayed or dispersed.\n\nAbove a critical combination of phase curvature and coherent geometric stress, a second nonlinear branch became available.\n\nNot a conventional wave moving through unchanged spacetime.\n\nA change in which geometric solution remained dynamically admissible.\n\nIan pointed.\n\n\"Below this threshold, the disturbance remains perturbative.\"\n\n\"Energy?\"\n\n\"Finite.\"\n\n\"Stress-energy?\"\n\n\"Finite.\"\n\nSterling nodded.\n\n\"Good. Do not call it massless.\"\n\n\"I wasn't going to.\"\n\nSarah glanced at Ian.\n\nHe had been going to.\n\nIan continued.\n\n\"At the threshold, the low-amplitude solution becomes unstable. The system transitions onto this branch.\"\n\nA curve diverged from the ordinary solution.\n\nNot to infinity.\n\nTo a new state.\n\n\"Once on the branch, the perturbation no longer behaves like a freely dispersing linear mode. Its leading boundary propagates with a characteristic velocity set by the nonlinear coupling and local state.\"\n\nSterling looked at the screen.\n\n\"And your point two three c corresponds to?\"\n\n\"The observed phase-pattern speed if this is the correct branch.\"\n\n\"If.\"\n\n\"Yes.\"\n\n\"Then label it.\"\n\nIan changed the screen title.\n\nMODEL-INFERRED NONLINEAR BRANCH\n\nSterling nodded.\n\n\"Now continue.\"\n\nThe equations did not say rupture.\n\nIan did.\n\nHe explained why.\n\nA crack in a material did not consist of one atom traveling through the object.\n\nIt was a moving boundary between material that had retained one configuration and material that had entered another.\n\nA combustion front was not one molecule flying at flame speed.\n\nA phase transition could travel far more slowly than the microscopic interactions supporting it.\n\nThe model suggested something analogous.\n\nThe disturbance was not an object launched from a point and flying toward Earth.\n\nIt was a propagating boundary between geometric branches.\n\nSarah stopped him.\n\n\"Analogy.\"\n\n\"Yes.\"\n\n\"Not mechanism.\"\n\n\"Yes.\"\n\nSterling said:\n\n\"Then 'rupture' is public poison.\"\n\n\"I don't intend it for the paper.\"\n\n\"What do you intend?\"\n\n\"Nonlinear branch front.\"\n\nMarovic laughed.\n\n\"No journalist will print that.\"\n\n\"Good.\"\n\nSarah looked at Ian's notebook.\n\n\"What do you call it?\"\n\nHe hesitated.\n\n\"Rupture front.\"\n\nSterling closed his eyes briefly.\n\n\"Of course.\"\n\nThe dangerous calculation came next.\n\nIan had done it alone the previous night.\n\nHe had not shown Sarah.\n\nShe knew immediately.\n\n\"You already calculated arrival.\"\n\nHe did not answer.\n\n\"Of course you did.\"\n\nSterling looked at them.\n\n\"Arrival of what?\"\n\nSarah pointed at Ian.\n\n\"His model.\"\n\nIan opened a fresh screen.\n\nHe began again rather than displaying his private calculation.\n\nIf the remote structure initiated near the Geneva epoch—\n\nif.\n\nIf the three-point-zero-two-light-year distance represented the source-region separation—\n\nif.\n\nIf the same nonlinear branch had propagated from that region toward the Solar System at approximately point two three c—\n\nif.\n\nThen the total source-to-Earth propagation time would be:\n\n$$ t_{\\mathrm{total}} \\approx \\frac{D}{v_{\\mathrm{model}}} $$\n\nUsing the current central values:\n\n$$ t_{\\mathrm{total}} \\approx 13.1\\ \\mathrm{years} $$\n\nNo one moved.\n\nThe Geneva incident had occurred approximately three and a half years earlier.\n\nIan subtracted elapsed time.\n\n$$ t_{\\mathrm{remaining}} \\approx \\frac{D}{v_{\\mathrm{model}}} - t_{\\mathrm{elapsed}} $$\n\nThe result appeared.\n\napproximately 9.6 years\n\nSarah leaned toward the screen.\n\n\"Uncertainty.\"\n\nIan entered the current speed range and the distance uncertainty.\n\nThe interval widened.\n\nNot days.\n\nNot months.\n\nMore than a year.\n\nHe wrote:\n\nWORKING MODEL ARRIVAL: ~9.6 years from present\n\nCURRENT UNCERTAINTY: roughly ±1 year, dominated by branch-speed interpretation\n\nSterling looked at the words.\n\n\"Delete 'arrival.'\"\n\nIan turned.\n\n\"Why?\"\n\n\"Because nothing has arrived.\"\n\n\"It is a model projection.\"\n\n\"Then call it one.\"\n\nIan changed the heading.\n\nMODEL-PROJECTED EARTH INTERCEPT\n\nSterling nodded.\n\nSarah pointed at the time.\n\n\"And no countdown clock.\"\n\n\"I didn't put one.\"\n\n\"You were going to.\"\n\nIan looked at her.\n\n\"Approximately one hundred and fifteen months.\"\n\nSarah stared at him.\n\n\"Do not say that outside this room.\"\n\n\"Why?\"\n\n\"Because people hear months as a schedule.\"\n\n\"It is a schedule.\"\n\n\"No.\"\n\nShe pointed at the ±1 year.\n\n\"It is a hypothesis with a calendar attached.\"\n\nIan looked at the screen.\n\nThe distinction did not reduce the number.\n\nNine and a half years.\n\nA child could begin primary school and nearly finish it.\n\nA reactor could be designed.\n\nA bridge could be built.\n\nA government could change twice.\n\nOr three times.\n\nA scientific career could disappear.\n\nIt was also not long enough.\n\nNot for what the equations implied.\n\nKovacs was the first to ask.\n\n\"What happens if the nonlinear branch reaches Earth?\"\n\nIan did not answer immediately.\n\nSterling looked at him.\n\n\"Only what the model supports.\"\n\nIan nodded.\n\nHe changed displays.\n\nNo image of a destroyed planet.\n\nNo simulation of cities breaking.\n\nOnly geodesics.\n\nTwo initially neighboring trajectories in the ordinary branch remained nearly parallel.\n\nIn the nonlinear branch they began to diverge under the modified connection.\n\n$$ \\frac{D^2 \\xi^\\mu}{D\\tau^2} = -R^\\mu_{\\ \\nu\\alpha\\beta}u^\\nu\\xi^\\alpha u^\\beta $$\n\nSterling looked at the equation.\n\n\"Geodesic deviation.\"\n\n\"Yes.\"\n\n\"What magnitude?\"\n\n\"Unknown at the nonlinear front. We have no direct high-amplitude astronomical measurement.\"\n\n\"So?\"\n\n\"At sufficiently large curvature gradient, neighboring parts of an extended object would be assigned increasingly incompatible free-fall trajectories.\"\n\nSarah said:\n\n\"Mechanical strain first.\"\n\n\"Yes.\"\n\n\"Not nuclear disintegration.\"\n\n\"No.\"\n\n\"Molecular bonds?\"\n\n\"Only if the differential acceleration across bond scales exceeds their restoring forces. We have no measurement establishing that regime.\"\n\nSterling nodded.\n\n\"Keep it that way.\"\n\nIan moved to another graph.\n\nThe low-amplitude precursor seen astronomically lay far below the critical branch in the current reconstruction.\n\nFinite energy.\n\nFinite stress.\n\nNo evidence that it could directly tear matter.\n\nThe danger came from extrapolating the nonlinear solution.\n\nThat distinction mattered.\n\nKovacs asked:\n\n\"So the thing you currently observe is not the destructive state.\"\n\n\"Correct.\"\n\n\"What is it?\"\n\nIan looked at the graph.\n\n\"Possibly a precursor. Possibly the low-amplitude field around a branch transition. Possibly something else.\"\n\nSarah said:\n\n\"Good.\"\n\nIan ignored her.\n\nMarovic folded her arms.\n\n\"Let me understand the geometry.\"\n\nIan nodded.\n\n\"We observe photons today from a region about three light-years away.\"\n\n\"Under the parallax-like model.\"\n\n\"Yes.\"\n\n\"Those photons show a disturbance whose retarded onset maps back approximately to Geneva time.\"\n\n\"Within sparse-sampling uncertainty.\"\n\n\"And you are proposing that a slower nonlinear front may have left that region at roughly the same time.\"\n\n\"Yes.\"\n\n\"Which means the light announcing the event outran the front.\"\n\n\"Of course.\"\n\n\"And by the time we see the source anomaly, the hypothetical front has already been traveling toward us for about three years.\"\n\nIan nodded.\n\n\"Exactly.\"\n\nMarovic stared at the screen.\n\n\"So we are not seeing where the front is now.\"\n\n\"No.\"\n\nThat was the sentence.\n\nSarah wrote it.\n\nWE ARE NOT OBSERVING THE CURRENT FRONT POSITION.\n\nThe room became quieter.\n\nThe parallax-like measurement located the astronomical region whose light carried the anomaly.\n\nIf a slower branch had been propagating toward Earth since the inferred source epoch, then its current position would already be much closer.\n\nNot observed.\n\nCalculated.\n\nIan made that explicit.\n\n$$ D_{\\mathrm{remaining}} \\approx D - v_{\\mathrm{model}}t_{\\mathrm{elapsed}} $$\n\nAt the central values:\n\nroughly two point two light-years remained.\n\nAgain:\n\nmodel.\n\nNot measurement.\n\nSarah added another sentence.\n\nCURRENT FRONT DISTANCE: MODEL EXTRAPOLATION ONLY.\n\nIan nodded.\n\nThat one stayed too.\n\nSterling looked at the timeline.\n\nThen at Ian.\n\n\"There is a problem.\"\n\n\"Several.\"\n\n\"Your causal model requires the remote branch initiation and Geneva to share an epoch despite ordinary light-travel separation.\"\n\n\"Yes.\"\n\n\"So Geneva cannot conventionally signal the distant region at or below c.\"\n\n\"No.\"\n\n\"Yet you call Geneva the seed.\"\n\n\"The local NGC state may have coupled through the topological configuration we measured.\"\n\n\"Measured?\"\n\nIan stopped.\n\nSterling waited.\n\n\"We measured a candidate closed-loop transport structure compatible with the astronomical geometry.\"\n\n\"Not a three-light-year connection.\"\n\n\"No.\"\n\n\"Then do not smuggle one in.\"\n\nIan looked away.\n\nSarah remained silent.\n\nSterling continued.\n\n\"The simplest causal model is only simple after you assume the most extraordinary part.\"\n\nIan knew.\n\nHe hated that he knew.\n\n\"The local and remote structures may be manifestations of one connected state.\"\n\n\"May.\"\n\n\"Yes.\"\n\n\"Or the remote event may have driven Geneva through some mechanism you do not understand.\"\n\n\"Yes.\"\n\n\"Or both may be driven by something outside the observed geometry.\"\n\n\"Yes.\"\n\nSterling leaned back.\n\n\"Good.\"\n\nIan looked at the model-projected intercept.\n\n\"None of those alternatives remove the branch-speed result.\"\n\n\"No.\"\n\nSarah spoke.\n\n\"They may remove the assumption that the branch is moving toward us.\"\n\nThat stopped Ian.\n\nHe turned.\n\n\"The sign of the phase gradient—\"\n\n\"Constrains evolution across the observed field.\"\n\n\"And Geneva orientation.\"\n\n\"Constrains directional compatibility.\"\n\n\"The branch solution—\"\n\n\"Is a model.\"\n\nIan stared at her.\n\nSarah continued.\n\n\"Can the data distinguish a front moving radially toward us from a source geometry evolving in place?\"\n\nIan did not answer.\n\nHe opened the equations.\n\nChecked the projection.\n\nThe astrometric field contained transverse phase evolution.\n\nThe parallax-like term located the region.\n\nThe PTA supplied temporal support.\n\nNone directly measured radial motion.\n\nThe inward branch was preferred because it connected the source region to Geneva under his model.\n\nWhich meant the radial direction depended partly on the causal interpretation he had not proven.\n\nIan sat down.\n\n\"No.\"\n\nSarah waited.\n\n\"Not uniquely.\"\n\nThe nine-point-six-year estimate seemed to fade on the screen.\n\nNot disappear.\n\nBecome conditional.\n\nSterling said:\n\n\"Then conditionalize it.\"\n\nIan added to the heading:\n\nIF INWARD-PROPAGATING BRANCH MODEL IS CORRECT\n\nAbove:\n\nMODEL-PROJECTED EARTH INTERCEPT: ~9.6 years\n\nSarah nodded.\n\nThe danger remained.\n\nThe certainty did not.\n\nFor the next four hours, they tried to destroy the inward model.\n\nStatic source geometry.\n\nFailed to reproduce the temporal phase gradient without increasing free parameters substantially.\n\nExpanding spherical structure.\n\nFit almost as well.\n\nBut predicted angular evolution at the next epoch differently.\n\nTransverse-moving sheet.\n\nPossible.\n\nRequired a peculiar orientation.\n\nLocal periodic source.\n\nCould reproduce the ninety-seven-day component.\n\nFailed the transport-eigenmode correspondence unless separately tuned.\n\nCommon-reference pathology.\n\nAlready constrained.\n\nUnknown third-source model.\n\nUnfalsifiable in its generic form.\n\nSarah refused to let it count as an explanation.\n\n\"An empty box labeled 'something else' is not a predictive model.\"\n\nIan looked at her.\n\n\"You added OTHER to the wall.\"\n\n\"As a warning. Not a paper.\"\n\nThey finished with three viable phenomenological classes.\n\n1. INWARD NONLINEAR BRANCH\n\n2. EXPANDING / OBLIQUE GEOMETRIC SHELL\n\n3. LOCALIZED EVOLVING SOURCE WITH UNKNOWN COUPLING TO GENEVA\n\nThe first fit the combined geometry with the fewest free parameters.\n\nThat did not make it true.\n\nIt made it first.\n\nAt 15:46, Sterling asked:\n\n\"What observation separates one and two?\"\n\nIan answered immediately.\n\n\"Next spatial phase epoch.\"\n\n\"How?\"\n\n\"The inward branch predicts a specific increase in angular phase gradient at fixed source positions. The expanding shell predicts curvature in the transport field in the opposite sense.\"\n\n\"Time?\"\n\n\"Next useful optical window.\"\n\n\"Months.\"\n\n\"Yes.\"\n\nSterling looked at Sarah.\n\n\"Anything sooner?\"\n\nShe thought.\n\n\"VLBI.\"\n\nMarovic shook her head.\n\n\"Not enough reference geometry.\"\n\n\"PTA?\"\n\nKovacs answered.\n\n\"Temporal update, not enough spatial resolution.\"\n\nIan looked at the Geneva data.\n\n\"Nothing.\"\n\nSterling nodded.\n\n\"Then you wait.\"\n\nIan looked at the nine-point-six-year model projection.\n\n\"We don't have time.\"\n\n\"You have months.\"\n\n\"If model one is right.\"\n\n\"If model one is right, months of verification are cheaper than nine years of building the wrong machine.\"\n\nIan did not respond.\n\nSarah did.\n\n\"He's right.\"\n\nIan looked at both of them.\n\n\"I know.\"\n\nThat evening the official technical group produced a five-page internal note.\n\nNo press release.\n\nNo headlines.\n\nThe title was deliberately unbearable.\n\nPreliminary Kinematic Constraints on a Candidate Nonlinear Geometric Branch Associated with the A-173 / NGC Cross-Domain Anomaly\n\nIan read it once.\n\n\"Nobody will read this.\"\n\nSarah answered:\n\n\"Excellent.\"\n\nThe conclusions occupied half a page.\n\nThe observed angular phase scale and temporal period admit a model-dependent characteristic pattern speed near 0.23 ± 0.02c.\n\nThe speed is not a directly observed radial velocity.\n\nThe earliest robust optical anomaly, corrected by the parallax-like light-travel distance, is temporally consistent with the Geneva incident epoch within present sampling uncertainty.\n\nA nonlinear inward-propagating branch is the lowest-parameter model currently linking the remote anomaly, Geneva fingerprint, and temporal evolution.\n\nAlternative geometric models remain viable.\n\nUnder the inward-branch hypothesis, Earth intercept occurs in approximately 9.6 years, with uncertainty of roughly one year at current model precision.\n\nNo destructive front has been observed.\n\nThe low-amplitude astronomical anomaly carries finite inferred stress-energy under the MSV model but remains below the calculated nonlinear critical regime.\n\nThe physical effect of the high-amplitude branch on matter is unmeasured.\n\nIan read item seven again.\n\nNo destructive front has been observed.\n\nThe sentence made the document feel smaller.\n\nThe number nine point six made it feel enormous.\n\nThey sent the note to twelve people.\n\nWithin twenty-three minutes, Marcus Vance had it.\n\nIan did not know that.\n\nSarah did.\n\nHer phone vibrated once.\n\nShe looked at the screen.\n\nA single message.\n\nHow much energy?\n\nNo greeting.\n\nNo question about certainty.\n\nNo request for the paper.\n\nSarah turned the phone face down.\n\nIan noticed.\n\n\"Who?\"\n\n\"Someone who reads quickly.\"\n\n\"Who?\"\n\n\"Vance.\"\n\nIan's expression changed.\n\n\"How did he get it?\"\n\n\"Sterling.\"\n\n\"Why?\"\n\n\"Because if there is even a ten-percent chance your model is right, the next problem is not astronomy.\"\n\nIan looked at the small cryogenic test stand upstairs through the open security feed.\n\n\"What is the next problem?\"\n\nSarah lifted the phone.\n\nAnother message had arrived.\n\nAnd how large does the hardware have to be?\n\nSarah looked at Ian.\n\n\"That.\"\n\nIan did not reply immediately.\n\nInstead he went upstairs.\n\nThe compact cryogenic stand occupied one corner of the laboratory.\n\nA short experimental winding.\n\nVacuum jacket.\n\nCryogenic plumbing.\n\nLocal phase electronics.\n\nA machine that had consumed months to produce effects barely above the noise floor.\n\nGeneva's successful counter-field had depended on a hundred-kilometer collider infrastructure.\n\nSuperconducting magnets already cold.\n\nFast correctors already installed.\n\nRF systems already synchronized.\n\nPower distribution.\n\nMetrology.\n\nA local crisis had been stabilized only because one of the largest scientific machines ever built had accidentally contained most of the required hardware.\n\nNow Ian looked at his bench-top approximation.\n\nNine and a half years.\n\nHe imagined twelve of these.\n\nA hundred.\n\nA thousand.\n\nNone mattered.\n\nSarah entered.\n\n\"Well?\"\n\n\"Current system cannot scale.\"\n\n\"Why?\"\n\n\"Field uniformity.\"\n\n\"What else?\"\n\n\"Stored energy.\"\n\n\"What else?\"\n\n\"Cryogenic losses.\"\n\n\"What else?\"\n\n\"Conductor strain.\"\n\n\"What else?\"\n\n\"Actuator latency.\"\n\n\"What else?\"\n\nIan looked at her.\n\n\"Do you want the whole list?\"\n\n\"Eventually.\"\n\n\"Why?\"\n\n\"Because Vance asked the wrong question.\"\n\nIan frowned.\n\n\"He asked how much energy.\"\n\n\"Yes.\"\n\n\"That seems relevant.\"\n\n\"It is.\"\n\nShe pointed at the small winding.\n\n\"But energy isn't what killed your first fourteen coil tests.\"\n\n\"I have not had fourteen tests.\"\n\n\"Metaphorically.\"\n\n\"That's not how numbers work.\"\n\n\"Your problem isn't equations anymore.\"\n\nIan looked at the coil.\n\n\"What is it?\"\n\n\"Metal.\"\n\nHe opened the NGC stabilization record.\n\nThe local counter-field had survived for milliseconds.\n\nNot minutes.\n\nIt had required existing accelerator infrastructure.\n\nIts effect had been confined to one interaction region.\n\nIt had not projected a field across a city.\n\nA country.\n\nA planet.\n\nIan calculated the scaling envelope.\n\nThe numbers became absurd quickly.\n\nConductor volume.\n\nStored magnetic energy.\n\nCryogenic plant.\n\nMechanical support.\n\nPhase-control channels.\n\nThe current design did not fail by a factor of two.\n\nIt failed as an architecture.\n\nSarah looked over his shoulder.\n\n\"Now answer Vance.\"\n\nIan typed:\n\nThe Geneva configuration cannot be scaled directly.\n\nSarah read it.\n\n\"Good.\"\n\nHe continued.\n\nThe controlling limitation is not only energy. The present architecture fails on conductor stress, cryogenic stability, field geometry, and response latency before reaching the required scale.\n\nSarah nodded.\n\nThen Ian added:\n\nA practical system does not currently exist.\n\nHe stopped.\n\nThat sentence was harder to send than the nine-point-six-year estimate.\n\nSarah said:\n\n\"Send it.\"\n\nIan did.\n\nVance replied forty seconds later.\n\nThen build the one that can.\n\nIan stared at the message.\n\nSarah took her coat from the chair.\n\n\"Denver.\"\n\nHe looked at her.\n\n\"Why do you assume I agreed?\"\n\n\"Because you've been designing it in your head since the number appeared.\"\n\nIan said nothing.\n\nSarah opened the door.\n\nRain moved across Paisley in thin gray sheets.\n\nShe looked back.\n\n\"One more thing.\"\n\n\"What?\"\n\n\"You said Geneva seeded the fault.\"\n\n\"Preferred model.\"\n\n\"I know.\"\n\n\"Then?\"\n\n\"If you're wrong, we may spend billions building a shield for the wrong physics.\"\n\nIan looked at the screen.\n\n\"And if I'm right?\"\n\nSarah's expression did not change.\n\n\"Then nine years is nothing.\"\n\nIan remained at Coats after she left.\n\nThe Hidden Node was dark.\n\nThe technical note remained open on one screen.\n\n0.23 ± 0.02c\n\n~9.6 years\n\nHe opened his notebook.\n\nFor several minutes he wrote nothing.\n\nThen:\n\nOBSERVATION\n\nThe astronomical anomaly has a measured angular and temporal structure.\n\nIts retarded onset is consistent with the Geneva epoch within current resolution.\n\nIts reduced geometry matches the NGC anomaly under tested reconstructions.\n\nThen:\n\nMODEL\n\nA nonlinear inward-propagating branch explains the present data with fewer free parameters than the tested alternatives.\n\nThen:\n\nINFERENCE\n\nIf that model is correct, characteristic branch speed is approximately 0.23c.\n\nIf the branch began near T0, projected Earth intercept is approximately 9.6 years from now.\n\nHe paused.\n\nOne final heading.\n\nUNKNOWN\n\nHe wrote:\n\nWhether there is a front.\n\nWhether it is moving toward Earth.\n\nWhether Geneva caused it.\n\nWhether it can be stopped.\n\nIan stared at the four lines.\n\nAt seventeen, he would have hated the page.\n\nToo many gaps.\n\nToo many unanswered variables.\n\nNow he understood that the gaps were part of the measurement.\n\nHe still wanted to close them.\n\nThat had not changed.\n\nHe turned to a fresh page.\n\nAt the top he wrote:\n\nCONTROL REQUIREMENTS\n\nThen stopped.\n\nThe first question was not how to explain the rupture.\n\nIt was whether geometry that could propagate could also be opposed.\n\nGeneva had answered that question once.\n\nLocally.\n\nFor milliseconds.\n\nInside a machine large enough to have its own horizon of engineering failure.\n\nIan wrote the first requirement.\n\nCancellation must survive outside the collider.\n\nThen another.\n\nThe field must be carried by hardware, not assumption.\n\nThen:\n\nThe machine must fail safely before the geometry does.\n\nHe looked at the three lines.\n\nNine and a half years was not a countdown.\n\nNot yet.\n\nIt was a boundary condition.\n\nAnd for Ian Yoo, boundary conditions had always been where control began.",
+            "version": "v_en",
+            "createdAt": "2026-08-28 12:00"
+          }
+        },
+        "activeVersion": "v_en"
+      }
+    ]
+  },
+  "chapter": {
+    "title": "Chapter 4: The Rupture Front",
+    "number": 4
+  },
+  "previous": {
+    "id": "2a1a4b0d",
+    "title": "[Scene 3: The Third Clock and Decomposition]",
+    "number": 3,
+    "paragraphs": [
+      {
+        "id": "95aca978-798b-590e-b158-4b670994da7a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The third clock had left them less than half a second of high-rate data.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "8b6219ce-e4ca-46d9-b8eb-ae8372448ddd"
+      },
+      {
+        "id": "bc4fa676-68ff-5483-b02f-da6e2d91089c",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "At 07:03, Ian placed the Sector Four cartridge on the Hidden Node workbench. Sarah kept the engineering record beside it.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "110b54fe-5cbc-459f-b38b-65da82d8ef98"
+      },
+      {
+        "id": "6d90ff4c-6f7c-571b-a392-0758d8fe17d3",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Definition first.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f372f515-f76d-5824-ad56-26a2bd3f8c27"
+      },
+      {
+        "id": "f9a212d1-c5c4-5280-b46d-aaf4c8f59327",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"We defined the next test.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "1e61117a-13b4-4d08-b8ed-1950bcee5ca1"
+      },
+      {
+        "id": "dba13e9b-bb61-5e7f-8c01-b57d8451ecda",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"The question. What are you going to put into it?\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "21ad7108-5391-4a9a-a04e-d273b9b16361"
+      },
+      {
+        "id": "66c6bf37-2595-5fc8-8906-ca02be8c6f83",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Local FPGA commands and readbacks, phase metrology, protection telemetry. The ring buffer around stabilization.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "462581f2-8fcb-4b77-adb6-26169596f64a"
+      },
+      {
+        "id": "64012a31-c7c6-58b8-bef3-3aad6ed33cdd",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Not the NGC archive.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "37bd10c9-24a8-4411-a362-da75a511edd5"
+      },
+      {
+        "id": "7c1e7636-61dd-51d2-8840-85548345336b",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"One surviving clock domain.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "54f61128-82db-52b0-9a3d-68d13337754c"
+      },
+      {
+        "id": "2806822d-1d86-5aad-b8a2-e12225c7efc1",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The checksum matched Sarah's old record; the limited central reconstruction supplied a separate cross-check on event order. Neither turned file integrity into a calibration of the oscillator. Its characterized stability belonged in the uncertainty, not under the hash.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "a9ae99fc-bcdb-4abf-8939-9b4f14d50fc2"
+      },
+      {
+        "id": "6dd7d798-ba27-5a92-b9d9-f691c59c906b",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sarah wrote:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "9b3ff842-fd1a-4e4e-839e-c36a75e6cff8"
+      },
+      {
+        "id": "4e0ea9dc-c3e3-5d00-9044-14742cda5284",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "THIRD CLOCK",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "267f7bd6-9f4b-5019-bdcb-8a86ca7017d9"
+      },
+      {
+        "id": "c17b3d4e-64e9-5f8d-ba6f-3479a02baabc",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "A local hardware record of how Sector Four evolved during the Geneva anomaly.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "bb7747da-4acc-5ec4-affd-98bd5baa91b7"
+      },
+      {
+        "id": "e524a5f8-7f0f-5410-ad5e-33d8dadee58a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "She taped it beside the optical and PTA conclusions. Where light appeared. When pulses arrived. When the machine acted. Ian had spent years with the cartridge in a cabinet; seeing its limits on the wall made it look smaller than the object he had carried out of Geneva.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f02ba2dc-53cc-4957-b543-4cfd4b901050"
+      },
+      {
+        "id": "ec8d0dae-b5cf-5e64-8ffe-48111d12cf3a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The retained high-rate window spanned four hundred and eighty-six milliseconds. It was a fragment, not the duration of the incident or the conversations in the control room. Most channels served beam control, diagnostics, or protection. The most dramatic interval began when his counter-field took effect.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "dd6670d6-f4aa-4113-8574-894652c3c244"
+      },
+      {
+        "id": "c457ce56-cc06-5fe4-9615-1d06c7c7dc55",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian selected it.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "8e21afd9-2f0e-46e8-a0fc-32c73da50beb"
+      },
+      {
+        "id": "c8b1dbfc-6ba9-5f6b-b5fc-38ff45ec5cee",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Out,\" Sarah said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "d905b193-7bdd-497a-9b15-91d78557517c"
+      },
+      {
+        "id": "27bb48f9-ed2f-5a47-abe2-cdca11ab02d0",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"The response is strongest there.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "c4453681-ab60-586b-80f8-9c5b86a2ce6e"
+      },
+      {
+        "id": "cd52e2dd-527f-57c2-b601-cbb0a83bd753",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"And your solver helped make it.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "a4a4e0a0-e643-4efa-b6b7-7a6f89215fcf"
+      },
+      {
+        "id": "44432470-cb8d-5efa-99ec-94e5b7304d6f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"We can deconvolve the actuator response.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "830a9cf5-3ed4-562b-b94e-56e4c214b793"
+      },
+      {
+        "id": "8f600eab-3aab-55aa-b6c0-e88588be8ce1",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"As a separate analysis. First we need a candidate you didn't impose.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "db46d7ff-3817-420c-afd7-f690d4dfdf63"
+      },
+      {
+        "id": "679b7785-ca0b-54c3-9e67-63f787f49192",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He moved the boundary to the first recorded counter-field actuation, not the later moment of matched cancellation. Where that boundary was uncertain, the overlap stayed outside the comparison. Less than a hundred milliseconds of useful anomaly growth remained.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "657ee5c5-32f1-435b-8326-de55978345a2"
+      },
+      {
+        "id": "ede98640-e62e-507c-bed9-c39d5a0e5676",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The plateau disappeared behind the exclusion bar. It was the part he could remember helping to produce. He had replayed it when the institutional account left too little room for what he and Sarah had done. Now the strongest part of that defense was the part he could not use for this question. He saved it with the response-analysis material rather than dragging the boundary back.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "1d2018f7-abd1-462e-8e52-4935074a8b25"
+      },
+      {
+        "id": "7e0410fb-17e2-51ec-9e04-7f10195410b0",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "PRIMARY CROSS-DOMAIN TEST WINDOW: BEFORE COUNTER-FIELD ACTUATION",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "84475f5e-014f-4403-8ae0-1f5ba17fdd7b"
+      },
+      {
+        "id": "a9ad3bc9-4fd0-5aa9-a830-dd88d9c4a48f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "That did not make the earlier machine passive. Epsilon corrections had already moved RF phase and beam orbit; current sharing and quench onset had changed electrical conditions. Some sensors saturated. Ian kept command and actuator readback beside the metrology so a driven response would not be mislabeled an untouched vacuum signal.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "3c650b58-2f22-438b-9554-76596b460b6d"
+      },
+      {
+        "id": "39b09d1c-00d4-5081-8cd3-2ce3acbc4811",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The retained measurements came from three local phase loops, two optical path monitors, and one usable propagation-delay series. Protection events supplied timing anchors. Directly command-dependent and saturated channels stayed excluded. Their sensor map recorded common supports and references rather than declaring six streams independent.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "0bc0295d-6494-4b92-afd6-2754860feef8"
+      },
+      {
+        "id": "45734510-e3c4-5fdd-871f-eaaf73e298f0",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"It's barely a machine,\" Ian said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "20cb832a-484a-45b2-8183-c7cbd3759e85"
+      },
+      {
+        "id": "fafeb070-2228-5da0-9fc7-64c093f01b07",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Enough to ask a smaller question.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "037188e0-e2de-4f9b-a998-8a9abf74ccbc"
+      },
+      {
+        "id": "50790901-a2be-5769-b03f-2db5461bbc54",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "They began with frequency, not alignment. The optical posterior from the earlier reduction remained:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "fd9c5195-0568-49aa-b434-407b20d5810a"
+      },
+      {
+        "id": "3f5cc67e-67e1-54ee-b123-7b777411c0e8",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "$$\nf_{\\mathrm{astro}} \\approx (1.19 \\pm 0.06)\\times10^{-7}\\,\\mathrm{Hz}\n$$",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "74900632-1fdb-4eae-9659-b29a1319c8e5"
+      },
+      {
+        "id": "dc6f3541-0011-53fa-bfcd-f8b2e2952620",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The PTA estimate was broader:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "8cb6d617-cf95-4236-b726-20b03aa2ab46"
+      },
+      {
+        "id": "95f64797-bd8f-5805-a005-79f1c14bd7d7",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "$$\nf_{\\mathrm{PTA}} \\approx (1.1 \\pm 0.2)\\times10^{-7}\\,\\mathrm{Hz}\n$$",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "662111be-fcbd-4091-872d-4268cd7162f2"
+      },
+      {
+        "id": "cbf9c31b-ed4f-52ae-9514-5294f9362465",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Geneva's characteristic mode was many orders faster. Ian fitted the selected local record without an astronomical frequency target. He knew the earlier comparisons; closing their windows did not erase them. The new fit used the declared sensor subsets and frequency-search range, with the short record's uncertainty retained.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "9a2807a8-26ec-40d7-b9f5-51120d2c24b6"
+      },
+      {
+        "id": "cc5ba70c-b4b8-501f-b41c-55a1d15bfc37",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Removing one optical path monitor shifted the central value slightly and widened the uncertainty. The primary mode remained. He saved the posterior and its definition before reopening the optical estimate.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f9f697d5-7ab8-4ca5-bc3c-85f4071463de"
+      },
+      {
+        "id": "6c5d3d54-ac52-59e6-bcd0-dc238779ebd3",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The frequency ratio set the time scaling:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "a45fac3e-4c2e-47ec-9649-4a8e03a2018e"
+      },
+      {
+        "id": "28bee2c9-a535-5147-bf4a-31866fedec85",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "$$\n\\Lambda_t = \\frac{f_{\\mathrm{Geneva}}}{f_{\\mathrm{astro}}}\n$$",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "01f90bb6-7f0a-4e4f-afee-50a1003f5b4e"
+      },
+      {
+        "id": "ae546930-dd9a-50a7-b150-0afbe082859b",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Frequencies estimated separately did not make their later shape descriptors statistically independent. They came from the same records. Ian carried those dependencies into the comparison specification.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "16a76eb3-9916-48e6-81a1-b29d46c94273"
+      },
+      {
+        "id": "1f1089d9-f12d-575c-bad3-29399b35eeaa",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "GLOBAL DILATION FACTOR DETERMINED FROM SEPARATELY FITTED FREQUENCIES.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "fe99dd88-2129-4f98-ba4e-85b0aae0b2d2"
+      },
+      {
+        "id": "4bf2af80-9a12-5d77-83a3-f4db72347bda",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "FROZEN BEFORE THIS SHAPE COMPARISON.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "ca9ae5df-c989-45fe-a082-f4e2363cce01"
+      },
+      {
+        "id": "df0ca7e1-3cc2-5f80-9b0c-184cc478e338",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sarah signed beneath him. They were fixing the next calculation, not certifying that no one had looked before. Her signature made the restriction harder to treat as a private preference. To change it now he would have to say what he was changing, to someone who had seen why he wanted it.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "5e799bae-4ee6-4af8-964d-afaf07a046ae"
+      },
+      {
+        "id": "b33a422d-eb57-55eb-802a-de573f59c6e3",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The records shared no physical phase origin. A constant offset could align the chosen comparison coordinates; it could not identify a propagation delay between Geneva and the sky. Amplitudes also belonged to different measurements: angular displacement, pulse-arrival residual, local phase. Without a response model, their absolute magnitudes could not be equated.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "ee4e7204-2e51-4a18-ac80-fdc7e1c6e5e7"
+      },
+      {
+        "id": "4931bc28-e0e0-5f82-9f05-2975d4ec51e4",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "They allowed the frozen global scaling with its uncertainty, one amplitude normalization per observable family, and one constant phase offset in the Geneva-optical comparison. No independent shifts for individual harmonics. PTA retained its lower-resolution timing role.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b2e0d581-1825-4d0b-a3fd-422ca36f38de"
+      },
+      {
+        "id": "aa1a604d-f03f-5d83-9e26-624630d8dc38",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "NO LOCAL TIME WARPING",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "cf9af8e3-ca76-5ab6-af94-3fc267d0f05d"
+      },
+      {
+        "id": "d03f20e6-2712-5885-904a-c3bfc1be8fd6",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "NO FREQUENCY TUNING AFTER FREEZE",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "688ff146-7030-5eea-ac32-d9a3af22a925"
+      },
+      {
+        "id": "a97d1466-80a1-58d3-a530-9b17522c242a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "NO PIECEWISE PHASE ADJUSTMENT",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "79e311fb-b0c3-53c2-9ffe-8c036f5a8306"
+      },
+      {
+        "id": "a05f543e-3bcd-5135-ae25-016b912d269a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "NO MACHINE-LEARNING ALIGNMENT",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b6efaf56-a3e0-532b-ba3a-1f2996c480e9"
+      },
+      {
+        "id": "2be28d39-5eeb-50b7-9ad6-672f6335cfbe",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"That last one is for somebody else,\" Ian said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "86d3a07f-47a6-4002-8b6f-ac65a5f27442"
+      },
+      {
+        "id": "40a7f9c7-4b2c-587a-bf80-e5067a8ef207",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Then they won't have to ask.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "92be2922-22b2-4105-9d5c-4fbc8f4d73d3"
+      },
+      {
+        "id": "bf3c407a-574f-5054-9e56-101e62c41709",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "His likelihood implementation still offered three extra freedoms. Separate harmonic offsets came first.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "8ed96cb0-f058-451e-ad4c-7f710c7eed6e"
+      },
+      {
+        "id": "5b8d8de4-fe5b-5100-8315-c763d6d5260a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Different instrument responses,\" he said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "66f60c37-5712-4c50-9af1-b49e63059970"
+      },
+      {
+        "id": "4779fe50-594c-5490-8340-f7e293eb8c3e",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Then you need their calibration. Not an offset for every disagreement.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "67a40186-392d-4cbc-9ca3-a847aae2d97b"
+      },
+      {
+        "id": "93ba5931-c19c-52d1-80be-45d32b1411e1",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He removed them from the active comparison. A small correction to the global dilation followed.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "ef09cc4a-1f08-4fee-b667-2704aafd3d4b"
+      },
+      {
+        "id": "05eea72a-b8a1-5e76-9c85-d6579294d38e",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Frequency uncertainty.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7384fedf-d717-54ab-a49f-eb512966dc2e"
+      },
+      {
+        "id": "4151a7be-141a-5750-9f5d-683401f0b179",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Carry the frozen posterior through the calculation. Don't choose a new ratio because the shoulders match.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "77345451-15bf-493d-a5e8-b8d6868889ef"
+      },
+      {
+        "id": "d297e7ef-a797-5c4c-95bb-0f635573e81d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He rewrote that step. The quadratic time drift needed no argument. He disabled it while Sarah was still reading the parameter list. All three proposals remained in the version history.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "dfed2f52-8ad2-4530-8dfa-c4690b791eb4"
+      },
+      {
+        "id": "07ae1df7-2fd2-56d0-94ed-ce1d09a4f85a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "For each record they used a dimensionless cycle coordinate:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "19663ee8-91a5-4533-a5dd-d8f9bdb57c65"
+      },
+      {
+        "id": "0f2fd83b-ebe8-52b2-9856-5ce0858c4ad7",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "$$\nu = f_{\\mathrm{char}}(t-t_0)\n$$",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "1cb04818-f2fa-411b-b344-3cfd340052d3"
+      },
+      {
+        "id": "79b2e0f7-9665-534e-915a-aae51f6ac8bf",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The reference epoch was explicit. One unit represented one characteristic cycle, not the same physical duration across systems. Geneva's reduced model was evaluated only at coordinates supported by actual astronomical measurements, with no invented epochs or unconstrained extension of its short record.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7d7f4393-80f7-4af4-bb28-0bf63013f0d3"
+      },
+      {
+        "id": "4885edf4-c643-5466-b75c-dceb80399b14",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The points were sparse. The first shape comparison was rejected.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "d6602359-6257-45d9-b87c-3469839e7042"
+      },
+      {
+        "id": "9c4a1ab9-4b84-5b31-b950-0ba5e6c1df08",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Primary extrema roughly aligned; secondary structure did not. The optical reconstruction had a shoulder where Geneva had a sharper inflection. Ian checked the implementation, frozen scaling, covariance, and sensor selection. He found no error that removed the mismatch.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "ecc7cdb8-fb59-4507-8946-eadfcee67bb5"
+      },
+      {
+        "id": "5d46a978-8bd9-52b7-82a6-7445dbc7288d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "His cursor returned to the channel list.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "08e7117f-bd4a-4daa-8bba-2e7dd68b259a"
+      },
+      {
+        "id": "475779ad-9813-5801-bcf8-79dc171084bd",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"The mismatch may be instrument response,\" he said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b9f61b8b-751c-4fc8-8923-d1b32c82a1e5"
+      },
+      {
+        "id": "8ed144a1-1428-5fae-b27b-5904f091f52d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Then establish the response independently.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "90f33903-96bd-47a0-895d-bb83035e84bf"
+      },
+      {
+        "id": "c97f30b5-5210-52be-ba6e-258408f775c2",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"We don't have that model.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "9aa90c09-c1d7-4363-8618-4e772336cf24"
+      },
+      {
+        "id": "dba339f8-5cdb-5ecd-8848-be3e81a07848",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Then the mismatch stays.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f57db42f-dc26-5bb3-a319-810b0e587f40"
+      },
+      {
+        "id": "136fa4b6-1d7e-5c39-9fc0-e564786401bf",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He closed the list. For fifteen minutes they worked without speaking.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b365dfcb-9b03-41ed-9472-130d43285d20"
+      },
+      {
+        "id": "c4f9f042-574c-5a33-96bd-30f2e49605eb",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"What are the physical quantities?\" Sarah asked at last.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "a6bcd8da-7406-48af-9112-2630701385d0"
+      },
+      {
+        "id": "c91f8942-fa1b-5003-9979-1dc654c71dbc",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Different projections. A timing residual can integrate a frequency shift. Astrometry measures angular displacement. Local phase is neither.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "52d2c7a5-b79e-40d1-9fc7-399e36fba8dc"
+      },
+      {
+        "id": "ab9cb808-1bba-54db-93f7-ff9ff15d1093",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Then why must their traces be equal?\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7563c9d0-f4a9-4bb4-96c3-8d3f74cde013"
+      },
+      {
+        "id": "d46e5091-0a7b-5cb7-a9ed-843dab4ad98d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"They don't have to. We were testing whether the narrower window admitted that stronger relation.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "50695af1-43fd-467f-9b31-ccfac98e77ae"
+      },
+      {
+        "id": "c1ced124-b73e-5db9-a27f-9662320995c3",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "It did not. The failed all-domain solve had offered too many transformations; this more restricted test rejected the simple one they had chosen. Neither supplied a response law. He had wanted a shorter route between the records. The mismatch was where that route ended.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "8bfb8081-26be-4504-93e8-fbb56bbe6cad"
+      },
+      {
+        "id": "4eca56e4-8947-58c6-a810-3611872982a0",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian kept WAVEFORM MATCH on the failed result and opened a new page:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "321e5291-add3-44e4-8cb0-649f09c3726c"
+      },
+      {
+        "id": "ccf8eb86-73b0-54f5-ba69-3fbfc75327ad",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "DECOMPOSITION",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "3a1a8438-d626-582c-9086-74f487f08aa2"
+      },
+      {
+        "id": "557b8472-993f-5164-b577-e179b120fdc9",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Not a rescue,\" Sarah said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b982ed98-9e93-4fd2-b7eb-ba002a847e64"
+      },
+      {
+        "id": "21daf122-7758-5821-9b86-6c379b8f566d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"A different question.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f0d47d33-4bc0-4707-9868-f1c7a7dfc86a"
+      },
+      {
+        "id": "c74f0a09-67ab-5259-8652-42e5659939f1",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The changed question would have to travel with the result. He could not present the next calculation as the test they had meant to run all along.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "1f1c96be-f996-4870-8f1c-46441ed46f2a"
+      },
+      {
+        "id": "8da4bce8-518f-589a-bff4-652dda4db8d1",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "They listed measurable descriptors: characteristic frequency, secondary-to-primary and third-to-primary mode ratios where supported, relative modal phase, the secondary feature's fractional cycle position, and rise-to-relaxation asymmetry.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "064b87b5-88aa-48af-87d3-669342ad5955"
+      },
+      {
+        "id": "050740e9-c811-5cf5-b3e6-6063bdf95483",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Geneva supplied local phase and delay measurements. The optical descriptors came from discrete centroids fitted under the declared phenomenological basis. PTA could constrain only the lowest-order timing family usefully.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "aa127353-07ac-414f-bb83-8f7188e46764"
+      },
+      {
+        "id": "e373258d-be06-5fd2-9adc-d6ecbc6eb47e",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "PTA IS A VALIDATION DOMAIN, NOT THE HIGH-RESOLUTION FINGERPRINT DOMAIN.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "fe40209f-5340-55eb-b38f-dfb193408e17"
+      },
+      {
+        "id": "49fc8ef1-9e2f-5860-ae7a-1dafc71b85dd",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The mode ratios remained near two and three in the richer records. Familiar harmonics did little to distinguish their candidate from ordinary oscillatory structure.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "62fc6a8c-0224-444a-bfab-b42b3338766b"
+      },
+      {
+        "id": "f5205e68-9cbc-59e9-9348-8c46012722be",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Under the recorded phase convention, Geneva gave:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f088096e-5624-485c-a185-301d1f65c3fa"
+      },
+      {
+        "id": "e6a5362f-f6c8-5a53-b1f6-c821218525e1",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "$$\n\\Delta\\phi_{21,G} \\approx 1.36\\,\\mathrm{rad}\n$$",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "2ff8daac-f2bc-45bd-84ac-6406f5cd2bd0"
+      },
+      {
+        "id": "501b32bd-e13d-554e-bf29-d5d1718a3470",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Its uncertainty depended on channel selection. The optical estimate remained:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "17e42c63-8a5c-4ec0-b2ba-63b68e9c1239"
+      },
+      {
+        "id": "50840c56-142a-502f-899b-86f42f0f23d6",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "$$\n\\Delta\\phi_{21,O} \\approx 1.4 \\pm 0.2\\,\\mathrm{rad}\n$$",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f264de58-79e6-4d42-94c4-9250013bfea7"
+      },
+      {
+        "id": "a91ab6c1-f491-5696-8b9c-fa96945c08f6",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Compatible, but not a phase invariant independent of reference epoch and response. The secondary shoulder's fractional position and the rise-relaxation asymmetry were also similar. Together they formed a descriptor vector:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "06bbb97b-5999-4c5f-ad5a-3948f84d394f"
+      },
+      {
+        "id": "56968ade-6c81-513f-837d-036b2fb77747",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "$$\n\\mathbf{v} = (r_2, r_3, \\Delta\\phi_{21}, \\xi_2, \\eta)\n$$",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "40925f07-0415-4832-b0de-11b18acebff6"
+      },
+      {
+        "id": "11cdf7a0-c09f-5dcd-a357-e22706cef113",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The entries represented the two mode ratios, relative phase, secondary-feature position, and asymmetry. They recorded conventions, component scaling, and covariance with the definitions. Normalizing a vector's length did not decide the relative weight of its entries.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "32abcb66-095a-4329-9935-fd53ed3e50d1"
+      },
+      {
+        "id": "0e6881fe-a645-5517-b0ce-f3290b784966",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Do not call them invariants,\" Sarah said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "d1959196-97b8-47c4-814d-b62a904333b6"
+      },
+      {
+        "id": "70e50845-b028-53ae-95fb-b4ee90fd1eff",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian changed the filename. He had already used the word in an earlier version. That version stayed in the history they would send.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "4ab02eb1-436c-408b-be27-1868a4d93365"
+      },
+      {
+        "id": "c03acb98-876c-53c7-810a-343daef0bab7",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The normalized comparison returned:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "ddec2854-0b9a-40fa-9016-ba371ca9f421"
+      },
+      {
+        "id": "bab3ab9f-733a-57fe-b471-1466b82cb11a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "SHAPE COHERENCE: 0.99998",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "c05a5068-ebd8-52d0-9d5b-6dbd8e5e181d"
+      },
+      {
+        "id": "3b8c15ae-3b2a-5936-91e3-d4b08e89cab1",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian leaned closer. Sarah asked him to open the definition beside the output.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "a619cb12-dc4b-44c7-a1ce-90717d7f01b8"
+      },
+      {
+        "id": "6e5b31dd-b524-53ac-8fa8-f666c15a41ec",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Near collinearity under this feature metric,\" he said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "722544e1-6103-4774-9f01-e4267b4d2b38"
+      },
+      {
+        "id": "3e401463-c36c-5446-b814-5fb7a62da10c",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Five entries. How many strongly constrained in both?\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "61ca461e-aa0b-4961-a6b7-cbed4cb4b720"
+      },
+      {
+        "id": "6d245004-c97b-50c3-ac4f-9c1328addac5",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Four. Two are near-harmonic ratios.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b67c9239-b651-4e02-9a48-26f1b59ccb54"
+      },
+      {
+        "id": "c70f8b9f-4a7c-53ac-9bdb-ccc3e8a31734",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"And some assumptions are shared.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "26d70e04-f0eb-4e92-aba7-a736b0d669b0"
+      },
+      {
+        "id": "8ef30885-de02-555a-a7f8-41c402f2e420",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He nodded, still looking at the digits. They were easier to remember than the qualifications. He imagined sending them to Sterling alone, with no sentence before or after. It would take a second. The explanation would take pages, and Sterling would read those first. Ian opened the definition file. He wrote directly underneath the score.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "5d2219fa-d6a2-44c7-8a40-cdcc599d4765"
+      },
+      {
+        "id": "8211285f-4e00-50b7-a266-25764276fc7f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "0.99998 IS A NORMALIZED SHAPE-COHERENCE METRIC.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "08899d82-fbec-5391-af25-1c75c8cda999"
+      },
+      {
+        "id": "fa0ca236-a7b3-5060-a3a1-5935b0f0b888",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "IT IS NOT A P-VALUE, POSTERIOR PROBABILITY, OR CAUSATION PROBABILITY.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "1813906b-a9b4-5726-801f-0b93233e7e93"
+      },
+      {
+        "id": "af8a57a6-1834-5af5-978e-4b7bbca1bf2c",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The printed precision belonged to a computed score, not five-decimal knowledge of nature. They kept its dependence on the feature representation visible.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "e64bedcd-ba09-4baf-a495-02745a102177"
+      },
+      {
+        "id": "1a6a1b3d-5bfe-5bf8-b1c5-73473a282a5c",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The controls cost more than the comparison. They preserved cadence, measurement covariance, search bands, Geneva channel structure, sensor noise, and the declared extraction procedure. A-173's selection history and the alternative decompositions also mattered. This representation had been chosen after a waveform failure on familiar data; freezing it now did not make that history disappear.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "0745395c-8362-4d6d-a42f-986299d7a8d6"
+      },
+      {
+        "id": "2bf7ba4c-0765-5f56-b63d-7a578e239a93",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sarah added phase-randomized controls. Marovic supplied alternative astrometric calibration residuals. Kovacs contributed low-frequency timing-noise realizations. Established shared references were varied jointly where represented. Unmodeled dependencies could still escape the ensemble.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "11bc8b14-e2bb-40c1-bd6a-c7646425cf58"
+      },
+      {
+        "id": "1d4617d4-9c64-58f6-94b3-a5de5fe9c617",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Before launching, they recorded the PTA frequency and directional conditions as a separate validation stage. It would not be another five-dimensional fingerprint. The earlier optical/PTA analysis was not a fresh, independent confirmation to multiply into this one.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "4c48d084-4cf9-4dea-856e-ede39082ea1f"
+      },
+      {
+        "id": "1a2d1dd2-fbca-5b6d-a6d7-11ad9c5bee06",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "They fixed the control family before inspecting its tail.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "a45b031c-1916-4fa5-9547-2866caea506a"
+      },
+      {
+        "id": "7f1bfbdd-3462-5d77-a188-a73863080ce7",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "One million realizations. Estimated completion: eleven hours.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "dcf4b4d7-b2c7-4470-83c3-0494bcf6ccab"
+      },
+      {
+        "id": "27f28f02-4840-5aa3-a117-5d153ce4338d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Thirty-eight minutes later, Rack Two throttled. A GPU hotspot crossed its limit, clock speed dropped, and one worker aborted.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "32c48256-d557-4152-b17a-44e588e40704"
+      },
+      {
+        "id": "b2d28e18-d8db-5650-83e0-13acf391ed82",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Again?\" Ian said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7afe9ead-8296-4adb-b609-fd6f07866071"
+      },
+      {
+        "id": "2c445049-17eb-506c-af01-00087df1351a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Not the filter.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "4cab6021-01cf-5672-8649-5002862814b7"
+      },
+      {
+        "id": "1559cc0d-4826-5101-bb10-0d37dbe97422",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sarah closed the partial-result window before he could read it.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "fc828982-ddd1-416c-b8b1-84106ab8dc46"
+      },
+      {
+        "id": "9009d2a7-c259-522f-892d-23a41a01c0b5",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"We can resume.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "c1c410c4-5da5-5b01-9adb-406c7a1179a4"
+      },
+      {
+        "id": "85a6cb1e-e9e7-5725-91ee-301da495da92",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"After checking the hardware.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f02a4979-36ae-48cd-8bbb-32a990a72e0c"
+      },
+      {
+        "id": "af918ddc-ee7d-5156-bc8a-cf7ee9504cb7",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He wanted to explain why the completed trials should remain valid. She was already opening the rear plenum. He joined her instead. A circulation fan had intermittent bearing drag. Ian held the plenum open while Sarah checked it. The noise was ordinary now that he was listening for a damaged bearing rather than an answer. His workstation kept its unfinished job; the fan required hands.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "3008485f-02be-4f54-848a-90781d582a2c"
+      },
+      {
+        "id": "4678bf6a-8b49-5fe1-96fa-b3a64871cda2",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "They replaced it and checked memory and saved state. No corruption was detected. The failure had slowed computation and interrupted a worker; it had not altered the source timestamps or erased a scientific phase relation. The interrupted partition resumed from its last validated checkpoint.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b7f1a5fe-6273-4988-beab-2f1f6b620588"
+      },
+      {
+        "id": "ce0e2fda-e043-547a-836a-8dcbad57ea1d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Happy?\" Ian asked.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "0eacf5b4-cbb4-4d00-ad2c-5bf32e0cee55"
+      },
+      {
+        "id": "4027c0e3-5a0b-5e46-8fb1-0658a8b58df4",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Very.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "dcdade11-2f85-5f7b-bcf1-34ff47a5a248"
+      },
+      {
+        "id": "48ba0a6c-1005-53bb-87d4-05060731f245",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Your standards for happiness are poor.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "2ff73555-88f1-5d24-924f-298a2cb5fd4f"
+      },
+      {
+        "id": "e9980111-079f-5402-a58d-d52d65aba777",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"My standards are observable.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "19a0683e-11da-536d-8d78-7c69bf8dbd15"
+      },
+      {
+        "id": "3bd8b28f-0796-5337-8b6d-f3480267c2f6",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The job finished after midnight. They were upstairs, away from the tail display. At 00:41 they entered the Hidden Node together.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "8b3b5f8e-42f6-4aa6-8246-000e5fee1cac"
+      },
+      {
+        "id": "e6fae6f2-f9ef-50b6-8e03-baf3e56596c9",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "NULL REALIZATIONS: 1,000,000",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "5c38f1a3-d412-5afe-88ba-7c67e3d8bef9"
+      },
+      {
+        "id": "f5392d73-94ac-5082-8f9f-496cc23cb2ff",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "REALIZATIONS WITH SHAPE COHERENCE >= 0.99998: 11",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "147e1684-580d-5a9c-a7ac-27e1c31dc602"
+      },
+      {
+        "id": "ea0b786b-cdfd-5a81-91f3-1b38de18455d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The empirical exceedance fraction was:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "5fd25edc-906a-478b-adf4-07ce85183e4c"
+      },
+      {
+        "id": "f3bb79c6-7de8-592e-9b99-d8769f274013",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "$$\n\\widehat{r}_{\\mathrm{null}} = \\frac{11}{1\\,000\\,000} = 1.1\\times10^{-5}\n$$",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "82666f2a-c728-4f03-8bfe-aba20c22387e"
+      },
+      {
+        "id": "5eea89bc-936a-5c3a-a2ef-1c8680504004",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Eleven in a million,\" Ian said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "687e7e6c-d8fa-42d3-a80d-221736612845"
+      },
+      {
+        "id": "a837ccc4-7005-5ca4-9ee0-428b73981fac",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Under this null. With the search history we represented.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f210fe3c-9bf4-42ae-a9d5-8abfad6eb502"
+      },
+      {
+        "id": "299b00e6-87e3-52e0-a164-04f576b1dfd5",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Not the probability that the cause is shared.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "6b178824-23d7-475c-b065-4cded7b8edce"
+      },
+      {
+        "id": "7fd676f4-938e-5b15-a8a6-2b31809f8017",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sarah pulled up a chair. Until then she had remained standing. Ian noticed before he looked back at the count. She was no longer examining the screen from over his shoulder. He moved the keyboard between them, then wondered whether he had done it to share the work or to hear her agree. She opened the control summary.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "45c3c293-0f83-4bee-824a-235fd6362c1a"
+      },
+      {
+        "id": "b33d88a6-915f-58a6-9b68-dbca6c7bf0d6",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "They applied the declared PTA stage to the eleven surviving realizations. Nine failed frequency compatibility. One failed directional support. One survived.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "05f331f7-8cbf-4a44-88d2-787241886bc6"
+      },
+      {
+        "id": "1b3eab4d-fae3-5b76-a864-d914ec883371",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Don't divide one by a million and call it the probability of coincidence,\" Sarah said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "572c9c24-3b23-4306-a7cc-36abee80d1d7"
+      },
+      {
+        "id": "5d58ff0c-2185-574f-ab3e-e1dcc6a0da49",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"One survivor can't give us a precise tail estimate.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "6e23270f-b5bb-42fb-bd55-e1f6a4dc7680"
+      },
+      {
+        "id": "97dc5269-c2e7-561d-8457-c79ce141abe9",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "They expanded the tail study with importance sampling. Those targeted draws needed weights back to the declared null, with weight stability and sampling uncertainty checked; they were not interchangeable with the original direct draws from the null. The estimate remained small under that procedure, not universal across all explanations.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b62bf96f-c9c0-4797-965d-961394a238b5"
+      },
+      {
+        "id": "a6cf143a-61fb-5380-ae3b-aed0ce9c36de",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sarah wrote:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "81204915-d3a6-5201-8407-c3bc15f87c02"
+      },
+      {
+        "id": "894c017a-ccd6-574b-8f10-125d511524f6",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "JOINT STRUCTURAL CORRESPONDENCE IS DIFFICULT TO REPRODUCE UNDER TESTED NULLS.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "3c5ca4c1-7459-59a4-a3e0-cd6a66a5eb0e"
+      },
+      {
+        "id": "172fa85c-03ef-512f-99dd-8ff1cc522ecf",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian added:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7472b1e7-0161-5454-b303-a81f17a63348"
+      },
+      {
+        "id": "533bcd15-0f4c-594d-892f-7aa909cb3196",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "COMMON PHYSICAL CAUSE NOT ESTABLISHED.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7b371637-9b89-53f1-b282-c3d40f528bb2"
+      },
+      {
+        "id": "d9691b0d-ae33-5d06-83f5-677faaca56bd",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "They signed both lines.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "9ebacdb2-6cb5-4722-9eb1-721d549902ed"
+      },
+      {
+        "id": "186d6685-405f-5f60-b547-9c9a7f54a6ad",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The next morning, Marovic requested the feature-definition history before discussing the score.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "a38b02ea-a97e-46a9-a6f1-12815a6a546c"
+      },
+      {
+        "id": "ecdbff77-29e3-5b1f-981d-f3b962f6994f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Frozen before 0.99998?\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "ca40b285-1d0f-4032-95d7-d7328016abbf"
+      },
+      {
+        "id": "b8bfd8b5-9e88-5f6c-89da-7705e3e0e6b6",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Before that result. After the waveform failure.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f1dc13d2-e836-414f-a808-90bb32d899a5"
+      },
+      {
+        "id": "3126e991-23d3-51c0-ba18-5ad281c7d36f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Anything discarded or transformed after the score?\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "62b8cbfb-9ac8-43fd-9495-4ade92ee5815"
+      },
+      {
+        "id": "59538ca7-7eb2-566d-82b4-e44c49927897",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"No. The earlier changes are in the log.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7cf110d1-9cbc-498f-915d-e95674777d55"
+      },
+      {
+        "id": "c73ad91c-7d26-5cc8-8236-952eef8e3805",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sarah described the abandoned waveform-equality test and the missing response functions. Marovic read the sequence rather than merely checking the latest timestamp.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "54b7efd9-f386-49d1-b0c6-2d69ff483769"
+      },
+      {
+        "id": "6861899b-a518-51c6-9c6c-9f0c58f48c8f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"You all enjoy failed tests too much,\" Ian said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "dc30145d-8cf1-4d57-9c96-516b5a79a82e"
+      },
+      {
+        "id": "cfe78b15-5e7a-5cef-bdc6-d16da414ac04",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Because failed tests make surviving tests expensive.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "2b43ecd8-d960-519e-aa83-363ed39ad4dd"
+      },
+      {
+        "id": "0f7ec8e9-dca4-5bc2-9c6b-36397471ab78",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "She asked for the wavelength limits, the radio dispersion test, and the direction estimates. No chromatic dependence had been detected at current precision. The timing candidate lacked detectable inverse-square radio-frequency scaling. Directional support remained broad; the parallax-like scale stayed conditional. Geneva's metrology-axis reconstruction was compatible under its projection model, not an independently established source bearing.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "4c8b8588-1b58-48b6-8804-ca3d76e473c5"
+      },
+      {
+        "id": "38783eb8-10d4-5c27-9957-c4e523b9646d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Different observables failing in different ways,\" Marovic said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "daf73c7c-6f45-4c3f-95a6-33857ee03483"
+      },
+      {
+        "id": "fa2ace53-5b85-5ff0-8d90-1a9fd4c8b954",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Not unrelated errors,\" Sarah added.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "604484e2-7f12-455e-b17d-95a811be60e2"
+      },
+      {
+        "id": "fd6ba855-8665-54a3-bec2-3617ea3744d8",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Marovic nodded. \"Send both statements.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "aa60501a-ab22-4e82-9ffe-668030289398"
+      },
+      {
+        "id": "aff8a9ba-b441-5637-a369-fd44e0a7222f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sterling received the reduced package that afternoon: feature definitions and preprocessing hashes, local provenance and the limited central cross-check, astrometric statistics, the PTA posterior, control construction, and the failed-test log. He did not request the full Hidden Node environment.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "51798e38-019a-4ac7-9590-b818201165a7"
+      },
+      {
+        "id": "f7563d95-63e7-56ce-8f97-9b41d11dceb8",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Two hours later he called.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "389453b0-08f0-48e8-a144-cd4560eeadb8"
+      },
+      {
+        "id": "336fd4a8-be56-5742-a07b-623486284e93",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Your point-nine-nine-nine-nine-eight is a similarity metric.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "aba45c57-1e78-471d-bc84-712720f03e1b"
+      },
+      {
+        "id": "a9be1701-4006-5812-afcd-27eddc10df91",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Yes.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b893bc29-8a71-5dff-80be-c8c1c13d94bd"
+      },
+      {
+        "id": "66aaa4de-e520-5498-9fd1-df2339448630",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"The tail estimate depends on the null family. And you've excluded your own strongest intervention.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "a6613256-c9e0-49e5-8ce8-d60afc9d0f35"
+      },
+      {
+        "id": "03ae174c-522e-5bd0-b130-30a729313f62",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"From fingerprint selection. Not from the archive. Earlier machine forcing remains a limitation.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "61d4800f-90ba-435c-baf6-fca8ffb56326"
+      },
+      {
+        "id": "60984be6-1f0a-5531-aec8-11d9a1267876",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sterling looked down at the package.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "a78fe6e0-ad5b-42d2-a8ff-9713488d6a09"
+      },
+      {
+        "id": "0d8d93eb-d1c3-5fad-b867-57a918e2be90",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"The scaling?\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7db443e5-5714-4970-9bc8-f8b871ce85ab"
+      },
+      {
+        "id": "6cd919b2-31cf-570d-831e-18001ec33435",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Separately fitted characteristic frequencies. Their frozen uncertainty is propagated, not refitted to the shape.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "210411e9-2ece-483a-9b9c-d37197cc9221"
+      },
+      {
+        "id": "a94df5ce-e05f-5d03-b483-b32c67e73b5e",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Freedom afterward?\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "62655c2f-bf43-4daf-83da-552f991dac83"
+      },
+      {
+        "id": "78db1252-07ce-568f-a29e-68acee5ae5ae",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Amplitude normalization and one constant phase offset in the optical-Geneva comparison. No local warping, nonlinear frequency correction, or learned alignment.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "78378ba3-2426-4971-8d64-e6fd5382ed47"
+      },
+      {
+        "id": "9298a58b-696a-5a7a-b86f-9611702711da",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sterling was quiet for a moment.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "cc0bb889-3a91-4f35-95ef-83bd6b81fc65"
+      },
+      {
+        "id": "5f52c399-fc84-5cc8-8cd2-a856ff28a207",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"That is considerably more interesting.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "3e7343ea-8472-5973-9fdf-9659615e8f86"
+      },
+      {
+        "id": "ff1956c7-52c2-5db5-9863-3c9a02671a15",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian felt his shoulders loosen. He had wanted the sentence from this particular man. Nothing on the screen had changed while Sterling said it.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "dab018a4-055c-4f0a-8d2b-ef2cd72ef8f1"
+      },
+      {
+        "id": "a03194d4-6a5e-53e6-99c3-f14d76d8f15b",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Now tell me what you think it means.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "146689e2-4d44-5216-9ffb-42a4ac8f1ccd"
+      },
+      {
+        "id": "382900c8-f900-5676-9ff2-58f15423821d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Geneva and the optical anomaly admit a similar reduced description under that scaling. PTA supports a compatible low-frequency family and broad region. They may be sampling one underlying process.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "36f23afe-4e11-4ecf-a8ea-ae0b789d62ba"
+      },
+      {
+        "id": "e5138bad-4a39-5f34-9d04-d5ad86560d39",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"May. Which caused which?\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "392f6d00-f11c-470b-b003-bd83cda2c3c0"
+      },
+      {
+        "id": "b259ff65-602c-5494-9706-45c50152d706",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"We haven't established that either caused the other. Or that they share one source.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "e73382e9-714d-4e2c-ae81-9bca82161f3f"
+      },
+      {
+        "id": "622c0daa-a129-5491-872b-4688b9a92f4f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Then we agree. You've found a fingerprint candidate.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "d022a26c-bf3a-4f81-b388-9452c8b1cdba"
+      },
+      {
+        "id": "10694997-716a-5d62-9ac0-7e7c25790fa1",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "After the call, Ian stood at the wall. He had repeated every limitation correctly. The word candidate still sounded like something withheld from him. He read his own signed conclusion. It was no stronger than Sterling's. Hearing the limit from someone else had changed how it felt, not what he could defend. He kept both pages on the wall.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "29fd8d1e-3855-4b55-af23-310ca2dd2f30"
+      },
+      {
+        "id": "d89bde18-5248-5712-aa8b-079faca99377",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Sarah asked what was missing.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "fb02e22c-253c-4cf2-a671-3eeb355734c9"
+      },
+      {
+        "id": "16279291-b7f7-55f7-9885-f6501f2d88c6",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"They're dynamical descriptors. Another basis could change some of them. A response model could alter the phase.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "9bd10e60-ba02-4034-8e55-49853a6543a2"
+      },
+      {
+        "id": "c51f47ae-2f3e-590c-8c5a-de4e73cb6fbd",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He looked toward the Geneva loop records.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "9d2e8a2a-2459-4ab2-96e7-15efa4e45389"
+      },
+      {
+        "id": "96bfbda0-e95f-5a2e-94ed-a620a1b9b5df",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"And those?\" she asked.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "fe6bb36c-3a79-4155-b462-31754e971f23"
+      },
+      {
+        "id": "b6adb2ba-9bdd-5c88-8ba0-9d6def5f2989",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Actual local phase-transfer measurements around closed paths. The sky doesn't have that coverage.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "e945d5a6-1027-46ad-818a-060214721e48"
+      },
+      {
+        "id": "701cf8b3-27cf-59de-a677-5db6d74e14e2",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Or a phase sensor in Perseus.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "014866e2-8b39-4f8a-825c-8d41d827dea9"
+      },
+      {
+        "id": "9338faa7-3b81-5cce-a623-e32a73e1110a",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"We need more angular samples. To constrain a transport reconstruction, then ask whether its loop structure survives.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "03096a2b-7e95-4a18-80cf-6890b4c9093f"
+      },
+      {
+        "id": "596c6a7e-cc14-5d23-8083-76af07c91b49",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Not call it winding because you can draw a contour.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "ab9c3e98-0dee-48ae-a5c2-19f12790fe2d"
+      },
+      {
+        "id": "067a3ca5-0bfb-5456-8a96-3af37ad7f22b",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He struck winding from the proposed observation objective, leaving it in his private questions.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7d0eda9c-a48a-4d27-9ad4-07170a38f536"
+      },
+      {
+        "id": "ec1a895b-22bc-53d9-9202-1875cf14b344",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The next weeks were spent obtaining something computation could not supply. Ian and Marovic identified four possible background references around the region. One was too faint, another had radio structure, and a third entered poor visibility. The fourth was suitable. A missing part of the geometry had become a specific observing request.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "99025377-1aa7-4063-b034-200216b46820"
+      },
+      {
+        "id": "24752848-3c5f-5ba9-ab46-c07e7b8486fe",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian submitted proposals. Marovic called colleagues; Sarah contacted the orbital metrology consortium. Kovacs requested continued PTA work. Sterling endorsed the measurement, not the interpretation.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "5cdd89fb-6487-4b06-b763-17bd68cc3554"
+      },
+      {
+        "id": "b6651a90-e8d5-5155-abd9-f5e1fa1b236f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The requested observations address a defined cross-domain calibration question arising from the NGC incident review and subsequent independent astronomical measurements.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "ba279869-cbe9-5b39-b6bc-4c786c3644a7"
+      },
+      {
+        "id": "2c8ad7f6-2cd2-551d-953e-9e9687871a56",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian read the sentence twice. It offered no account of his suspension. It asked for something he needed now. He attached it to the proposal without making it say more.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "1768497f-0790-4835-86b4-903b2986f28c"
+      },
+      {
+        "id": "f9900a5d-870d-5fb3-9d8d-1ad54a0b8cd0",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The request received priority review and telescope time. For once the waiting had a precise shape: one poorly sampled part of the field, one additional measurement that might make the present reconstruction worse. Ian wrote that possibility beside the expected vector.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "d5303cc3-ddf4-434b-a63e-b6f685da85d9"
+      },
+      {
+        "id": "0dfc3464-d43c-5ba6-8759-297547ca1a02",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Thirty-seven days later the new optical epoch arrived. Ian and Sarah extracted centroid, timestamp, and covariance before displaying the predicted vector. They knew the expected direction; the safeguard was the recorded prediction and unchanged reduction, not blindness.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b046993c-9687-4698-94d6-a6e405485b08"
+      },
+      {
+        "id": "e6ae8612-48f6-5d36-ac85-5bd91a719873",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The vector agreed within uncertainty. It reduced a gap in the angular sampling, not every gap around a continuous path.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "67fd22d4-66ec-4272-9392-158bb4a16220"
+      },
+      {
+        "id": "48230075-33e1-54ee-b73d-8501465d38bc",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Nearly closed,\" Ian said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "e16aefcd-eea8-4232-91ec-3feda83072a5"
+      },
+      {
+        "id": "3823a4cf-6e5e-545c-bb23-75f3da1a3a22",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Topology does not care about nearly.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "1817c630-f5d1-51df-9965-c241b7999977"
+      },
+      {
+        "id": "ed76ab48-48e1-56fc-97f7-ee2f3763fccf",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"You've been reading.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "11b727bb-b525-5471-9e18-7972c3c1bc72"
+      },
+      {
+        "id": "2be63613-ce20-5f78-834c-35f06e5876a3",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"I've been surviving you.\"",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7f0fd81f-0cf8-59e0-ab78-3fc359db0253"
+      },
+      {
+        "id": "93d613c8-c3cb-54f0-aad8-1bc13e7a9d05",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Adding the point changed the reconstructed transport field less than expected. Most admitted reconstructions now separated zero from the sign associated with the Geneva-like branch. The other reconstructions remained. This was a model-derived angular-transport proxy, not a direct measurement of the same phase loop. Its apparent sign still needed a test across representations.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "2763b77e-ea2d-47d9-942c-f80561d82a8f"
+      },
+      {
+        "id": "f987c7bc-461d-5cf2-b6ff-2e411c496636",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian reached to rename the summary.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b834f44d-3d3c-419e-b84b-65272e90598a"
+      },
+      {
+        "id": "22941ba3-e894-5543-9312-1987dd296d19",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "\"Candidate,\" Sarah said.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "06a95225-f32f-4bbb-8efb-013eefbb633b"
+      },
+      {
+        "id": "045b2295-134d-5e0a-8828-6cbc61b5097d",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He left the word.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b172cf71-f922-4cdc-b84a-fe4a9462a617"
+      },
+      {
+        "id": "23bfaf77-cf2a-5584-ad5e-65fc2d73c58c",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "That night he returned alone to read the three columns.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "3c05858a-1548-434a-9d88-d98b9196be45"
+      },
+      {
+        "id": "4fc46f98-c740-5c42-b214-2e73b1e40642",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "ASTROMETRY",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "76ba42f7-e38b-565a-bd7b-372047897e25"
+      },
+      {
+        "id": "3fd0f07c-d8dd-56b4-ac54-6943d398e585",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "A ruler across months.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "de6f4e51-6bb3-5188-8717-cefa092501be"
+      },
+      {
+        "id": "3c237f73-29e9-5e2c-9940-e56493dfec11",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "PTA",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "132dbf3d-7057-58d8-8632-ea480d2cda1e"
+      },
+      {
+        "id": "72619fd0-5fd3-55db-9d82-8576fa3bc751",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "A clock across years.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "064707b1-520e-5e96-ba9e-190cd9fc643f"
+      },
+      {
+        "id": "c7c2e0a0-2e61-58bd-980e-f85ab439221c",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "GENEVA",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "9d25b0d9-7a79-59b1-808f-d0328c802e8f"
+      },
+      {
+        "id": "ac5c412f-bca1-508f-becf-5fcd69714497",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "A machine clock across milliseconds.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "90b2b65d-3e8b-57fe-b148-c2c1d5538b0f"
+      },
+      {
+        "id": "79a2267d-7b86-5420-824e-605c4a9619c4",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Their units and measurement routes differed. Their reductions still had dependencies. What survived was smaller than a common waveform: a set of relationships that remained unusual under the controls they had constructed.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "f50aaf00-ba33-496b-a781-4a8c23e81585"
+      },
+      {
+        "id": "48b28f10-d8d8-587e-a1b4-03c02e619c4e",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian opened his notebook.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "c89829ed-293e-5207-947a-bae3409a3be1"
+      },
+      {
+        "id": "cbe8f8cd-f31e-5c03-b332-fa5eb5991dc9",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "DECOMPOSITION RESULT",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "fe4fed3b-fe29-5baa-8421-91566839b5ec"
+      },
+      {
+        "id": "c521939d-3f6e-5a89-a40b-0ca5342ea33f",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The declared Geneva-optical feature comparison remains compatible after amplitude normalization and one frequency-derived global time scaling, with uncertainty propagated.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "723f4615-ef54-4dbf-937e-3c81e75a0a26"
+      },
+      {
+        "id": "cccfe752-4517-5b9f-a26b-1fac11bdb693",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "No local time warping is required for that comparison.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "7b68a6b8-800c-4981-abad-97bf8e8d9f9c"
+      },
+      {
+        "id": "8d405142-fd38-5ab3-aa03-338b15c202c2",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The PTA record supplies lower-resolution temporal and directional support, not the five-component shape vector.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "3ab04eb8-324f-42dc-aea1-807929992ab2"
+      },
+      {
+        "id": "09ca75e8-f5cb-5b93-a4ff-334a0ec73f6c",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He began the next line:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "19c3b709-8b6e-4a56-b22d-e081a324ada3"
+      },
+      {
+        "id": "21c73d4e-d446-563d-b08e-6b11767a93cf",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Therefore the same process—",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "28a55429-c47a-52a8-97a1-f037620fb96d"
+      },
+      {
+        "id": "2e32ed35-0fe8-5343-84dc-1295cfd01e29",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He crossed it out. Then:",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "44b665f3-c91a-4a63-a364-a8dcb236ac46"
+      },
+      {
+        "id": "eb336f66-e781-51cc-b577-6d95a21c2b35",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Therefore the datasets are consistent with a common underlying dynamical structure.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "24f3dc91-8891-5849-826a-f9a45f5e994e"
+      },
+      {
+        "id": "440f2e68-943a-52b3-9827-d9d65012b8a0",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Direction of causation: unknown.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "1acb7c7c-130b-5e7e-8957-ef205e5f32a0"
+      },
+      {
+        "id": "4f6272fe-4049-507a-8666-81891ef1b1ab",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Next question: what survives not merely scale, but representation?",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "b36c20f2-395f-5a9f-a51b-afe4c3a510e2"
+      },
+      {
+        "id": "6c980064-7384-5e9c-bd42-e00a155766d6",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "He closed the notebook. The conditional distance scale did not connect the records into a causal journey. Nor did the new point turn an inferred contour into an observed one. He wanted both gaps closed. They were finally specific enough to put in a request.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "025b7e76-f3d8-4428-aa01-8b3f1ecfdb8a"
+      },
+      {
+        "id": "550f052d-5e76-5990-b89a-bd3e2bc59470",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "The third clock had not told them what caused Geneva. It had made a coincidence harder to reproduce under the declared tests.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "ecad2d23-9528-4967-b1d9-305af38c6c60"
+      },
+      {
+        "id": "f9bca866-f95b-5063-b088-3d8fa15475be",
+        "versions": {
+          "A1-CH3-SC3-RESTART-D1": {
+            "note": "A1-CH3-SC3-RESTART-D1",
+            "content": "Ian switched off the displays. The last page stayed on the desk, with the crossed-out line still legible.",
+            "version": "A1-CH3-SC3-RESTART-D1",
+            "createdAt": "2026-09-10T15:07:33.156801+00:00"
+          }
+        },
+        "activeVersion": "A1-CH3-SC3-RESTART-D1",
+        "revisionVersionId": "5061e552-9203-4ec7-abc7-70522aacc105"
+      }
+    ],
+    "publication": {
+      "applied_at": "2026-09-10T15:07:33.156801+00:00",
+      "checkpoint_id": "274633df-2d18-4772-8a51-4ce5d998b367",
+      "approved_sha256": "d2e4bf61624b87229c8aa76ca62677512ac7435eb17dfcdec23ef411843bd4f9",
+      "editorial_version": "A1-CH3-SC3-RESTART-D1",
+      "working_snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710"
+    },
+    "publicationHistory": [
+      {
+        "scene": {
+          "id": "2a1a4b0d",
+          "title": "[Scene 3: The Third Clock and Decomposition]",
+          "number": 3,
+          "paragraphs": [
+            {
+              "id": "7438072c",
+              "versions": {
+                "v_en": {
+                  "author": "Kwang Yong Yoo",
+                  "content": "The third clock had been running for less than half a second.\n\nThat was enough.\n\nAt 07:03, Ian placed the Sector Four cartridge on the Hidden Node workbench.\n\nSarah did not let him mount it.\n\n\"Definition first.\"\n\n\"We already defined the next test.\"\n\n\"We defined the question.\"\n\nShe pointed at the cartridge.\n\n\"Now define what this is.\"\n\nIan looked at her.\n\n\"Local machine memory.\"\n\n\"Too broad.\"\n\nHe waited.\n\nSarah continued.\n\n\"It is not the NGC archive.\"\n\n\"No.\"\n\n\"It is not the detector record.\"\n\n\"No.\"\n\n\"It is not the central timing system.\"\n\n\"No.\"\n\n\"It does not contain everything that happened in Sector Four.\"\n\n\"No.\"\n\n\"What does it contain?\"\n\nIan answered more carefully.\n\n\"Local FPGA actuator commands, local phase metrology, final machine-protection telemetry, and the ring buffer surrounding the stabilization sequence.\"\n\n\"Referenced to?\"\n\n\"The Sector Four local oscillator.\"\n\n\"Which survived the incident within its characterized stability.\"\n\n\"Yes.\"\n\n\"Verified against?\"\n\n\"The checksum you recorded during the engineering review and Sterling's limited central reconstruction.\"\n\nSarah nodded.\n\n\"Good.\"\n\nShe took a sheet of paper.\n\nAt the top she wrote:\n\nTHIRD CLOCK\n\nThen beneath it:\n\nA local hardware record of how Sector Four evolved during the Geneva anomaly.\n\nShe turned the paper toward Ian.\n\n\"Not the truth.\"\n\nIan looked at the sentence.\n\n\"No.\"\n\n\"Not the cause.\"\n\n\"No.\"\n\n\"One surviving clock domain.\"\n\n\"Yes.\"\n\nSarah taped it beside the optical and PTA conclusions.\n\nThree columns now occupied the wall.\n\nThe first measured where light appeared.\n\nThe second measured when pulses arrived.\n\nThe third measured when a machine acted.\n\nIan looked at them.\n\n\"Now?\"\n\nSarah nodded.\n\n\"Now we define what the machine is allowed to tell us.\"\n\nThe local ring buffer contained four hundred and eighty-six milliseconds of high-rate data around the failure.\n\nMost of it was useless for cross-domain comparison.\n\nOrdinary beam control.\n\nDiagnostic chatter.\n\nProtection polling.\n\nThe final section was worse.\n\nOnce Ian's counter-field began to act, the machine was no longer merely measuring the anomaly.\n\nIt was interacting with it.\n\nThat made the most dramatic part of the waveform scientifically dangerous.\n\nIan highlighted the stabilization interval.\n\nSarah shook her head.\n\n\"Out.\"\n\n\"The response is strongest there.\"\n\n\"Exactly.\"\n\n\"The phase structure survives.\"\n\n\"Maybe because you imposed it.\"\n\nIan leaned back.\n\n\"The counter-field was calculated from local metrology.\"\n\n\"Which makes the output causally entangled with the input.\"\n\n\"We can deconvolve the actuator response.\"\n\n\"Later.\"\n\nHe looked at her.\n\nSarah continued.\n\n\"First pass ends before matched cancellation.\"\n\n\"That leaves less than a hundred milliseconds of useful anomaly growth.\"\n\n\"Then we have less than a hundred milliseconds.\"\n\nIan stared at the screen.\n\nThe most beautiful data disappeared behind a red exclusion bar.\n\nSarah said:\n\n\"Keep it archived.\"\n\n\"I know.\"\n\n\"We are not deleting inconvenient evidence.\"\n\n\"I know.\"\n\n\"Good.\"\n\nIan marked the interval:\n\nPRIMARY CROSS-DOMAIN TEST WINDOW: PRE-CANCELLATION ONLY\n\nEverything after that remained available for a separate response-function analysis.\n\nNot fingerprint discovery.\n\nThe Geneva record had its own contamination.\n\nQuench onset changed local electromagnetic conditions.\n\nRF corrections moved phase.\n\nFast correctors altered beam orbit.\n\nThe beginning of magnet current sharing introduced additional electrical structure.\n\nSome channels saturated.\n\nOthers remained clean.\n\nIan built a sensor map.\n\nSarah stood behind him.\n\n\"Independent channels first.\"\n\n\"Phase metrology.\"\n\n\"Yes.\"\n\n\"Optical proper-length monitors.\"\n\n\"Yes.\"\n\n\"Fast actuator readback?\"\n\n\"Only as a marker. Not a discovery channel.\"\n\n\"Protection counter?\"\n\n\"Timing anchor.\"\n\nIan nodded.\n\nThey excluded channels whose response depended directly on the counter-field command.\n\nWhat remained was less impressive.\n\nThree local phase loops.\n\nTwo optical path monitors.\n\nOne clean propagation-delay series.\n\nSeveral event anchors.\n\nSarah looked at the reduced list.\n\n\"That is the third clock.\"\n\nIan looked dissatisfied.\n\n\"It's barely a machine.\"\n\n\"It's barely contaminated.\"\n\nThey began with time scale.\n\nNot alignment.\n\nEach domain had to determine its own characteristic frequency independently.\n\nFor the astronomical data, they used the discrete-data posterior already frozen in Scene One of the analysis protocol.\n\n$$ f_{\\mathrm{astro}} \\approx (1.19 \\pm 0.06) \\times 10^{-7},\\mathrm{Hz} $$\n\nFor the PTA data:\n\n$$ f_{\\mathrm{PTA}} \\approx (1.1 \\pm 0.2) \\times 10^{-7},\\mathrm{Hz} $$\n\nThe Geneva record lived in another universe of scale.\n\nIts characteristic mode existed in the local phase data at a frequency many orders of magnitude higher.\n\nIan fitted it without opening the optical values on the same screen.\n\nNo shared prior.\n\nNo expected ratio.\n\nNo attempt to make the number convenient.\n\nSarah read the result.\n\n\"Stable?\"\n\n\"Across sensor subsets.\"\n\n\"How stable?\"\n\nIan showed her.\n\nThe central value moved slightly when one optical path monitor was removed.\n\nThe uncertainty widened.\n\nThe primary mode remained.\n\nSarah nodded.\n\n\"Freeze it.\"\n\nIan saved the Geneva posterior.\n\nHash.\n\nPrint.\n\nOnly then did he reopen the astronomical value.\n\nThe ratio between the two characteristic frequencies defined the only allowed time-scale transformation.\n\n$$ \\Lambda_t = \\frac{f_{\\mathrm{Geneva}}}{f_{\\mathrm{astro}}} $$\n\nSarah pointed at the equation.\n\n\"That gets locked.\"\n\n\"Yes.\"\n\n\"No fitting it later.\"\n\n\"Yes.\"\n\n\"No nudging until peaks line up.\"\n\n\"Yes.\"\n\n\"No local stretch.\"\n\n\"Absolutely not.\"\n\nIan wrote beneath it:\n\nGLOBAL DILATION FACTOR DETERMINED FROM INDEPENDENT FREQUENCY ESTIMATES.\n\nThen:\n\nFROZEN BEFORE SHAPE COMPARISON.\n\nSarah signed the page.\n\nIan did too.\n\nThe next problem was phase.\n\nThe three instruments had no shared absolute epoch.\n\nA pulse arriving at a radio telescope did not carry the same phase origin as a photon centroid measured by JWST or a phase residual inside an accelerator tunnel.\n\nTherefore a constant phase offset was unavoidable.\n\nOne.\n\nNot a function of time.\n\nNot a piecewise shift.\n\nOne number.\n\nAmplitude was similar.\n\nThe units differed completely.\n\nNanoradians.\n\nMicroseconds.\n\nDimensionless local phase residual.\n\nAbsolute amplitudes could not be directly compared without a physical response model.\n\nSo the first structural comparison would normalize amplitude.\n\nSarah wrote the allowed degrees of freedom.\n\n1. Global time dilation — fixed from independent characteristic frequencies\n\n2. One amplitude normalization per observable family\n\n3. One constant phase offset\n\nThen:\n\nNO LOCAL TIME WARPING\n\nNO FREQUENCY TUNING AFTER FREEZE\n\nNO PIECEWISE PHASE ADJUSTMENT\n\nNO MACHINE-LEARNING ALIGNMENT\n\nIan looked at the last line.\n\n\"You added that for drama.\"\n\n\"I added it because somebody will ask.\"\n\n\"We aren't using machine learning.\"\n\n\"Exactly.\"\n\nShe underlined it.\n\nIan chose a constrained maximum-likelihood comparison.\n\nSarah approved the method only after he removed three parameters.\n\nThe first version allowed separate phase offsets for the first and second harmonic.\n\n\"No.\"\n\n\"They may have different instrument response.\"\n\n\"Then you're fitting instrument response.\"\n\n\"Which is real.\"\n\n\"And not independently known.\"\n\nIan deleted the parameter.\n\nThe second version allowed a small correction to the global dilation.\n\nSarah pointed at it.\n\n\"What is that?\"\n\n\"Frequency uncertainty.\"\n\n\"You already have a posterior.\"\n\n\"I need to marginalize over it.\"\n\n\"Marginalize over the frozen posterior, yes. Do not fit a new best ratio against the shape.\"\n\nIan rewrote the implementation.\n\nThe third version allowed a quadratic temporal drift.\n\nSarah simply stared at him.\n\nHe deleted it without argument.\n\n\"Good,\" she said.\n\n\"I hadn't defended it.\"\n\n\"You were going to.\"\n\nThey transformed each dataset into a dimensionless cycle coordinate.\n\n$$ u = f_{\\mathrm{char}} t $$\n\nOne unit of u represented one characteristic cycle in that dataset.\n\nThis did not claim the systems evolved at the same physical speed.\n\nIt allowed them to compare the ordering of structures once the independently measured global scale difference had been removed.\n\nThe astronomical data remained sparse.\n\nIan did not interpolate missing epochs.\n\nInstead the Geneva reduced model was evaluated only where astronomical measurements actually existed.\n\nSarah insisted on the same principle for PTA.\n\n\"No invented samples.\"\n\n\"I know.\"\n\n\"Say it.\"\n\n\"No invented samples.\"\n\n\"Good.\"\n\nThe screen displayed only points.\n\nNo connecting curve.\n\nIan hated how little there was to look at.\n\nThe first shape comparison was poor.\n\nIan stared at the result.\n\nSarah leaned closer.\n\n\"How poor?\"\n\n\"Rejected.\"\n\n\"Good.\"\n\nHe ignored her.\n\nThe primary extrema roughly aligned.\n\nThe secondary structure did not.\n\nThe astronomical residual showed a shoulder where Geneva showed a sharper inflection.\n\nIan checked the code.\n\nCorrect.\n\nChecked the frozen scale.\n\nCorrect.\n\nCovariance.\n\nCorrect.\n\nSensor selection.\n\nCorrect.\n\nHe felt the old instinct rising.\n\nMaybe one Geneva channel should be restored.\n\nMaybe the astronomical low-order model was too restrictive.\n\nMaybe a small nonlinear timing correction—\n\nSarah said:\n\n\"No.\"\n\nIan had not spoken.\n\nHe looked at her.\n\n\"You were about to change something.\"\n\n\"The mismatch may be instrument response.\"\n\n\"Then model instrument response from independent calibration.\"\n\n\"We don't have one for spacetime geometry.\"\n\n\"Then the mismatch stays.\"\n\nIan leaned back.\n\nThe candidate common fingerprint appeared to be dying.\n\nFor fifteen minutes neither spoke.\n\nThen Sarah asked:\n\n\"What exactly are you comparing?\"\n\n\"Normalized residuals.\"\n\n\"Physical quantities?\"\n\n\"Different.\"\n\n\"Derivatives?\"\n\nIan stopped.\n\nSarah pointed at the PTA column.\n\n\"A timing residual may be an integral response to an underlying frequency shift.\"\n\nHe looked at the optical column.\n\n\"And astrometric displacement may project another component of the same field.\"\n\n\"Yes.\"\n\n\"So direct waveform equality was never physically justified.\"\n\nIan stared at the failed comparison.\n\nNot a bad result.\n\nA bad test.\n\nHe erased the heading:\n\nWAVEFORM MATCH\n\nAnd replaced it with:\n\nDECOMPOSITION\n\nSarah nodded.\n\n\"Now we're doing physics.\"\n\nThey stopped comparing traces.\n\nInstead they asked what reduced features could be measured independently in all three domains.\n\nNot absolute amplitude.\n\nNot absolute time.\n\nNot image morphology.\n\nThey settled on a small feature set.\n\nPrimary characteristic frequency.\n\nSecondary-to-primary mode ratio.\n\nThird-to-primary mode ratio where measurable.\n\nRelative phase between dominant modes.\n\nFractional position of the secondary extremum within one characteristic cycle.\n\nRise-to-relaxation asymmetry.\n\nFor Geneva, these came from local phase and propagation-delay measurements.\n\nFor astrometry, from discrete centroid observations under the frozen phenomenological basis.\n\nFor PTA, only the lowest-order quantities were measurable with useful uncertainty.\n\nSarah wrote:\n\nPTA IS A VALIDATION DOMAIN, NOT THE HIGH-RESOLUTION FINGERPRINT DOMAIN.\n\nIan looked at it.\n\n\"Because sampling is too sparse.\"\n\n\"Exactly.\"\n\n\"So the main structural comparison is Geneva versus optical.\"\n\n\"With PTA checking the low-frequency temporal family.\"\n\n\"Yes.\"\n\nThat was less symmetrical than Ian wanted.\n\nReality rarely arranged experiments for aesthetics.\n\nThe harmonic ratios were first.\n\nThe second-to-primary mode ratio in Geneva remained near two.\n\nThe astronomical result remained compatible.\n\nToo common.\n\nThe third remained near three.\n\nAlso common.\n\nSarah dismissed both as weak evidence.\n\nIan agreed.\n\nThen phase.\n\nThe relative phase between the primary and secondary components had survived the earlier rough analysis.\n\nNow they recalculated it under the reduced, pre-cancellation Geneva window.\n\n$$ \\Delta\\phi_{21,G} \\approx 1.36\\ \\mathrm{rad} $$\n\nThe uncertainty depended on channel selection.\n\nIan propagated it.\n\nThe optical fit:\n\n$$ \\Delta\\phi_{21,O} \\approx 1.4 \\pm 0.2\\ \\mathrm{rad} $$\n\nCompatible.\n\nSarah said:\n\n\"Still not distinctive enough.\"\n\nIan nodded.\n\nThey moved to the position of the secondary shoulder within the normalized cycle.\n\nGeneva:\n\nan awkward fractional phase.\n\nOptical:\n\nsimilar.\n\nThen rise-relaxation asymmetry.\n\nAgain similar.\n\nIndividually, none was extraordinary.\n\nTogether, they began to form a shape vector.\n\n$$ \\mathbf{v} = (r_2,\\ r_3,\\ \\Delta\\phi_{21},\\ \\xi_2,\\ \\eta) $$\n\nWhere:\n\nr_2 was the second-to-primary mode ratio.\n\nr_3 the third-to-primary ratio.\n\nDelta_phi_21 the relative phase.\n\nxi_2 the fractional location of the secondary feature.\n\neta the rise-relaxation asymmetry.\n\nSarah looked at it.\n\n\"Five numbers.\"\n\n\"Five reduced observables.\"\n\n\"Do not call them invariants.\"\n\nIan had been about to.\n\nHe changed the file name.\n\nThe first normalized comparison returned:\n\nSHAPE COHERENCE: 0.99998\n\nIan stopped.\n\nSarah looked at the value.\n\nThen at Ian.\n\n\"No.\"\n\n\"What?\"\n\n\"No reaction until we know what the number means.\"\n\n\"It means the reduced feature vectors are nearly collinear after the frozen scale transformation.\"\n\n\"That sentence is acceptable.\"\n\n\"Correlation of point nine nine nine nine eight.\"\n\n\"Also acceptable.\"\n\n\"It is extraordinary.\"\n\n\"Maybe.\"\n\nIan turned toward her.\n\nSarah pointed at the screen.\n\n\"How many dimensions?\"\n\n\"Five.\"\n\n\"How many are strongly constrained in both domains?\"\n\n\"Four.\"\n\n\"How many contain near-harmonic ratios?\"\n\n\"Two.\"\n\nIan's excitement weakened slightly.\n\nSarah continued.\n\n\"And the covariance?\"\n\n\"Included.\"\n\n\"Shared model assumptions?\"\n\n\"Some.\"\n\n\"So this is not '99.998 percent probability of same origin.'\"\n\n\"I know.\"\n\n\"Write that.\"\n\nIan did.\n\n0.99998 IS A NORMALIZED SHAPE-COHERENCE METRIC.\n\nThen:\n\nIT IS NOT A P-VALUE, POSTERIOR PROBABILITY, OR CAUSATION PROBABILITY.\n\nSarah nodded.\n\n\"Now we ask how often unrelated data can produce it.\"\n\nThe null ensemble became the most expensive computation Ian had run at Coats.\n\nNot because one comparison was difficult.\n\nBecause the controls had to preserve the ugly parts.\n\nAstronomical sampling cadence.\n\nActual covariance.\n\nMode-search range.\n\nGeneva channel count.\n\nSensor noise.\n\nThe pre-registered feature-extraction process.\n\nLook-elsewhere effects from the candidate fields Ian had searched before A-173.\n\nModel multiplicity from reasonable Geneva decompositions considered before the blind comparison.\n\nSarah added randomized phases.\n\nMarovic added synthetic astrometric distortions generated through alternative calibration residuals.\n\nKovacs contributed PTA low-frequency noise realizations for the low-resolution validation layer.\n\nNo one was permitted to tune the null after seeing the final tail.\n\nIan launched the run.\n\nOne million realizations.\n\nEstimated completion:\n\neleven hours.\n\nThirty-eight minutes later, Rack Two throttled.\n\nThe temperature warning appeared.\n\nIan stood.\n\n\"Again?\"\n\nSarah checked the cooling loop.\n\n\"Not the filter.\"\n\nGPU hotspot temperature had crossed the pre-set limit.\n\nClock speed dropped automatically.\n\nThe run slowed.\n\nOne worker process aborted.\n\nIan looked at the partial result.\n\nSarah closed the window.\n\n\"Restart that partition.\"\n\n\"We can resume.\"\n\n\"After verifying the hardware.\"\n\n\"The computed trials are valid.\"\n\n\"Probably.\"\n\n\"Checksums—\"\n\n\"Ian.\"\n\nHe stopped.\n\nThey inspected the rack.\n\nA circulation fan in the rear plenum had developed intermittent bearing drag.\n\nNo data corruption.\n\nNo timing effect on the source datasets.\n\nNo scientific phase coherence had been \"lost.\"\n\nThe computation had simply slowed and one process had failed.\n\nThey replaced the fan.\n\nVerified memory.\n\nReran the aborted partition from its last validated checkpoint.\n\nThe null ensemble continued.\n\nIan looked at Sarah.\n\n\"Happy?\"\n\n\"Very.\"\n\n\"Your standards for happiness are poor.\"\n\n\"My standards are observable.\"\n\nThe result completed after midnight.\n\nIan and Sarah were upstairs when it finished.\n\nThey had obeyed their own rule.\n\nNo watching the tail converge.\n\nAt 00:41 they entered the Hidden Node together.\n\nThe result waited.\n\nIan sat.\n\nSarah remained standing.\n\nNULL REALIZATIONS: 1,000,000\n\nREALIZATIONS WITH SHAPE COHERENCE >= 0.99998: 11\n\nIan did not speak.\n\n$$ p_{\\mathrm{false}} \\approx 1.1 \\times 10^{-5} $$\n\nSarah leaned toward the screen.\n\n\"Under this null.\"\n\n\"Yes.\"\n\n\"With the declared search history.\"\n\n\"Yes.\"\n\n\"With model multiplicity.\"\n\n\"Yes.\"\n\n\"Shared systematics?\"\n\n\"Only those represented in the controls.\"\n\n\"Good.\"\n\nIan looked at her.\n\n\"Eleven in a million.\"\n\n\"Under the model.\"\n\n\"Yes.\"\n\nSarah's expression had changed.\n\nOnly slightly.\n\nShe believed the result mattered now.\n\nIan could tell.\n\nThat mattered more than he wanted it to.\n\nThey added the PTA constraint.\n\nNot to increase the five-dimensional shape coherence.\n\nThe timing archive could not support that precision.\n\nInstead they asked whether null realizations producing Geneva-optical coherence as strong as observed also produced a PTA low-frequency component compatible with the same independently frozen temporal band and broad sky support.\n\nEleven candidates remained from the million.\n\nNine failed the PTA frequency compatibility test.\n\nOne failed directional support.\n\nOne survived.\n\nIan stared at the screen.\n\nSarah said:\n\n\"Do not divide one by a million and call it the probability of coincidence.\"\n\n\"I wasn't going to.\"\n\n\"You were thinking it.\"\n\n\"Sampling uncertainty alone—\"\n\n\"Good.\"\n\nThey expanded the targeted tail with importance sampling rather than pretending one survivor defined a precise probability.\n\nThe final false-alignment estimate remained small.\n\nBut not metaphysically small.\n\nSarah wrote:\n\nJOINT STRUCTURAL CORRESPONDENCE IS DIFFICULT TO REPRODUCE UNDER TESTED NULLS.\n\nIan added:\n\nCOMMON PHYSICAL CAUSE NOT ESTABLISHED.\n\nThey both signed it.\n\nThe next morning, Marovic read the result remotely.\n\nShe did not say anything for almost a minute.\n\nThen:\n\n\"Show me the feature definition history.\"\n\nIan sent it.\n\nShe read.\n\n\"Frozen before the 0.99998 result?\"\n\n\"Yes.\"\n\n\"Any features discarded afterward?\"\n\n\"No.\"\n\n\"Any transformed because they matched poorly?\"\n\n\"No.\"\n\nSarah answered before Ian could.\n\n\"We attempted raw waveform similarity first. It failed. We abandoned the test because physical response functions differ between observables. That failure is preserved in the log.\"\n\nMarovic nodded.\n\n\"Good.\"\n\nIan looked at her.\n\n\"You all enjoy failed tests too much.\"\n\n\"Because failed tests make surviving tests expensive.\"\n\nShe read the null construction.\n\n\"Eleven in a million.\"\n\n\"Under that ensemble.\"\n\n\"Don't become modest now.\"\n\nSarah said:\n\n\"We're training him.\"\n\nMarovic ignored them.\n\n\"What about wavelength?\"\n\nIan opened the optical constraints.\n\n\"No detected chromatic dependence within current precision.\"\n\n\"Radio?\"\n\n\"PTA candidate component does not show the dispersion scaling expected for interstellar plasma.\"\n\n\"Direction?\"\n\n\"Compatible, broad.\"\n\n\"Parallax-like distance?\"\n\n\"Stable.\"\n\n\"Geneva direction?\"\n\n\"Compatible under the independent local-axis reconstruction.\"\n\nMarovic became still.\n\n\"You realize how much of the argument is now orthogonal.\"\n\nIan nodded.\n\nThat was the important word.\n\nNot independent in an absolute sense.\n\nOrthogonal.\n\nDifferent observables failing in different ways.\n\nSterling received the result that afternoon.\n\nHe requested the reduced package.\n\nNot the full Hidden Node environment.\n\nIan sent:\n\nfeature definitions,\n\nfrozen preprocessing hashes,\n\nGeneva local provenance,\n\nlimited central cross-check,\n\nastrometric reduced statistics,\n\nPTA reduced posterior,\n\nnull construction,\n\nfailed-test log.\n\nSterling called two hours later.\n\nSarah answered.\n\nHis face appeared.\n\nHe did not congratulate them.\n\n\"Your point-nine-nine-nine-nine-eight.\"\n\nIan waited.\n\n\"It is a similarity metric.\"\n\n\"Yes.\"\n\n\"Not a significance.\"\n\n\"Yes.\"\n\n\"Your false-alignment estimate depends on the null family.\"\n\n\"Yes.\"\n\n\"Your Geneva window excludes the strongest period of counter-field intervention.\"\n\n\"Intentionally.\"\n\n\"Good.\"\n\nSterling read something off-screen.\n\n\"The time scaling.\"\n\n\"Fixed from independently fitted characteristic frequencies.\"\n\n\"Before feature comparison?\"\n\n\"Yes.\"\n\n\"How much freedom after?\"\n\nIan answered.\n\n\"Amplitude normalization and one constant phase offset.\"\n\n\"No local time warping?\"\n\n\"No.\"\n\n\"Nonlinear frequency correction?\"\n\n\"No.\"\n\n\"Machine-learning alignment?\"\n\nSarah looked at Ian.\n\nHe said:\n\n\"No.\"\n\nSterling remained silent.\n\nThen:\n\n\"That is considerably more interesting.\"\n\nIan felt something tighten in his chest.\n\nHe did not show it.\n\nSterling continued.\n\n\"Now tell me what you think it means.\"\n\nIan looked at the three columns.\n\nOptical.\n\nPTA.\n\nGeneva.\n\n\"The same reduced dynamical structure appears in the Geneva local event and the astronomical anomaly under a global scale transformation fixed independently of shape.\"\n\nSterling waited.\n\n\"The PTA archive independently supports a low-frequency temporal component in the same band and broad sky region.\"\n\nSterling waited again.\n\nIan knew what he wanted.\n\nHe said:\n\n\"This is evidence that the three datasets may be sampling one underlying physical process.\"\n\n\"May.\"\n\n\"Yes.\"\n\n\"Does it prove Geneva generated the astronomical anomaly?\"\n\n\"No.\"\n\n\"Does it prove the astronomical anomaly generated Geneva?\"\n\n\"No.\"\n\n\"Does it prove both share one source?\"\n\n\"No.\"\n\nSterling nodded.\n\n\"Then we agree.\"\n\nIan looked at him.\n\n\"On what?\"\n\n\"That you have found a fingerprint candidate.\"\n\nSarah leaned slightly forward.\n\nIan noticed Sterling's word.\n\nCandidate.\n\nNot fingerprint.\n\nNot yet.\n\nAfter the call, Ian stood in front of the Hidden Node wall.\n\nThe word bothered him.\n\ncandidate\n\nSarah entered behind him.\n\n\"He's right.\"\n\n\"I know.\"\n\n\"What is missing?\"\n\nIan looked at the feature vector.\n\nMode ratios.\n\nRelative phase.\n\nSecondary feature position.\n\nRise-relaxation asymmetry.\n\n\"They're dynamical descriptors.\"\n\n\"Yes.\"\n\n\"Not invariant under every representation.\"\n\n\"Exactly.\"\n\n\"Another basis could change some of them.\"\n\n\"Yes.\"\n\n\"An instrument response model could alter phase.\"\n\n\"Yes.\"\n\nIan looked toward the Geneva closed-loop phase data.\n\nSarah followed his gaze.\n\n\"No.\"\n\n\"I didn't say anything.\"\n\n\"You were about to say topology.\"\n\n\"The local loop closure is measured.\"\n\n\"At Geneva.\"\n\n\"Yes.\"\n\n\"The optical field—\"\n\n\"Is sparsely sampled.\"\n\n\"Exactly.\"\n\nIan turned away.\n\n\"We need more sky geometry.\"\n\n\"Yes.\"\n\n\"Enough to reconstruct transport around a closed contour.\"\n\n\"Maybe.\"\n\n\"And then compare loop structure.\"\n\n\"If the data support it.\"\n\n\"Winding.\"\n\nSarah pointed at him.\n\n\"No.\"\n\nIan sighed.\n\n\"Closed-loop phase structure.\"\n\n\"Thank you.\"\n\nThe next weeks changed the project.\n\nUntil then, additional telescope observations had been useful.\n\nNow they were necessary for a specific reason.\n\nNot more significance.\n\nGeometry.\n\nIan and Marovic identified four background reference sources around the existing anomaly region whose positions could, in principle, sample a closed angular path without interpolating across an intolerable gap.\n\nOne was too faint for useful optical astrometry.\n\nA second had radio structure.\n\nA third entered a poor visibility interval.\n\nThe fourth was ideal.\n\nNone belonged to Ian.\n\nTelescope committees did.\n\nAgain.\n\nHe submitted proposals.\n\nMarovic called colleagues.\n\nSarah contacted the orbital metrology consortium.\n\nKovacs requested continued PTA analysis.\n\nSterling did something Ian did not expect.\n\nHe endorsed the observing request.\n\nNot Ian's interpretation.\n\nThe measurement.\n\nThe proposal received priority review.\n\nIan read Sterling's supporting sentence.\n\nThe requested observations address a defined cross-domain calibration question arising from the NGC incident review and subsequent independent astronomical measurements.\n\nNothing about rupture.\n\nNothing about new physics.\n\nNothing false.\n\nThe telescope time was approved.\n\nThe new optical epoch arrived thirty-seven days later.\n\nThe added source closed part of the angular geometry.\n\nNot enough for a full topological claim.\n\nEnough to make the transport reconstruction less dependent on interpolation.\n\nIan and Sarah reduced it blind.\n\nCentroid.\n\nTimestamp.\n\nCovariance.\n\nNothing else.\n\nThe new vector pointed where the reduced model predicted within uncertainty.\n\nIan stared at the result.\n\nSarah did not say anything.\n\nHe looked at her.\n\n\"Now?\"\n\n\"Now what?\"\n\n\"We have another sample.\"\n\n\"Yes.\"\n\n\"Closed contour.\"\n\n\"Not fully.\"\n\n\"Nearly.\"\n\n\"Topology does not care about nearly.\"\n\nIan smiled faintly.\n\n\"You've been reading.\"\n\n\"I've been surviving you.\"\n\nThey added the point.\n\nThe reconstructed local transport field changed less than expected.\n\nThe loop integral became constrained enough to distinguish zero from the Geneva-like sign over most of the allowed model family.\n\nIan felt the old excitement.\n\nSarah raised one hand.\n\n\"Candidate.\"\n\nHe nodded.\n\n\"Candidate.\"\n\nThat night, Ian returned alone to the Hidden Node.\n\nNot to analyze.\n\nTo look.\n\nThe three columns remained.\n\nHe read them from left to right.\n\nASTROMETRY\n\nA ruler across months.\n\nPTA\n\nA clock across years.\n\nGENEVA\n\nA machine clock across milliseconds.\n\nTheir absolute scales had nothing in common.\n\nTheir instruments had nothing in common.\n\nTheir units had nothing in common.\n\nYet after the time scale was fixed independently, a reduced structure survived.\n\nNot the dramatic waveform.\n\nNot the colors on a plot.\n\nNot the interpretation.\n\nA small set of relationships.\n\nIan opened his notebook.\n\nAt the top he wrote:\n\nDECOMPOSITION RESULT\n\nThen:\n\nThe correspondence survives removal of absolute amplitude, absolute time scale, and instrument-specific morphology.\n\nBelow:\n\nOne independently fixed global dilation factor is sufficient to compare the reduced dynamics.\n\nThen:\n\nNo local time warping is required.\n\nHe stopped.\n\nThe next sentence came easily.\n\nTherefore the same process—\n\nHe crossed out the words.\n\nStarted again.\n\nTherefore the datasets are consistent with a common underlying dynamical structure.\n\nBetter.\n\nThen:\n\nDirection of causation: unknown.\n\nHe looked at the sentence.\n\nLeft it.\n\nFinally:\n\nNext question: what survives not merely scale, but representation?\n\nHe closed the notebook.\n\nThat was the boundary between dynamics and topology.\n\nBetween resemblance and identity.\n\nBetween a pattern that could still be coincidence and one that might carry a conserved structure across three light-years of apparent distance and eleven orders of temporal scale.\n\nIan switched off the displays.\n\nFor once, he did not need to see the plots.\n\nThe third clock had done its job.\n\nIt had not told them what caused Geneva.\n\nIt had done something more disciplined.\n\nIt had made the coincidence expensive.\n\nAnd now they would ask whether geometry could make it impossible.",
+                  "version": "v_en",
+                  "createdAt": "2026-08-28 12:00"
+                }
+              },
+              "activeVersion": "v_en"
+            }
+          ]
+        },
+        "preserved_at": "2026-09-10T15:07:33.156801+00:00",
+        "editorial_version": "A1-CH3-SC3-RESTART-D1"
+      }
+    ]
+  },
+  "triggers": [
+    {
+      "table": "paragraph_versions",
+      "function": "CREATE OR REPLACE FUNCTION public.fn_prevent_paragraph_version_mutation()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nBEGIN\n    RAISE EXCEPTION 'paragraph_versions records are immutable and cannot be updated or deleted. (id: %)', OLD.id;\nEND;\n$function$\n",
+      "definition": "CREATE TRIGGER trg_prevent_paragraph_version_mutation BEFORE DELETE OR UPDATE ON public.paragraph_versions FOR EACH ROW EXECUTE FUNCTION fn_prevent_paragraph_version_mutation()"
+    },
+    {
+      "table": "revision_content_map",
+      "function": "CREATE OR REPLACE FUNCTION public.fn_prevent_locked_content_map_mutation()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nDECLARE\n    target_snapshot_id UUID;\n    target_state TEXT;\nBEGIN\n    IF TG_OP = 'DELETE' THEN\n        target_snapshot_id := OLD.snapshot_id;\n    ELSE\n        target_snapshot_id := NEW.snapshot_id;\n    END IF;\n\n    SELECT state INTO target_state\n    FROM public.revision_snapshots\n    WHERE id = target_snapshot_id;\n\n    IF target_state IN ('locked', 'archived') THEN\n        RAISE EXCEPTION 'Cannot modify content map for a % revision snapshot (snapshot_id: %)', target_state, target_snapshot_id;\n    END IF;\n\n    IF TG_OP = 'DELETE' THEN\n        RETURN OLD;\n    ELSE\n        RETURN NEW;\n    END IF;\nEND;\n$function$\n",
+      "definition": "CREATE TRIGGER trg_prevent_locked_content_map_mutation BEFORE INSERT OR DELETE OR UPDATE ON public.revision_content_map FOR EACH ROW EXECUTE FUNCTION fn_prevent_locked_content_map_mutation()"
+    },
+    {
+      "table": "revision_snapshots",
+      "function": "CREATE OR REPLACE FUNCTION public.fn_prevent_snapshot_unlock()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nBEGIN\n    IF OLD.state = 'locked' AND NEW.state != 'locked' THEN\n        RAISE EXCEPTION 'Snapshot % is permanently locked and cannot be changed back to %.', OLD.code, NEW.state;\n    END IF;\n    RETURN NEW;\nEND;\n$function$\n",
+      "definition": "CREATE TRIGGER trg_prevent_snapshot_unlock BEFORE UPDATE ON public.revision_snapshots FOR EACH ROW EXECUTE FUNCTION fn_prevent_snapshot_unlock()"
+    }
+  ],
+  "hierarchy": [
+    {
+      "id": "831251d0-62d2-5852-acb9-1cacf76f52a1",
+      "title": "ACT 1: THE RETURNING SIGNATURE",
+      "unit_type": "act",
+      "created_at": "2026-09-03T01:56:56.077618+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:4",
+      "source_path": "act-4",
+      "original_position": 4,
+      "original_parent_id": null
+    },
+    {
+      "id": "a02f4623-d146-58ad-a297-9dfce8f29035",
+      "title": "[Scene 1: Topological Invariants Match]",
+      "unit_type": "scene",
+      "created_at": "2026-09-03T01:56:57.097434+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:4:ch:4:sc:1",
+      "source_path": "act-4/ch-4/sc-1",
+      "original_position": 1,
+      "original_parent_id": "e844104c-08d7-5b7b-9cf9-34f8c269ef0a"
+    },
+    {
+      "id": "e844104c-08d7-5b7b-9cf9-34f8c269ef0a",
+      "title": "Chapter 4: The Rupture Front",
+      "unit_type": "chapter",
+      "created_at": "2026-09-03T01:56:57.097434+00:00",
+      "project_id": "707e3ae1-0817-467a-bb42-5401c646151e",
+      "source_key": "act:4:ch:4",
+      "source_path": "act-4/ch-4",
+      "original_position": 4,
+      "original_parent_id": "831251d0-62d2-5852-acb9-1cacf76f52a1"
+    }
+  ],
+  "matrices_hash": "d0e07891a5c201ccfd7f70c9414f1fb5",
+  "working_map_hash": "52b6b53fb5dce9b044db8ca241ac0038",
+  "other_snapshots_hash": "9ff6ba94564815b37523fe25cf80ae4f"
+}

@@ -1,0 +1,4449 @@
+{
+  "plan": [
+    {
+      "position": 1,
+      "body": "The tungsten cylinder weighed 19.61 kilonewtons.",
+      "unit_id": "fe4bd6e1-53ba-5833-991f-af64736eb2b3",
+      "previous_version_id": "8539b6c2-fae0-52ac-af1d-1935551c5918",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        1
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 2,
+      "body": "That was the first number they agreed not to trust.",
+      "unit_id": "e8e5cf38-5a60-5c6c-abf6-5969a9e1f994",
+      "previous_version_id": "310b63b8-7339-5a50-8d12-10a810874f55",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        2
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 3,
+      "body": "At 06:08 on Monday morning, the nominal two-ton mass hung thirty centimeters above a reinforced cradle in Denver's high bay. A six-axis load cell carried the primary suspension through a low-magnetic yoke. Two instrumented safety chains led to separate beams. Lightly preloaded, neither was meant to carry a significant share during measurement.",
+      "unit_id": "51c5997e-b674-5562-9596-f726f76b00e2",
+      "previous_version_id": "feb5ac27-1171-5958-9eeb-7a691c8a8316",
+      "parent_version_ids": [
+        "feb5ac27-1171-5958-9eeb-7a691c8a8316",
+        "a0971f28-3626-5fdf-8237-31751934b5a3",
+        "bceb678a-39b1-5364-a5b7-2534df574086",
+        "8bc60eec-f82a-5f07-bcbe-ddb4076032cb",
+        "0ad33911-0ea0-5e4d-a9ef-0a5ebb19a820"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "similarity": 0.7385,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 4,
+      "body": "Aris would not place two thousand kilograms inside an experimental field with only one mechanical way to catch it.",
+      "unit_id": "25d8c59a-9dc3-5239-8984-a27e2435e810",
+      "previous_version_id": "c284eecf-7918-5536-97db-45b6fc54760c",
+      "parent_version_ids": [
+        "c284eecf-7918-5536-97db-45b6fc54760c"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        8
+      ],
+      "similarity": 0.5116,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 5,
+      "body": "\"The load cell calibration passed,\" Ian said.",
+      "unit_id": "40a91e16-ee0c-5254-81f5-ff39f2d5e65a",
+      "previous_version_id": "62999032-09cd-5cdd-acb8-e9eaa738464e",
+      "parent_version_ids": [
+        "62999032-09cd-5cdd-acb8-e9eaa738464e"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        10
+      ],
+      "similarity": 0.8333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 6,
+      "body": "\"Yesterday.\"",
+      "unit_id": "298c4da0-54be-5450-8c03-017822f99cf5",
+      "previous_version_id": "39e9c086-bf6a-5d3d-a95f-459548159ecd",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        12
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 7,
+      "body": "\"Nothing changed overnight.\"",
+      "unit_id": "9c4ee892-6f23-523a-bd3f-bd832b5ab9c4",
+      "previous_version_id": "ae1fe73d-eb9e-5c11-a20e-e2382b04f224",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        13
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 8,
+      "body": "\"Good. Then today's calibration will agree.\"",
+      "unit_id": "ea1ddf9b-5ba9-5578-ba2e-fa6d9b00dfbf",
+      "previous_version_id": "e10c162f-1c94-5da9-8c12-dc87eff78ff4",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        14
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 9,
+      "body": "They lowered the cylinder into the cradle. Ian watched the metal meet the supports. Aris watched the trace and asked for another transfer: up five centimeters, down, primary cell unloaded, up again.",
+      "unit_id": "008b0b3a-ab53-5d45-b8aa-afe290ab2e73",
+      "previous_version_id": "6d5c659e-ccf2-5a58-bbf6-504f24816e2f",
+      "parent_version_ids": [
+        "6d5c659e-ccf2-5a58-bbf6-504f24816e2f",
+        "7523eab2-2475-59ae-902a-aa23f38dccc8",
+        "940ecbb0-9769-5296-9b4b-978dda760fe1",
+        "5ee6bad2-1de7-5086-83ea-9c99bfdf821b"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "similarity": 0.56,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 10,
+      "body": "Ian kept yesterday's calibration open beside the new one. The second transfer cost time; it also gave them a baseline that belonged to the apparatus in front of them.",
+      "unit_id": "dd605d99-b6f6-5b98-b5f7-a4bd643e9456",
+      "previous_version_id": "e17dc253-0211-534b-923b-cf059bf7abe6",
+      "parent_version_ids": [
+        "e17dc253-0211-534b-923b-cf059bf7abe6",
+        "e8940780-69cc-5343-b0a9-6ad9b1cc4d89",
+        "0f953b37-3f93-5dbe-bfad-d7f38b2be9fa",
+        "fed78233-13b5-5b9c-8d31-9bf0756f9e0e"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "similarity": 0.2449,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 11,
+      "body": "For an ordinary static comparison:",
+      "unit_id": "019c0094-c6cf-5b2c-b061-173885bb305d",
+      "previous_version_id": "5d7258fd-1e17-5e99-b244-de6f05475a21",
+      "parent_version_ids": [
+        "5d7258fd-1e17-5e99-b244-de6f05475a21",
+        "03fce673-d6a7-5f3c-b20b-fba1b472d645"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        29,
+        30
+      ],
+      "similarity": 0.0,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 12,
+      "body": "$$\nF_{\\mathrm{support}} \\approx mg\n$$",
+      "unit_id": "2dfdd5bf-536d-5908-97b2-2c5425bd1280",
+      "previous_version_id": "14f65af8-4171-59e8-87a8-f17dd1964cda",
+      "parent_version_ids": [
+        "14f65af8-4171-59e8-87a8-f17dd1964cda"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        31
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 13,
+      "body": "The characterized mass was:",
+      "unit_id": "bcdb7def-fb91-5245-84b3-fe06e48490f5",
+      "previous_version_id": "0cef1b16-c216-5b9d-ab99-a61fee13e6fe",
+      "parent_version_ids": [
+        "0cef1b16-c216-5b9d-ab99-a61fee13e6fe"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        32
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 14,
+      "body": "$$\nm = 1999.6\\,\\mathrm{kg}\n$$",
+      "unit_id": "4bc2ec0b-397f-57c8-ac7d-f73661ebaf56",
+      "previous_version_id": "c43a36e9-8687-5117-a363-2b38dcfebbc2",
+      "parent_version_ids": [
+        "c43a36e9-8687-5117-a363-2b38dcfebbc2"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        33
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 15,
+      "body": "The site-survey value used in the calculation was:",
+      "unit_id": "f6dcf7fd-4011-5512-b5f3-30ed41d7834b",
+      "previous_version_id": "a21acb85-f396-5037-924d-9bbd21414927",
+      "parent_version_ids": [
+        "a21acb85-f396-5037-924d-9bbd21414927"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        34
+      ],
+      "similarity": 0.3529,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 16,
+      "body": "$$\ng \\approx 9.806\\,\\mathrm{m/s^2}\n$$",
+      "unit_id": "7e9f3802-575e-5a79-b3b1-05c1b2751675",
+      "previous_version_id": "f27d6c1d-42f3-51b5-aa64-ef3b2bbff851",
+      "parent_version_ids": [
+        "f27d6c1d-42f3-51b5-aa64-ef3b2bbff851"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        35
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 17,
+      "body": "giving:",
+      "unit_id": "45e1394f-da50-534c-bec2-feaf24a4b67d",
+      "previous_version_id": "8c7f8b7e-282a-520c-8974-b2886f864c43",
+      "parent_version_ids": [
+        "8c7f8b7e-282a-520c-8974-b2886f864c43"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        36
+      ],
+      "similarity": 0.0,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 18,
+      "body": "$$\nF \\approx 19.61\\,\\mathrm{kN}\n$$",
+      "unit_id": "c92b2e98-aadf-549b-881d-81033a53237f",
+      "previous_version_id": "4c856348-41c8-57d8-a10a-5d4839fccb9a",
+      "parent_version_ids": [
+        "4c856348-41c8-57d8-a10a-5d4839fccb9a"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        37
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 19,
+      "body": "Their support display read 19.606 kN. It represented the net upward mechanical reaction on the cylinder, combining the primary path and both chains on the same vertical, tare-corrected basis. The chains contributed 0.038 kN to that total. Their share was not another thirty-eight newtons to add to it.",
+      "unit_id": "b6ef1937-320f-5518-99d8-2f3648a5ba62",
+      "previous_version_id": "f37408ae-7b87-5ba2-85a8-4d38eb92945f",
+      "parent_version_ids": [
+        "f37408ae-7b87-5ba2-85a8-4d38eb92945f",
+        "7ea54862-cc84-58c1-ba73-01003e0146a5",
+        "5d517f9f-092e-5dc2-9e8e-a7c90c938bd2",
+        "8a821102-cad9-5759-929d-ad199f755b4a"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "similarity": 0.2941,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 20,
+      "body": "Sarah kept the individual channels visible below the sum. A load transferred between them could fool a single trace without changing what held the cylinder up. The cradle channel was unloaded; the frame strain and floor channels matched their baseline states.",
+      "unit_id": "91f04b11-44c4-51fb-b71c-0b0397f77dba",
+      "previous_version_id": "c6be7ea1-a144-57be-a3e1-34363bcc30a3",
+      "parent_version_ids": [
+        "c6be7ea1-a144-57be-a3e1-34363bcc30a3",
+        "6b0653c1-4ce0-533d-92b4-853412968366",
+        "00054ec3-59d0-5a59-b4f6-c7875b3f2950",
+        "5653732f-1113-564c-a53c-1f3f20fb9076",
+        "a2258aed-0daa-569b-aa06-aeae800e7950",
+        "7b9deaa1-600c-5dfe-8906-98a7e9466cf2",
+        "583e8f63-f363-54e6-8685-7b98c7814985",
+        "bf0631e0-e033-5051-94d3-fa4f8150d887",
+        "3781a92c-6bd8-5999-8738-3a8217b4b528"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "similarity": 0.2462,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 21,
+      "body": "\"Now we know the building still believes in gravity,\" Aris said.",
+      "unit_id": "3d05e6e4-ca14-579f-b6f3-616df5d25f84",
+      "previous_version_id": "3b82e447-3d67-5b28-8e92-56f7c490166d",
+      "parent_version_ids": [
+        "3b82e447-3d67-5b28-8e92-56f7c490166d",
+        "8771fa13-a532-5286-a22a-1bb3c0f38d9a"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        51,
+        52
+      ],
+      "similarity": 0.9091,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 22,
+      "body": "\"The building isn't measuring gravity.\"",
+      "unit_id": "bd21beae-7260-574e-b160-b136910987e7",
+      "previous_version_id": "40aeebe6-0643-52f6-b128-46c5901c1cb0",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        54
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 23,
+      "body": "\"No. It's paying the bill.\"",
+      "unit_id": "951ea023-1549-5621-bf26-a187766c0aed",
+      "previous_version_id": "703ec313-3557-5eb4-8d75-93c10af6ffe6",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        55
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 24,
+      "body": "Characterizing the tungsten had taken four days: mass, center of mass, bulk density, temperature, residual magnetization, susceptibility, conductivity, surface geometry, and an ultrasonic survey of the interior. High purity reduced the unknown constituents. It did not make the cylinder nonmagnetic.",
+      "unit_id": "0914b5dc-83a7-56f2-a1ef-3182c38e04c9",
+      "previous_version_id": "bce10e62-b51c-579c-8506-e1c718f3e2b7",
+      "parent_version_ids": [
+        "bce10e62-b51c-579c-8506-e1c718f3e2b7",
+        "4e551a14-c181-51f4-9e2a-312a74cba70f",
+        "45073372-3dce-5df9-95e0-8b0dd0451d5d",
+        "7eb77067-6e2e-5a8d-b459-82d289e55cfa",
+        "988bdcb4-4d66-586e-9f3e-2838ca4b6483",
+        "0964adee-22dd-581d-8ae0-3aeb4976607c",
+        "7febd736-2801-59e2-a768-51865ba4c685",
+        "e78b04cf-9f02-5313-9188-13f94cbec188",
+        "1a371ea9-e315-5bbc-a9b7-c2d9297bfb35",
+        "9c08e1ad-a13f-578c-b18d-62dbdbf8a8c9",
+        "aded3dca-3467-5d21-b3c7-972aa2bb0859",
+        "8c2f890c-660d-58fd-a748-75d55218a5dd"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "similarity": 0.6122,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 25,
+      "body": "Four Hall probes surrounded it, two fluxgates watched the background, and a gradiometer measured spatial variation. The magnetic estimate used the measured susceptibility and field map. Its shorthand was:",
+      "unit_id": "b184a8f4-a2db-5731-a1a7-682fd1c97793",
+      "previous_version_id": "9ebde2ea-c37e-5b96-a9f7-ab9da49788c2",
+      "parent_version_ids": [
+        "9ebde2ea-c37e-5b96-a9f7-ab9da49788c2",
+        "a2953f19-0d79-5e51-8d69-aa388c2feb50",
+        "0a637720-6e8f-58d6-b401-f747535aede3",
+        "024cf213-5174-55d3-9d3b-c4126fd9028a",
+        "ac777741-d97e-5d1b-8fbe-f27e47e93308"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "similarity": 0.6471,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 26,
+      "body": "$$\nF_{\\mathrm{mag}} \\approx \\frac{\\chi V}{\\mu_0} B\\nabla B\n$$",
+      "unit_id": "e126094b-08f0-5162-9323-ce8a8f6217aa",
+      "previous_version_id": "fe599d22-0067-5821-8b87-f74afb58aa1a",
+      "parent_version_ids": [
+        "fe599d22-0067-5821-8b87-f74afb58aa1a"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        79
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 27,
+      "body": "The calculation integrated over the test volume; the shorthand did not assume the field was uniform there. Its assumptions and uncertainty stayed with the result.",
+      "unit_id": "fc5b0a1a-42a5-52c6-af66-9d14531a0f4e",
+      "previous_version_id": "33f7af58-f93c-5076-99e8-433691b071f5",
+      "parent_version_ids": [
+        "33f7af58-f93c-5076-99e8-433691b071f5",
+        "05b0e5a0-80a7-5811-9392-732e72742d24"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        80,
+        81
+      ],
+      "similarity": 0.2439,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 28,
+      "body": "\"Maximum upward magnetic force?\" Aris asked.",
+      "unit_id": "c1a84ce4-5526-5847-8a71-84fcde2df3c6",
+      "previous_version_id": "c62ab04d-f373-5baf-bc16-20f6e360d019",
+      "parent_version_ids": [
+        "c62ab04d-f373-5baf-bc16-20f6e360d019"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        82
+      ],
+      "similarity": 0.8,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 29,
+      "body": "\"For these initial mapped states, under eleven newtons with the conservative allowance,\" Sarah said. \"Not a bound we can carry into every later configuration without checking.\"",
+      "unit_id": "c064c4bb-4d22-5c87-9f0b-1e68ab9212fc",
+      "previous_version_id": "c89fcddc-6068-55b5-a55b-3d77ed82aea0",
+      "parent_version_ids": [
+        "c89fcddc-6068-55b5-a55b-3d77ed82aea0",
+        "f17b8ed0-2ad5-5ae0-a8a4-bf37fdd77a8d"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        83,
+        84
+      ],
+      "similarity": 0.2927,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 30,
+      "body": "\"The signal we want is nineteen thousand six hundred,\" Ian said.",
+      "unit_id": "7a5753bb-bfac-5f90-9357-08eb23e4bd8b",
+      "previous_version_id": "8dd54bec-738b-539e-80e0-6dfaff75a35d",
+      "parent_version_ids": [
+        "8dd54bec-738b-539e-80e0-6dfaff75a35d"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        85
+      ],
+      "similarity": 0.1333,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 31,
+      "body": "\"I know.\"",
+      "unit_id": "17cd8a07-4eb7-539c-a574-dfb9f37f707d",
+      "previous_version_id": "f1f2af13-5a54-5e70-9ba1-e7f3633b15ac",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        89
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 32,
+      "body": "\"Good.\"",
+      "unit_id": "f841b059-8099-5c30-b112-db1e80e40664",
+      "previous_version_id": "dfb337f3-228a-5244-8057-6538109d6076",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        93
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 33,
+      "body": "She looked at him. He recognized her word in his mouth.",
+      "unit_id": "7e8c65de-e270-5c81-aa03-29ffbe3bd503",
+      "previous_version_id": "a15eba45-bb7d-5cee-b2ac-fe18a024ce28",
+      "parent_version_ids": [
+        "a15eba45-bb7d-5cee-b2ac-fe18a024ce28",
+        "55abe60c-2c67-52fd-8430-d91f8e736c41"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        94,
+        95
+      ],
+      "similarity": 0.2857,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 34,
+      "body": "\"Don't.\"",
+      "unit_id": "9e9cf397-92c7-5731-8838-d5deab5fa5f2",
+      "previous_version_id": "404b45a6-e862-566c-b0f9-a16a6b3e814a",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        96
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 35,
+      "body": "She smiled and opened the sequence. Twenty-seven steps. The first energized test would keep the tungsten on the cradle.",
+      "unit_id": "5483e2f3-b95e-565f-aeca-043de78c7513",
+      "previous_version_id": "b2c92452-810e-5d59-ad4b-0e5b05cc4218",
+      "parent_version_ids": [
+        "b2c92452-810e-5d59-ad4b-0e5b05cc4218",
+        "d767bcf8-1def-5213-b760-18f61ab1b3b4",
+        "6bf92d6c-2893-5804-be81-05eea83ca2e8"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        97,
+        98,
+        99
+      ],
+      "similarity": 0.4615,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 36,
+      "body": "\"We've qualified Mark II,\" Ian said.",
+      "unit_id": "333aa013-c2bf-5bc0-bfb7-3609787e9cf7",
+      "previous_version_id": "da695ab3-eeb7-54cd-84c7-23f71167b7bd",
+      "parent_version_ids": [
+        "da695ab3-eeb7-54cd-84c7-23f71167b7bd",
+        "3a1928f1-1f5d-5210-a508-b9274e3538e2",
+        "cccbb5ea-c1de-545e-ab21-3f0900c2697d",
+        "1fe39b2e-4b01-5217-8d27-ac0ed2dde025",
+        "7e63d9be-5125-5f29-ab1d-f07ea0eeb279",
+        "87c7cb67-ddbb-5c00-b8fd-89255c0e247a"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "similarity": 0.2143,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 37,
+      "body": "\"Not with two tons of conductive metal inside it.\"",
+      "unit_id": "a4d86b05-d0d5-5e09-9645-a54b34d98809",
+      "previous_version_id": "2ac96d80-4fe1-5063-a306-875632ee3d20",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        114
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 38,
+      "body": "He looked from the cylinder to the measured field map. Eddy currents, expansion, gradients, coupling. The added mass was not merely something the apparatus would act on; it could change the apparatus's response.",
+      "unit_id": "928a65c3-8de0-5933-b30b-1eded36dfaf1",
+      "previous_version_id": "49387380-da5a-569e-aa76-0e2a6053b246",
+      "parent_version_ids": [
+        "49387380-da5a-569e-aa76-0e2a6053b246",
+        "b6a0c0cb-7e58-514e-84c7-6330c3e08d61",
+        "939b981b-d2ed-5279-af9c-e8037a720e01",
+        "56ee719d-ce6a-5a21-baf8-4ad0aef884f7",
+        "f62f10a1-d886-5d1a-a714-6e870de80bdb"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "similarity": 0.2979,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 39,
+      "body": "\"Twenty-seven.\"",
+      "unit_id": "5a392465-6f9a-505c-9007-3f93aa1665e4",
+      "previous_version_id": "4013f715-b507-5485-a72d-684c031caa59",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        128
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 40,
+      "body": "Test Forty-One established the bias slowly with the cylinder supported. Without auxiliary modulation, the corrected cradle-load change remained below six newtons. With +P, the load shifted by nine; the conventional estimate was six to ten. With -P, the reading differed by three newtons from +P, still within that configuration's estimate. Reversing the phase pattern had not reversed the ordinary magnetic load.",
+      "unit_id": "5aec556c-86c8-5d09-9cab-53fc063ddb82",
+      "previous_version_id": "52a969ba-dc5e-5b9a-a891-ad4c17e881cd",
+      "parent_version_ids": [
+        "52a969ba-dc5e-5b9a-a891-ad4c17e881cd",
+        "ed7a42d4-dd24-5d45-ac26-3ecead94ee70",
+        "a21792a9-100a-5cbc-9ee2-438169de0339",
+        "bdca3a5f-00c8-545d-93a1-031d07349457",
+        "ba865254-80a4-5940-b098-1495772f4e1e",
+        "c6cdaa70-9933-5359-b067-e36a70d7510c",
+        "4dfdcb11-0872-5860-ab96-da13681418d2",
+        "10bec430-772d-5e0f-b7f9-f639097e876a",
+        "f5d61f6b-6218-5ddd-8493-2179dd04d9e3",
+        "7dbefd4b-e86f-506f-b915-ee18503c0b6a",
+        "843c60d4-acbd-57c7-947e-ca3dab8261a6",
+        "bc6d3af3-5a21-5029-8542-3ff3d46f493d",
+        "7b12a951-887b-5eb6-8304-f57d03b260c2",
+        "ac3b39f9-84dc-5764-95ad-0f4d9f8a799d",
+        "f9c6a56d-8bc9-5187-9924-35390e604043",
+        "ceae8723-5c66-595f-88ba-8d79be703f1e",
+        "fbd829e4-d67e-59f2-8f1d-1b337c0fc3bd",
+        "31619b3d-b128-5f42-9265-0aef9becfb68",
+        "d45777db-ca19-582f-a870-f7b90abed9d7",
+        "166f12a6-cea6-577d-a485-fdc72107b8a7",
+        "a1e55f31-148b-5634-a3ec-e3fe053ec452"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "similarity": 0.4835,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 41,
+      "body": "\"No geometric response,\" Ian said.",
+      "unit_id": "06415745-673f-5044-98fc-283e31c07283",
+      "previous_version_id": "e6575231-79ea-538e-8152-72997f41994c",
+      "parent_version_ids": [
+        "e6575231-79ea-538e-8152-72997f41994c"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        151
+      ],
+      "similarity": 0.75,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 42,
+      "body": "\"No resolved unexplained response in this configuration.\"",
+      "unit_id": "c5906567-d388-57e3-9bfb-95f0dca6427e",
+      "previous_version_id": "2b97a00c-8f86-5a33-8a49-45aa06491873",
+      "parent_version_ids": [
+        "2b97a00c-8f86-5a33-8a49-45aa06491873"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        157
+      ],
+      "similarity": 0.25,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 43,
+      "body": "A supported cylinder could still unload its cradle. Contact was a changed boundary condition, not a reason to discard a null result. Ian kept the cradle run beside the suspended-test plan. Any account of the next result would also have to explain this one.",
+      "unit_id": "0dc4ce48-df10-5bf5-abfd-782623250a97",
+      "previous_version_id": "172203c2-1c2d-5a24-b21c-b94f6472c528",
+      "parent_version_ids": [
+        "172203c2-1c2d-5a24-b21c-b94f6472c528",
+        "732dcbdd-01d1-55f2-8ea2-513ff9f03fdd",
+        "9e11a2d8-a533-5c12-adb6-a4a733167a9d",
+        "c75c9c51-dac5-5c2f-9c7b-bb864e952ee6"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        159,
+        160,
+        161,
+        162
+      ],
+      "similarity": 0.2474,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 44,
+      "body": "They raised the cylinder to the measurement position, twenty centimeters above the cradle rather than the thirty used during the initial handling check. Three laser channels agreed within tens of micrometers. The summed support returned to 19.606 kN, including the thirty-eight-newton chain contribution.",
+      "unit_id": "2704746b-557e-5010-af9c-0c96116d563b",
+      "previous_version_id": "0c3d2982-6f3f-5072-a003-d78ae4d53971",
+      "parent_version_ids": [
+        "0c3d2982-6f3f-5072-a003-d78ae4d53971",
+        "07f5a4bf-1960-5c3f-be6e-cc2c00227701",
+        "aa28fe92-ef98-5d2c-98e6-04b43e792ef1",
+        "5d442e16-9195-5d0d-8531-0561b206323c",
+        "872df988-e929-5614-bb3b-fe205c5ef7ed"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 45,
+      "body": "\"If support force decreases, it rises or stays,\" Ian said.",
+      "unit_id": "fed0e560-ddf9-5247-b27e-d83222afa572",
+      "previous_version_id": "6da8d989-b2b3-582b-a56a-69731ebedfa3",
+      "parent_version_ids": [
+        "6da8d989-b2b3-582b-a56a-69731ebedfa3"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        172
+      ],
+      "similarity": 0.8889,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 46,
+      "body": "\"If your model is wrong in an interesting direction, it might fall.\"",
+      "unit_id": "cafe1e83-2440-54e6-8ea5-f23e97bd2a50",
+      "previous_version_id": "c1c6edaa-f63c-5859-90ad-9b514632c661",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        173
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 47,
+      "body": "\"Twenty centimeters doesn't save anything if it accelerates normally.\"",
+      "unit_id": "f5aa1c55-f7ae-51e7-bf3b-3bf7592d8e33",
+      "previous_version_id": "a73d8ea0-866c-53ce-8a0a-3c20b1f4ed13",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        174
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 48,
+      "body": "\"No.\" Aris pointed to the crush structure and hydraulic damping. \"That's why the cradle isn't just a plate.\"",
+      "unit_id": "34dfdb4b-0523-50f5-854d-a8b347d3ef34",
+      "previous_version_id": "91ffc068-ba8a-5e52-85af-b4ca6c2fb96e",
+      "parent_version_ids": [
+        "91ffc068-ba8a-5e52-85af-b4ca6c2fb96e",
+        "6c45dc44-bb8d-5a14-824f-d1c4b405b19d"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        175,
+        176
+      ],
+      "similarity": 0.4615,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 49,
+      "body": "The capture assembly had been sized for the stated low-height drop case. It was not protection against every motion an unknown effect might produce. Sarah cleared the bay. Cameras, microphones, lasers, thermal and magnetic channels, load and strain now reached them through the acquisition systems.",
+      "unit_id": "ede2ec88-77ab-5e3f-a9c1-384275404d03",
+      "previous_version_id": "3b70086e-40f2-5dde-8d2a-a700973f3d84",
+      "parent_version_ids": [
+        "3b70086e-40f2-5dde-8d2a-a700973f3d84",
+        "2dd5f9ac-9c2c-5f86-8ae3-981c15a3622a",
+        "d9e53b41-76ca-5330-b720-421e9c71e5d0",
+        "6e4f4736-94e6-53eb-b46e-44b47837c797",
+        "d337e8b9-4e3e-561e-a3d4-128ad5720671",
+        "fee181d3-aa37-58fa-ac06-98b2e658d486",
+        "132013b4-8c6b-5d85-83bc-88977ab8ba0a",
+        "2f4bf27f-2918-5402-bab3-8c5d60e0a73e",
+        "f267b356-cd03-5066-abc2-14421706c052",
+        "e55052d5-26f1-54a7-bb6b-5e7590e2d022",
+        "c3d3a607-d86e-5328-b0ac-1e194de63a5b",
+        "b2715da4-0ac5-58ac-98c1-7955f58f8357",
+        "56f623c8-0e9c-5dc2-9f96-781bc857c245"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "similarity": 0.4,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 50,
+      "body": "From the gallery, Vance asked for abort criteria.",
+      "unit_id": "1a7f21b3-98ec-5c18-9668-bb73f6868fe7",
+      "previous_version_id": "32d01344-3faa-535d-8571-a9b75d166783",
+      "parent_version_ids": [
+        "32d01344-3faa-535d-8571-a9b75d166783"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        191
+      ],
+      "similarity": 0.5714,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 51,
+      "body": "\"Uncommanded vertical displacement above three millimeters,\" Sarah said. \"Load rate has its own threshold. Unexpected tension above five hundred newtons in either chain. Margin outside the permitted profile. The qualified conductor protections remain active.\"",
+      "unit_id": "569ab59d-6ce9-53ca-9e37-bf92dbf00445",
+      "previous_version_id": "49b52153-2f25-54e5-bef4-06f07938d51f",
+      "parent_version_ids": [
+        "49b52153-2f25-54e5-bef4-06f07938d51f",
+        "d9fd4e2e-b8ea-539e-b93a-703595dc3c0c",
+        "e73d388b-09bd-54a9-a324-316b80db6c6a",
+        "1002ac8f-b5e9-58b4-b2fc-8db1e0761fee",
+        "2ccd85bd-557c-5eb7-87ee-5d8fb79dfb0b",
+        "19d88134-d7cc-5659-9f0c-7513cca05bae",
+        "e3ea9a42-2d42-512b-b7d4-93017c8a62a5",
+        "89511e1b-f372-5fd4-a863-d5956320b4af"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "similarity": 0.5625,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 52,
+      "body": "\"Human override?\"",
+      "unit_id": "4d8e03c0-ef43-5f42-9130-f7cd686ec0b7",
+      "previous_version_id": "be19d26c-81e2-5fcc-a410-9817008dbe92",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        205
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 53,
+      "body": "\"Abort only. No continue override.\"",
+      "unit_id": "a7aba774-b6da-5bff-a524-2cea976beac0",
+      "previous_version_id": "88c06b1c-64b0-50f9-b190-142a1c5030cf",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        206
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 54,
+      "body": "She checked the loaded-article conditions, not merely Mark II's earlier status. Ian left both requested and executed states on his screen. A protected, altered execution would not become the requested one because the load trace looked promising.",
+      "unit_id": "17d17da3-7504-5f3f-b38f-67bb6743a367",
+      "previous_version_id": "1f7ce03e-9f6b-52d4-9f1d-f10d1cb75373",
+      "parent_version_ids": [
+        "1f7ce03e-9f6b-52d4-9f1d-f10d1cb75373",
+        "1ad9a54c-1d6c-51f2-bb01-996a1d27edff"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        208,
+        209
+      ],
+      "similarity": 0.2083,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 55,
+      "body": "\"Test Forty-Two. Baseline acquisition.\"",
+      "unit_id": "8023c7ce-d49a-580d-ab08-2aa51bf461d1",
+      "previous_version_id": "c53ab89a-dca5-5947-b14b-92beb6fa54f2",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        214
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 56,
+      "body": "For sixty seconds the cylinder hung. One laser drifted twelve micrometers; the thermal correction and uncorrected trace were retained. Background field varied by less than a microtesla. Distant equipment moved the floor within its characterized range.",
+      "unit_id": "81a2b361-fedd-5884-a17c-89da36797e85",
+      "previous_version_id": "e602757f-215b-582e-a7fa-ef1fffd0ceb2",
+      "parent_version_ids": [
+        "e602757f-215b-582e-a7fa-ef1fffd0ceb2",
+        "d0abac08-7862-5660-8a43-0a800aca11fc",
+        "cd74dca4-885d-5466-9dd5-f00ac73da2ec",
+        "84d20c92-35ec-553c-a5b8-dbf5cc931451",
+        "15058921-80fe-50e0-bbf8-5f485f900750",
+        "b9ceca1c-b0c0-500c-b35a-034ed6e8664d",
+        "8f2fea57-0c3d-5a65-8434-55ea47d84d62",
+        "b2606dbb-7ba6-5c3c-9c0d-487343195611",
+        "59749a0d-6408-5ecd-9653-f3add3e435d7"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "similarity": 0.6579,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 57,
+      "body": "The main bias rose over minutes. The CICC winding was not a microsecond actuator. The support display passed 19.602 and 19.599 kN before reaching:",
+      "unit_id": "a3605343-ad3c-556c-9099-a5bfae3a82cb",
+      "previous_version_id": "6c5ae1a2-dfbc-5e75-b8e8-115d208a8487",
+      "parent_version_ids": [
+        "6c5ae1a2-dfbc-5e75-b8e8-115d208a8487",
+        "29faa6cb-9ba4-5022-b922-9ab898ceee70",
+        "c6ad006e-21c6-5b0a-8792-5b004c12cf76",
+        "6b18e500-dc71-5a0a-a781-0227c4af2cd4"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        229,
+        230,
+        231,
+        232
+      ],
+      "similarity": 0.56,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 58,
+      "body": "19.597 kN",
+      "unit_id": "cd2b0c3a-48bc-5648-b431-a8c06009f62d",
+      "previous_version_id": "5ad5c363-9bcf-5cf7-8111-f87327230761",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        244
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 59,
+      "body": "Nine newtons below the no-bias baseline. The conventional estimate covered it.",
+      "unit_id": "69cf49e1-b122-56ce-8778-fe85349e3071",
+      "previous_version_id": "151b6253-003b-5518-80d2-389599f7b0b2",
+      "parent_version_ids": [
+        "151b6253-003b-5518-80d2-389599f7b0b2"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        245
+      ],
+      "similarity": 0.2667,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 60,
+      "body": "At ten percent of the scheduled auxiliary-control range, the fiber monitor registered a small phase response. Support read 19.594 kN: three newtons lower, against a predicted 2.6.",
+      "unit_id": "1059b305-c87b-560e-9c81-9fec7fc0c387",
+      "previous_version_id": "49d036ae-0a5b-5c90-a538-a050bfecdb3c",
+      "parent_version_ids": [
+        "49d036ae-0a5b-5c90-a538-a050bfecdb3c",
+        "24b83d6e-8d92-54bc-82e0-b31cfa065493",
+        "72a8371f-681c-5974-b1b2-6e31cb79916a",
+        "38fb7359-7329-5f98-80dc-ad8b50d8093d",
+        "d4c9b40f-241d-5a28-9f0b-b4c33082c502",
+        "13b3062d-205b-5eb6-b001-1b4a306b9aac",
+        "ef365ef1-107e-5bb2-b3b3-8daea280a294",
+        "0fee6397-948f-5913-95d4-94ac4d2a4221",
+        "cc2bfbd0-c229-59f0-95cc-d31b4cec247a",
+        "00ee098f-8fa4-5349-9d3d-cde311e06833",
+        "add3b1a2-fb90-5293-98e9-a711303c6155"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259
+      ],
+      "similarity": 0.4691,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 61,
+      "body": "\"No unexplained change,\" Ian said.",
+      "unit_id": "8df83453-6c69-5a4b-8667-fad9575e9027",
+      "previous_version_id": "7d3dd587-a804-5a3f-bd6d-587dfc0f1ac8",
+      "parent_version_ids": [
+        "7d3dd587-a804-5a3f-bd6d-587dfc0f1ac8"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        261
+      ],
+      "similarity": 0.3636,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 62,
+      "body": "Twenty percent gave 19.590 kN. Thirty gave 19.582. The combined magnetic and structural account still covered the change. His model had suggested an effect by now. He opened the solver.",
+      "unit_id": "63c63e7b-a752-5fa9-813b-ce6094a20661",
+      "previous_version_id": "e6079ac0-e7af-5496-8154-ae16a9d5ace3",
+      "parent_version_ids": [
+        "e6079ac0-e7af-5496-8154-ae16a9d5ace3",
+        "5f0ab8cc-b0e1-5cc9-b1ec-fddefde1f086",
+        "a88adf17-a2f3-5f8c-916e-37096b8bb2e0",
+        "0a99d5bd-1e0a-5a48-ad5d-5ba5a0e97ee3",
+        "4ae480cc-21c6-5b2f-a6b5-1ee0056a8e11",
+        "2e13ae51-c85b-5e4d-baa9-96709d9d2102",
+        "9e2d8743-0445-529a-a1bd-60d837749928"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "similarity": 0.5926,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 63,
+      "body": "\"No changes during the test.\"",
+      "unit_id": "3396b952-dfdd-5400-8b69-9c5dc2912cf7",
+      "previous_version_id": "82200383-e0d8-52bb-8424-b0a96c4e6d43",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        277
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 64,
+      "body": "\"I'm not changing it.\"",
+      "unit_id": "211753dc-e37d-5c23-8321-1bc9e75801f5",
+      "previous_version_id": "4701ff8f-d5df-5baa-948b-8f6acafd80c4",
+      "parent_version_ids": [
+        "4701ff8f-d5df-5baa-948b-8f6acafd80c4"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        278
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 65,
+      "body": "\"Keep the new idea separate.\"",
+      "unit_id": "aff62b89-e9e7-56a2-b9bd-da5bde70154d",
+      "previous_version_id": "03cb97cc-1b95-5492-8354-6b9dcd26ed6a",
+      "parent_version_ids": [
+        "03cb97cc-1b95-5492-8354-6b9dcd26ed6a"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        283
+      ],
+      "similarity": 0.25,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 66,
+      "body": "He opened a second file. The first prediction remained where the data could contradict it.",
+      "unit_id": "4414e697-4852-518b-a8d5-6ed008d535c2",
+      "previous_version_id": "bdb048e1-1f19-59aa-8ddd-dbc04436f536",
+      "parent_version_ids": [
+        "bdb048e1-1f19-59aa-8ddd-dbc04436f536",
+        "698bb900-df55-55dd-bceb-336459d93942"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        284,
+        285
+      ],
+      "similarity": 0.2857,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 67,
+      "body": "At forty percent the display settled at 19.548 kN. Thirty-four newtons below the preceding level, before attribution. Sarah checked the modeled change for that step and sat forward.",
+      "unit_id": "4a01fab0-daf1-5837-9a20-83d651e27058",
+      "previous_version_id": "14254fe5-282e-58fe-b94c-aa8e49e950be",
+      "parent_version_ids": [
+        "14254fe5-282e-58fe-b94c-aa8e49e950be",
+        "f02ee554-5585-5346-b878-85fe640e721a",
+        "d5f53dcf-05f9-5929-bbd1-55ca16c1df6e",
+        "f46f18e6-e8db-5d41-9115-01495afa4978",
+        "752544cf-58d5-522b-979a-d5aa74427d91",
+        "29c021c0-7fd1-5d9c-b2c2-8dc031397b5e",
+        "24311b66-ef70-5de3-83d4-77e406710116",
+        "559daccf-627e-5a04-b2df-95213c6c9686",
+        "3b276254-1219-5fe0-879d-1b00281f0070",
+        "fe7cf1e6-4161-57a0-b885-be0b9905228b",
+        "3dfd3331-f987-5cf6-816e-a7d4fe15c81f",
+        "99050c02-d35e-5976-baf0-1f26687837c0",
+        "593a9053-0dc9-51ca-b6a9-d2e89520c3a9",
+        "b8416114-8532-59a2-8b85-30b30fb0d0b8",
+        "16b7dff0-b7fb-5c46-86a7-4a7d8e0f6355"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302
+      ],
+      "similarity": 0.2258,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 68,
+      "body": "\"It exceeds the allowance. Hold.\"",
+      "unit_id": "cf3632b5-f22e-5153-b9af-d52a21f72608",
+      "previous_version_id": "554c199d-2849-5538-9463-366c9e967029",
+      "parent_version_ids": [
+        "554c199d-2849-5538-9463-366c9e967029"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        303
+      ],
+      "similarity": 0.3333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 69,
+      "body": "Position, temperature, field, and conductor channels remained within the permitted states. No one increased amplitude. Drift stayed below one newton over thirty seconds.",
+      "unit_id": "4e266726-e8be-58ce-86cd-9b42bb957354",
+      "previous_version_id": "8bc2b532-ff03-58fc-b658-e146231668d4",
+      "parent_version_ids": [
+        "8bc2b532-ff03-58fc-b658-e146231668d4",
+        "ffb5b22f-1950-5bb1-b76d-5d5e86fddee5",
+        "a749a5b9-f2b3-52cc-ba98-281769b3d546",
+        "bf4af138-3188-5042-bd85-9050f3956f6f",
+        "3f1ce766-5efe-57d7-adee-00008ece441f"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        304,
+        305,
+        306,
+        307,
+        308
+      ],
+      "similarity": 0.5714,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 70,
+      "body": "Sarah ran the programmed artifact check. The phase relation scrambled while the RMS electromagnetic loading stayed nearly matched. The optical signature collapsed. Support rose to 19.584 kN.",
+      "unit_id": "99626257-4c4e-50bc-af05-2a70c4396fce",
+      "previous_version_id": "aef1bb47-62b1-52a9-a465-713bf1ba9ffa",
+      "parent_version_ids": [
+        "aef1bb47-62b1-52a9-a465-713bf1ba9ffa",
+        "b5eb993c-d654-512c-a102-d550415152e3",
+        "0d06ad5c-ac89-5db3-bdc4-f1438a93b495",
+        "5d134eb8-8d2a-5413-8046-bdf686221d6b",
+        "759e73aa-f8ce-58eb-8fd2-3a98d803964a",
+        "8d755660-6a53-5d21-bb07-d9f86ca56d0f"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        309,
+        310,
+        311,
+        312,
+        313,
+        314
+      ],
+      "similarity": 0.6333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 71,
+      "body": "\"Again,\" Ian said.",
+      "unit_id": "fcd89356-1280-579b-8121-55966dc118c6",
+      "previous_version_id": "d1a6e184-ce4c-55ed-88c7-84668e9cc655",
+      "parent_version_ids": [
+        "d1a6e184-ce4c-55ed-88c7-84668e9cc655"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        316
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 72,
+      "body": "She followed the stored sequence. Restored phase geometry: 19.549. Scrambled: 19.583. The small differences in electromagnetic loading remained in the comparison; scrambling was not an exact copy of every other condition.",
+      "unit_id": "38a88ca0-77af-55d3-9dd4-838809968cde",
+      "previous_version_id": "9604177a-0447-5a47-9ff4-88a9194d9e6e",
+      "parent_version_ids": [
+        "9604177a-0447-5a47-9ff4-88a9194d9e6e",
+        "99fc6e70-5adf-5376-b106-7eb6261d3e09",
+        "a667f7b4-cda8-5917-b038-1a1d812f8a7f",
+        "c8bafbcb-5efc-510b-9214-0cbac2491c8b",
+        "d54d5fb3-21e4-5716-8dca-20bb41d48429",
+        "9f64aaf5-6b24-5128-819b-c907cab07d62",
+        "36688e82-0de8-570e-99b9-dd75357a186a",
+        "6ce11532-97a2-5c82-bb3e-a8d399b4f7b3"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324
+      ],
+      "similarity": 0.4483,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 73,
+      "body": "\"That's new,\" Aris said.",
+      "unit_id": "e3397700-5bc5-547c-884c-6dd9c1097236",
+      "previous_version_id": "f92d2f94-2f71-57d1-ac2d-fad348721106",
+      "parent_version_ids": [
+        "f92d2f94-2f71-57d1-ac2d-fad348721106",
+        "a4ac97d4-3a3d-5617-9372-38998fe21b52"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        326,
+        327
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 74,
+      "body": "They stopped under the unexplained-force rule.",
+      "unit_id": "c2f0ff98-8aff-5707-8974-bff1006e88f0",
+      "previous_version_id": "166fcd2c-3ccc-56e4-a467-1a8d5595e27c",
+      "parent_version_ids": [
+        "166fcd2c-3ccc-56e4-a467-1a8d5595e27c"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        328
+      ],
+      "similarity": 0.5455,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 75,
+      "body": "\"For a few tens of newtons?\" Vance asked.",
+      "unit_id": "83a94347-0389-5008-b402-4573889c9a62",
+      "previous_version_id": "b5704c44-d11b-5271-aa1f-12ede8951409",
+      "parent_version_ids": [
+        "b5704c44-d11b-5271-aa1f-12ede8951409"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        333
+      ],
+      "similarity": 0.1818,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 76,
+      "body": "\"Yes.\"",
+      "unit_id": "ade77381-d179-52e0-a625-c0d08545ac9b",
+      "previous_version_id": "012f6900-aea9-54cc-98c1-9697ca1e4571",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        334
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 77,
+      "body": "\"Good.\"",
+      "unit_id": "de1fbe8d-f999-5684-a72c-ba45af35aadb",
+      "previous_version_id": "4639fcd7-ebe1-5dac-8fd4-53a200addc2c",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        336
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 78,
+      "body": "He left. Ian kept watching a cylinder that looked exactly as it had before. The change was less than two-tenths of a percent of its ordinary load. He had wanted to remove almost all of it. They were stopping because they could not explain this little.",
+      "unit_id": "37e117ba-1207-513e-ae90-f17cea75ed29",
+      "previous_version_id": "89105549-2148-568c-a8e6-e23f1ecd6f8d",
+      "parent_version_ids": [
+        "89105549-2148-568c-a8e6-e23f1ecd6f8d",
+        "6a469ee3-2e12-55b8-8660-65d856262ed2",
+        "aaa8dab6-fe33-5dde-8072-ceaf1cea8d0f",
+        "5ccc022e-5242-50af-b620-84d079d77bbe"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        337,
+        338,
+        339,
+        340
+      ],
+      "similarity": 0.3429,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 79,
+      "body": "For six hours they tried. Remapping found no sufficient gradient. The load shift persisted after the electrical transients decayed. Suspension expansion had the wrong sign and too little magnitude. Mechanical strain channels followed the unloading, while vibration and pressure changes did not account for it. Grounding changes, measured yoke magnetization, and rerouted sensor cables failed to remove the phase-correlated difference.",
+      "unit_id": "34ebccd7-1a3b-5205-ad6e-d23d49ba46c4",
+      "previous_version_id": "3f820e2f-c3a7-5363-a537-94b906e93419",
+      "parent_version_ids": [
+        "3f820e2f-c3a7-5363-a537-94b906e93419",
+        "e8723367-52cb-5065-89fc-c72d9a8e14aa",
+        "f4c3b937-5f88-5ffd-8ae4-aeca14bec65a",
+        "b794b5e1-fa7d-5c42-ab6a-ea512f05725d",
+        "a6e5752f-7888-5d16-812e-12557ca6a9a1",
+        "84cc8c68-3a62-538a-9bf7-be487bb01c8f",
+        "ce266fb2-76f1-5563-a94c-3519fd820443",
+        "4d9d94d6-b064-5618-be1d-808e66b0910a",
+        "8d6eb36d-6a88-5723-8c70-7340e0686da2",
+        "7150ccaf-b784-5ae3-80b3-c93914be19f7",
+        "17837f1c-14a5-571f-88bf-836cfb2faa5f",
+        "2474f6d3-a68d-5253-953a-4af2f4603c30",
+        "97b6f841-75e6-539e-bf25-d27f26646f22",
+        "11e24c53-29d8-5fae-b81d-08725061d221",
+        "36ab8e3a-61bb-58d0-a140-e9fd13090244",
+        "788bcc88-ca3d-54b2-b307-1b0d98ba73f5",
+        "e2fe2123-e929-5c87-ad32-2463d6685cfa",
+        "7f561a7a-e08f-5f90-9c17-042a8b3c40fa",
+        "bf2c59ce-216b-5126-b2f0-361b60f829e3",
+        "4db8e37e-cdec-5ea6-8b8d-e65f5580a58e"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 80,
+      "body": "Aris added a steel calibration structure outside the intended control volume, sharing parts of the frame. Its load channel did not follow the phase geometry. It checked some common apparatus responses, not an identical tungsten body in the same field.",
+      "unit_id": "0f05889b-b7e8-535b-b6ac-925cc371ce7a",
+      "previous_version_id": "1b50db49-43dd-5023-9e77-23fd34c83c35",
+      "parent_version_ids": [
+        "1b50db49-43dd-5023-9e77-23fd34c83c35",
+        "72cddfdf-8925-50c5-acd7-09780ae6fff9",
+        "0caff9d3-52a8-5884-bfd1-7f34f64e67f4",
+        "42092bf0-0fc0-569e-80c3-4d6c040d8a75"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        365,
+        366,
+        367,
+        368
+      ],
+      "similarity": 0.6757,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 81,
+      "body": "Sarah wrote:",
+      "unit_id": "f1b2b1b9-8f16-514d-ad8e-a7371b3733ee",
+      "previous_version_id": "f59f977d-1086-5325-9df5-f8e4560f0d9c",
+      "parent_version_ids": [
+        "f59f977d-1086-5325-9df5-f8e4560f0d9c"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        369
+      ],
+      "similarity": 0.8,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 82,
+      "body": "PHASE-STATE-CORRELATED SUPPORT-FORCE REDUCTION: REPRODUCIBLE AT LOW AMPLITUDE",
+      "unit_id": "9d056775-c768-5263-8e6b-9163d18b5b3a",
+      "previous_version_id": "d2f50df5-f924-530e-ab07-7a2fe0128514",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        370
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 83,
+      "body": "PHYSICAL INTERPRETATION OPEN",
+      "unit_id": "ac7df948-f394-5be3-b055-25039afc0ad6",
+      "previous_version_id": "3dba22e7-033a-5d48-9667-e447aab70ca5",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        372
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 84,
+      "body": "Ian copied both headings. The second did not make the first less useful. It made the next page harder to fill.",
+      "unit_id": "e09f8292-58d6-5835-8c32-3b9ccfeb3aa3",
+      "previous_version_id": "461dfa91-6402-59b5-b885-7b552b349cee",
+      "parent_version_ids": [
+        "461dfa91-6402-59b5-b885-7b552b349cee",
+        "47b59d69-d592-5533-8f0f-bb4672aa1517",
+        "679e94a3-2a9e-59bc-ac27-939f017154e3"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        373,
+        374,
+        375
+      ],
+      "similarity": 0.2424,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 85,
+      "body": "On Tuesday they resumed at thirty percent, below the candidate onset. Two more upper-frame strain channels and a redundant load cell had been installed overnight. The new cell was in series with the primary, not a fourth support path to add to the total.",
+      "unit_id": "51afddf3-7b05-53fd-baa7-d5b8bae2a393",
+      "previous_version_id": "42e4cb51-3f22-5114-857b-a79d5063b578",
+      "parent_version_ids": [
+        "42e4cb51-3f22-5114-857b-a79d5063b578",
+        "ca1a453c-887d-57aa-9185-520825568650",
+        "0a7a6f95-a4a2-5d30-8e3d-69b1248ee492"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        379,
+        380,
+        381
+      ],
+      "similarity": 0.5333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 86,
+      "body": "\"It changes the mechanical transfer function,\" Ian said.",
+      "unit_id": "e906dcfc-1f32-5db0-b100-3aa63601d2fe",
+      "previous_version_id": "d3e9408c-67fc-57a8-8f44-de0d0111620e",
+      "parent_version_ids": [
+        "d3e9408c-67fc-57a8-8f44-de0d0111620e"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        382
+      ],
+      "similarity": 0.8571,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 87,
+      "body": "\"Characterized again.\"",
+      "unit_id": "838b96c0-01e4-5321-89d6-9fbb6e14c24d",
+      "previous_version_id": "a3ee71b5-0ad3-56cc-81f7-3f966325228c",
+      "parent_version_ids": [
+        "a3ee71b5-0ad3-56cc-81f7-3f966325228c"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        383
+      ],
+      "similarity": 0.0,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 88,
+      "body": "\"Adds resonance.\"",
+      "unit_id": "77ef80d5-9caf-5e0b-b0db-d68c78773a94",
+      "previous_version_id": "36d408fa-f062-5dc0-bebc-777d63554473",
+      "parent_version_ids": [
+        "36d408fa-f062-5dc0-bebc-777d63554473"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        384
+      ],
+      "similarity": 0.8,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 89,
+      "body": "\"Outside the slow ramp band. Transients still need checking.\"",
+      "unit_id": "f6f0a3d7-ff92-5213-9fb4-8806cccb2990",
+      "previous_version_id": "9aec5f7b-7bb1-5b5f-aaa8-339f197aa6a5",
+      "parent_version_ids": [
+        "9aec5f7b-7bb1-5b5f-aaa8-339f197aa6a5"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        385
+      ],
+      "similarity": 0.5714,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 90,
+      "body": "He put the revised mechanical response beside the old one. Two readings of a shared load path could expose a sensor problem; they did not create two independent experiments.",
+      "unit_id": "ecc5fdf2-2891-5e39-bc87-971a9a35ebd8",
+      "previous_version_id": "99c94ee0-1848-50da-a5af-4ab4d7b0cc0f",
+      "parent_version_ids": [
+        "99c94ee0-1848-50da-a5af-4ab4d7b0cc0f",
+        "705b694d-eef2-504a-8879-c72ac5a254bc",
+        "c60a4d35-091b-578e-81c8-71547199bcb5"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        389,
+        390,
+        391
+      ],
+      "similarity": 0.2553,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 91,
+      "body": "The cells agreed within their calibration limits. Forty percent reproduced the change. At fifty, total support reached 19.42 kN, roughly 180 newtons below the bias plateau. At sixty:",
+      "unit_id": "dbde1fb7-94ac-5480-b629-7ce1ed4e42b3",
+      "previous_version_id": "2df39167-0dae-50c3-a5cc-14be2809e61a",
+      "parent_version_ids": [
+        "2df39167-0dae-50c3-a5cc-14be2809e61a",
+        "6c4d9ca6-95a2-5c64-b8a0-3b5cae70ac41",
+        "411946a1-4988-5e9a-9873-552b62971a69",
+        "a6606aed-f32d-5f7b-af7e-c52f4f0e214b",
+        "1b781bf7-768d-5f17-98f0-58a7a56205a5",
+        "280b57ba-fe8c-5973-8680-e9d731db69aa"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        392,
+        393,
+        394,
+        395,
+        396,
+        397
+      ],
+      "similarity": 0.5455,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 92,
+      "body": "18.96 kN",
+      "unit_id": "dba8c298-acfa-5199-96e8-280dd5682cab",
+      "previous_version_id": "37c2a7ea-2d82-5f17-bf2c-87d178bb7026",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        398
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 93,
+      "body": "\"You're curving,\" Aris said.",
+      "unit_id": "1a58985a-e0e1-5504-944b-83c9d2bb1c34",
+      "previous_version_id": "da031e13-fd1e-5d97-b35b-76ee2e21ca5a",
+      "parent_version_ids": [
+        "da031e13-fd1e-5d97-b35b-76ee2e21ca5a",
+        "3bece1bd-2d8c-589b-b220-66e7ef2b94ba"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        401,
+        402
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 94,
+      "body": "\"Different observable,\" Ian said as Sarah looked toward the optical record.",
+      "unit_id": "07260792-4ce1-553e-83da-a0dd48ecb015",
+      "previous_version_id": "7e2d1bc3-15bc-5c5b-b4b2-feee0d3819a8",
+      "parent_version_ids": [
+        "7e2d1bc3-15bc-5c5b-b4b2-feee0d3819a8",
+        "87181738-40b4-5574-8ac9-c251a9673ef0",
+        "45c0b786-1a87-59ef-8e1b-38251210c333"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        404,
+        405,
+        406
+      ],
+      "similarity": 0.4167,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 95,
+      "body": "\"Same habit.\"",
+      "unit_id": "1f74c667-5bba-5e4a-b4d5-ed2336072183",
+      "previous_version_id": "c6d2d8a7-a361-530d-b403-99c19cbe58a5",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        407
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 96,
+      "body": "He opened the frozen envelope. His MSV extension allowed a nonlinear branch, but its macroscopic-mass parameters were uncalibrated. A bend in this plot could not validate an unfixed curve. He did not fit it during the run.",
+      "unit_id": "1ce3bf04-fc51-550f-8e65-6aed1a3ec574",
+      "previous_version_id": "7c34a569-c790-5636-bf24-24fdb481c1d8",
+      "parent_version_ids": [
+        "7c34a569-c790-5636-bf24-24fdb481c1d8",
+        "1d9df62f-b2a5-5ab0-bb1f-477b5f2bbb64",
+        "52aa61f9-6ac4-5857-8706-73b208b6392b"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        410,
+        411,
+        412
+      ],
+      "similarity": 0.4561,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 97,
+      "body": "At seventy percent the display reached 17.81 kN. Cylinder position held. Chain tension changed with the relaxing suspension geometry; the sum continued to include it.",
+      "unit_id": "280a5fbe-3ef2-5252-838e-f07e657b27ef",
+      "previous_version_id": "d617758e-42db-52d8-9e21-592328c1fae0",
+      "parent_version_ids": [
+        "d617758e-42db-52d8-9e21-592328c1fae0",
+        "020e76d0-b0bf-5185-95e4-be805b00aaee",
+        "8b43803a-5fef-5477-88c4-433880aa1b16"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        423,
+        424,
+        425
+      ],
+      "similarity": 0.4878,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 98,
+      "body": "\"The building is unloading,\" Ian said.",
+      "unit_id": "426260e2-bd5c-5144-bf05-7fa8befd96b7",
+      "previous_version_id": "67e871e4-8003-54ae-ba33-97d440e6bfa7",
+      "parent_version_ids": [
+        "67e871e4-8003-54ae-ba33-97d440e6bfa7",
+        "477a73a0-febb-5091-8f7f-20e4d83b59b2"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        429,
+        430
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 99,
+      "body": "Aris followed the strain channels. \"Yes.\"",
+      "unit_id": "03fb9c6d-4680-5c19-8b5c-7bcee0825e15",
+      "previous_version_id": "86c8c063-e663-52b9-9fe6-ea691bbb3ded",
+      "parent_version_ids": [
+        "86c8c063-e663-52b9-9fe6-ea691bbb3ded",
+        "2231a687-09b4-5678-bb1b-048506efc620"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        431,
+        432
+      ],
+      "similarity": 0.7143,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 100,
+      "body": "The agreement put the change beyond one transducer. It did not identify what carried the missing reaction. Ian stopped watching the number alone and brought the frame trace beside it.",
+      "unit_id": "163f28a3-075d-5942-8e77-ba78f2979b0e",
+      "previous_version_id": "4333aebb-fdc8-59ae-a2dc-040dbeb27b7b",
+      "parent_version_ids": [
+        "4333aebb-fdc8-59ae-a2dc-040dbeb27b7b",
+        "68a53cb4-4bf6-596f-b3e6-7b6f62fe0d2f",
+        "4619b376-3a73-5ad7-8099-6105acdc88a7",
+        "277e1431-3a2c-5ebf-bc0b-5a5676848d50",
+        "b7e49068-2f27-5c0d-9bfe-7a7f126c701c",
+        "e80c55da-613f-5aec-ac9c-f6b2621cb87b",
+        "070ab439-3f4e-5001-b6e9-9592edf1a8ef",
+        "cfd7d310-2b4f-5fb4-9159-77ba1ad96a29"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440
+      ],
+      "similarity": 0.2667,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 101,
+      "body": "They stopped again, leaving bias stable while phase control returned to zero. Support climbed through 18.1, 18.9, 19.4, and approximately 19.59 kN. Position recovered without a permanent shift; the modest hysteresis remained with the record.",
+      "unit_id": "8e1937a2-eafd-554e-bcd5-e4247c4388a7",
+      "previous_version_id": "4c025309-d819-53ba-a099-58cb16b093c7",
+      "parent_version_ids": [
+        "4c025309-d819-53ba-a099-58cb16b093c7",
+        "d4ff3cfb-f7da-58a2-ba88-f6d5a6744c77",
+        "c853cd30-55c9-5fdc-af4b-fd095466c265",
+        "14fad476-6545-5b42-a24f-14c1c58d401d",
+        "7af0002d-4e50-51c3-a496-fbfb72391e5e",
+        "3e92ff8b-17e2-576f-9331-e28d44ac2738"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        442,
+        443,
+        444,
+        445,
+        446,
+        447
+      ],
+      "similarity": 0.5758,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 102,
+      "body": "After ten minutes Sarah applied -P. Ian expected the load change to reverse as the optical sign had. Instead the support reduction returned, smaller and different.",
+      "unit_id": "1bcdd294-eb06-563b-8e42-3600ec59f15e",
+      "previous_version_id": "af0a4cb5-38db-52d7-a859-a8844f18882c",
+      "parent_version_ids": [
+        "af0a4cb5-38db-52d7-a859-a8844f18882c",
+        "8223af32-451e-5d16-8af0-6287d051fd10",
+        "51ffdd5e-b403-5340-8754-3f27c407e28d",
+        "a5a85461-f6be-528e-aaa4-9e37bb1870e2",
+        "7cfb5205-7cb9-5a0e-9278-b66426d0ac58",
+        "08d08e45-8bea-5fa7-9a6f-f7a60ab4b21d",
+        "4c02074b-12ba-5fd6-9620-ea3943afcd68",
+        "e0fa0306-627b-516c-868a-e2c904a75fd3"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458
+      ],
+      "similarity": 0.5714,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 103,
+      "body": "\"Problem,\" Aris said.",
+      "unit_id": "7b71be41-32b7-5f95-b83a-3abdc2234679",
+      "previous_version_id": "b6b45d5c-7923-5685-99ee-d00cea9aff70",
+      "parent_version_ids": [
+        "b6b45d5c-7923-5685-99ee-d00cea9aff70",
+        "10b26854-71aa-5f4e-8ac5-a904daeaec9d"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        459,
+        460
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 104,
+      "body": "\"A tensor response rather than a signed scalar might—\"",
+      "unit_id": "a20be030-5866-5db8-80ea-813c31d8b4e3",
+      "previous_version_id": "cc609063-fc6d-5d9d-b756-3b723a41257f",
+      "parent_version_ids": [
+        "cc609063-fc6d-5d9d-b756-3b723a41257f"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        462
+      ],
+      "similarity": 0.1739,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 105,
+      "body": "\"Prediction?\" Sarah asked.",
+      "unit_id": "857fb4a9-2b7f-523b-9b85-486f24a4c1da",
+      "previous_version_id": "eb3b6997-2096-5c31-b1bf-a8647013648e",
+      "parent_version_ids": [
+        "eb3b6997-2096-5c31-b1bf-a8647013648e",
+        "12527471-402d-5ff7-9b71-9af4df20a70f"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        465,
+        466
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 106,
+      "body": "\"After seeing the data?\"",
+      "unit_id": "4ccd2f80-7698-524f-b6ca-767caa4ebd25",
+      "previous_version_id": "adc77f79-d079-575f-b142-2f234483cd4f",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        467
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 107,
+      "body": "\"No.\"",
+      "unit_id": "89e7a470-f466-5b1b-a61f-a73451281c27",
+      "previous_version_id": "f3c7680a-a08d-5461-bf1f-3078d59c168d",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        468
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 108,
+      "body": "He closed the new expression without attaching it to the prediction record.",
+      "unit_id": "fd1fbd68-6fcc-5cb4-8c9d-68e739a1f82f",
+      "previous_version_id": "a98f9c19-4a80-5f77-b105-92d4edefb715",
+      "parent_version_ids": [
+        "a98f9c19-4a80-5f77-b105-92d4edefb715"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        469
+      ],
+      "similarity": 0.0,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 109,
+      "body": "\"Then it is not evidence for that explanation yet.\"",
+      "unit_id": "df68514b-f06d-5ea5-a27b-5c9be89398d2",
+      "previous_version_id": "42ec63e0-be89-5c9d-816d-358a68d8fbaa",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        470
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 110,
+      "body": "The result remained.",
+      "unit_id": "ea8a9e98-e4fb-5056-8a16-b1c301144744",
+      "previous_version_id": "0645b17a-a539-57e5-a468-70d5fdef35a2",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        472
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 111,
+      "body": "The theory did not get credit retroactively.",
+      "unit_id": "cbc88c4f-d68a-540a-8e44-45469aa7de18",
+      "previous_version_id": "d696f249-fd15-556a-9bfb-8bb7e4ab8313",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        473
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 112,
+      "body": "Mass comparisons occupied parts of three days before Friday's final sequence. Calibrated tungsten bodies of five hundred, one thousand, and fifteen hundred kilograms entered the same nominal control geometry. Each comparison retained its field-volume, structural, and calibration uncertainties.",
+      "unit_id": "53632202-14b0-5675-9f40-092c952e554e",
+      "previous_version_id": "37791322-c72b-5c69-a0c9-8a869599d4bb",
+      "parent_version_ids": [
+        "37791322-c72b-5c69-a0c9-8a869599d4bb",
+        "c5fc9b48-b879-5fa3-84c9-962c93615901",
+        "df574a25-027c-5acd-9079-2e52e7c054ad",
+        "f417c2b6-9de7-505f-ae23-3fae05ee694c",
+        "cd349dbf-3c85-5160-be89-7c1f0dbab577",
+        "91f3b04a-b4ed-52e7-ad45-dc04a4567001"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        474,
+        475,
+        476,
+        477,
+        478,
+        479
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 113,
+      "body": "At fixed control settings, the reduction scaled approximately with mass.",
+      "unit_id": "d59cef0e-13e3-5ac0-8975-055aa9ec28b4",
+      "previous_version_id": "5dad42cc-dfe0-52a5-a35d-d867fcb0dcbd",
+      "parent_version_ids": [
+        "5dad42cc-dfe0-52a5-a35d-d867fcb0dcbd"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        480
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 114,
+      "body": "\"Effective coupling factor,\" Sarah said.",
+      "unit_id": "6e5d6e17-dbe7-588c-b3c3-a788639e8351",
+      "previous_version_id": "fde628be-b6c9-59b4-b9c5-2ca962bba781",
+      "parent_version_ids": [
+        "fde628be-b6c9-59b4-b9c5-2ca962bba781"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        490
+      ],
+      "similarity": 0.75,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 115,
+      "body": "\"A slope, not a cause,\" Ian said. \"More tungsten also means more volume. A magnetic body force can scale with it. A gain error can scale with load.\"",
+      "unit_id": "07ff8662-5ac7-5ec2-8181-23aa07365b9f",
+      "previous_version_id": "2b1451a2-7f94-5790-908a-2428f8db2560",
+      "parent_version_ids": [
+        "2b1451a2-7f94-5790-908a-2428f8db2560"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        491
+      ],
+      "similarity": 0.0,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 116,
+      "body": "The measured artifact bounds still had to do their work. He kept them on the mass plot rather than letting the slope replace them.",
+      "unit_id": "ebc55b06-3b5f-5ed8-85c4-2d40ade4be00",
+      "previous_version_id": "ca449724-000e-5c15-b775-1d2d48009f26",
+      "parent_version_ids": [
+        "ca449724-000e-5c15-b775-1d2d48009f26"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        492
+      ],
+      "similarity": 0.0,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 117,
+      "body": "For stationary holds he defined an operational ratio through:",
+      "unit_id": "31659d20-1104-59b2-94f9-05a0d4ca0884",
+      "previous_version_id": "e7fb31cd-548c-5d98-9aea-2495500a8bef",
+      "parent_version_ids": [
+        "e7fb31cd-548c-5d98-9aea-2495500a8bef",
+        "0a9e5501-0feb-501b-89fb-bba9d0533bd0"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        493,
+        494
+      ],
+      "similarity": 0.0,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 118,
+      "body": "$$\nF_{\\mathrm{support}} = \\gamma_{\\mathrm{eff}}mg\n$$",
+      "unit_id": "50216f16-146f-50bb-b3b6-11e0742e219d",
+      "previous_version_id": "77db4c78-44f3-5907-b134-0ba2ca2ef687",
+      "parent_version_ids": [
+        "77db4c78-44f3-5907-b134-0ba2ca2ef687"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        495
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 119,
+      "body": "Here support meant the combined mechanical reaction, not direct gravitational force. Ordinary contributions remained separately estimated before any change was attributed to geometry. Under ordinary conditions:",
+      "unit_id": "77e55ae2-3fba-58b8-b408-4df6fd50bbd8",
+      "previous_version_id": "a6925c10-6abb-5754-8e8c-c6257a574daa",
+      "parent_version_ids": [
+        "a6925c10-6abb-5754-8e8c-c6257a574daa"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        496
+      ],
+      "similarity": 0.2069,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 120,
+      "body": "$$\n\\gamma_{\\mathrm{eff}} \\approx 1\n$$",
+      "unit_id": "01c3fe3e-2204-58fa-84f3-294ad6e5a010",
+      "previous_version_id": "42205e09-07fb-5206-9707-dfee19143afc",
+      "parent_version_ids": [
+        "42205e09-07fb-5206-9707-dfee19143afc"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        497
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 121,
+      "body": "For the resolved, partially unloaded states:",
+      "unit_id": "52087329-154f-5770-8f5c-d428f0a94346",
+      "previous_version_id": "f21dfd6f-d903-5e85-99b4-f204eef05091",
+      "parent_version_ids": [
+        "f21dfd6f-d903-5e85-99b4-f204eef05091"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        498
+      ],
+      "similarity": 0.2,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 122,
+      "body": "$$\n0 < \\gamma_{\\mathrm{eff}} < 1\n$$",
+      "unit_id": "f2116cdb-4da8-51df-8193-4ad21a114a68",
+      "previous_version_id": "4f68fb61-ccdb-5e03-b006-7adb19e0549f",
+      "parent_version_ids": [
+        "4f68fb61-ccdb-5e03-b006-7adb19e0549f"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        499
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 123,
+      "body": "\"What did we measure?\" Sarah asked.",
+      "unit_id": "eb2d6958-34db-5ba6-b6eb-63ef1c871e50",
+      "previous_version_id": "cf3b8052-f952-592a-96a8-88fad9c4441e",
+      "parent_version_ids": [
+        "cf3b8052-f952-592a-96a8-88fad9c4441e"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        503
+      ],
+      "similarity": 0.8,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 124,
+      "body": "\"Support force required to hold the mass at fixed position.\"",
+      "unit_id": "5391595b-b519-520b-b5a0-24d62968c649",
+      "previous_version_id": "a6ff16e4-bb24-5869-95fb-88960f70cee8",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        504
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 125,
+      "body": "He added:",
+      "unit_id": "8f9273f7-9c0c-5530-90a3-9e9593f81c9c",
+      "previous_version_id": "efbd8421-67ca-5888-ad79-6d8f8b09d3fa",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        506
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 126,
+      "body": "gamma_eff is an operational parameter inferred from support load, not yet a fundamental gravitational constant.",
+      "unit_id": "43bbe47d-daf7-5852-bba8-0651e4302b8f",
+      "previous_version_id": "df78d2ac-7acc-5259-afea-e4c1d44d9fa1",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        507
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 127,
+      "body": "\"Do you people put warnings on equations now?\" Aris asked.",
+      "unit_id": "f4adb3ee-01dd-5242-8596-305481543800",
+      "previous_version_id": "abc89f91-50db-5bd0-858b-33f53342a3db",
+      "parent_version_ids": [
+        "abc89f91-50db-5bd0-858b-33f53342a3db"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        509
+      ],
+      "similarity": 0.8889,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 128,
+      "body": "\"Yes,\" Sarah said.",
+      "unit_id": "602d0178-8512-5637-b821-5fa695da74ec",
+      "previous_version_id": "65fd4eac-abdb-55ce-a0e5-8b99c5bbd9d9",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        510
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 129,
+      "body": "\"We should have started earlier.\"",
+      "unit_id": "b922c85d-9df8-55a3-b37d-1999ed221109",
+      "previous_version_id": "1dbb291d-aa6c-5e0e-9bc7-84984cdad994",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        511
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 130,
+      "body": "They kept the campaign name Test Forty-Two. The hardware additions and revised protocols retained their own records; the number did not make a later criterion the one used on Monday.",
+      "unit_id": "d74b3dbf-ebcf-5cd2-bd0e-4bebb2778d02",
+      "previous_version_id": "343564b4-653f-5e90-ba1e-2df218b8e7be",
+      "parent_version_ids": [
+        "343564b4-653f-5e90-ba1e-2df218b8e7be",
+        "e48c9805-2f83-56c9-b662-0acc43afeee0",
+        "da7ffc04-f45e-5938-888b-e986148bca80",
+        "d863582f-fc0f-5857-8dca-c6d9d60aa470"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        512,
+        513,
+        514,
+        515
+      ],
+      "similarity": 0.3478,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 131,
+      "body": "\"Forty-Two is funnier,\" Aris said.",
+      "unit_id": "0357df05-4aef-558a-ab56-eec32c0d6445",
+      "previous_version_id": "53c347dd-3ebb-5df3-a9f8-1153e3432a27",
+      "parent_version_ids": [
+        "53c347dd-3ebb-5df3-a9f8-1153e3432a27",
+        "e435dd90-38f3-5e1f-90c7-014bf7f33394"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        516,
+        517
+      ],
+      "similarity": 0.8333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 132,
+      "body": "\"Why?\"",
+      "unit_id": "664930df-2f9d-5666-a753-ca057676e8cc",
+      "previous_version_id": "6169dc79-0cca-562e-8833-54fcbc769569",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        518
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 133,
+      "body": "\"Never mind.\"",
+      "unit_id": "39250591-cad8-5cc7-a90a-1f788f75f180",
+      "previous_version_id": "8e2c8ea2-c7ca-58c4-ac01-80a2fe2de427",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        520
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 134,
+      "body": "Friday's signed ramp used ten-percentage-point steps through sixty, five through ninety, then two-and-a-half to the approved maximum. Each level held for review. Percentages referred to the defined auxiliary-control range, not to an increase in main-bias field or a fraction of remaining conductor margin. No operator could raise the maximum manually.",
+      "unit_id": "ad1206d3-28be-5ab8-8316-fa76b77342c3",
+      "previous_version_id": "9b82628d-ecd8-5fc0-92b6-60962e263d90",
+      "parent_version_ids": [
+        "9b82628d-ecd8-5fc0-92b6-60962e263d90",
+        "cf361d1f-64b5-53d0-8cfb-50ee6c4a5988",
+        "5a595d47-39c8-5b56-adba-f46ebad8ac78",
+        "82d7b378-ec0b-5cd6-826a-6181f020c559",
+        "433d5942-f19e-53a1-9505-36221a9ec537",
+        "1149c57b-b628-5f99-bf3e-c1e2d80e17e9",
+        "4a551c53-8a06-5eb4-a95f-9fc48159da36"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527
+      ],
+      "similarity": 0.3333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 135,
+      "body": "All personnel left the bay. The cylinder hung above the twenty-centimeter gap. The combined baseline was again 19.606 kN. Vance joined the gallery without a tablet.",
+      "unit_id": "4076bc61-39fe-5fef-a051-681824953a7b",
+      "previous_version_id": "547c966d-30da-5736-9974-adf20f64252d",
+      "parent_version_ids": [
+        "547c966d-30da-5736-9974-adf20f64252d",
+        "f94555f4-f820-5d40-87c5-f0b9a5e30aaa",
+        "94b27b8f-75f6-5cd7-a0d5-68a0eec81be2",
+        "90fa60b4-7abc-5170-9b10-dd6db8c5b91d",
+        "6760e185-b18b-5adf-b674-2f7babd2d679",
+        "65c966c4-a8e8-5109-94fc-3b50a5ad25ed",
+        "7c50878d-bf82-56f5-89c5-2b011e1a2e5d"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        529,
+        530,
+        531,
+        532,
+        533,
+        534,
+        535
+      ],
+      "similarity": 0.4898,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 136,
+      "body": "\"Test Forty-Two final sequence.\"",
+      "unit_id": "c529806a-f81d-585c-b9b3-c02b889a7db1",
+      "previous_version_id": "09d48086-168d-53d8-84b7-4b10a7e251de",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        539
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 137,
+      "body": "Bias established. Conductor and metrology qualified for the run. Baseline stable.",
+      "unit_id": "46935b8f-5655-5bd6-93a8-fdbf60e8f17f",
+      "previous_version_id": "71803863-c3ea-50b2-8551-fec60145df31",
+      "parent_version_ids": [
+        "71803863-c3ea-50b2-8551-fec60145df31",
+        "dc2d155f-6753-574f-a709-05d11421e322",
+        "9bcfd9c1-27aa-5b7b-bc70-f193dd27c8a0",
+        "e8f98acf-b794-5e14-ae20-231730319662"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        540,
+        541,
+        542,
+        543
+      ],
+      "similarity": 0.6316,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 138,
+      "body": "Ten. Twenty. Thirty. At forty, the familiar deviation. Sarah released each next state only after checking the recorded execution and artifact channels.",
+      "unit_id": "030b0234-41d8-5029-b833-2e66f1180177",
+      "previous_version_id": "1766c847-378a-5a6b-af40-7fa8dba59bf3",
+      "parent_version_ids": [
+        "1766c847-378a-5a6b-af40-7fa8dba59bf3",
+        "ae5a2906-0032-590d-a4c6-1e0ee7ef01fb",
+        "e6273d99-79cb-5ba5-bee2-3ff1e0496d31",
+        "e3a23eb8-a7a7-57e1-8692-b2d81247e5cc",
+        "9b742638-c921-5e09-bc8b-6d96af13d432",
+        "182f5f69-658b-5b2a-874f-ed8e0138f41e"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        545,
+        546,
+        547,
+        548,
+        549,
+        550
+      ],
+      "similarity": 0.4444,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 139,
+      "body": "Fifty percent: 19.40 kN.",
+      "unit_id": "4b493089-1ceb-5703-a2ca-1c2bf466011f",
+      "previous_version_id": "e60e6ec3-ee18-51a0-bd2d-e4cdeeb9ff17",
+      "parent_version_ids": [
+        "e60e6ec3-ee18-51a0-bd2d-e4cdeeb9ff17"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        553
+      ],
+      "similarity": 0.75,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 140,
+      "body": "Sixty: 18.95 kN.",
+      "unit_id": "c6a8df5b-5032-5052-b825-f0b6fec50ff1",
+      "previous_version_id": "794a8f40-a4db-57a6-b728-891874da7223",
+      "parent_version_ids": [
+        "794a8f40-a4db-57a6-b728-891874da7223",
+        "735db27d-2f52-59ef-ae48-d0739a790db2"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        554,
+        555
+      ],
+      "similarity": 0.8571,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 141,
+      "body": "Sixty-five: 18.42 kN.",
+      "unit_id": "60d71eed-b686-5303-b3e0-c7680a659a08",
+      "previous_version_id": "97d500b3-0b06-558a-a505-c35f41355883",
+      "parent_version_ids": [
+        "97d500b3-0b06-558a-a505-c35f41355883",
+        "2fdc8f46-a2bd-5bcd-bf04-1f3f78f1cea1"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        556,
+        557
+      ],
+      "similarity": 0.8889,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 142,
+      "body": "Seventy: 17.79 kN.",
+      "unit_id": "5b3f2b60-904b-5477-8941-447085ecc781",
+      "previous_version_id": "c3cf1b7d-72c3-5827-b77d-4aa6cf01957d",
+      "parent_version_ids": [
+        "c3cf1b7d-72c3-5827-b77d-4aa6cf01957d",
+        "599c507a-ced2-5952-9d18-ffed3c3c1618"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        558,
+        559
+      ],
+      "similarity": 0.8571,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 143,
+      "body": "Seventy-five: 16.73 kN.",
+      "unit_id": "301c526d-d348-56ee-9232-d29eebf86dbc",
+      "previous_version_id": "8ed4bf94-0115-5d0a-9b1f-c3d4a7f6cdbf",
+      "parent_version_ids": [
+        "8ed4bf94-0115-5d0a-9b1f-c3d4a7f6cdbf",
+        "665a0776-b050-57db-8937-af8aa8886469"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        560,
+        561
+      ],
+      "similarity": 0.8889,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 144,
+      "body": "The slope steepened. The cylinder did not accelerate. Ian kept that distinction on the screen, even as the curve drew his eye away from the camera.",
+      "unit_id": "4aebd843-bd74-5c6c-9efd-8926dafddbda",
+      "previous_version_id": "24a9b7d6-320b-5afa-bc28-25fdfc2cfb1a",
+      "parent_version_ids": [
+        "24a9b7d6-320b-5afa-bc28-25fdfc2cfb1a",
+        "d6bd83f7-cf26-5ed8-8098-03aca5febe0c",
+        "306bf3e4-24b4-5320-a438-1cf8583b2c56",
+        "44db17b2-61a9-5263-9766-78e4cffae9ca"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        562,
+        563,
+        564,
+        565
+      ],
+      "similarity": 0.3077,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 145,
+      "body": "Eighty: 14.96 kN.",
+      "unit_id": "55765087-1253-5739-9e82-004950b636c9",
+      "previous_version_id": "5602eef8-c70c-5292-a1d6-2e01c5d8551d",
+      "parent_version_ids": [
+        "5602eef8-c70c-5292-a1d6-2e01c5d8551d",
+        "2dafec8f-57da-5724-9ff0-e004d7142258"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        566,
+        567
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 146,
+      "body": "\"Magnetic ceiling twelve newtons for this state,\" Sarah said. The updated field-map bounds had been checked for the higher range. \"Structure?\"",
+      "unit_id": "d903d5f6-2abb-561c-8385-088a8cd982a8",
+      "previous_version_id": "a6ddd2fd-9e14-5f3e-83b3-d1ffac9e44be",
+      "parent_version_ids": [
+        "a6ddd2fd-9e14-5f3e-83b3-d1ffac9e44be",
+        "e7e126e8-51d4-5572-bdff-56b9746294c4"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        568,
+        569
+      ],
+      "similarity": 0.3125,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 147,
+      "body": "\"Nominal. Conductor green.\"",
+      "unit_id": "8e3a81aa-e643-5844-8224-8153ffa57b1c",
+      "previous_version_id": "491b9053-2960-55cb-a0a5-efe4a5c0f3ec",
+      "parent_version_ids": [
+        "491b9053-2960-55cb-a0a5-efe4a5c0f3ec",
+        "09bb89c6-7b1c-5cc1-b2df-703d70a5d486",
+        "5c24efee-7d76-5876-ab0c-3ab7e73a129b"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        571,
+        572,
+        573
+      ],
+      "similarity": 0.8571,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 148,
+      "body": "Eighty-five: 12.31 kN.",
+      "unit_id": "4b68b0ee-c0dd-5b6e-959b-7af265e72959",
+      "previous_version_id": "c589bea6-ae4a-5849-9324-77459066c7f9",
+      "parent_version_ids": [
+        "c589bea6-ae4a-5849-9324-77459066c7f9"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        578
+      ],
+      "similarity": 0.75,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 149,
+      "body": "Height remained within thirty micrometers. They held for sixty seconds. No return toward baseline or measured thermal or transient contribution accounted for the lost support.",
+      "unit_id": "bf5237c2-1a26-54b3-aaa6-e23e6036c782",
+      "previous_version_id": "be5612ce-ede1-5c1c-b356-097c34f2f2d3",
+      "parent_version_ids": [
+        "be5612ce-ede1-5c1c-b356-097c34f2f2d3",
+        "fc823985-f759-5273-bd52-2eb8327c178e",
+        "81402adf-7e1d-57ba-b32a-869c095180a2",
+        "2344f963-b8c4-50c8-b3fa-e39f370b2b90",
+        "43c7b254-c4b9-52d2-af0b-e485dab7be0a",
+        "381b84c0-0052-5d12-9ec1-43183597899b",
+        "3bfb1d9b-cd3c-5a36-802f-72ed0135e06e"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        580,
+        581,
+        582,
+        583,
+        584,
+        585,
+        586
+      ],
+      "similarity": 0.5778,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 150,
+      "body": "Ninety: 7.86 kN.",
+      "unit_id": "bdc8e74e-4dcc-52c4-b57e-8d00963a360a",
+      "previous_version_id": "f17178db-0f28-5432-9f18-83f39423618e",
+      "parent_version_ids": [
+        "f17178db-0f28-5432-9f18-83f39423618e"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        595
+      ],
+      "similarity": 0.8571,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 151,
+      "body": "\"Strain follows,\" Aris said.",
+      "unit_id": "0b5d9265-ea71-5b1a-8ad9-9dc5a3c0d8ba",
+      "previous_version_id": "a56ac642-fe74-59b4-9c49-35296a66de85",
+      "parent_version_ids": [
+        "a56ac642-fe74-59b4-9c49-35296a66de85"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        597
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 152,
+      "body": "Almost sixty percent less mechanical support. Ian checked the model without changing it.",
+      "unit_id": "bc528fec-3000-511f-9bd2-9fdb8eb6749c",
+      "previous_version_id": "93c5170a-b3d3-53bd-8cd3-78a6321d02cd",
+      "parent_version_ids": [
+        "93c5170a-b3d3-53bd-8cd3-78a6321d02cd",
+        "657c648c-0095-5b31-aed7-5eeb3531e328",
+        "c116ba56-51d8-5c4c-80b0-b918b8b7cf23",
+        "a506752e-0de9-5628-9d42-1563b494765c"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        599,
+        600,
+        601,
+        602
+      ],
+      "similarity": 0.5185,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 153,
+      "body": "\"Next.\"",
+      "unit_id": "cfc421f9-9c10-57da-bb2e-a2c59d99515a",
+      "previous_version_id": "b9f2ca1d-17d9-5506-9b1f-f0510b9b14a5",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        605
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 154,
+      "body": "Sarah checked before answering.",
+      "unit_id": "b803f09a-246a-5092-8108-8ef4f3cdd736",
+      "previous_version_id": "757547f4-7764-5ac8-a44f-17733cb8c986",
+      "parent_version_ids": [
+        "757547f4-7764-5ac8-a44f-17733cb8c986"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        606
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 155,
+      "body": "\"Ninety-two point five.\"",
+      "unit_id": "c19f17c1-6f63-5e4d-836a-468545ca80e3",
+      "previous_version_id": "063f7107-d307-58c6-abce-f6af6288aedc",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        608
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 156,
+      "body": "6.14 kN.",
+      "unit_id": "89dcc9b1-a2ce-5bb0-b1f3-4c8c646686c2",
+      "previous_version_id": "0feea786-70e3-5d4f-b2aa-2d5fb2067fc5",
+      "parent_version_ids": [
+        "0feea786-70e3-5d4f-b2aa-2d5fb2067fc5"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        610
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 157,
+      "body": "\"Ninety-five.\"",
+      "unit_id": "e3985615-078b-5610-a939-a9bf64be0203",
+      "previous_version_id": "316ab6d1-1629-567a-91cc-ac494afaf390",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        611
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 158,
+      "body": "3.76 kN.",
+      "unit_id": "1fdbcccf-0670-5380-81b2-8fddf75ec5cf",
+      "previous_version_id": "fb974dac-48d5-5d2d-affa-75d3a302c46e",
+      "parent_version_ids": [
+        "fb974dac-48d5-5d2d-affa-75d3a302c46e"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        617
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 159,
+      "body": "\"Chain A two newtons. Chain B three.\"",
+      "unit_id": "374d92c9-a1a3-5f26-a2d4-709a0a5d6c74",
+      "previous_version_id": "33c126da-5fdc-50d4-8a12-e7e431ebed82",
+      "parent_version_ids": [
+        "33c126da-5fdc-50d4-8a12-e7e431ebed82",
+        "2f9c3393-bca6-5c5d-a88d-123c7f3504bb"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        621,
+        622
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 160,
+      "body": "Both remained in the sum. The cylinder gave them nothing to look at except the same surface in the same place.",
+      "unit_id": "4eae68bd-fb35-5fd8-844c-1e545f2268cf",
+      "previous_version_id": "c519f57f-5a2e-586d-b1bb-df9db87f2de5",
+      "parent_version_ids": [
+        "c519f57f-5a2e-586d-b1bb-df9db87f2de5",
+        "9c5eeab5-4231-5c09-9b56-624accf24fb0",
+        "e20e7a7a-8211-5f74-9ebf-8b3ed4dcd485",
+        "58f14914-bb28-51b6-b4ce-b3a11412a0bf",
+        "91394ff1-c398-557d-b64c-758885a67c03",
+        "c52ea6ff-a293-53ec-aaef-90116ede0451"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        623,
+        624,
+        625,
+        626,
+        627,
+        628
+      ],
+      "similarity": 0.2264,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 161,
+      "body": "At ninety-seven-and-a-half, support passed 1.91 kN and settled at 1.76. Ian noticed how little air he was taking in. Sarah glanced at him while Aris reported stable coolant and conductor state. The conservative magnetic ceiling at this level was thirteen newtons.",
+      "unit_id": "8adab006-e565-55ce-8e0a-54d7e9fd409c",
+      "previous_version_id": "8c4516a4-a6e8-5179-9ea4-3761671d2546",
+      "parent_version_ids": [
+        "8c4516a4-a6e8-5179-9ea4-3761671d2546",
+        "883c17ec-8f4f-5c9b-9275-4340bddf73a8",
+        "6ee8e0ca-8fa8-5838-b657-5f029f02d7c6",
+        "f5854f09-1b37-510f-b571-7fc5e4f9c67a",
+        "8bf34d28-c455-5287-a6ab-96d5dde8d445",
+        "51ad657d-1220-5b4a-a64c-adc895939ffb",
+        "8ebfb67f-d9f5-5ed8-b154-3e79a3d8197d",
+        "91126a3d-3bf8-5ef2-8242-42d6b9acd716",
+        "adcc2d10-a247-5f4f-b07f-3a619dd27ae9",
+        "43da3f91-04de-57a6-8697-9cc7105f9fbb",
+        "ac688322-fa13-5f54-927b-c46b3f37b033",
+        "f5b94880-40e7-5db5-ab04-e74c21e4d765",
+        "b5fb040d-f846-52b1-a081-e3ce4fc880fb",
+        "1a987d6a-0632-547f-b3ec-42e9a701e2a0",
+        "a54abe63-9639-5b61-b636-a0dc127ce361"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643
+      ],
+      "similarity": 0.4043,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 162,
+      "body": "\"Maximum approved control state.\"",
+      "unit_id": "40ebd676-c46b-5245-9864-2e94ae2f2612",
+      "previous_version_id": "84952dc7-ed66-5421-952c-68bdc326432a",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        644
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 163,
+      "body": "One hundred percent.",
+      "unit_id": "f5ed6848-bcaf-5ad6-b1a0-b75f406d90f2",
+      "previous_version_id": "41a33de2-7c5d-50b4-9d19-8aad22c57e17",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        645
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 164,
+      "body": "The display fell through 1.5 kilonewtons, one, eight hundred newtons, five hundred. Then three hundred, two hundred, one hundred and forty.",
+      "unit_id": "c6f9d915-3dca-5694-97f6-710894f663af",
+      "previous_version_id": "3fdfae4b-82d3-58c6-84bf-d7687113ace5",
+      "parent_version_ids": [
+        "3fdfae4b-82d3-58c6-84bf-d7687113ace5",
+        "b882e195-bf0b-5372-9c77-6e65d7451b29",
+        "2b02190d-d170-5a5f-9640-7a37a9022f6c",
+        "1e59d52a-32ba-558f-9814-61cce1f7b61c",
+        "c2d900c6-6565-5c63-a633-0af5d087b1a3",
+        "c018a54a-1c4a-5da7-a2e4-5a5c22987dcd",
+        "8e74475a-806e-5199-91e3-64a5240d4b86",
+        "5af01a9d-2dd3-55af-895f-bbe1da4c4cd5"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657
+      ],
+      "similarity": 0.6818,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 165,
+      "body": "0.11 kN.",
+      "unit_id": "fa554e1a-8ca7-5348-a102-12b8764399f3",
+      "previous_version_id": "651a0386-e27a-5e53-ad36-d98f9e295aa0",
+      "parent_version_ids": [
+        "651a0386-e27a-5e53-ad36-d98f9e295aa0"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        660
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 166,
+      "body": "The redundant series cell read 106 newtons; its comparison included the separately monitored chain contributions and calibration limits. They did not sum the two series cells.",
+      "unit_id": "1be1b69d-39d6-5e2f-a585-667031336461",
+      "previous_version_id": "d1112525-409d-50f6-bbae-635c32eacca5",
+      "parent_version_ids": [
+        "d1112525-409d-50f6-bbae-635c32eacca5",
+        "067dd364-1590-5fe2-97c3-4c441db89f93",
+        "fc6955db-dd79-54f4-b43c-ecb146d8292f",
+        "405c2538-3403-5821-be20-e1a6591c3872",
+        "307cedb9-e564-50ad-9ae5-185ea8a6817b"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        662,
+        663,
+        664,
+        665,
+        666
+      ],
+      "similarity": 0.2222,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 167,
+      "body": "The support display reached 0.09 kN, then:",
+      "unit_id": "bb757745-b6aa-5947-a642-44de84206783",
+      "previous_version_id": "fced96c0-e37f-5649-8e9c-6caafd5c6b16",
+      "parent_version_ids": [
+        "fced96c0-e37f-5649-8e9c-6caafd5c6b16",
+        "f7e6d42f-cd3c-59a7-86a9-96cebb3a20d1"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        667,
+        668
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 168,
+      "body": "0.08 kN",
+      "unit_id": "1e46c2cd-f722-5242-bacb-6faa8d717623",
+      "previous_version_id": "686abc72-7d63-5423-b433-046606c9f98b",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        669
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 169,
+      "body": "Eighty newtons against approximately nineteen thousand six hundred. Less than half a percent remained on the mechanical paths. That was not the same as zero.",
+      "unit_id": "00ec513e-d719-58f3-af5f-1625a23a74c2",
+      "previous_version_id": "2e662a09-56ee-5094-ac7b-81d0950ae83f",
+      "parent_version_ids": [
+        "2e662a09-56ee-5094-ac7b-81d0950ae83f",
+        "e616f1f9-b086-527c-ab12-1d698a775d84",
+        "b104e757-905e-5b4b-b214-f7013d627139"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        670,
+        671,
+        672
+      ],
+      "similarity": 0.55,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 170,
+      "body": "\"The magnetic bound doesn't define the uncertainty of the whole measurement,\" Ian said.",
+      "unit_id": "ae1eee30-217a-5879-908e-18479937f58f",
+      "previous_version_id": "20ff7507-ce49-5c83-884e-79cc5d00448f",
+      "parent_version_ids": [
+        "20ff7507-ce49-5c83-884e-79cc5d00448f"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        673
+      ],
+      "similarity": 0.3846,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 171,
+      "body": "\"Nor explain eighty newtons by itself,\" Sarah said. \"We still separate the residual load, offsets, and conventional contributions.\"",
+      "unit_id": "3f954698-ece9-5c1b-af83-16ef27d96670",
+      "previous_version_id": "40344b02-1e31-552d-962f-1f15a7bf07ff",
+      "parent_version_ids": [
+        "40344b02-1e31-552d-962f-1f15a7bf07ff",
+        "d3361b04-9364-500c-879a-33ea782c8375"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        675,
+        676
+      ],
+      "similarity": 0.1875,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 172,
+      "body": "Vance leaned over the gallery rail.",
+      "unit_id": "d1e3ac33-d2e7-5659-9341-0b9af35c885d",
+      "previous_version_id": "e307624f-33bd-559a-b99c-4b9cd4148d77",
+      "parent_version_ids": [
+        "e307624f-33bd-559a-b99c-4b9cd4148d77"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        684
+      ],
+      "similarity": 0.5455,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 173,
+      "body": "\"What is holding it up?\"",
+      "unit_id": "ea83935a-674a-5e17-8683-4093c98a8957",
+      "previous_version_id": "10ff9b48-c1bc-58fd-b992-bf9ea3939e45",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        685
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 174,
+      "body": "\"We don't know yet.\"",
+      "unit_id": "f6a584e6-01a9-585b-b689-6c1a0006f3b0",
+      "previous_version_id": "ee3d11ca-43fd-5246-82c4-f69bfd45e3db",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        690
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 175,
+      "body": "\"Sensor artifact?\"",
+      "unit_id": "1dbcec20-c3ee-5ca4-aa3c-037b39351f2f",
+      "previous_version_id": "97280ec1-3512-5d26-b1b5-500c6b3a5b6f",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        697
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 176,
+      "body": "\"The redundant cell and frame strain follow the unloading,\" Sarah said.",
+      "unit_id": "ccdfe119-d231-56f6-955c-75b391dbe08d",
+      "previous_version_id": "33b0a5ad-c855-5879-bbb6-3e742490e896",
+      "parent_version_ids": [
+        "33b0a5ad-c855-5879-bbb6-3e742490e896"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        698
+      ],
+      "similarity": 0.2667,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 177,
+      "body": "\"Magnetic lift?\"",
+      "unit_id": "a3908936-3b9f-5b24-b607-5f713b40c84a",
+      "previous_version_id": "28089ffc-feee-584c-994b-a8bdb58a4aff",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        699
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 178,
+      "body": "\"Far too small for the removed load,\" Aris said. \"Still relevant to the residual.\"",
+      "unit_id": "e0c71fde-5e0e-5d61-ae90-0d065903f357",
+      "previous_version_id": "4d4c4369-f00e-597e-985a-94655c5cab4d",
+      "parent_version_ids": [
+        "4d4c4369-f00e-597e-985a-94655c5cab4d",
+        "41e5e4c3-6105-5763-9c6f-6c24e353815e"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        700,
+        701
+      ],
+      "similarity": 0.6,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 179,
+      "body": "\"So the machine isn't carrying two tons.\"",
+      "unit_id": "db8a8555-1b2c-5771-9005-8a86049d085d",
+      "previous_version_id": "743f7c04-aa7b-5047-8ff4-0f9311e41ede",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        707
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 180,
+      "body": "\"The measured mechanical support system isn't,\" Ian said. \"We haven't measured every possible reaction on the apparatus.\"",
+      "unit_id": "c491eca9-d6e9-580a-b204-1be824908ff5",
+      "previous_version_id": "55ad0406-fd1c-5d8a-89ec-027b1004e416",
+      "parent_version_ids": [
+        "55ad0406-fd1c-5d8a-89ec-027b1004e416",
+        "96400b94-4a11-5c6e-b54c-5f8319e79792"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        708,
+        709
+      ],
+      "similarity": 0.48,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 181,
+      "body": "Vance stayed at the rail. His next question did not come. Ian looked back at the eighty newtons. He wanted to cross them out as error, though he had stopped Monday's experiment for less.",
+      "unit_id": "987365b8-244d-5e33-ad38-568c411884ac",
+      "previous_version_id": "0388d13f-659f-5455-ae6a-c02dcf571673",
+      "parent_version_ids": [
+        "0388d13f-659f-5455-ae6a-c02dcf571673",
+        "bf2aa01e-6979-591c-aa99-b589ef6eaada",
+        "1faf26c7-010e-54ba-a999-c1fcff710a70",
+        "50baa76d-49d6-5ab3-9469-3a089c804daf"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        710,
+        711,
+        712,
+        713
+      ],
+      "similarity": 0.28,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 182,
+      "body": "Sarah kept the chains engaged. First the vertical perturbation: a calibrated one-millimeter displacement at the upper suspension. The cylinder followed and returned with the actuator. The response tracked the support compliance under the reduced preload. It did not independently measure gravity or establish horizontal inertia.",
+      "unit_id": "bfeac751-d6e2-5a01-ae1c-b6cd479addf4",
+      "previous_version_id": "0b1a5a64-8aa5-5bfa-b72e-ef172ea64570",
+      "parent_version_ids": [
+        "0b1a5a64-8aa5-5bfa-b72e-ef172ea64570",
+        "7abb666f-dcdd-57c4-b717-55d99438b507",
+        "f4e0a1d6-f5b1-532a-b4d2-dc6bdf1ff556",
+        "aeeb7bb6-1f13-52a0-a06f-6c3a04df140b",
+        "1c73b5b2-d102-5792-9996-b51fc5a1168c",
+        "2aca98f8-df80-560d-a104-e69083ef2e31",
+        "ebbdd3fc-3ada-58d3-a441-f2db5afad760",
+        "abca039d-cd51-5df3-bad8-9bec7bec7d2b",
+        "5071946e-a9e3-58f8-a8cb-abc4a885bf63"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722
+      ],
+      "similarity": 0.459,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 183,
+      "body": "\"Now?\" Ian asked.",
+      "unit_id": "9847960e-d021-5694-874b-898265636585",
+      "previous_version_id": "f96eab6d-4470-522f-a9a6-8294ab61d47b",
+      "parent_version_ids": [
+        "f96eab6d-4470-522f-a9a6-8294ab61d47b",
+        "0fbdc4a9-b1c7-5540-b1be-a0b1031a3a54"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        725,
+        726
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 184,
+      "body": "\"Field-off recovery.\"",
+      "unit_id": "c79a0fd4-36a3-5f4e-9156-825bdda7979e",
+      "previous_version_id": "25cf56bf-cbc2-52f1-b279-0db882b2a3f2",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        729
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 185,
+      "body": "They reduced phase control in stages while retaining the mechanical connections. Around ninety percent, support was roughly eight kilonewtons; at eighty, fifteen; at seventy, nearly eighteen. The modest hysteresis was recorded rather than smoothed away. At zero phase control, with bias still present:",
+      "unit_id": "1e497f21-3442-56ea-ae5f-1ba766a87eaf",
+      "previous_version_id": "445451f0-1aa6-59cf-807d-b6aa169df265",
+      "parent_version_ids": [
+        "445451f0-1aa6-59cf-807d-b6aa169df265",
+        "cb01a08d-76c1-5abb-9533-3130270d69d5",
+        "98143ec4-b5f6-5c86-9763-3f8601c9bcc4",
+        "54ab84bd-4de3-528b-97d8-6f00eba97985",
+        "f6daa317-d553-5c6e-ac0d-5726de9bcebb",
+        "0b254c91-bf0f-5484-8502-27c1fe9e5e79",
+        "ee3d94b9-821d-5fc1-b509-3069de3107ce",
+        "033555f3-4d91-59f1-b313-366631b01426",
+        "00010d87-e832-5b75-86c0-29b8dd72e51c",
+        "d9c672e4-ad32-503e-90d4-9cd24163f164"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        735,
+        736,
+        737,
+        738,
+        739,
+        740,
+        741,
+        742,
+        743,
+        744
+      ],
+      "similarity": 0.55,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 186,
+      "body": "19.598 kN",
+      "unit_id": "5259c414-0345-5795-b12b-3305900934e0",
+      "previous_version_id": "1b9d7c6f-9000-592d-8ae8-ef730429bf5c",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        745
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 187,
+      "body": "\"Building believes again,\" Aris said.",
+      "unit_id": "cf2a4292-f60a-5c8b-a5d7-a36bc2641471",
+      "previous_version_id": "be14be28-213e-5ace-8f9a-f03c17cf4794",
+      "parent_version_ids": [
+        "be14be28-213e-5ace-8f9a-f03c17cf4794"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        748
+      ],
+      "similarity": 0.75,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 188,
+      "body": "\"Repeat,\" Sarah said.",
+      "unit_id": "2e199cf6-daac-5628-b366-03342283a16d",
+      "previous_version_id": "7981c85f-78b8-53e0-b6cf-91c95b12e762",
+      "parent_version_ids": [
+        "7981c85f-78b8-53e0-b6cf-91c95b12e762",
+        "751cb6c7-b8b0-52f6-ac63-dd747dcf2be1"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        750,
+        751
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 189,
+      "body": "The second full ramp took another hour. Near maximum it left 0.12 kN; the third left 0.07. Each returned to its bias-on baseline. The large unloading reproduced. The seventy-to-one-hundred-and-twenty-newton residuals remained measurements, not a newly declared zero or a numerical uncertainty budget.",
+      "unit_id": "51cde49f-d103-5122-aaf9-ad80523f3cf1",
+      "previous_version_id": "ecd0a8ae-a495-5360-850a-93cf7ca07367",
+      "parent_version_ids": [
+        "ecd0a8ae-a495-5360-850a-93cf7ca07367",
+        "b38df61f-ad59-5823-8f9b-0ffa2598b823",
+        "357dde2d-f054-5630-80dd-9561902e9a85",
+        "b0be357f-65ce-50df-a260-45fdb33e4685",
+        "31d823d0-35d8-50d4-bc17-48509889366c",
+        "7161c570-38e7-5135-b95a-a218bd54c06e",
+        "82f62562-4eae-5feb-a3c9-b35b72b1ea41",
+        "c48ff18a-f50d-59b8-831b-7db9b2b42cb2",
+        "13e4e304-9a5b-5adb-b52b-831d97e265bf",
+        "239755ac-66f4-577b-afe7-9457d03f288a"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        757,
+        758,
+        759,
+        760,
+        761,
+        762,
+        763,
+        764,
+        765,
+        766
+      ],
+      "similarity": 0.4286,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 190,
+      "body": "Nothing in the inspections indicated physical loss of tungsten, a corresponding temperature change, or an unexplained release of energy. Those checks were not a complete energy balance, and a mass certificate could not certify the object's inertial response inside the field.",
+      "unit_id": "be79d219-b3b5-5258-b67b-8c06166d2394",
+      "previous_version_id": "9ff8beef-decb-5eb7-8c7e-f38de1272659",
+      "parent_version_ids": [
+        "9ff8beef-decb-5eb7-8c7e-f38de1272659",
+        "aa31b82c-2995-501e-a2f6-c1f248f7be53",
+        "3d6a45df-44c0-5047-bc3e-679c71683e92",
+        "756c5117-dae2-55c7-891a-98981be6ce39",
+        "49645111-580b-558e-af4b-f4bf4fc11bf7",
+        "21ff42ce-41e7-510e-a345-14786627c872"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        767,
+        768,
+        769,
+        770,
+        771,
+        772
+      ],
+      "similarity": 0.3636,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 191,
+      "body": "One stage remained. Aris had wanted the recovery runs first. Now the signed release sequence could test whether the remaining mechanical contacts were concealing what the load readings suggested.",
+      "unit_id": "2ead531e-8fd4-5748-a61c-2e31d41715b6",
+      "previous_version_id": "c5793cd2-3ee4-517c-b726-db6f67dd5b0b",
+      "parent_version_ids": [
+        "c5793cd2-3ee4-517c-b726-db6f67dd5b0b",
+        "a64e8d8b-5224-5332-84c7-2799c926ea94",
+        "5e291ebe-7078-51d9-87a1-9de4db1094ef"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        773,
+        774,
+        775
+      ],
+      "similarity": 0.2273,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 192,
+      "body": "The chains would become slack, not be removed. Their take-up mechanisms retained the catch connections above the energy-absorbing cradle. The primary assembly would remain attached while its compliant load-bearing contact opened. No one entered the bay, and the displacement limits remained active. The plan was not permission to assume the mass would stay put.",
+      "unit_id": "07b435b4-af48-5b2d-ba0f-d4813583b7e9",
+      "previous_version_id": "b6f0dcc7-2f17-561e-bd1f-28f99ad5aa32",
+      "parent_version_ids": [
+        "b6f0dcc7-2f17-561e-bd1f-28f99ad5aa32",
+        "2660b3a5-6d3f-54a3-b079-0644d8cbe4b6",
+        "3bb6d4c4-0b08-5d4a-8313-717c121a0f81",
+        "5a0746df-fd60-5e1f-9810-8ba367155a5b",
+        "4079fc56-8152-573b-983b-22ba519f239d",
+        "c2ff68a5-512b-5bee-94a0-816c2bb02bdb",
+        "5e4a8bfb-4b8e-5d1b-8263-3b1402be8143",
+        "f84faa32-4ecd-5b0b-84a3-052d07c1ab9c",
+        "9203c969-51ec-513e-8f32-ce2f0cfc4487"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        780,
+        781,
+        782,
+        783,
+        784,
+        785,
+        786,
+        787,
+        788
+      ],
+      "similarity": 0.4317,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 193,
+      "body": "In the release run, support read 0.08 kN. Chain preloads and take-up positions were recorded afresh rather than carried over from the earlier ramp.",
+      "unit_id": "41cd6725-c88b-5a4f-9129-fc5a663871ec",
+      "previous_version_id": "fc5bb62a-5dbe-5437-bf8f-ecf9c6e7b32c",
+      "parent_version_ids": [
+        "fc5bb62a-5dbe-5437-bf8f-ecf9c6e7b32c",
+        "53d8bb8f-21d3-5b2e-8fa0-a7f5a984f888"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        789,
+        790
+      ],
+      "similarity": 0.2632,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 194,
+      "body": "\"Chain preload release.\"",
+      "unit_id": "f6aa1237-42c0-596d-9752-7b11387a6fc5",
+      "previous_version_id": "dc87c647-648b-5d90-ae4e-21c1f7e219a7",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        792
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 195,
+      "body": "The take-up paid out. Chain A passed twenty newtons, ten, five, then no resolved tension. Chain B followed. On camera both chains curved.",
+      "unit_id": "4fca5add-cb62-536f-9e44-fae4df670c91",
+      "previous_version_id": "e42e8f7f-b9a2-5c64-9887-9b0efa1ac874",
+      "parent_version_ids": [
+        "e42e8f7f-b9a2-5c64-9887-9b0efa1ac874",
+        "59de614d-6d52-5748-a246-5a763677871d",
+        "ee35d6eb-60a9-5aec-9152-9eae1c1443e3",
+        "be31c78b-9f0b-531e-9450-d8096643c4c0",
+        "2b123d7a-8c2f-5577-b9ea-e8b5f68130e5",
+        "a1ee9d58-f8b8-5950-ad8a-937b65f0648f",
+        "3adb122f-8b3f-58a9-a41d-9f6b2a4153ea",
+        "d23c5b01-0bc6-51c3-9ed0-1b2301c08375",
+        "d54c49ed-85bf-5b62-8542-dfda42813d5a"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        793,
+        794,
+        795,
+        796,
+        797,
+        798,
+        799,
+        800,
+        801
+      ],
+      "similarity": 0.7037,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 196,
+      "body": "\"Primary coupling.\"",
+      "unit_id": "b248dfab-bd4b-5cd7-afc4-79e5b6707e84",
+      "previous_version_id": "c90eb1bf-c18a-5e6a-b54c-cc4b3a8234b3",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        804
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 197,
+      "body": "Sarah lowered the upper contact by one millimeter. Under ordinary loading the cylinder would have followed until tension returned.",
+      "unit_id": "badcd085-bceb-56a8-8582-c913634e8003",
+      "previous_version_id": "0f81a639-eca8-5a3c-a91f-120643b3c1bc",
+      "parent_version_ids": [
+        "0f81a639-eca8-5a3c-a91f-120643b3c1bc",
+        "01620aa8-0b7d-5a09-98aa-5765e16c2627"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        805,
+        806
+      ],
+      "similarity": 0.7143,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 198,
+      "body": "The contact moved. The cylinder did not.",
+      "unit_id": "ae53870a-9148-531d-91e0-4b1134b04f17",
+      "previous_version_id": "0649d476-baf2-560c-85ef-bad1cc4ee4f7",
+      "parent_version_ids": [
+        "0649d476-baf2-560c-85ef-bad1cc4ee4f7",
+        "5bb9ae08-d5d6-5629-8b80-f1d6db6c2930"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        807,
+        808
+      ],
+      "similarity": 0.5714,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 199,
+      "body": "A gap opened in the linkage. The primary cell passed 0.01 kN and fluctuated around zero. Both chains were slack. The cradle remained twenty centimeters below the tungsten.",
+      "unit_id": "98fe2be9-d48f-5c6f-9c50-4e5ceb563b16",
+      "previous_version_id": "e78f7c82-d77f-5940-a420-2669366d365d",
+      "parent_version_ids": [
+        "e78f7c82-d77f-5940-a420-2669366d365d",
+        "3a170a27-770a-595f-8237-bdc8db8f8213",
+        "e1f83a03-54a4-528c-a48d-9a6e6f6a19ef",
+        "94f4cdc3-4595-5c9e-ae9f-688e87805d65",
+        "2c8f2bb0-1547-5176-b377-2dea28954628",
+        "b2c57d91-5a61-5b84-914e-7d3dde4d84c7",
+        "83eff64f-fd93-5988-9022-15ad44b9d1f5"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815
+      ],
+      "similarity": 0.5714,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 200,
+      "body": "\"Vertical drift.\"",
+      "unit_id": "730f293a-1e8e-57bc-9190-961e9d3d0cd3",
+      "previous_version_id": "0f6e5c9e-1b73-53a5-98be-d0a6543ee570",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        821
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 201,
+      "body": "Twenty micrometers, then thirty. No falling trajectory over the observed interval. Small lateral motion remained in the record without a settled cause.",
+      "unit_id": "d963fad2-97c5-55c1-8d6f-bbe4c810d2d2",
+      "previous_version_id": "d5895034-4795-5c8b-bef8-b76d6eaa9725",
+      "parent_version_ids": [
+        "d5895034-4795-5c8b-bef8-b76d6eaa9725",
+        "dda7192c-e2b8-5bfa-9aa0-73cbd4fb4f20",
+        "dad3e56d-fbbe-5ae7-8ce0-50b2ca24ed25",
+        "135b169f-c4b2-51d5-88b2-47a4eecc94a4"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        823,
+        824,
+        825,
+        826
+      ],
+      "similarity": 0.3784,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 202,
+      "body": "Ian had imagined a rise, a clean displacement that would make the explanation visible. Instead the cylinder stayed beside its fiducial marks. The evidence was in the gap above it and the curves of the chains.",
+      "unit_id": "06951a13-9e10-55e8-bfc0-065113e6113d",
+      "previous_version_id": "39961ebc-a2ca-5824-b2b1-cf6c94660b3e",
+      "parent_version_ids": [
+        "39961ebc-a2ca-5824-b2b1-cf6c94660b3e",
+        "ea1cb6f5-5d90-5acf-90f1-2905e3702058",
+        "789f24ac-f045-533f-a316-0492a879005c",
+        "72c78eb3-8b49-5f6a-aa50-30bd110cbb7a"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        831,
+        832,
+        833,
+        834
+      ],
+      "similarity": 0.3438,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 203,
+      "body": "His hand rested beside the control keyboard. There was no higher approved state to request. The next action was not more field. He moved his hand to the notebook.",
+      "unit_id": "62e064d4-8998-5e71-b9f1-2f739293a5d8",
+      "previous_version_id": "12ba06a8-11d6-5d81-9958-d1c602c5fa4f",
+      "parent_version_ids": [
+        "12ba06a8-11d6-5d81-9958-d1c602c5fa4f",
+        "9c60d3d1-e746-51f5-9aa5-fd19da5e03ee",
+        "5e12ddfc-ce95-547c-8609-691052ee7124",
+        "cf81a7ab-0def-553e-957a-da4873a79a2a",
+        "4a3fb1a2-68d1-58a6-bf8d-ff1e1d5523ab",
+        "2da51927-d169-5a49-bb0b-f2d2024f28d2",
+        "c94f8373-4f19-5670-b7de-854914d6765e"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        835,
+        836,
+        837,
+        838,
+        839,
+        840,
+        841
+      ],
+      "similarity": 0.2456,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 204,
+      "body": "\"Observation,\" Sarah said.",
+      "unit_id": "3283e592-6a4c-55a6-857c-92a1a7f2fd34",
+      "previous_version_id": "c13430f7-1a96-5a5c-b1bc-673ca0d30c99",
+      "parent_version_ids": [
+        "c13430f7-1a96-5a5c-b1bc-673ca0d30c99"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        842
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 205,
+      "body": "\"At this control state, the test mass remains approximately fixed in height while the designed mechanical support paths carry no resolved load. Within the channel limits and observed interval.\"",
+      "unit_id": "e026b2db-8d3c-54a4-950c-f236c1908072",
+      "previous_version_id": "d86c33be-78ae-5000-9359-b23a453dec4f",
+      "parent_version_ids": [
+        "d86c33be-78ae-5000-9359-b23a453dec4f",
+        "82bed383-d3a0-5de7-9a78-3afc74c7b555",
+        "44a6de33-d8b6-5a73-9b14-32375106528a"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        849,
+        850,
+        851
+      ],
+      "similarity": 0.6154,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 206,
+      "body": "\"That is ugly enough to be true,\" Aris said.",
+      "unit_id": "c2b692b1-4061-5042-9490-e49216f4ec27",
+      "previous_version_id": "3bdfbde7-3411-5ca1-91b7-6772eef18767",
+      "parent_version_ids": [
+        "3bdfbde7-3411-5ca1-91b7-6772eef18767",
+        "151fc89b-a600-5387-9879-ce2f0b5aa565"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        853,
+        854
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 207,
+      "body": "Vance asked, \"Does it still have mass?\"",
+      "unit_id": "9865baae-a01c-5fc1-abcc-5b2159e43011",
+      "previous_version_id": "9c9b5d01-011d-5fde-8e24-35c20eeb4a1d",
+      "parent_version_ids": [
+        "9c9b5d01-011d-5fde-8e24-35c20eeb4a1d"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        856
+      ],
+      "similarity": 0.8333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 208,
+      "body": "\"Yes.\"",
+      "unit_id": "ddef4d33-92b3-5b95-9509-ff881d3bfc29",
+      "previous_version_id": "be8cc771-88d4-59e7-87d7-73317554bd0b",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        858
+      ],
+      "similarity": 1.0,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 209,
+      "body": "\"How do you know? Right now.\"",
+      "unit_id": "3cf5f555-d791-5aab-90a2-5e37aed14075",
+      "previous_version_id": "bbdf7e5d-da5d-52a4-a1af-b0050a66ed75",
+      "parent_version_ids": [
+        "bbdf7e5d-da5d-52a4-a1af-b0050a66ed75"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        859
+      ],
+      "similarity": 0.8,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 210,
+      "body": "Ian looked at the certificate beside the live position trace. It described the object outside this state. His model retained internal stress-energy while changing a proposed coupling; that was not a measurement of resistance to acceleration.",
+      "unit_id": "c17a5472-bb35-52fa-96bf-872d657329b8",
+      "previous_version_id": "d5fa49f7-8d81-5925-946c-fbad8bf936a3",
+      "parent_version_ids": [
+        "d5fa49f7-8d81-5925-946c-fbad8bf936a3",
+        "6b98461a-9131-501f-9cf5-c8329963b8ca",
+        "7e2c0106-6973-517f-a3ec-605c9652d5ff",
+        "1a7e1007-b995-5934-b44f-cc4173e81257",
+        "bd972872-c69c-537c-bfd5-8eb2c0228502",
+        "4b33b84f-2715-520c-8e37-db6500a6e5d4"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        864,
+        865,
+        866,
+        867,
+        868,
+        869
+      ],
+      "similarity": 0.4179,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 211,
+      "body": "\"We haven't measured inertia,\" Sarah said.",
+      "unit_id": "27ac2465-9a18-5031-8bca-e88c89f47755",
+      "previous_version_id": "ff31257b-b89b-5569-9cc0-81eb478bd80e",
+      "parent_version_ids": [
+        "ff31257b-b89b-5569-9cc0-81eb478bd80e"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        878
+      ],
+      "similarity": 0.8,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 212,
+      "body": "\"Then tomorrow we push it,\" Aris said.",
+      "unit_id": "7bcb48de-26e4-5308-a334-05d66bae39a9",
+      "previous_version_id": "08b4b4bc-633b-57c4-a62f-025b39fd83bb",
+      "parent_version_ids": [
+        "08b4b4bc-633b-57c4-a62f-025b39fd83bb"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        880
+      ],
+      "similarity": 0.8333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 213,
+      "body": "Ian left the certificate beside the trace. Neither could answer the other question. A smaller inertial response would make even a modest force dangerous; an ordinary response would leave him explaining why support and acceleration behaved differently.",
+      "unit_id": "48229be3-d141-5c6b-b663-f6cb1f37c541",
+      "previous_version_id": "fc1f527f-6e9b-55ce-a66d-0537fccf9d0f",
+      "parent_version_ids": [
+        "fc1f527f-6e9b-55ce-a66d-0537fccf9d0f",
+        "72de7a7d-0643-556c-9854-7b7af41e3653",
+        "8861821d-236f-5a5b-a145-9fcec1dc2f83",
+        "20acdf67-d01e-5b31-b9c8-d04d926ad2e6",
+        "b6fc130c-d382-5f71-a655-6e382a0df607",
+        "c0a10721-b387-51a4-a1bb-6403d3054812",
+        "9abbc168-f1b6-59cf-bb8c-fa196d0e86fa"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        883,
+        884,
+        885,
+        886,
+        887,
+        888,
+        889
+      ],
+      "similarity": 0.2529,
+      "mapping_note": "Context-position replacement mapping, not a claim of direct textual derivation."
+    },
+    {
+      "position": 214,
+      "body": "They restored the catch and primary support connections before withdrawing phase control. Load returned through two, eight, fifteen, and nineteen-point-six kilonewtons. The frame strained under it again. No one applauded.",
+      "unit_id": "3b12209e-a81f-5c79-a9ab-047d98f08763",
+      "previous_version_id": "ca9b51a1-794d-557b-b76d-10f406f4ef2c",
+      "parent_version_ids": [
+        "ca9b51a1-794d-557b-b76d-10f406f4ef2c",
+        "9bbd8b1e-df19-5925-975e-8d2ba354d16b",
+        "572463ba-acbd-508b-be6d-e75002d05f93",
+        "c1ed1972-3137-5d60-b349-25220490b701",
+        "ab73de00-6f3d-5463-a217-e4b70f6d1e2d",
+        "6f30eb8d-4ffd-5e37-a4ee-4257168357c1",
+        "deb71599-41fa-515b-9164-192e55d5984d"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        894,
+        895,
+        896,
+        897,
+        898,
+        899,
+        900
+      ],
+      "similarity": 0.5862,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 215,
+      "body": "\"Same mass?\" Aris asked.",
+      "unit_id": "0a10c21a-6ebb-551c-8d74-ee763999c761",
+      "previous_version_id": "11ca8e07-c707-50f3-9121-5d2db7b03938",
+      "parent_version_ids": [
+        "11ca8e07-c707-50f3-9121-5d2db7b03938"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        902
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 216,
+      "body": "\"Same weight.\"",
+      "unit_id": "0f122a99-22f8-5759-bb4e-0fc889d682d9",
+      "previous_version_id": "b2c7305f-d2ca-568f-9279-ebc66d260d3e",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        904
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 217,
+      "body": "Ian heard the limit of his own answer.",
+      "unit_id": "3eabece4-af80-544d-847f-acc2d510bdaa",
+      "previous_version_id": "eafa08b2-d788-57bf-94d9-4559ddccdcdf",
+      "parent_version_ids": [
+        "eafa08b2-d788-57bf-94d9-4559ddccdcdf"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        906
+      ],
+      "similarity": 0.3333,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 218,
+      "body": "\"Tomorrow.\"",
+      "unit_id": "a1406460-4f1d-5fc5-87e9-0f53f0264154",
+      "previous_version_id": "7fee5400-6a7d-58bf-889a-231ac1dfbf65",
+      "parent_version_ids": [
+        "7fee5400-6a7d-58bf-889a-231ac1dfbf65"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        907
+      ],
+      "similarity": 0.5,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 219,
+      "body": "That evening the cylinder rested in the cradle. No control field, no suspension load, no visible difference in the tungsten. Ian opened his notebook.",
+      "unit_id": "7edaab74-2c79-5e58-901a-d79817e554fa",
+      "previous_version_id": "0bd4ecfe-f59a-54c4-98c8-6bf421bac2ff",
+      "parent_version_ids": [
+        "0bd4ecfe-f59a-54c4-98c8-6bf421bac2ff",
+        "dc46b500-2e06-5cfd-a75f-b364e8c217cd",
+        "ce8e2c9f-5d8e-5f66-bd12-e1f048779071",
+        "e7c8e4cc-ef43-5687-b96b-437dd2981c1d",
+        "98759e3c-b3ad-58bf-9c66-114b0a471607",
+        "81350eb3-cda4-5008-a263-2986c7c628ee"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        908,
+        909,
+        910,
+        911,
+        912,
+        913
+      ],
+      "similarity": 0.6667,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 220,
+      "body": "TEST FORTY-TWO",
+      "unit_id": "aabc10d0-3733-5a5c-9812-7ff0f90dbe4d",
+      "previous_version_id": "4fe4707e-37c3-59a7-8693-2b086d9ba230",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        915
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 221,
+      "body": "OBSERVATION",
+      "unit_id": "9746219d-eee0-5dba-b573-4fcb719767b1",
+      "previous_version_id": "e7996659-d532-5edf-b7e9-3152c77690e3",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        917
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 222,
+      "body": "Ordinary combined mechanical support: approximately 19.61 kN. At maximum tested control, attached-support runs left approximately 0.07–0.12 kN. These residuals do not by themselves establish zero support or zero gravitational mass.",
+      "unit_id": "168e94d4-9f3c-58a7-8de6-e1fef24fe512",
+      "previous_version_id": "4b55cba4-48ed-5ed1-9d53-5758576d7f40",
+      "parent_version_ids": [
+        "4b55cba4-48ed-5ed1-9d53-5758576d7f40",
+        "4ffe9936-e462-5601-9663-9bf95ebe4cf4"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        918,
+        919
+      ],
+      "similarity": 0.4179,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 223,
+      "body": "Redundant load sensing and frame strain confirmed unloading of the measured mechanical paths. Tested magnetic, thermal, vibrational, buoyant, electrostatic, and instrumentation effects did not account for the full phase-correlated reduction within the comparisons performed.",
+      "unit_id": "f89677fd-d3b2-5a88-a794-507f0a787c81",
+      "previous_version_id": "e3ee2373-9d74-57a8-adf5-894a829b8ccd",
+      "parent_version_ids": [
+        "e3ee2373-9d74-57a8-adf5-894a829b8ccd",
+        "53177fb5-b9e3-54e7-b427-b540c5130085"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        920,
+        921
+      ],
+      "similarity": 0.6774,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 224,
+      "body": "After the chains became slack and the primary load-bearing contact opened, the specimen characterized as 1999.6 kg remained approximately stationary over the observed interval. Designed mechanical support loads were unresolved at the channel limits.",
+      "unit_id": "1498b276-6083-5489-943f-a6420edf3062",
+      "previous_version_id": "c1d950ee-4907-5732-99fe-88770dedfb40",
+      "parent_version_ids": [
+        "c1d950ee-4907-5732-99fe-88770dedfb40"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        922
+      ],
+      "similarity": 0.4211,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 225,
+      "body": "No direct measurement of gravitational field strength was performed.",
+      "unit_id": "60955182-da1c-595f-991c-1d4879f4d952",
+      "previous_version_id": "b2c3cccf-b0e8-534f-9e10-101ba1276708",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        925
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 226,
+      "body": "No direct measurement of inertial mass was performed.",
+      "unit_id": "b3dbb6e8-394d-5a03-8405-5cd3f199261e",
+      "previous_version_id": "cb5bb2fc-1fe0-5422-8046-58846d52778b",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        926
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 227,
+      "body": "No claim of zero gravitational mass is justified from support-force data alone.",
+      "unit_id": "0a715b96-63ef-5e2f-abab-a54ca91ab7fc",
+      "previous_version_id": "92ae1c87-3324-5eee-91af-d0a1de1f7b47",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        927
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 228,
+      "body": "He left the last sentence with the successful result. It did not belong on a different page.",
+      "unit_id": "880178da-1775-5e49-9168-7d9a56b0f26b",
+      "previous_version_id": "a1d39388-18bd-5eb4-ad14-bc75060c0dad",
+      "parent_version_ids": [
+        "a1d39388-18bd-5eb4-ad14-bc75060c0dad",
+        "1ee3bc37-1974-55f5-9108-0b7371b40a4f"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        928,
+        929
+      ],
+      "similarity": 0.3636,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 229,
+      "body": "Working interpretation: controlled suppression of coupling responsible for ordinary gravitational support load.",
+      "unit_id": "bcb17799-421e-5454-8c79-f610fee48e50",
+      "previous_version_id": "42ce5db4-af7a-5d87-846f-d2b50ae6da50",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        932
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 230,
+      "body": "Alternative physical interpretation remains open.",
+      "unit_id": "c7a085a4-4f14-5fd4-9a06-eb578dfafc52",
+      "previous_version_id": "c54afbf2-a4f5-5fa3-971e-00bb4ec95646",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        934
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 231,
+      "body": "The optical result had survived scrutiny without fixing its cause. The conductor had failed and been replaced. Now the cylinder had remained above the cradle with its mechanical supports unloaded. None of those results supplied tomorrow's acceleration.",
+      "unit_id": "e06e3210-8fd7-56df-8753-fa67775d33ea",
+      "previous_version_id": "3f73e7e5-7cb5-56ae-81a6-d243ec1c3c83",
+      "parent_version_ids": [
+        "3f73e7e5-7cb5-56ae-81a6-d243ec1c3c83",
+        "e989fe6b-dc69-5323-9f3f-b1bbb6371379",
+        "590f3ece-09f8-5659-9eab-af35cdd08b84",
+        "bee2aca0-2076-55b2-893d-20bda376c2b6"
+      ],
+      "reuse": false,
+      "change_type": "merge",
+      "old_positions": [
+        935,
+        936,
+        937,
+        938
+      ],
+      "similarity": 0.3636,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 232,
+      "body": "Ian drew a horizontal arrow beside the cylinder and left the force value blank.",
+      "unit_id": "81876c27-e4c9-5c93-8982-e08d4d6702af",
+      "previous_version_id": "6fbd3f7b-f96d-51bf-ad8a-0b4a360d8d96",
+      "parent_version_ids": [
+        "6fbd3f7b-f96d-51bf-ad8a-0b4a360d8d96"
+      ],
+      "reuse": false,
+      "change_type": "rewrite",
+      "old_positions": [
+        939
+      ],
+      "similarity": 0.3,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    },
+    {
+      "position": 233,
+      "body": "Tomorrow they would give it a horizontal force.",
+      "unit_id": "9de32eb0-5e0d-5181-9161-7ffc7372b0bf",
+      "previous_version_id": "c7e0735c-9224-5193-aa04-e0c9b50b2101",
+      "parent_version_ids": [],
+      "reuse": true,
+      "change_type": "rewrite",
+      "old_positions": [
+        940
+      ],
+      "similarity": 1,
+      "mapping_note": "Source-scene contextual block mapping; approved text and boundaries unchanged."
+    }
+  ],
+  "canon_differences": [],
+  "expected_current_sha256": "11047e39eee7f186b95b7739faf1dd3257f426e854bd30db41a945e7777cf9e0",
+  "expected_current_reader_sha256": "11047e39eee7f186b95b7739faf1dd3257f426e854bd30db41a945e7777cf9e0",
+  "expected_sha256": "e07f21f6d339c761dec264bb20bcaf6b8273d3bd89c0a2420a1afda0c02bc6f8",
+  "expected_new_versions": 169,
+  "expected_reused_versions": 64,
+  "expected_lineage_edges": 587,
+  "expected_excluded_maps": 709,
+  "expected_lineage_unreferenced_units": 291
+}

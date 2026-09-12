@@ -1,0 +1,24 @@
+{
+  "status": "PARTIAL",
+  "recorded_at": "2026-09-08T09:52:41Z",
+  "surface": "Existing logged-in Google Chrome, localhost full Reader",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-ce917762",
+  "observed": [
+    "Sidebar/body [v1] Scene 1: Departure Horizon",
+    "Previous Scene final sentence followed by Chapter 4: Escape Velocity and target title",
+    "Approved first and second paragraphs",
+    "ROUTE, LEGAL STATUS, DEPENDENCIES, FAILURE POINTS, TIME TO DEPARTURE",
+    "CHOI JAE-HYUN contact heading",
+    "Three separate notebook statements and UNCONFIRMED",
+    "Approved final sentence"
+  ],
+  "not_verified": [
+    "Visual transition from final sentence to The Absolute Boundary and its first sentence",
+    "User final reading",
+    "External Reader access"
+  ],
+  "limitations": "Window position changed during inspection; a scroll failed and was retried after fresh state. Later active browser page changed and a tab selection was rejected because user changed app state. Further UI actions stopped to avoid interfering. No repeated DB application or restoration.",
+  "screenshots": "Observed in tool responses, not saved as image artifacts",
+  "chapter_counter": 6470,
+  "scene_words": 2705
+}

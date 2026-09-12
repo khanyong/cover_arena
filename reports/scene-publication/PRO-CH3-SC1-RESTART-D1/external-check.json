@@ -1,0 +1,58 @@
+{
+  "version": "PRO-CH3-SC1-RESTART-D1",
+  "verificationScope": "Anonymous route access only; independent clean browser session",
+  "browserSession": "proch3-public-check",
+  "browserSessionClosed": true,
+  "credentialsUsed": false,
+  "external": {
+    "requestedUrl": "https://khanyong-portfolio.vercel.app/novel/quantum-vibration-novel/en",
+    "checkedAtUtc": "2026-09-06T08:36:09.996Z",
+    "checkedAtKst": "2026-09-06T17:36:09.996+09:00",
+    "finalUrl": "https://khanyong-portfolio.vercel.app/auth",
+    "title": "로그인 - Cover Battle Arena 100",
+    "visibleHeading": "🔐 로그인",
+    "visibleControls": ["이메일", "비밀번호", "로그인", "계정이 없으신가요? 회원가입", "← 메인 페이지로 돌아가기"],
+    "manuscriptVisible": false,
+    "result": "REDIRECTED_TO_SIGN_IN",
+    "httpShell": {
+      "status": 200,
+      "server": "Vercel",
+      "matchedPath": "/novel/[...slug]",
+      "visibleText": "Verifying access...",
+      "buildId": "xk7KVkOii6qHyr-HuAPFr",
+      "deploymentId": "dpl_upcuAUvdsZL88ofVU7cdb3yvDnHs"
+    }
+  },
+  "localhost": {
+    "requestedUrl": "http://localhost:3000/novel/quantum-vibration-novel/en",
+    "checkedAtUtc": "2026-09-06T08:36:43.654Z",
+    "checkedAtKst": "2026-09-06T17:36:43.654+09:00",
+    "finalUrl": "http://localhost:3000/auth",
+    "title": "로그인 - Cover Battle Arena 100",
+    "visibleHeading": "🔐 로그인",
+    "manuscriptVisible": false,
+    "result": "REDIRECTED_TO_SIGN_IN"
+  },
+  "post_commit": {
+    "requestedUrl": "https://khanyong-portfolio.vercel.app/novel/quantum-vibration-novel/en",
+    "checkedAtUtc": "2026-09-06T08:51:07.937Z",
+    "checkedAtKst": "2026-09-06T17:51:07.937+09:00",
+    "browserSession": "proch3-public-postcommit",
+    "browserSessionClosed": true,
+    "credentialsUsed": false,
+    "finalUrl": "https://khanyong-portfolio.vercel.app/auth",
+    "title": "로그인 - Cover Battle Arena 100",
+    "visibleHeading": "🔐 로그인",
+    "visibleControls": ["이메일", "비밀번호", "로그인", "계정이 없으신가요? 회원가입", "← 메인 페이지로 돌아가기"],
+    "manuscriptVisible": false,
+    "result": "REDIRECTED_TO_SIGN_IN"
+  },
+  "limitations": [
+    "These checks confirm the observed anonymous route redirects, not a comprehensive access-control or API security audit.",
+    "The authenticated Reader manuscript, equations, paragraph boundaries and version selection were not inspected in this clean session.",
+    "No credentials were entered, no access-token Reader link was opened, and no authentication or public-access setting was changed.",
+    "No deployment, database write or manuscript mutation was performed by this verification.",
+    "The existing logged-in Chrome session and localhost development server were not controlled or closed.",
+    "Screenshots were not saved; final URL, page title, visible text and accessibility snapshot were directly observed through the browser tool."
+  ]
+}

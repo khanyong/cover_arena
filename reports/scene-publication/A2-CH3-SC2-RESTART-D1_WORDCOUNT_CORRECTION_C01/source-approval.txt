@@ -1,0 +1,546 @@
+A2-CH3-SC2-RESTART-D1 — The Current-Sharing Boundary
+별도 word_count 기술교정 최종승인·실행 전달서 / APPROVED C01
+문서 ID: A2-CH3-SC2-RESTART-D1_WORDCOUNT_CORRECTION_C01
+상태: APPROVED — TECHNICAL METADATA CORRECTION ONLY
+발행 기준일: 2026-09-12
+
+0. 현재 효력과 승인 범위
+
+승인 근거: 사용자가 후속 보완 감사와 한정 교정안을 확인한 뒤 요청한 “별도 교정 승인서를 제공해줘.”
+승인 유형: 기존 승인 본문을 유지하는 word_count 기술교정 — 문학적 개정 또는 본문 재출판 아님.
+기준 문안: A2-CH3-SC2-RESTART-D1 / 기존 HANDOFF_H02, APPROVED H02 유지.
+이번 기술교정 문서 버전: C01. 문안 D2 또는 원고 전달서 H03을 새로 발행하는 것이 아님.
+기술교정 범위 승인: GRANTED — 아래 사전조건에 부합하는 오류 Version 142개 및 명시된 의존 연결·감사·집계에 한정.
+기술담당 실행 요청: 제1절 메시지를 사용자가 이 승인서와 함께 기술담당 채팅에 직접 전달.
+이번 승인서 발행에 따른 실제 원격 조회·DB 쓰기·ROLLBACK/COMMIT·화면 확인: NOT PERFORMED.
+기술 실행 완료: NOT ESTABLISHED BY THIS ISSUANCE — 실제 실행·독립 재조회 보고로 판단.
+localhost 상태: 후속 감사 보고상 PARTIAL. 이번 발행으로 완료 처리하지 않음.
+사용자 최종 정독·수용: 후속 감사 보고상 대기. 실제 수용 확인이 생기면 그 최신 이력을 보존.
+대상 밖 7개 Version의 46 차이 교정: NOT AUTHORIZED.
+기존 불변 Version UPDATE/DELETE, 본문 변경, 스키마·권한·애플리케이션 변경: NOT AUTHORIZED.
+
+이번 승인은 “동일 본문이면 새 Version을 만들지 않는다”는 기존 원고 재반영 규칙에 대한 한정된 기술교정 예외다. 본문이 같아도 잘못된 word_count를 불변 이력을 훼손하지 않고 교정하기 위해, 확인된 142개에만 동일 본문의 새 Version 생성을 허용한다. 본문이 같다는 이유만으로 아직 남은 메타데이터 오류를 교정 완료로 판단하지 않는다. 반대로 교정까지 이미 끝난 경우에는 동일 Version·checkpoint·계보·Reader 보존 이력을 다시 만들지 않는다.
+
+기존 H02의 최초 본문 반영 작업을 재실행하라는 승인이 아니다. H01/H02와 기존 실행 SQL·최초 결과보고·후속 감사는 보존하고, 이번 교정 기록을 별도로 추가한다. 원고 문체·서사·수치·수식·공백·문단 순서는 변경하지 않는다. 이 파일에는 재적용할 영문 전체나 독립 본문 추출 마커를 넣지 않는다. 부록 A도 메타데이터 대조표이며 Reader 본문에 저장하지 않는다.
+
+1. 사용자가 기술담당 채팅에 함께 전달할 실제 실행 요청
+
+[실행 요청 시작]
+요청하는 작업은 「The Current-Sharing Boundary」의 word_count 오류에 대한 실제 DB 기술교정입니다. 원고 재반영이나 검토만을 요청하는 것이 아닙니다.
+
+사용자인 제가 A2-CH3-SC2-RESTART-D1_WORDCOUNT_CORRECTION_C01의 한정된 교정을 최종 승인하고, 첨부 승인서의 사전조건·보존·시험·검증 규칙에 따라 지금 실행하도록 명시적으로 지시합니다. 이 채팅 메시지를 사용자 승인과 실행 요청으로 기록하십시오.
+
+대상은 ACT 2 / Chapter 3 — Math vs Metal / Scene 2 — The Current-Sharing Boundary입니다. 기존 D1/H02 본문을 유지하고, 오류가 확인된 142개 Version에 대해서만 동일 본문·정확한 word_count의 교정 Version을 새로 생성하여 현행 작업본 매핑 142개와 기존 영어 Reader의 해당 revisionVersionId 142개를 같은 트랜잭션으로 교체하십시오. 기존 Version은 UPDATE·DELETE하지 마십시오. 정확한 나머지 88개 연결과 대상 밖 데이터는 유지하십시오.
+
+교정 직전 상태를 보존하고, 제한적 ROLLBACK 시험과 시험 후 독립 무변경 확인을 거친 뒤 실제 COMMIT하십시오. Snapshot word_count는 교정된 현행 Version 합에서 재계산하십시오. 감사 시점 상태가 유지되면 예상값은 201,892이지만 상수를 직접 기록하는 지시는 아닙니다. 대상 밖 7개 Version의 46 차이는 이번에 교정하지 않으며, 전체 토큰 201,938에 맞추려고 범위를 확대하지 마십시오.
+
+기존 H02와 원고 본문은 변경하지 않고, 과거 apply.sql은 재실행하지 마십시오. 이미 동일 교정이 완료됐다면 중복 Version·checkpoint를 만들지 말고 검증 결과만 보고하십시오. 부분 교정, 대상·본문·예상 오류 집합의 불일치, 설명되지 않는 최신 변경, 보존 불가 또는 권한 문제가 있으면 쓰기 전에 중단하고 보고하십시오.
+
+커밋 후 새 읽기에서 230개 활성 Version 각각의 토큰 정확성, 양쪽 전체 본문의 승인 해시 일치, 142개 연결 변경과 나머지 불변성, 보존본, Scene·Snapshot 집계를 검증하고 최종 교정 수행결과보고서를 제출하십시오. localhost 확인은 가능한 항목만 읽기 전용으로 수행하고 미확인 항목은 PARTIAL로 남기십시오. 사용자 최종 정독 전이라는 이유로 동일 범위의 착수 승인을 다시 요청하지 마십시오.
+
+본문·제목·다른 Scene·기존 잠긴 이력·스키마·보호 trigger·권한·인증정보·애플리케이션·공용 코드·Git·배포·Notion 변경은 승인하지 않습니다. 교정용 로컬 실행물·검증기와 명시된 감사·연결·집계 갱신만 허용합니다.
+[실행 요청 끝]
+
+파일 수신과 해당 기술담당 대화에서의 사용자 요청은 구분한다. 이 문서는 실제 기술교정 범위를 최종 승인하며, 위 메시지는 사용자가 직접 전달할 실행 요청이다. 아직 보내지 않은 메시지를 기술담당이 수신한 것으로 기록하지 않는다. 유효한 요청을 수령하고 사전조건이 충족되면 검토만 반복하거나 같은 착수 승인을 다시 요구하지 않는다. 실제 차단 사유가 있는 경우의 중단·보고 의무는 유지한다.
+
+2. 근거 자료와 확인 수준
+
+2.1 후속 감사 보고 — 이번 교정 범위의 근거
+첨부 파일: Pasted text.txt
+제목: A2-CH3-SC2-RESTART-D1 — The Current-Sharing Boundary 반영 결과
+해당 절: 후속 보완 집계 감사 — 2026-09-12
+로컬 파일 전체: 23,492 bytes
+로컬 파일 SHA-256: dba49729d23cb670b95d1029bb4f55b3892452c03798acfab5b9c6cae6af22a0
+
+이 보고서는 신규 147개 중 142개의 word_count 오류, 부족분 1,892, 본문 무영향, 대상 밖 7개 Version의 기존 46 차이, 불변 Version을 보존하는 교정안을 제시한다. 기존 aggregatesVerified는 저장된 Version 합과 Snapshot 값의 구조적 일치라는 제한된 의미로 정정한다. 이 후속 해석을 적용하되 과거 보고의 문장과 실행 경과를 소급 삭제하지 않는다.
+
+보고서의 /Users/M2proMini/Documents/khanyong_projects/reports/scene-publication/A2-CH3-SC2-RESTART-D1/result.md 경로, 상대경로 SQL·JSON 및 원격 DB는 이번 승인서 발행자가 직접 열거나 조회하지 않았다. 첨부 보고서 내용과 로컬 승인 원고의 검증을 구분한다. 현행 행별 UUID 목록, 142개 오류의 실제 블록 위치, 신규 5개 정상 행의 합계는 첨부 요약만으로 특정하지 않으며 기술담당의 사전 조회에서 확정한다.
+
+2.2 본문 불변성 기준 — 실제 로컬 승인 파일
+파일: A2-CH3-SC2-RESTART-D1_APPROVED_COPY_ALL.txt
+전체 크기: 103,754 bytes
+전체 SHA-256: 427bbdc62ab6aee6a13408957f9c29db955d6711269b48876d21a89793911d83
+마커 사이 승인 본문: 21,404 bytes / 230블록 / 독립 수식 3개
+전체 공백 토큰: 3,183 — 수식과 독립 $$ 구분자 포함.
+독립 수식 블록 전체 제외 편집 단어 수: 3,163 — 이번 저장 word_count의 목표가 아님.
+본문 SHA-256: 759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77
+UTF-8, BOM·CR 없음, 블록 사이 LF LF, 전체 본문 끝 LF 1개.
+
+기존 H01 A2-CH3-SC2-RESTART-D1_COPY_ALL.txt와 H02의 마커 사이 본문도 로컬에서 대조한다. H01 전체는 76,054 bytes, SHA-256은 9b29b6330e391f10bc3377398f6293c9c91b42e281e4a63d1029af7efc750bb6이다. H01/H02를 교정용으로 덮어쓰지 않는다.
+
+2.3 본문의 고정 경계와 특수 블록
+첫 문장: Aris erased Ian's field map.
+마지막 세 블록:
+The next question was heavier.
+Literally.
+First, they would measure what it took to hold the cylinder still.
+
+독립 수식 위치: 22·86·137번. 각 display 전체가 한 블록이다.
+각 수식의 전체 공백 토큰: 7·7·6, 합계 20.
+대문자 표제 위치: 119·120·121·215번.
+Green/Amber/Red 상태 행 위치: 141·142·143번.
+부분 위치 확인은 양쪽 전체 본문 바이트 대조를 대신하지 않는다. 개별 수식의 내부 LF·달러·백슬래시·아래첨자·모자기호·연산자도 그대로 보존한다.
+
+3. 대상 식별 — 보고서에서 승계한 참조, 실행 직전 재확인 필수
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+Supabase 프로젝트: khanyong_projects / iklsghevdtqqkjuaympc
+content project ID: 707e3ae1-0817-467a-bb42-5401c646151e
+Act: ACT 2: THE IMPOSSIBLE INVESTMENT
+Act ID: 97ada920-0018-5af7-8b60-c0228f0c7ff4
+Chapter: Chapter 3 — Math vs Metal
+Chapter ID: 793afd2f-abf2-5f36-94b3-ccc52bff9edd
+Scene: Scene 2 — The Current-Sharing Boundary
+관계형 Scene ID: f69327d2-29d5-5118-aa1a-32ceac117618
+관계형 경로: act-5/ch-3/sc-2
+작업 Snapshot: B1_v1.1_STRUCT_DRAFT
+Snapshot ID: 66cda81f-6a3a-4c8b-a226-c7169ffd2710
+영어 Reader document: quantum-vibration-novel-en-act-5
+Reader Scene ID: ec639075
+Reader Scene JSON 경로: {chapters,2,scenes,1}
+
+같은 Reader Scene ID가 기본 언어 문서에도 있다는 기존 보고를 유지한다. 언어·문서·부모·제목·Scene ID·배열 위치·전체 본문을 함께 대조하며, 기본 언어 문서 quantum-vibration-novel-act-5는 변경하지 않는다. 사용자용 ACT 2로 내부 act 번호나 배열 위치를 재추정하지 않는다.
+
+직전 Test Fourteen의 Reader ID f7cf08b2, 결말 The conductor had not., 승인 본문 SHA-256 2b1f154f45127a8d68b15ec56929e4046185a64046228f2957ef0dc4e0a9e1b1은 인접 불변성 확인용 참조다.
+직후 Test Forty-Two의 Reader ID 7b33b295와 첫 문장 The tungsten cylinder weighed 19.61 kilonewtons.도 참조다. 두 장면은 이번 교정 대상이 아니다. 해당 장면의 기술 수행·화면·사용자 검수 상태를 이번 교정으로 완료 처리하지 않는다.
+
+4. 승인된 오류 범위와 집계 목표의 의미
+
+4.1 감사 보고의 현재 상태
+기존 D1 반영 전 Scene: 815개 활성 Version, 저장·실제 토큰 모두 3,796.
+D1 반영 후 재사용 83개: 저장·실제 합계 모두 326, 교정하지 않음.
+D1 반영 후 신규 147개: 저장 합계 965, 실제 합계 2,857.
+그중 오류 142개만 이번 교정 대상. 우연히 정상인 5개는 연결까지 그대로 유지.
+현재 Scene 합계: 저장 1,291 / 실제 3,183 / 부족분 1,892.
+현재 Snapshot 저장 word_count: 200,000.
+대상 밖 저장 기여: 198,709, 실제 토큰: 198,755.
+현재 전체 포함 본문 실제 토큰: 201,938.
+
+감사 시점 상태가 그대로일 때의 교정 후 기대값:
+대상 Scene 저장 기여: 3,183.
+대상 밖 저장 기여: 198,709 — 변경하지 않음.
+Snapshot 저장 합계: 198,709 + 3,183 = 201,892.
+전체 실제 토큰: 201,938 — 본문이 같으므로 변하지 않음.
+잔여 차이: 46 — 별도 건으로 유지.
+
+201,892는 조건을 확인한 계산 결과이며 상수 대입 목표가 아니다. 실제 현행 포함 Version의 정확한 합계에서 계산한다. 본문 또는 대상 밖 기여가 감사 이후 바뀌어 전제가 달라졌다면 이 값에 맞추어 쓰지 말고 사전조건 불일치로 보고한다. 현재 상태를 확인하지 않고 200,000 또는 201,892를 이미 저장된 값이라고 단정하지 않는다.
+
+4.2 142개와 147개를 혼동하지 않음
+2,857은 원래 신규 147개 묶음의 올바른 합계다. 새 교정 Version 142개만의 합계가 아니다.
+정상 신규 5개 합계를 S5라 할 때:
+오류 142개의 기존 저장 합계 = 965 - S5.
+새 교정 142개의 정확한 합계 = 2,857 - S5.
+교정 증가량 = 1,892.
+기술담당은 실제 행별 표에서 S5와 두 합계를 제시한다. S5를 추정하거나 편집 원고의 문자열만 보고 142개 DB 대상을 임의 선정하지 않는다.
+
+4.3 대상 밖 결함의 명시적 제외
+The Architecture of Consensus / 내부 act-2/ch-2/sc-1의 기존 7개 Version은 저장 합계 8, 실제 54, 차이 46으로 보고됐다. 이번 승인에서는 행·Version 연결·본문·집계를 정상화하지 않는다. 현재 Snapshot 전체 합산 때 그 7개는 기존 저장값으로 포함되며, 별도 실제 토큰 검사에서는 불일치로 계속 보고한다. 전역 word_count 정리나 모든 불일치 Version 교정으로 확대하지 않는다.
+
+4.4 감사 시점의 매핑 불변 기준
+현행 작업 Snapshot 전체 매핑 45,647개: 포함 33,874개 / 제외 11,773개.
+포함 중 non-null Version 33,776개 / null Version 98개.
+대상 Scene 815개 매핑: 포함 230개 / 제외 585개. 대상에는 null Version이 없음.
+대상 밖 포함 33,644개 / 실제 JOIN 33,546개 / 포함 null Version 98개.
+누락 참조·JOIN 중복·동일 Version 반복 JOIN·JOIN 후 null word_count는 감사 보고상 모두 0.
+이번에는 포함 여부·position·Unit·행 수를 바꾸지 않는다. 위 숫자는 현행 작업 Snapshot 범위이며, 새 audit checkpoint를 추가한 전체 DB 테이블 행 수와 혼동하지 않는다.
+
+5. 허용되는 쓰기와 금지되는 변경
+
+5.1 허용 — 사전조건이 유지된 최초 교정 실행 기준
+A. 동일 Unit에 교정 Version 142개 INSERT. 본문·원문의 저장 body_hash는 대응 오류 Version과 정확히 동일하고, word_count만 정확한 값으로 바꾼다. 새 ID·생성 시각·이전본 연결·교정 이유 등 정상 새 Version 필수 metadata는 현행 스키마 안에서 기록한다.
+B. 현행 작업 Snapshot의 지정 142개 매핑에 있는 Version 참조만 교체. 그 참조를 일관되게 유지하는 기존 publication metadata의 Version-ID 필드가 있으면 실제 키를 사전 계획에 열거한 뒤 함께 교체한다. 정상 88개와 제외 585개는 유지한다.
+C. 영어 Reader 대상 Scene에서 대응하는 revisionVersionId 142개만 교체. 본문 content·문단 ID·순서·제목·수식·표시를 다시 생성하지 않는다. 정상 88개의 연결은 유지한다.
+D. 교정 직전 작업본 매핑·집계 및 Reader Scene 전체 JSON의 audit 보존본 추가, 필요한 새 교정 계보·감사 metadata 추가.
+E. 현행 Snapshot word_count를 활성 Version 저장값의 합으로 재계산·갱신. 현행 manifest 정의는 유지하고 독립 검산한다. 기존 정상 저장 경로가 요구하는 대상 updated_at 등 부수 필드는 사전 계획에 정확히 특정한 범위에서만 갱신한다.
+F. 이번 교정 전용 로컬 생성기·실행물·검증기·증적 파일을 별도 위치에 작성. 과거 파일을 덮어쓰지 않는 범위에서 공백 계산 및 검증을 개선한다.
+
+5.2 계보 보존
+교정 Version은 대응하는 현행 오류 Version을 직접 이전본으로 추적할 수 있어야 한다. 현행 base_version_id와 계보 구조가 지원하는 방식으로 연결하고, 기존 오류 Version의 base_version_id·원래 rewrite/merge 부모와 순서·relation_type은 그대로 보존한다. 교정 Version의 새 기록은 단어 수 metadata 교정이라는 성격을 명확히 한다. 새 문장을 창작하거나 과거 문학적 유래를 다시 판정한 것으로 기록하지 않는다.
+
+허용 relation_type과 감사 필드는 실제 스키마에서 확인한다. 새 enum·테이블·열·제약·trigger를 만들거나 허용되지 않는 임의 관계 이름을 저장하지 않는다. 기존 정상 경로로 교정 이력을 표현할 수 없으면 쓰기 전에 차단 사유를 보고한다. 새 계보의 실제 행 수는 확인한 스키마와 확정 계획에 따르며, 원래 생성한 514개 lineage를 삭제·복제하여 덮어쓰는 지시는 아니다.
+
+5.3 금지
+기존 paragraph_versions UPDATE/DELETE, 기존 lineage 변경·삭제, 기존 잠긴 Snapshot·checkpoint 매핑 수정, 보호 trigger 비활성화·우회, 신규 content unit 생성, 문안 D2 생성, 기존 H01/H02 덮어쓰기, 230개 본문 재출판, 147개 전부의 일괄 재Version화, 88개 정상 연결 변경, 제외 매핑 재정렬·재포함, 대상 밖 7개와 다른 Scene 교정, Snapshot 숫자만 직접 보정, canonical/current-release/primary-working 변경, 현행 Scene·작업본 자동 잠금은 금지한다.
+
+권한·RLS·role·credential·스키마·서버 함수·운영 앱·공용 코드·Git commit/push/merge·배포·Notion·n8n·외부 서비스 변경도 제외한다. 보고서의 “향후 생성기 개선”은 이번 교정용으로 별도 작성한 로컬 함수와 테스트에서 반영한다. 기존 공용 생성기나 애플리케이션의 영구 패치·배포를 포괄 승인한 것이 아니다.
+
+6. 쓰기 전 실제 대조와 142개 확정 계획
+
+6.1 현재 상태 재확인
+사용자의 직접 실행 요청과 이 C01, 기존 H02의 전체 파일 및 본문 해시를 확인한다. 연결된 프로젝트와 제3절 실제 대상을 읽기 전용으로 대조한다. 양쪽 230개 포함 본문이 H02와 바이트 단위로 같은지 먼저 검사한다. 현재 원문이 다르면 오류 교정을 명목으로 H02를 재적용하지 않는다.
+
+원래 생성된 147개와 재사용 83개를 기존 감사·원반영 증적·현행 연결에서 식별한다. 147개 중 저장 word_count와 독립 계산값이 다른 142개의 정확한 Version ID·Unit ID·매핑·Reader 문단 경로를 확정한다. 문자열이 같은 발화나 같은 body_hash라는 이유로 다른 위치의 Version을 연결하지 않는다.
+
+현행 오류 집합은 감사의 대상과 일치해야 한다. 보고서의 개별 ID 증적을 열 수 없더라도 원반영 이력과 현재 행으로 동일 집합을 확정할 수 있는 경우 그 확인 과정을 기록한다. 개수만 맞추거나 142개를 임의 선택해서는 안 된다. 이 승인서에는 미확인 DB 행별 UUID를 만들어 넣지 않는다.
+
+6.2 행별 계획의 필수 필드
+승인 블록 위치, mapping ID 또는 정확한 복합 키, Unit ID, 기존 Version ID, 기존 base_version_id, 기존 word_count, 독립 계산값, 차이, 기존 저장 body_hash, 본문 UTF-8 바이트 해시, Reader 문단 ID·정확한 revisionVersionId 경로, 새 Version 이전본 연결 방식, 교정 사유를 남긴다. 실제 새 ID는 실행 방식에 따라 생성되며 시험 임시 ID를 커밋된 ID로 기록하지 않는다.
+
+부록 A의 230개 블록 토큰·바이트 해시와 모두 대조하되, 그 부록을 230개 쓰기 계획으로 사용하지 않는다. 정확한 88개는 별도 불변 목록으로, 제외 585개도 Version·position·is_included 등의 사전값으로 보존한다.
+
+6.3 중복 실행과 부분 상태
+- 오류 142개가 그대로이며 모든 사전조건이 맞으면 최초 한정 교정을 진행한다.
+- 동일 교정 이력이 이미 있고 230개 활성 행 각각의 토큰, 양쪽 연결, Snapshot 재계산과 보존본까지 일치하면 새 쓰기 없이 검증 결과만 보고한다.
+- 양쪽 중 한쪽만 교정, 142개 중 일부 교정, 예상치 못한 신규 오류, 별도 최신 개정, 대상을 확정할 수 없는 상태는 쓰기 전에 중단·보고한다. 142개를 채우기 위해 이미 정상인 행을 다시 만들지 않는다.
+- 다른 작업의 변경으로 대상 밖 기여나 전체 매핑 등이 감사값과 달라졌다면 실제 차이와 영향부터 제시한다. 과거 총합을 되살리거나 최신 변경을 덮어쓰지 않는다.
+- 필요한 원문·이력·사전조건을 기술담당이 읽어 해결할 수 있으면 먼저 조회한다. 단순히 개별 Version ID가 승인서에 없다는 이유로 사용자에게 임의 ID 제공을 요구하지 않는다.
+
+7. 공백 계산과 독립 검증 — 이번 교정의 필수 강화
+
+후속 감사에서 원래 SQL의 E'\s+'가 s+로 처리된 것이 원인으로 제시됐다. 원래 실행 SQL을 수정하여 성공 증적으로 바꾸지 않는다. 새 교정용 생성기와 실제 SQL payload에서 감사의 제안인 [[:space:]]+ 등 escape 모호성이 없는 공백 계산을 사용하고, 실제 DB가 받는 값과 결과를 검사한다. 이름이나 패턴 교체만으로 정답이라고 가정하지 않는다.
+
+기준은 승인 본문의 공백 구분 전체 토큰이다. 수식 내부의 공백과 독립 $$도 같은 기준으로 센다. 세 display는 내부 줄을 분리한 새 문단으로 만들지 않고 하나의 Version 본문으로 계산한다. 부록 A는 실제 H02를 로컬에서 추출하여 블록마다 계산한 기준표다. 이번 본문에서 공백 문자는 U+0020과 LF로 확인됐다. 다른 문자 집합의 일반적인 동치까지 검증했다고 확대하지 않는다.
+
+생성 단계의 계산과 SQL 검증을 서로 다른 경로로 수행한다. 같은 잘못된 함수를 두 번 호출하여 일치하는 것을 독립 검증이라고 부르지 않는다. 각 신규 교정 행은 승인 블록의 로컬 기준, 독립 DB 토큰 계산, 저장 word_count가 모두 같아야 한다. 기존 88개를 포함한 현행 230개도 개별 검사한다.
+
+빈 문자열·공백만 있는 문자열은 0개 토큰이어야 하며, 연속 공백·탭·개행·앞뒤 공백·문자 s·수식 구분자·역슬래시를 포함하는 작은 시험 입력을 검사한다. 예를 들어 s와 sample은 각각 1개, s s는 2개다. 작은 시험은 실제 230개 본문 전수 대조를 대체하지 않는다. 실제 본문에 없는 공백 처리 차이가 드러나면 전권 표준을 몰래 바꾸지 말고 그 한계를 기록한다.
+
+공백 계산은 읽기용 복사본·검산에서만 한다. 저장할 본문에 trim, .strip(), Unicode 정규화, quote/dash 치환, CRLF 변환, LaTeX 재작성, 공백 축약을 적용하지 않는다. 블록 바이트와 순서를 그대로 보존한다.
+
+8. 교정 직전 보존과 제한된 시험
+
+8.1 보존할 상태
+새로 보존할 것은 최초 815블록 원고가 아니라, 지금 D1이 반영된 230개 활성 블록·오류 word_count와 현행 연결을 포함한 교정 직전 상태다. 원래 PRE_A2_CH3_SC2_RESTART_D1 / 4ca3882a-2d13-4232-b26f-e91014ae2a03은 최초 원고 반영 전 보존본이므로 변경하지 않는다.
+
+교정용 checkpoint 명칭: PRE_A2_CH3_SC2_RESTART_D1_WORDCOUNT_C01.
+이 이름은 이번 승인에서 정한 신규 기술교정용 이름이며, 실제 생성 ID는 아직 없다. 기존 같은 이름·같은 교정 이력이 있으면 먼저 제6.3절을 적용한다.
+
+현행 작업본 전체 45,647개 매핑과 교정 직전 Snapshot의 word_count·manifest·관련 metadata를 기존 audit 절차로 보존한다. 새 보존본만 state=locked, kind=audit로 두고 canonical/current-release/primary-working은 false로 유지한다. 실제 구조에서 해당 필드 이름과 의미를 확인한다. 이 복제는 매핑·metadata 보존이며 전체 시스템·scene_matrices 백업이 아니다.
+
+Reader 대상 Scene의 교정 직전 전체 JSON과 기존 publicationHistory를 그대로 보존한다. 현행 audit/publicationHistory의 허용 구조에 이번 교정 전 상태와 교정 이유·문서 ID를 추가하되 기존 항목은 수정하지 않는다. 본문 신규 출판이나 사용자 새 수용으로 표시하지 않는다.
+
+8.2 시험·동시성·전송
+쓰기 대상의 현재 제약·trigger·함수·권한과 외부 부수효과를 다시 확인한다. 과거 시험이 안전했다고 이번에도 확인을 생략하지 않는다. 외부 호출 등 ROLLBACK으로 되돌릴 수 없는 범위 밖 부수효과가 있으면 쓰기 전에 보고한다. 제한된 잠금과 timeout, 예상 행 수·현행 Version ID·Reader 경로·본문 해시·집계의 사전조건을 둔다.
+
+이번 전용 실행 SQL과 검증 SQL을 새로 작성한다. 과거 apply.sql, 원반영의 history 경로, 잘못된 계산식을 실행물로 재사용하지 않는다. 새 실행물의 전체 byte 길이·hash와 실제 전송 내용을 검사한다. 원반영 때의 출력 잘림 이력이 있으므로 잘린 도구 출력이나 불완전한 SQL을 실행하지 않는다. 전송 문제 해결을 위해 원자성을 포기하거나 작업본·Reader를 따로 커밋하지 않는다.
+
+안전한 범위에서 새 교정 데이터로 ROLLBACK 시험을 수행한다. 트랜잭션 안에서 실제 삽입한 행의 word_count·본문·연결·집계를 검증하고 롤백한다. 종료 뒤 별도 읽기로 작업본·Reader·Snapshot 집계·원래 Version·대상 밖 상태가 동일하고 이번 교정 Version·checkpoint·계보가 남지 않았음을 확인한다. 시퀀스 등의 비업무적 부수효과가 있으면 실제 관찰 범위를 구분해 기록한다.
+
+시험 후 새로운 읽기와 커밋 안의 사전조건으로 동시 변경을 검출한다. 시험한 동일 교정 데이터·쿼리 구조·사전조건을 사용하여 새 Version·계보·checkpoint·142개 현행 매핑·142개 Reader 연결·Snapshot 집계를 같은 트랜잭션에서 갱신한다. 예상 행 수가 다르거나 한쪽 연결이 맞지 않으면 커밋하지 않는다. COMMIT 직후에는 별도 읽기 전용 재조회로 확인한다.
+
+9. Snapshot 집계와 manifest의 정확한 처리
+
+Snapshot word_count는 revision_content_map의 현행 is_included=true 행을 paragraph_versions와 INNER JOIN하여 sum(v.word_count)로 계산하는 기존 정의를 유지한다. 포함 null-Version 98개를 이번에 채우거나 별도 숫자로 합산하지 않는다. 제외 매핑도 재포함하지 않는다. 현재 관계와 정의를 실행 직전 확인한다.
+
+현재 Scene의 활성 230개 저장 합계와 실제 전체 토큰은 교정 후 모두 3,183이어야 한다. 그 내부에서 재사용 83개는 326, 원래 신규 147개의 후속 활성 집합은 2,857이다. 후속 활성 집합은 교정된 142개와 그대로 남은 정상 5개로 구성된다.
+
+감사와 같은 사전 상태라면 Snapshot은 200,000에서 201,892로 증가한다. 대상 밖 저장 기여는 198,709로 불변이며 7개 기존 오류는 남는다. 전체 실제 토큰은 201,938으로 불변이다. Snapshot과 전체 실제 토큰 사이의 46 차이를 이번 교정 실패나 이번 새 오차로 오인하지 않으며, 완전한 전권 토큰 일치 PASS라고도 보고하지 않는다.
+
+manifest 정의는 제외 매핑 포함, Version LEFT JOIN, null-Version body_hash=none, parent(NULLS FIRST)·position·unit 정렬, unit_id:body_hash:position을 |로 연결한 SHA-256이라는 보고 기준을 실제 구현과 대조한다. 이 정의가 유지되고 Unit·본문 해시·position이 같다면 manifest는 다음 값으로 유지되어야 한다.
+d86d8410a720a3d275aae469f256998e34a308f390d2c388ba8f2c89a1e0de4f
+
+저장 body_hash나 manifest 정의가 보고와 다른 경우 이 값을 강제로 기록하지 않고 차단 사유를 보고한다. word_count와 Version ID를 포함하지 않는 manifest가 같다는 사실만으로 단어 수 또는 새 연결의 정확성을 검증한 것으로 간주하지 않는다. 둘은 별도 검사다.
+
+10. 커밋 후 독립 재조회 — 완료 판정 조건
+
+10.1 본문·연결·이력
+작업본과 Reader에서 전체 230개 포함 블록을 실제 순서대로 다시 읽어 LF LF로 연결하고 마지막 LF 1개를 붙인다. 양쪽 전체가 H02와 바이트 단위로 같아야 하며, 본문 SHA-256은 759853916bd86d642db91c1d624c6f3559a69e19501496d02c475b36faa32c77이다. 앞뒤 몇 문장이나 화면 카운터만으로 대신하지 않는다.
+
+142개 새 Version은 대응 오류 Version과 본문·body_hash가 같고 정확한 word_count를 가져야 한다. 새 Version을 가리키는 현행 매핑과 Reader 연결이 각 행별 계획과 일치해야 한다. 기존 오류 Version의 본문·word_count·base_version_id·모든 기존 필드와 원래 lineage는 그대로 남아야 한다. 정상 88개 연결과 제외 585개는 동일해야 한다.
+
+Reader의 revisionVersionId와 audit 이력이 바뀌므로 Scene 전체 JSON hash의 전후 일치를 요구하지 않는다. 대신 사전 허용 목록에 있는 142개 연결 및 명시한 감사·부수 metadata 외에는 변화가 없음을 경로별로 대조한다. 계산상 허용 변경만 되돌린 JSON과 사전 JSON의 비교는 검증 계산일 뿐 실제 복원이 아니다. 다른 Scene의 history 경로를 참조하지 않는다.
+
+10.2 집계 검사를 분리
+A. activeSceneVersionCountsExact: 활성 230개 각각 저장 count = 독립 토큰 계산 = 부록 기준.
+B. sceneStoredSumEqualsTextTokens: Scene 합계 3,183 = 전체 본문 토큰 3,183.
+C. snapshotEqualsStoredVersionSum: 현행 Snapshot word_count = 같은 포함 조건의 저장 Version 독립 합계.
+D. outsideStoredContributionUnchanged: 대상 밖 저장 기여 198,709 및 기존 7개 상태 불변.
+E. wholeTextTokenGapExplained: 전체 실제 토큰 201,938과 저장 합계 201,892의 차이 46을 기존 별도 결함으로 기록.
+
+위 검사는 실행 시 사전 상태가 감사와 같은 경우의 기대조건이다. 어느 항목도 단순 aggregatesVerified=true 한 줄로 합쳐 실제 토큰 정확성까지 검증한 것처럼 보고하지 않는다. 완료된 교정에서 대상 Scene의 미일치 행은 0이어야 한다. 이력에 보존한 오류 Version의 word_count를 고쳐 0으로 만들라는 의미는 아니다.
+
+10.3 불변성과 확인 범위
+현행 작업본 전체 행 수·포함/제외·position, 대상 밖 매핑·본문·Version·저장 기여, 영어 Reader의 대상 밖 및 기본 언어 Reader, 기존 다른 Snapshot metadata, 현행 canonical/current-release/primary-working 지위, 기존 잠긴 이력과 원반영 증적을 실제 확보 범위에서 대조한다. 새 audit 보존본의 매핑·Reader preimage가 교정 직전 상태와 같은지 확인한다.
+
+다른 모든 잠긴 Snapshot·전역 lineage까지 실제 감사하지 않았다면 전역 무결성 PASS로 확대하지 않는다. 작업본과 Reader 양쪽 연결·본문·집계·보존본 중 하나라도 불일치하면 교정 완료라고 보고하지 않는다. 사후 불일치가 발견되면 실제 COMMIT 여부·영향·보존 여부와 차단 상태를 보고하고, 자동 재적용·복원·추가 교정은 하지 않는다.
+
+11. localhost와 사용자 최종 정독
+
+기존 H02 제9.5절의 미확인 항목을 이어받아 기존 로그인 영어 Reader에서 읽기 전용으로 확인한다. 대상 주소는 http://localhost:3000/novel/quantum-vibration-novel/en#scene-ec639075 이다. 이 주소는 기술담당의 로컬 환경용 참조이며 승인서 발행자가 접속한 것이 아니다.
+
+대상 제목·첫 문장·마지막 세 블록, 수식 22·86·137의 렌더링과 raw $$ 미노출, 세 제어 계층 표제, Green/Amber/Red 상태, CURRENT-SHARING BOUNDARY, 앞뒤 Test Fourteen/Test Forty-Two 경계를 확인한다. 기존 H02의 다른 표시·목록·수치 확인 항목도 수행한 범위만 보고한다.
+
+이번 교정으로 본문과 D1/H02는 그대로다. 새로운 Version ID가 있다는 이유로 문학적 v2나 사용자 최종 수용을 수동 생성하지 않는다. 기존 UI가 기술 Version을 표시하는 방식은 관찰해 기록하되 이를 고치려고 앱 코드나 본문을 바꾸지 않는다. Chapter 카운터는 Scene의 3,183 또는 편집 통계 3,163과 범위가 다를 수 있다.
+
+서버 연결·브라우저 제어가 안 되면 UI만 PARTIAL로 남기고 DB 성공을 자동 취소하거나 중복 교정하지 않는다. 접근 가능 여부는 그때 확인하며, 예전 실패가 계속된다고 단정하지 않는다. 인증 복사·새 토큰·권한 변경·대규모 캡처·운영 앱 변경은 하지 않는다. 서버 기동·환경 재설정 등 별도 변경이 필요하면 그 사실만 보고한다.
+
+기술교정 승인과 사용자 원고 수용은 별도다. 보고 시점에 정독이 대기면 유지하고, 이미 완료된 실제 사용자 수용 이력이 있다면 동일 본문 메타데이터 교정 때문에 대기로 되돌리지 않는다. 외부 공개 화면·캐시·다른 API를 검증하지 않았다면 미확인으로 남긴다.
+
+12. 최종 교정 수행결과보고서
+
+문안 ID A2-CH3-SC2-RESTART-D1, 기준 HANDOFF_H02, 기술교정 ID A2-CH3-SC2-RESTART-D1_WORDCOUNT_CORRECTION_C01을 함께 적는다. 최초 실제 교정, 이미 교정된 상태의 읽기 전용 재확인, 부분 상태 발견, 차단을 구분한다.
+
+필수 기록:
+- 실제 사용자 실행 메시지, C01/H02/근거 보고의 파일 식별값, 실제 대상과 조회 시각·시간대.
+- 오류 142개 및 정상 88개의 행별 계획과 실제 old/new Version·Reader 연결. 정상 신규 5개 S5와 142개 교정분의 전후 합계.
+- 교정 직전 보존본의 실제 이름·ID·범위. 원래 checkpoint와 새 correction checkpoint, 시험 임시 ID와 실제 COMMIT ID를 분리.
+- ROLLBACK 시험·시험 후 독립 미반영 확인·COMMIT·최종 유효 독립 재조회의 결과와 시각. 트랜잭션 시작을 정확한 커밋 완료 시각으로 부르지 않음.
+- 교정 Version 생성 수, 기존 행 UPDATE/DELETE 0, 매핑·Reader 연결 변경 수, 정상 88개·제외 585개·대상 밖 불변성, 새 계보·checkpoint·감사 항목 실제 수.
+- 본문 230블록·21,404 bytes·전체 토큰 3,183·수식 제외 3,163·본문 hash의 양쪽 일치와 부록 행별 검산.
+- Scene 저장 기여 1,291→3,183, Snapshot 저장 200,000→201,892, 대상 밖 저장 198,709 불변, 전체 토큰 201,938 불변, 기존 미해결 46과 7개 Version의 범위. 모두 실제 사전조건과 결과로 입증.
+- manifest, Version별 token 정확성, 저장 합의 정확성, Reader 허용 경로 diff, 보존본 검증을 각각 보고.
+- UI 확인 항목과 PARTIAL 이유, 사용자 정독 상태, 미수행 검사·전역 감사의 한계.
+
+정상 DB 교정 후 권장 상태 문구:
+“word_count 기술교정 완료 / 승인 본문 불변 / 대상 밖 기존 46 차이 별도 미해결 / localhost 기술 확인 [PASS 또는 PARTIAL] / 사용자 최종 정독 [실제 상태]”.
+이는 본문을 새로 반영했다는 보고가 아니며, 전권 단어 수 오류가 모두 사라졌다는 보고도 아니다.
+
+기존 result.md의 과거 기록을 삭제·덮어쓰지 말고 추가 교정 보고로 연결한다. 교정 승인, 사전조회, correction-plan, old/new 연결, preimage, 안전한 시험, 실제 실행, 독립 재조회, 블록별 검증, UI 한계를 분리된 증적으로 남긴다. 파일 이름과 경로는 실제 생성된 것만 최종 보고에 적는다. 성공한 교정 실행물도 증적이며 재실행하지 않는다.
+
+13. 이번 승인서 발행의 범위
+
+직접 확인한 것: 첨부 후속 감사 TXT, 로컬 H02의 승인·저장·검증 규칙과 마커 사이 전체 본문, H01과 H02의 본문 동일성, 230개 블록 각각의 토큰·바이트 SHA-256, 산술 합계, 입력 파일의 발행 전후 해시.
+
+이번에 수행하지 않은 것: Mac의 result.md 및 상대경로 SQL/JSON 원파일 접근, 실제 원격 Version ID·매핑·Reader·Snapshot 조회, 실제 142개 오류 행의 독립 원격 감사, PostgreSQL 계산 재현, ROLLBACK/COMMIT, localhost 확인, 원고 수정, 기존 파일 덮어쓰기, DB·권한·스키마·애플리케이션·Git·배포·Notion 변경.
+
+제2–4절의 원인·행 수·DB 기여분·기술 상태는 첨부 기술담당 감사 보고에 근거한다. 제5–12절은 그 보고의 권고안을 사용자 요청에 따라 한정된 실행 조건으로 확정한 것이며, 이미 수행한 결과가 아니다. 부록 A만 실제 로컬 H02로부터 새로 계산한 대조 자료다. 기존 PDF·연구자료의 과학·문학 검토를 이번에 다시 수행했다고 기록하지 않는다.
+
+승인서는 UTF-8·BOM 없음·LF로 저장하며 자기 자신의 전체 파일 hash를 내부에 삽입하지 않는다. 저장 후 별도 읽기 전용 검증 과정으로 원고 기준·부록·승인 범위·입력 불변성을 대조하고 결과를 파일 밖에 기록한다. 그 로컬 검증은 원격 DB 교정 완료나 별도 인원의 DB 감사가 아니다.
+
+부록 A. 활성 230블록의 정확한 로컬 토큰·바이트 대조표
+
+용도: 원래 D1/H02의 각 위치에 대해 교정 생성기와 독립 검증기가 대조할 읽기 전용 기준. 교정 대상 142개 DB UUID 목록이 아니며, 230개 새 Version 생성 지시가 아니다.
+출처: 제2.2절의 H02 마커 사이 승인 영문. 정확한 142개 선정은 현행 연결과 감사 증적으로 별도 확정한다.
+
+position은 승인 본문의 1-based 블록 순서다. word_count는 해당 블록의 전체 공백 토큰이며 수식과 $$도 포함한다. kind=DISPLAY_MATH인 세 행도 전체 display 한 블록이다.
+block_utf8_sha256은 전체 본문 끝의 LF 1개와 블록 사이 LF LF를 구조 경계로 제외한 각 블록의 원 UTF-8 바이트로 계산했다. 수식 내부 LF는 포함한다. .strip() 또는 Unicode/구두점 정규화는 하지 않았다. DB 저장 body_hash의 계산 방식이 같은지는 실제 구조에서 확인하며, 기존 저장 hash 자체는 변경하지 않는다.
+
+230개 word_count 합계: 3,183.
+DISPLAY_MATH 3개 합계: 20.
+TEXT 227개 합계: 3,163.
+
+BEGIN BLOCK WORDCOUNT REFERENCE
+position|word_count|block_utf8_sha256|kind
+001|5|703eca1ae14cb94b10b93bb7b23715d4ddd60bbc0d5cc3bf2ff389f0e39b3d66|TEXT
+002|2|d9d04e197279f27f6d0140c18ab575c94ef6c07f804db9041bfb4e9883758975|TEXT
+003|35|e30d41dabb7e2f5638a9ef39453d7939a94612896e3b426c441ff388385e76da|TEXT
+004|3|621648942ca7082c894233222d6ce3a2ac36156d6fff7e5c195acc9422c065a0|TEXT
+005|14|c2853db830892b2c68606b4b194b6ae29dda953984f47029d8c3e5c0a8bf0757|TEXT
+006|5|9b5cece578d178d091a68a337f7ff855772fe9d5efb6e7a2688c93a1ed5399ca|TEXT
+007|6|dbdda205c2f9e1a731a896d4d8f8ee18cd08167c9d99d30e1a482dfd77c8f88d|TEXT
+008|42|bf785cb46ab2035dbadfb33a528e09e81701b66b0564a9ea01a98804dbca37d4|TEXT
+009|7|bba1a2abbbfe11521f826e2d9ad73bdcc07df60420841337a67fa22c52a3db15|TEXT
+010|11|73fc995de326c9216a065fa0412065d6c4d1cda068beea0efa35dba948c8de5a|TEXT
+011|12|819475ebf7ffb6112048668ca549dac1565c278093546ca200f7b23160221475|TEXT
+012|19|0b0679a3db44fe18a1daff9bae2abc4e70c9c530e6f1c70b89d6bd4b1a29eb11|TEXT
+013|4|26b7175d36b7c39e3e98250318f57276837c95a9356034ab32542c81e4ee5b06|TEXT
+014|15|6b7929e60949a9f6de22c7c31175af57bb34aa3699408de35037e3c4ab24ca57|TEXT
+015|6|dabd2a64cbbbe7995e8376565e750f40083b7ee0e06a958cce70bdc5322e133a|TEXT
+016|9|021b657555832fa8f6b4fc8c9144bd6e6be0dc7f37a89901c2a39d5e6b61307f|TEXT
+017|21|b9d2df5c168498260bc1e9d6abbf3d51c0692eba8bd8970edd1142632339c4b7|TEXT
+018|1|60918ad53aab53b1360e638d2c7ecc236434b5e7b3ec084627dc8197a271c5ca|TEXT
+019|1|d2db0e72c9b1b057ea8bec5ee24de71e54f863da67a98bff8cc7461c689a46bc|TEXT
+020|4|dd6fb44a355b13b47a7a1a2c4c772349720c8c2a995789723d1d6c7ea6f0d97d|TEXT
+021|48|e2e43c0f4a69cc20237b02e6b7cd5cc0f244a4dd9c2928fe1c6763f1d99ac4fd|TEXT
+022|7|78cdd63c68cdea18fee3ef879b27eb810d784f3b07de6d6da6d5bd95420424bb|DISPLAY_MATH
+023|6|ebbe9c15c5bc0b33f70f5b483bad9b6de2c2294c4bbf674bfbdfeeb01beb8d36|TEXT
+024|8|c4f5e6754e77e3e9c67d8dac6afb8fa035617cab54fb0151a2abef14ca62c630|TEXT
+025|6|c552f8b68ec5a5452a53c404c9bc4a34510437800c8ced65b0717e4451a596ca|TEXT
+026|3|544528dedb8572ec5dfe983873e26b99af12a412a98707a898d390d0ad7cbfd1|TEXT
+027|4|9a804bf9ac6ff4161fb93eb172d3440ebd99c365b73032bb682d57888154a2ec|TEXT
+028|13|c93162111291558c6a352b581d00c88eb9ff84155bc55cc6d2342762ebbbd8d7|TEXT
+029|3|c8aa6bd0aaa5a63090c4013cc0d199163fb0393b694220c3dfa82f8153ad3c17|TEXT
+030|3|3ba560501975cdd4f309ea9c8f6657843c708ad320b5c8cea01a0249e26d83ca|TEXT
+031|37|854353d2d23e30e35a91a012d9310b76cc3d33f870a5447ab5fa352e528b92c7|TEXT
+032|47|1f44a109abdda37b79f9a0633444dc0beef9fbe6ed2657470812070d7c538cba|TEXT
+033|3|608eeca1fa8964a6daa3662a1a3c6228210a958d2e65c75548dd3c61a79da580|TEXT
+034|2|c1af3b64ccbf3b889b5547d6116e72371c07a0e42bd6daf0d65c258e0a5f9a8f|TEXT
+035|2|13d01521e10a8b70d04187a9560f2eb6295a7a4e16932b497692fbb63b7dae8d|TEXT
+036|2|0c1e08f237dee514510a588664c95b23df9f777dbc057799e7f4865c0e1b622d|TEXT
+037|1|7c900a5090cf5063f75f19d6d030526f8ffa3315365383f8739bdabb4d0800f6|TEXT
+038|2|ab955a462326ffe44e45194e948771d0e6e05ea9962efdd77cc937fd319af1a2|TEXT
+039|3|9c6b9c489a13eecf72a89b63bd6d757fb42ef5d06a528996f554c773634646ba|TEXT
+040|3|24f63d5a09d39f9c708cdc4968fecb4b5ca27322eef9e1a64c63f1dbc559e811|TEXT
+041|3|7514c9ecbed6ae1406e096ae07d57ea5db220424673d19929b3160d5e1279f9c|TEXT
+042|2|7a5679c7100878f185292ab1aa437e4c7d188ef1dd1e7cf21c1e31fe06696317|TEXT
+043|3|6e2c586a012db28f1290558b7638baaa3fef44d474891717194981908ae3d023|TEXT
+044|3|ac7bcd917f5008050d36ce6a1b57259ad34551b05921813763e5ed9bb092e16a|TEXT
+045|4|61ca09f79529277db36ab0b2d1154fc00014ed8b2db763c87eba343f2cc20dea|TEXT
+046|32|f83b99f8a0c6b75119bb9d81a70a4a0da6c8680030f68deba2ec22a616357dbe|TEXT
+047|2|6cbb7e3694600d4496d554d0633a3b77f24c40e75737f3c5ee99cc6b8b5f3a13|TEXT
+048|29|0058c8b318a5de9d6f04fb7222b11967f87c0d22b60692d2f846001298bebb09|TEXT
+049|5|a7a1770c472f2b038d40886119d33cb2804a8ce2059f753fa9d725d5a58f90b5|TEXT
+050|3|d377ed0daee912045ea44308cf5fa809337b811c9b0fd980b7bf2d67633c666c|TEXT
+051|29|5b8e80b172ec1d00408452cf6656f5a4561b142b49c619114d7ef8d9581da5a1|TEXT
+052|30|88c87cd0b78530741589185f4271a9eb9768f673cd024f7727aba16574ccc221|TEXT
+053|8|1c2ce5a6d34cfc11a77f3c722bf870f3f689f9a3f3e91b05b1c93ba4f608ae77|TEXT
+054|6|5beef4ea213b67f2b0c8c66e609e391d12da3b0bfb33c75072203172aa3cf3e7|TEXT
+055|13|4051f971805d692b19453e5ca511cd377d37aca3f98326809d194a276f519335|TEXT
+056|42|24609b0eed1b3d7445b3bf9e14b8471e523fe4abb36493bfab11bd265529d3ea|TEXT
+057|15|4b23de83d0358ff29abf8c903cb396b3304e10296a7aac4ef801e60147103509|TEXT
+058|6|8968b65e5a49b5bf01748a98f05ad417fe8707a2922d68b82a79fb4165ce018e|TEXT
+059|4|0dfd27fd309098739e28970b3e5599966e59b82c61ea27d36a54881bef3222c5|TEXT
+060|19|70dc9ab9cfdb47090f479d51264f0fb094c57071a3e7abeac718c59e81e5009a|TEXT
+061|44|09ba9929cb9a883c1aa91e0640e43e1e38fc7902c5807ad5ac91d74b818bfbf3|TEXT
+062|13|5cbb1f433a7967e417db929ae94e9570367fc4fdc68c00538ad2ce18fe2f803a|TEXT
+063|21|ecbc562b97058f6ea05e800d932f09b2808e2fd3ed454f616e8e9d35b3a5f423|TEXT
+064|14|a8d339d613229dbff8fb9b1fedee8d3e917ec99f28c554bc5254be68b7c33df4|TEXT
+065|9|d017b7e0f557fff450d3bbba9c0bc644e346fe236cc723801f9bebf7d77a975a|TEXT
+066|7|508b7f7c7ab031bd1cd46fb36b3c58d680c1a608997c628ba898019014d44c76|TEXT
+067|9|3c635fab992639204c8a4cce5e81a4a525fa9d06a8011a6c9b22f3e3a615181c|TEXT
+068|3|9fb95af173de7f81244755acfdaf69fe1c57f743bcab908cc62c0576d48cc911|TEXT
+069|23|8377ebaa9f9d587b96cdc243f7a8f7541719efaf0608a1a1ee1a2e0e71064ff8|TEXT
+070|47|99b6e615954d0a0bc17dd25f2aa63e690e446f0731b6b03d7a97881f2a53072e|TEXT
+071|58|23ef13bf8b89aa56a60ad40a0b588eedddf30bf0fc4b5f3ad4f5baae83670328|TEXT
+072|7|8958ba6a16dbb018f5a5bc0c29893924b3ba48a80e82f89d728421c638f89d7d|TEXT
+073|10|e1aa1e37bd5107c5f1e644ec74b74d3580ffb9685b2751e9a1142368d4719291|TEXT
+074|18|15bc7ddcc585491081588d7ee2627bcfa1bc723946f021916c6fd362d2ccaf5a|TEXT
+075|27|215aaf7dac23554d08e122c1709f527660f98e7447ea37d53c28080b0677e36e|TEXT
+076|36|539c8d04bcb4489b6a2cfb7a400e992ce0c5eb3355240175d95bcfd441c2c463|TEXT
+077|4|38d500b4e8e3d9fa710f314189a4e9eadce27bec2420acb926dbe1865d2b9d0a|TEXT
+078|1|86739d73c6c4b682c60d193c1353d4b8d6e4fed92884f472c2bf72486a37f0b4|TEXT
+079|20|20ad0b7567cd9eeb39e38ca0430615e44f564311b25e8a3b01b83daa852150f2|TEXT
+080|39|8bcdfa0e98fe8658642b8a1290d0d2370b2331074d14c07a2d834a5e1f685070|TEXT
+081|8|65ce5f9b665b804c4ee6d1a96701060145a2a10e06c00a3e8c6b4d9b65095471|TEXT
+082|8|2126e67e839540904466499fc292410b3b564bb7ba2fec0c8fcd4737e585aa7f|TEXT
+083|3|2ab705b62e0af15cc37f97022d970c3fb708ff97ba9efdb618e6666ed9bcbd9a|TEXT
+084|4|60a5f5c2ab494898225edc318a93a9f973c79df2f6e898d58e70e1db22254457|TEXT
+085|2|3e19818164fb0bbe4045a9e6c92161dffa69b80cf5481c473f783cb202b54958|TEXT
+086|7|39ff161e2d3ad85a6e2deb4b93ff21e2de09b42191b8dda4823516499868b620|DISPLAY_MATH
+087|35|8e242ab6febff677b5548289f0424ee397c747b6afc04c7ecfc3aba52d28aa88|TEXT
+088|1|25bf8e1a2393f1108d37029b3df5593236c755742ec93465bbafa9b290bddcf6|TEXT
+089|1|342ef54b2ea9c41ab143fdff57c01d1263b6d0fb0423c9de29e40779419f3694|TEXT
+090|2|74f896a2c70bfbdff21807d4f648166742733aeb542f0c3e973ced5d48bb5411|TEXT
+091|3|d9db3fa7dda630e08c6ed67b8ac0bd873c998aa07d41c3cfff689240039a268a|TEXT
+092|4|1bb06cf60be78b4fdd6a188dcb042427b6abe23b91a572163d83c539def15607|TEXT
+093|4|c7702de4e5990696207d2238e42411db7c19e9ae213389a61b4b8b66994464b6|TEXT
+094|44|26a852c29fb6d8f29d238b2577813729e80d93073a16b88ff563e0541876dc0e|TEXT
+095|11|666726f34064e24a9de34947dd7072c09cb918228bcacf89fdc465534aec4959|TEXT
+096|11|50c31a6ac702c7590aeebf27649968d562c303a5f78e485eece01663fe11b687|TEXT
+097|2|a9a1ee72ab6671858b097d6dc16a79b521652d10ad46e9b601e904c30eeb8732|TEXT
+098|21|375df9c9b2f55077472e439faad3d4276575a3abf1fc878e4d2c6eb9d402928e|TEXT
+099|44|805271da3d10155dcb738375cbbc3239ecf6d29fca054f76d97cef885e048faf|TEXT
+100|7|ff1067193b8daab5e3fdc96403d203a36d9cfe43128bd43ae7e90f1980f602e6|TEXT
+101|6|ff2888b99a2e720fc061e753bfa24a99996e7634ba1b8bb61b7b331c5682481b|TEXT
+102|14|c7c52a34415b41b241e297adfe6383e36b77e2dbf47dac582584d2a8ad1f7158|TEXT
+103|4|1449a38b38b2f41ee4f43e99720e9afcf3a95594cae939382f4c1041e856cad5|TEXT
+104|4|7f1a67f047063d809249d13fe5899e6ec08315eec6e4cc2be347e228147ebe54|TEXT
+105|6|b19c6e3b2461bdf9ebe939a2e3195226934a77cc9302a0d7b430dcb136b3cb22|TEXT
+106|8|edc4e0603307eed9d732b83a527320278fb8949f3ccf77acd01812e5e52d8e63|TEXT
+107|39|74f210516d152c362dcca0fe0bd7ef511af37f1368024e06cfdccab59b3945af|TEXT
+108|8|cd68aca9e789089e3f79f0ee605bfedf0f1582d12aea94c3c7baec67fe12810d|TEXT
+109|46|92c8f17cb8f5cdbd10983aca26d79c397f9734d1f9908083dd92f940f78429fd|TEXT
+110|39|09c54f2f40a24b9f63cac9ace5b4f8cdc01b86322d93500292cfc98cc07f3f1b|TEXT
+111|27|340d88da2c1ffed94facd79b26973e916732a00c486f41d224bb043adf6734cb|TEXT
+112|5|78c40bedb9c1a617d52802bcd3e2dcdd29e48341ae7f6df60cb15657d68757d2|TEXT
+113|7|ff5a243772b8565711c76028e019f6694917d4036400d8122f8f96e943525dd8|TEXT
+114|8|6b2dfb3e87b1a655957faf78cd4a9c1a03d3f3e29323adbe1fbcccb33668727e|TEXT
+115|8|492d7986cbbcfd8f13af591111563067ac003ad2148a2a6cf64903aa4c4cec36|TEXT
+116|7|2384086300551bbeded0ff2c5d9be51e02990156feb0bb4b8c798899e57ff40d|TEXT
+117|15|c3a1d224f1341e22ec37ff8dd86a62b3de58d0bdf5e12e6f6ec4e822c2923937|TEXT
+118|5|c596afd37340f0f29cb3951ecc845180536f7708ff22eb84523983900ad55171|TEXT
+119|2|623db3168c22531c8fc7ac4a42332d7607db906ac755c3d33716ad443ff9d5d8|TEXT
+120|3|dffd0b2ff9835f4bc276fdc3396bf6eefb4077ef50026a63c70c7a1d3f4d8355|TEXT
+121|3|d6506f24944f9a992f2e5e17980a340045931e287a4fc97acda0fbf312a5ca8a|TEXT
+122|55|08a7e231d255ec5736f0b377f1e83cbcf6072f45049627a726c49498943541c7|TEXT
+123|13|140b276b5803758ddc4f284d67160f98864146f4bb24f9d839e13e32e46944e1|TEXT
+124|9|3443cceb67008bcf83f6767eaa1a5a553b2e83321a82e5545e95449ee7ec31d1|TEXT
+125|3|dcb10da8b618800346d7af7c2e827e7668ee238a8943e1e6b6e948f2505b803b|TEXT
+126|20|d33dc159098a04c408957323c5bf5a31a67bc3cae44c4e87befc44c66fd106b0|TEXT
+127|5|2e5b85329438b9c13a42a30538d06a9fa4c8bd088a85ca74be36420b4c34c359|TEXT
+128|13|be6b8b732eaf621abecb08d360f492cb07c3407725490c7dae58878643414f87|TEXT
+129|2|4a92adbfcc98594f8da3a7b5dd9002315b163e31c3c830759438af219dea7149|TEXT
+130|6|cb9fda1dd4387986bfac48661e307a8bb1facce4f5bda7fc042224eb7e05a867|TEXT
+131|32|fe01c0054752da9825b4273f382088f4707da965d33ab245724b9096d69278ce|TEXT
+132|42|4ef05b19223ee2002e4c2d7679130991382058db1d0e551469540af2db9e93a4|TEXT
+133|7|ce2b5d867de8489bf898c29cc610e42f545a771c6625d354e3b13c15d4dcc35e|TEXT
+134|1|86739d73c6c4b682c60d193c1353d4b8d6e4fed92884f472c2bf72486a37f0b4|TEXT
+135|35|c1e45fe32f31190c6b90c3c54b59c7cacfedd3ced7fd2b516702aee504e5a874|TEXT
+136|29|5918e9aab43b1dbf338a306630fbb0d197ccc2b79e52452f7b1084ecadc79a4c|TEXT
+137|6|fee471b768afccd8e3c87b618f089b5e106c7dd48959eb0af8957555b9227c3c|DISPLAY_MATH
+138|7|ab1bf0b303a9c2ac198aff8066200d65cdc08eb8026a00c519439897acbd1e1e|TEXT
+139|7|269d4cd003872c402c406c05d71a384d7fd58403698578dcd62e1304f70fa7eb|TEXT
+140|9|5a9b18c6cf8a575f79e736b1903f76577587bd260ef58992ec52c9e395f8f729|TEXT
+141|6|5f77e9f84106a47ad18cde2bf98822226b958620af0858ac54ca4599d78939b2|TEXT
+142|5|6c17eb8a7d63e807c81d0a18425501c471a34d7ed9e2bb0a646de04bd6ce976c|TEXT
+143|8|89ee801a8afd941be0a1e8f98ee6f29e0c6665af578d4c52c99c0383caf7dcb6|TEXT
+144|40|55d8d80b6a54f0935964a0e88e179de0eddc3de8f67d9105b55775c47c58e07e|TEXT
+145|22|ce3a1deac9fc6e50208e3c363bba9bb6bce3b57f9bff2404681ff0d452871580|TEXT
+146|36|f94c5a32636d0bf0126221cc47a1a7e49d363d5d66afc4c1fc1d5a83b5d05d4f|TEXT
+147|49|b546a9d8331dcea319ee0508f72138aeeec912ae53a51ed34697e03074985717|TEXT
+148|33|800c263b3c2c778c6ad0d076a922b2e2a150f0b468566cf65f36b6ddbb4d809f|TEXT
+149|19|fc31e38ba0486ad66ce96ef4170efc808812a61b2e0b518f5b306a8a44ab7ed2|TEXT
+150|4|ebe935dc16d5dc2c7462099a6dfeeb5405d53200d938bbdd857c509177ec1535|TEXT
+151|2|d44979d7e947adb2ee25691f16a3950dc63d69ac91469cc39938f48f181e283b|TEXT
+152|2|528b83d896702a1c83272ae1871f28e8120aeaa512c86251cf2dfa7b2f529a3a|TEXT
+153|2|989702d6c4ee766ad4104ebde1d10ceb8608d95cfa42868128ebe260751b77b0|TEXT
+154|19|a25a43158f535a5845b26a35c40a773e6d3c9c5bfb6895599de6a2923ca20d5d|TEXT
+155|3|d5ace62df86d51ce6f8d7cceb294371ce1e0fbc2a60bd2672ffbe96540147969|TEXT
+156|68|73daeb5ed6757a74e24f76f18f7bfa18b7fbfc2bcd4952c52bb7dd7175f9b6bc|TEXT
+157|10|9f137ed8ca7efdc71e5b8a15768368c9c3af47c06d2e9938a24baea1da4f81c4|TEXT
+158|12|26ac7a122da8f472ee550e52c4a902533bfecacc4d471100b2dc2a52b8f42ec7|TEXT
+159|2|a3346d697d06886598877b31345f97a533f75fab21231366b516cf8afaed2547|TEXT
+160|4|a90ca0003b92e3dd12f86e4cdca37d12460ef5f772e7d4aaecd694640842f13b|TEXT
+161|21|8e9c9ae213d1583928a9e7f9558be2c95ed0d76277fa0db99c67894ad9e6d474|TEXT
+162|43|cd2bcf7fd6b3e5b86bf7d85c0b1ce9c86a8b97f47aa06b89d0dbdc015e13217c|TEXT
+163|3|c22e519ac7788542b59581d33db910718fea5c417a1a2605effcf08da54166ef|TEXT
+164|19|60a3a3f6fbbabff1d4b1d3419a10ab7310f2be8a75ea288e087414507cd38529|TEXT
+165|25|85e51fda8202afd7fd2a115d28772aedd5f34b7b5c82cb7d9848e35d32f0eca2|TEXT
+166|4|3bcc27af6a05223a7ffaee119f6e2c415fa2e10f42a266e62943cef8d472688d|TEXT
+167|5|cc08728edc8073278d7743d1e0fc9c1bce95acf700e188b7e666a14d9ca2b7ef|TEXT
+168|5|b59ddce54fd4191090896bf72c214879d7b81dd8b3919001c746c29c292d9197|TEXT
+169|5|9e780c33101b762c627e5b794dab2687edcdb928d1430fae190b5955ec32a4d7|TEXT
+170|54|a430090b8f7fab9842bfd463e83bc18cc09944208d2acd251c8d89e111724b31|TEXT
+171|11|3f44bdf8cd0ab84d11de8c60f217a1fbd8c38581e38c23fb5fec12c73b13da38|TEXT
+172|34|2905c774d728c98876385286e37dd8eb7ab515cd17168556774599475500278d|TEXT
+173|36|7169c861086f28e7146dbe7de733e845c810e8c60a08b557bdf318d920ad749c|TEXT
+174|12|555de5af22949d0974141b850b01cc14ba49d73e35f1f9aa13fb757b2970263b|TEXT
+175|5|d8714d7e72cfe860aac03dd50eb78394b554d8e32ce36a1e4dfba88a6b3586f5|TEXT
+176|9|5c5b71d0783a8c8695f17d823f9488212af3d47275b30020aaeb8604c7e410ff|TEXT
+177|38|fb8ca73609db43070f0ccc7b737799cf098072e1d7d67f565a8120335b7765e2|TEXT
+178|8|a9ca8a588fed4ba9e41cca7370e5dfc69c54bc559b4452608f3dd34aff57ffb5|TEXT
+179|6|c5f369b0321da93ffd53bce4fd9437712753d3e27512f59ce3e10d0c164a63a4|TEXT
+180|43|dff4a2cc38d5c0f63b301943143ae9a80ec734f4ad1f5b93e2c0cf7acf8c0931|TEXT
+181|4|4e3e0aa6dbbd1a60af5646848eefa498e8370b19ea4c610e985f2458f991ecd5|TEXT
+182|1|26aaa1bfaf02876f1fdae636826d74d776e337541974e9baa771732f84b5f034|TEXT
+183|12|35a97987be47f6301607f0f8ff996cae2889c6654a31739cecac1a4d9bee667f|TEXT
+184|1|6ee3f3e3a0507be972c4b57693382efa7bcba7b45e7af105b675eb6564003982|TEXT
+185|2|6879d5a8899c10619de5e706db277f6d0a7c51e5f0189ae1838069cca471c3be|TEXT
+186|2|018dae298b9a8655d1851052138e104ac418920c5f60e36e732fc7cd5657b160|TEXT
+187|12|0edd998fe2dc933b9033993958237d7190d2486dcded94c25665c15121096a9b|TEXT
+188|2|a871f338f16a8246ba57282738e895ecc3bd4190d5b7b7bb817e989b02d1446a|TEXT
+189|10|ad4c0cfa2581488f1c6e69d15013d01a9ee9889450abb038f662f50d12f357b2|TEXT
+190|2|984413b3f401a5d8a706875c061850ae73dd42aae823d4366b6b695d7accf2d1|TEXT
+191|3|9af086d0de4df9c23d32963249902e0a7fc2c7d1d0a4762db72033d49bb227de|TEXT
+192|9|1457c587a53dff1130c58fc87e92e0d555582a0791a41a436634574521ffa351|TEXT
+193|21|51b5a1a0f643180aa2e2594a234217eaeb8f603f7b37d63f36cda4d4db6b01bd|TEXT
+194|2|17de0a09fb047db7b66a36479c203045c1186b5596d772567423ec23a504291b|TEXT
+195|25|317f25092dbf5b3e98a0dc6f8986e7b4a8b38c3bbafd837cff6694cbf4f06303|TEXT
+196|2|c1f4e5a44333236d01d98d384cc7c85cf6bc431efa49b5a6b1dfcbf04912293e|TEXT
+197|24|e4c7b2030accf64a35b4fafac305eefc129eb27f43c9bdf24a7482fa2b43cb97|TEXT
+198|33|86eccfa7cf551c0cff13c9ec70cd3d54b411defee487d8b9d9ecc601a2f9dedb|TEXT
+199|9|9ec79d133e955f12a1fe677b29f9e7027510658eeee24d82f08025cdf02d6d97|TEXT
+200|25|c85cffd5c6f7b14d81906bb66b6f730909dfb27067456207e18531a88f877719|TEXT
+201|19|96c6113f325cf7f004b945ea5cb646f0dc41ea0c9a526cb66a72fe20c8f05780|TEXT
+202|43|63db8289c86a2d51eb007854d19b6bd5bfe335b7fb405b533ba0ff5f839e819a|TEXT
+203|4|b3cddd7135c06b5ec48ea990168823657806536e8c91c8b85e8be61f506954c5|TEXT
+204|22|a9718bf3a8b526ceb3e4b1c7b18a5fad1a4ab87abb53fac863cfc0d1e61a030f|TEXT
+205|7|720f79178fc3404f17358e8d7021c47e12996eeb29ab1e1d67db6fcd11abfa9c|TEXT
+206|2|01e7c89779e0e642f4dadde89a715f2e36ffe242e8d8e56ff2ae873dcaf913c1|TEXT
+207|16|6b0c5151b5575a56f9e31becb8ae6116b939f8b2fc2da41911eeb97e8bd3ccc3|TEXT
+208|6|d82e02883bcd1cea70e738aba718f2a0f6d1393bff84920c179419596e7fa755|TEXT
+209|1|acf67bdff283a4dcf988005edc7a6e1a286e66bd8cad641eb7f4df704633f6e7|TEXT
+210|48|4f814a7d6ccfd21db30bf51ed052972c952a02a05949133bb51f181bad5c0c68|TEXT
+211|5|6dbf0b21e197cec2e2f058ded9010ec74ae9ed2dc9242f8e03c15aa83b7f734f|TEXT
+212|5|0345db4086dbcca0fa2f5df70002a7c907d776382e3fad10beb7a24686aeca05|TEXT
+213|44|831401a4473723410f21477e2f060fcb3838bb0de375a3f2c595906f669aed5a|TEXT
+214|4|102e89ca261c4c484b3a0f9811b209b8a064627afd6934d6b50f50e98cd5a5eb|TEXT
+215|2|a4c9a54e8bcde56aebb461b133fa8784543268a8d04ebc85b9c55dba73c61f57|TEXT
+216|2|a083a9617db78a8e192f1c1cd51467d33f39be6281bf786526701ab734066a96|TEXT
+217|9|dbe88b218d6ff8309c0b7340a44e2a872c5d266c32d78ce8d235f15c6a372afe|TEXT
+218|13|35ec36d9f6d65f94858f1974549be8a004309fd6beb93a219c938d44fd5a3abf|TEXT
+219|2|98d5c6344349832b873d4a90a262894be6f6c153a75369ca8989dd41a6e8d842|TEXT
+220|6|b63c1a7ee3d59108cd9e6b3e2350b49a47d960fe9c224fbcfe98565264e6e4b5|TEXT
+221|5|cdf1764a243968ade5fdb6cab6f790be9e085ad46288023e0843658b825a8b83|TEXT
+222|6|80f6bf973ae17fd9390138cf969ee335999e02112ee36c35e491613b98b04078|TEXT
+223|10|e69eff2d504c7ac7e91b72e7435f2ee57de3aef13a55d3fa71c6c4ac53169ca8|TEXT
+224|2|917ab413bb39ae00c2540564dc35876465e70a048fca3c9434d121a8125087d7|TEXT
+225|17|d9c4aa30ae91a7bbeb8fe4a29f3561dcf03aebcb6994d0f11568412408a94b9f|TEXT
+226|28|b3cd3bb7e572d8ba1e43480804d689736127e6442ff5477071e1a9e9a23565c5|TEXT
+227|24|5a0603b3835f8230f0ee3716894862eba2e8d40ddf0d1b042fd75ce8e43d51d6|TEXT
+228|5|ee87bbeb903589726a3796bc468a397f3ed3c7a5797d71783b361f92828bfa27|TEXT
+229|1|31cf2343818d06a97a24bd9f565659e35094eab7b0159bb76d435e24ad29014f|TEXT
+230|12|53eb87010ac154e89ccf1d6aa34625e3931143e8b862281c0fefde06769b43e1|TEXT
+END BLOCK WORDCOUNT REFERENCE
+
+승인 범위 최종 확인: 이번 Scene의 오류 Version 142개 기술교정만 승인한다. D1/H02 본문, 정상 88개 연결, 대상 밖 7개와 46 차이, 기존 불변 이력은 유지한다. 실제 완료 여부는 기술담당의 교정 수행·독립 재조회 결과보고로 확인한다.

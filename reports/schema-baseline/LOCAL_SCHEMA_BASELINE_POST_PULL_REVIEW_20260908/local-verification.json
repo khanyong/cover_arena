@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-09-07T16:40:42.472Z",
+  "scope": "Saved-file integrity, static subset checks, and independent catalog evidence; not local SQL replay or whole-schema equivalence",
+  "baseline": {
+    "path": "supabase/migrations/20260907163153_remote_schema.sql",
+    "bytes": 293666,
+    "sha256": "9a3001929bf264ba68e783680bcc4f64846c5ee10bad11472998465b3b2b8b34",
+    "lf_count": 9270,
+    "crlf_count": 211
+  },
+  "secret_scan": {
+    "status": "NO_FINDINGS_IN_REVIEWED_SCOPE",
+    "findings": [],
+    "token_like_literal_candidates": [],
+    "limitation": "Pattern/heuristic scan, not proof of absence of all secrets; no remote data/secret-store scan."
+  },
+  "counts": {
+    "tables": 86,
+    "sequences": 35,
+    "functions": 44,
+    "views": 14,
+    "policies": 157,
+    "rls_enabled": 86,
+    "triggers": 18
+  },
+  "functionComparison": [
+    {
+      "signature": "clone_revision_snapshot(uuid,text,text,text)",
+      "line": 145,
+      "source_md5": "02a056156ab2da79dad0ec515e1336e4",
+      "body_matches_catalog": true,
+      "security_definer": true,
+      "search_path": null
+    },
+    {
+      "signature": "create_paragraph_checkpoint(uuid,uuid,uuid,text,text,text)",
+      "line": 272,
+      "source_md5": "09364a18c6edd88f9e1ecfe0b81c3194",
+      "body_matches_catalog": true,
+      "security_definer": true,
+      "search_path": null
+    },
+    {
+      "signature": "fn_complete_snapshot_copy(text,text)",
+      "line": 482,
+      "source_md5": "ccba59a211d069afaf3fc804fb302acc",
+      "body_matches_catalog": true,
+      "security_definer": true,
+      "search_path": null
+    },
+    {
+      "signature": "fn_is_project_owner(uuid)",
+      "line": 541,
+      "source_md5": "5c037ab346bd7d21821bbc552037bf4c",
+      "body_matches_catalog": true,
+      "security_definer": true,
+      "search_path": null
+    },
+    {
+      "signature": "lock_revision_snapshot(uuid)",
+      "line": 899,
+      "source_md5": "aa0b34e9c64b7bcc9a2f84006c472bfa",
+      "body_matches_catalog": true,
+      "security_definer": true,
+      "search_path": null
+    }
+  ],
+  "tableComparison": [
+    {
+      "name": "public.agent_access_tokens",
+      "rls": true,
+      "owner": "postgres",
+      "browser_select": false,
+      "browser_write": false,
+      "public_privileges": [],
+      "column_acl": []
+    },
+    {
+      "name": "public.novel_documents",
+      "rls": true,
+      "owner": "postgres",
+      "browser_select": true,
+      "browser_write": false,
+      "public_privileges": [],
+      "column_acl": []
+    },
+    {
+      "name": "public.paragraph_version_lineage",
+      "rls": true,
+      "owner": "postgres",
+      "browser_select": false,
+      "browser_write": false,
+      "public_privileges": [],
+      "column_acl": []
+    },
+    {
+      "name": "public.paragraph_versions",
+      "rls": true,
+      "owner": "postgres",
+      "browser_select": true,
+      "browser_write": false,
+      "public_privileges": [],
+      "column_acl": []
+    },
+    {
+      "name": "public.revision_content_map",
+      "rls": true,
+      "owner": "postgres",
+      "browser_select": true,
+      "browser_write": false,
+      "public_privileges": [],
+      "column_acl": []
+    }
+  ],
+  "remote_catalog_observed_at_utc": "2026-09-07T16:36:47.502079+00:00",
+  "history": {
+    "schema_exists": false,
+    "seed_table_exists": false,
+    "migration_table_exists": false
+  },
+  "local_replay": "NOT_PERFORMED",
+  "schema_permission_equivalence": "NOT_VERIFIED",
+  "priorArtifacts": [
+    {
+      "directory": "LOCAL_SCHEMA_BASELINE_CAPTURE_20260907",
+      "manifest_fields": [
+        "checked_at_utc",
+        "report_root",
+        "artifacts",
+        "manifest_self_hash_excluded",
+        "authorization_source",
+        "config",
+        "migration_files",
+        "secret_scan",
+        "registry_override",
+        "git_branch",
+        "git_after",
+        "tracked_diff_name_status",
+        "tracked_diff_stat",
+        "ignored_metadata",
+        "db_pull_executed",
+        "remote_history_prompt_presented",
+        "remote_history_prompt_answer"
+      ],
+      "note": "Historical artifact bytes checked separately in artifact-checks.json; no historical report rewritten."
+    },
+    {
+      "directory": "LOCAL_SCHEMA_BASELINE_CAPTURE_20260908",
+      "manifest_fields": [
+        "verified_at_utc",
+        "status",
+        "checks",
+        "artifacts",
+        "manifest_self_hash_excluded",
+        "secret_scan"
+      ],
+      "note": "Historical artifact bytes checked separately in artifact-checks.json; no historical report rewritten."
+    }
+  ]
+}

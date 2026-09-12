@@ -1,0 +1,55 @@
+{
+  "version": "A0-CH2-SC1-RESTART-D1",
+  "recorded_at": "2026-09-06 15:01:35 UTC",
+  "status": "PARTIAL_DISPLAY_VERIFICATION_TOOL_UNAVAILABLE",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en",
+  "context": "Existing logged-in Google Chrome session. Read-only navigation, reload, scrolling and browser find attempted; no content editing controls used.",
+  "observed_after_commit": true,
+  "evidence": "Accessibility tree and actual screenshots observed in tool responses; no standalone screenshots saved.",
+  "completed_checks": {
+    "refreshed_existing_reader": true,
+    "target_toc_id": "f53f1704",
+    "target_title_visible": "[Scene 1: The Raid]",
+    "first_block_visible": "By 05:12, the apartment no longer looked inhabited.",
+    "second_block_visible": true,
+    "previous_scene_last_visible": "He had not yet learned what people would do to make a center disappear.",
+    "previous_boundary_visible": true,
+    "individual_paragraph_spacing_visible": true,
+    "standalone_time_18_visible": "05:18.",
+    "existing_duplicate_chapter_title_visible": "Chapter 1: The Architectural Flaw",
+    "chapter_counter_words": 7799,
+    "chapter_counter_scope": "Whole existing Chapter: approved The Raid 3048 + unchanged The Official Verdict 4751",
+    "literal_backslash_separators_not_observed_in_checked_region": true
+  },
+  "not_completed_in_actual_display": [
+    "News headline at approved70",
+    "KNOWN EVENTS, YESTERDAY, TODAY and individual maternal notebook entries",
+    "KNOWN and UNCONFIRMED entries in Ian notebook",
+    "THE ORDER MATTERS. and arrow sequence",
+    "Last approved sentence The causation was not.",
+    "Target ending to The Official Verdict title and first sentence boundary"
+  ],
+  "interruption": {
+    "observed": "After browser Find attempt for the news headline, an unrelated The Camelizer extension popup appeared. Its message said the page was not on Amazon.",
+    "attempts": [
+      {
+        "action": "Escape followed by accessibility state",
+        "result": "CUA tool timeout awaiting tools/call after 300s",
+        "reported_wall_time_seconds": 319.7049
+      },
+      {
+        "action": "Escape alone with requested timeout_ms 10000",
+        "result": "CUA tool timeout awaiting tools/call after 300s",
+        "reported_wall_time_seconds": 305.6923
+      }
+    ],
+    "popup_closed": "NOT_CONFIRMED",
+    "browser_restart_or_force_termination": false,
+    "extension_setting_changes": false,
+    "diagnosis": "Tool/browser responsiveness issue observed; underlying cause not established."
+  },
+  "db_content_verification": "All367 blocks and41 special blocks verified independently against approved bytes; not inferred from screenshots.",
+  "post_ui_readonly_recheck": "final-state-check.json confirms unchanged Reader timestamp/hash, working manifest, counts and outside-target scope after tool failures.",
+  "remaining_action": "After browser tool responsiveness is restored, complete the listed display checks without reapplying SQL or editing approved text.",
+  "external_authenticated_display": "NOT_VERIFIED"
+}

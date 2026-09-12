@@ -1,0 +1,24 @@
+{
+  "queried_at": "2026-09-08T10:10:06.044915+00:00",
+  "identity_queried_at": "2026-09-08T10:09:58.378728+00:00",
+  "workingEqualsH02": true,
+  "readerEqualsH02": true,
+  "entireReadbackUnchangedSinceCommit": true,
+  "sha256": "a8ef637b2cf6f1b15450d696f6cd4d5572f43080b6abeb29b3b500b8fe7a6ade",
+  "blocks": 218,
+  "words": 2705,
+  "bytes": 16872,
+  "newVersions": 0,
+  "newLineages": 0,
+  "newCheckpoints": 0,
+  "ui": {
+    "status": "COMPLETE_WITHIN_TECHNICAL_SCOPE",
+    "refreshed": true,
+    "firstAndPreviousBoundary": true,
+    "lastAndNextBoundary": true,
+    "titleAndV1": true,
+    "headers": true,
+    "userFinalReading": "PENDING",
+    "screenshotFilesSaved": false
+  }
+}

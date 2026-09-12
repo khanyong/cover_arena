@@ -1,0 +1,98 @@
+{
+  "version": "A0-CH2-SC1-RESTART-D1",
+  "reviewed_at_utc": "2026-09-06T14:39:25.050Z",
+  "reviewer": "reader_exposure",
+  "result": "PASS",
+  "scope": "Independent local source, plan and SQL static review only; no DB/API/browser execution or editorial changes",
+  "runtime_application_status": "NOT_VERIFIED_BY_THIS_REVIEW",
+  "artifacts_sha256": {
+    "source-handoff.txt": "287e51c33e898f61a7183d397e8ace30678f254746e246c5ed2356c185cb2336",
+    "approved.md": "7e39b3a31ea435c829709af348167368bb75d1663689933890feda60bb53fc54",
+    "preflight.json": "6bbd9eedd496200b6179ffae622a959a4b25f1b6bbd4a84e835d6e7a40b25029",
+    "source-comparison.json": "ebc674d08b01fd886e9652b0602722d8593721afb9c8235924b17e5d1c9c600a",
+    "plan.json": "204985296780f05d78f450d89de98942c753471414f00f5b9e60a7308d90a25c",
+    "apply.sql": "6ab734642a2559179ce2aaa60f53885985670de70b2413d0129b53fe34d3722f",
+    "verify-local.cjs": "5ea40c2076e2348d6e41dafc5fa552aa86afe8c0cbec49d60c0b10839a73872b",
+    "root-plan-review.json": "af9ca7ac1d894468a0d3b8568ab2d840a2b1838ee35c3d4cd2b1b6d55110f888"
+  },
+  "approved_metrics": {
+    "bytes": 19875,
+    "content_blocks": 367,
+    "prose_blocks": 367,
+    "display_equations": 0,
+    "whitespace_words": 3048,
+    "explicit_heading_note_time_arrow_checks": 41,
+    "exact_handoff_body_extraction": true,
+    "first_block": "By 05:12, the apartment no longer looked inhabited.",
+    "last_block": "The causation was not."
+  },
+  "target": {
+    "revision_scene_id": "9da3ac4e-d7ab-5fae-94d2-5a4713b59b6e",
+    "source_path": "act-3/ch-2/sc-1",
+    "reader_document": "quantum-vibration-novel-en-act-3",
+    "reader_scene_id": "f53f1704",
+    "reader_json_path": "{chapters,1,scenes,0}",
+    "known_existing_reader_chapter_title": "Chapter 1: The Architectural Flaw",
+    "chapter_title_policy": "Preserve the existing duplicate title; logical Chapter 2 designation is not permission to repair its stored heading"
+  },
+  "preimage_verification": {
+    "old_blocks": 779,
+    "working_sha256": "0909f72bec808c27191fdde2a7404572fc98f65e1526be5fd60cd2a6fc8ec259",
+    "reader_sha256": "5bd67e1d4017bcbb0646746b00ce86bc42840c94a7341720b3b7a8dbb69f0737",
+    "only_different_positions": [206, 208, 486, 506, 554, 635, 714],
+    "all_differences_are_previously_recorded_canon_normalization": true,
+    "actual_sql_canon_payload_matches_independently_derived_full_version_evidence": true,
+    "no_old_source_normalization": true
+  },
+  "plan_validation": {
+    "exact_reuse": 180,
+    "new_versions": 187,
+    "rewrites": 79,
+    "merges": 108,
+    "new_lineage_edges": 404,
+    "excluded_maps": 412,
+    "lineage_unreferenced_old_units": 199,
+    "new_content_units": 0,
+    "all_367_bodies_positions_and_unique_units_match_approved_plan": true,
+    "all_bases_and_parents_are_current_versions_within_target_scene": true,
+    "all_parent_position_lists_match_version_order": true,
+    "all_187_changed_parent_groups_reviewed_in_context": true,
+    "repeated_heading_decision": "Approved 186 uses old 428 for the mother's UNCONFIRMED; approved 205 uses old 456 KNOWN; approved 209 uses old 467 UNCONFIRMED rather than old 457. Old 464 thought follows at approved 210. These preserve approved notebook context and order.",
+    "replacement_slots": "Approved 174/180/197 use old 416/426/442 as rewrite slots, not exact wording reuse. Root separately accepted them in root-plan-review.json. Old 426 can also remain an immutable parent of approved 185.",
+    "moved_exact_block": "Approved 201 reuses old 443 in its new approved position; source order is not imposed on the approved manuscript.",
+    "spoken_notebook_separation": "Approved 290/292 reuse spoken old 617/622; approved 305/306 use distinct notebook units old 646/648, with spoken versions as additional merge parents. Identical spoken/notebook text is not conflated."
+  },
+  "sql_static_checks": {
+    "entire_non_payload_sql_reviewed": true,
+    "actual_payload_body_plan_preflight_and_canon_evidence_exact": true,
+    "repeatable_read_atomic_transaction_with_local_timeouts": true,
+    "advisory_and_target_row_locks": true,
+    "exact_document_scene_snapshot_maps_and_all_old_versions_before_first_write": true,
+    "both_distinct_preimage_sha256_and_only_seven_canon_differences_guarded": true,
+    "duplicate_application_checkpoint_or_version_aborts": true,
+    "checkpoint_copies_full_45647_working_maps_then_locks_audit_snapshot": true,
+    "old_reader_scene_preserved_whole_in_publication_history": true,
+    "excluded_maps_retained_with_old_versions_and_offset_positions": true,
+    "other_scenes_and_reader_document_remainder_unchanged_guarded": true,
+    "old_versions_lineage_units_matrices_and_locked_snapshots_unchanged_guarded": true,
+    "working_and_reader_reconstructed_text_equals_approved_before_commit": true,
+    "snapshot_aggregates_scope": "word_count sums included mappings; manifest_hash includes all mappings, including excluded rows, ordered by parent NULLS FIRST, position and unit",
+    "transaction_failure_aborts_all_application_writes": true,
+    "no_schema_security_access_key_deployment_or_other_manuscript_changes_in_sql": true
+  },
+  "local_validation": {
+    "command": "node reports/scene-publication/A0-CH2-SC1-RESTART-D1/verify-local.cjs --preflight-only",
+    "exit_code": 0,
+    "result": "PASS",
+    "verifier_changes": "Added independently derived exact canon_differences payload comparison, parent-position ordering, singleton reuse parents and multi-parent merge checks"
+  },
+  "non_blocking_record_clarification": "The plan mapping note labels approved 197 a question, but its exact approved text is a new utterance ending with a period inside quotes. Root review explicitly records the period and no punctuation change. This review does not alter the note or manuscript.",
+  "remaining_runtime_requirements": [
+    "Perform the same transaction as a ROLLBACK trial, then independently verify no writes remain before COMMIT.",
+    "After COMMIT, independently re-read both raw bodies, version and lineage mappings, checkpoint and outside-scene preservation; run the full local verifier.",
+    "Verify logged-in display and neighboring Scene boundaries separately from byte equality; external anonymous access checks do not establish logged-in external rendering."
+  ],
+  "limitations": "Static PASS does not assert a successful DB transaction, actual commit time, public availability or browser rendering. The checked SQL is single-use evidence and must not be rerun after a successful COMMIT.",
+  "changed_files_by_this_final_review": ["verify-local.cjs", "independent-review.json"],
+  "manuscript_plan_sql_changes": 0
+}

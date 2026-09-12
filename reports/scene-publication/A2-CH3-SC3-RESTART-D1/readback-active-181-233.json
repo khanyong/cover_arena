@@ -1,0 +1,3297 @@
+[
+  {
+    "map": {
+      "unit_id": "987365b8-244d-5e33-ad38-568c411884ac",
+      "position": 181,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ac2449eb-5109-418b-b539-f5e689a99073"
+    },
+    "bytes": 186,
+    "is_new": true,
+    "reader": {
+      "id": "987365b8-244d-5e33-ad38-568c411884ac",
+      "content": "Vance stayed at the rail. His next question did not come. Ian looked back at the eighty newtons. He wanted to cross them out as error, though he had stopped Monday's experiment for less.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "ac2449eb-5109-418b-b539-f5e689a99073"
+    },
+    "sha256": "8bd11678e9bbbb69bc3afff7b7beeefe9e5a9225d437765e479b226cd5d1c3be",
+    "lineage": [
+      {
+        "id": "58c6b59c-14a9-41f1-9016-44265ec33226",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "ac2449eb-5109-418b-b539-f5e689a99073",
+        "parent_version_id": "0388d13f-659f-5455-ae6a-c02dcf571673"
+      },
+      {
+        "id": "671a8425-2b32-49db-b9db-aa99b5851f80",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "ac2449eb-5109-418b-b539-f5e689a99073",
+        "parent_version_id": "bf2aa01e-6979-591c-aa99-b589ef6eaada"
+      },
+      {
+        "id": "2542edcf-d440-4039-9c38-2c4f94df13b1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "ac2449eb-5109-418b-b539-f5e689a99073",
+        "parent_version_id": "1faf26c7-010e-54ba-a999-c1fcff710a70"
+      },
+      {
+        "id": "badc7e55-3b1f-4012-9d31-2da45fafe0ed",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "ac2449eb-5109-418b-b539-f5e689a99073",
+        "parent_version_id": "50baa76d-49d6-5ab3-9469-3a089c804daf"
+      }
+    ],
+    "version": {
+      "id": "ac2449eb-5109-418b-b539-f5e689a99073",
+      "body_hash": "a91c18758135b32909c39071689f0cb6",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 34,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Vance stayed at the rail. His next question did not come. Ian looked back at the eighty newtons. He wanted to cross them out as error, though he had stopped Monday's experiment for less.",
+      "base_version_id": "0388d13f-659f-5455-ae6a-c02dcf571673",
+      "paragraph_unit_id": "987365b8-244d-5e33-ad38-568c411884ac"
+    },
+    "position": 181,
+    "actual_tokens": 34
+  },
+  {
+    "map": {
+      "unit_id": "bfeac751-d6e2-5a01-ae1c-b6cd479addf4",
+      "position": 182,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "07a184a8-8c77-4039-8810-611990541690"
+    },
+    "bytes": 328,
+    "is_new": true,
+    "reader": {
+      "id": "bfeac751-d6e2-5a01-ae1c-b6cd479addf4",
+      "content": "Sarah kept the chains engaged. First the vertical perturbation: a calibrated one-millimeter displacement at the upper suspension. The cylinder followed and returned with the actuator. The response tracked the support compliance under the reduced preload. It did not independently measure gravity or establish horizontal inertia.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "07a184a8-8c77-4039-8810-611990541690"
+    },
+    "sha256": "24fbd4ca5d67679fa96393612433b75a2c72a6b211e3987587784089b8f591e6",
+    "lineage": [
+      {
+        "id": "7d6d979f-d332-4da0-83d4-a2566831c5af",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "07a184a8-8c77-4039-8810-611990541690",
+        "parent_version_id": "0b1a5a64-8aa5-5bfa-b72e-ef172ea64570"
+      },
+      {
+        "id": "b7c98737-eb3f-4c88-801b-52b8b1678756",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "07a184a8-8c77-4039-8810-611990541690",
+        "parent_version_id": "7abb666f-dcdd-57c4-b717-55d99438b507"
+      },
+      {
+        "id": "9da61573-736b-44c1-b866-60779b0c5292",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "07a184a8-8c77-4039-8810-611990541690",
+        "parent_version_id": "f4e0a1d6-f5b1-532a-b4d2-dc6bdf1ff556"
+      },
+      {
+        "id": "5fe8ad2e-c90b-4faa-bb92-da47eebdae71",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "07a184a8-8c77-4039-8810-611990541690",
+        "parent_version_id": "aeeb7bb6-1f13-52a0-a06f-6c3a04df140b"
+      },
+      {
+        "id": "741a550b-5196-480d-a8ff-d9aa385156e5",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "07a184a8-8c77-4039-8810-611990541690",
+        "parent_version_id": "1c73b5b2-d102-5792-9996-b51fc5a1168c"
+      },
+      {
+        "id": "65856b49-d306-4005-a329-79b9f9f42990",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "07a184a8-8c77-4039-8810-611990541690",
+        "parent_version_id": "2aca98f8-df80-560d-a104-e69083ef2e31"
+      },
+      {
+        "id": "106dbdfa-bc4a-4164-b772-1510b494cc75",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "07a184a8-8c77-4039-8810-611990541690",
+        "parent_version_id": "ebbdd3fc-3ada-58d3-a441-f2db5afad760"
+      },
+      {
+        "id": "c09debbc-00a1-475d-bc8b-0c3880066c87",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "07a184a8-8c77-4039-8810-611990541690",
+        "parent_version_id": "abca039d-cd51-5df3-bad8-9bec7bec7d2b"
+      },
+      {
+        "id": "b896279c-27cd-47b6-8a37-11e6a8094cf0",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "07a184a8-8c77-4039-8810-611990541690",
+        "parent_version_id": "5071946e-a9e3-58f8-a8cb-abc4a885bf63"
+      }
+    ],
+    "version": {
+      "id": "07a184a8-8c77-4039-8810-611990541690",
+      "body_hash": "62ff0e99a26d2ec577308f9c9358ad8c",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 45,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Sarah kept the chains engaged. First the vertical perturbation: a calibrated one-millimeter displacement at the upper suspension. The cylinder followed and returned with the actuator. The response tracked the support compliance under the reduced preload. It did not independently measure gravity or establish horizontal inertia.",
+      "base_version_id": "0b1a5a64-8aa5-5bfa-b72e-ef172ea64570",
+      "paragraph_unit_id": "bfeac751-d6e2-5a01-ae1c-b6cd479addf4"
+    },
+    "position": 182,
+    "actual_tokens": 45
+  },
+  {
+    "map": {
+      "unit_id": "9847960e-d021-5694-874b-898265636585",
+      "position": 183,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "3e4a2772-845b-4d95-bbcb-c1cc98aeeaae"
+    },
+    "bytes": 17,
+    "is_new": true,
+    "reader": {
+      "id": "9847960e-d021-5694-874b-898265636585",
+      "content": "\"Now?\" Ian asked.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "3e4a2772-845b-4d95-bbcb-c1cc98aeeaae"
+    },
+    "sha256": "a81f11dd3553f23f995537cb41434ecefd5d93cd8560a5cd73bc74c5d15eb158",
+    "lineage": [
+      {
+        "id": "3b5b1a21-70f6-413c-a1bb-6b54f6bccbbc",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "3e4a2772-845b-4d95-bbcb-c1cc98aeeaae",
+        "parent_version_id": "f96eab6d-4470-522f-a9a6-8294ab61d47b"
+      },
+      {
+        "id": "be540aff-e4ec-47a1-8c17-a6b2dc55a63a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "3e4a2772-845b-4d95-bbcb-c1cc98aeeaae",
+        "parent_version_id": "0fbdc4a9-b1c7-5540-b1be-a0b1031a3a54"
+      }
+    ],
+    "version": {
+      "id": "3e4a2772-845b-4d95-bbcb-c1cc98aeeaae",
+      "body_hash": "4a7368abe94a7f63baa5009f1a7d12f7",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 3,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "\"Now?\" Ian asked.",
+      "base_version_id": "f96eab6d-4470-522f-a9a6-8294ab61d47b",
+      "paragraph_unit_id": "9847960e-d021-5694-874b-898265636585"
+    },
+    "position": 183,
+    "actual_tokens": 3
+  },
+  {
+    "map": {
+      "unit_id": "c79a0fd4-36a3-5f4e-9156-825bdda7979e",
+      "position": 184,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "25cf56bf-cbc2-52f1-b279-0db882b2a3f2"
+    },
+    "bytes": 21,
+    "is_new": false,
+    "reader": {
+      "id": "c79a0fd4-36a3-5f4e-9156-825bdda7979e",
+      "content": "\"Field-off recovery.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "25cf56bf-cbc2-52f1-b279-0db882b2a3f2"
+    },
+    "sha256": "43b36b965f5172fa88a376035dde3eb5c73c2eab65db7ebfe24a467539deb9ec",
+    "lineage": [],
+    "version": {
+      "id": "25cf56bf-cbc2-52f1-b279-0db882b2a3f2",
+      "body_hash": "4bbf20c2a6c340cdbc62a0f860e192ad",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Field-off recovery.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "c79a0fd4-36a3-5f4e-9156-825bdda7979e"
+    },
+    "position": 184,
+    "actual_tokens": 2
+  },
+  {
+    "map": {
+      "unit_id": "1e497f21-3442-56ea-ae5f-1ba766a87eaf",
+      "position": 185,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8"
+    },
+    "bytes": 301,
+    "is_new": true,
+    "reader": {
+      "id": "1e497f21-3442-56ea-ae5f-1ba766a87eaf",
+      "content": "They reduced phase control in stages while retaining the mechanical connections. Around ninety percent, support was roughly eight kilonewtons; at eighty, fifteen; at seventy, nearly eighteen. The modest hysteresis was recorded rather than smoothed away. At zero phase control, with bias still present:",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8"
+    },
+    "sha256": "1650974a3e7b6f1b21a8a43c8f0ebfb8c37299885b265e634307fa8262001418",
+    "lineage": [
+      {
+        "id": "a91b1ac1-029e-4f15-b267-f919ab04d64c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "445451f0-1aa6-59cf-807d-b6aa169df265"
+      },
+      {
+        "id": "72c159cb-6dc2-4ae7-9675-639b0767f38a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "cb01a08d-76c1-5abb-9533-3130270d69d5"
+      },
+      {
+        "id": "c9699cb6-8f1b-4558-8fa8-a433b84cde37",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "98143ec4-b5f6-5c86-9763-3f8601c9bcc4"
+      },
+      {
+        "id": "79fc3815-558b-4b10-80c7-419be8bbf761",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "54ab84bd-4de3-528b-97d8-6f00eba97985"
+      },
+      {
+        "id": "f938217f-cc87-4f73-859a-74c0efad44ca",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "f6daa317-d553-5c6e-ac0d-5726de9bcebb"
+      },
+      {
+        "id": "a502d4af-fd57-44f8-bce2-a218154cdb15",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "0b254c91-bf0f-5484-8502-27c1fe9e5e79"
+      },
+      {
+        "id": "c09aacb1-a323-4c39-af91-83abbedfb922",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "ee3d94b9-821d-5fc1-b509-3069de3107ce"
+      },
+      {
+        "id": "eb9e72a0-16da-49ce-87e6-8539960ebc98",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "033555f3-4d91-59f1-b313-366631b01426"
+      },
+      {
+        "id": "332fee6e-bbd5-4304-b996-440b91252aa1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "00010d87-e832-5b75-86c0-29b8dd72e51c"
+      },
+      {
+        "id": "d03edb22-6c50-4a5e-93bb-7a91dc66c97f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 10,
+        "relation_type": "merged_from",
+        "child_version_id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+        "parent_version_id": "d9c672e4-ad32-503e-90d4-9cd24163f164"
+      }
+    ],
+    "version": {
+      "id": "1c0025ca-04f9-4d19-ba4b-8c461d00d8e8",
+      "body_hash": "cdc5b0db8351613248f0eb8d10c336f4",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 43,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "They reduced phase control in stages while retaining the mechanical connections. Around ninety percent, support was roughly eight kilonewtons; at eighty, fifteen; at seventy, nearly eighteen. The modest hysteresis was recorded rather than smoothed away. At zero phase control, with bias still present:",
+      "base_version_id": "445451f0-1aa6-59cf-807d-b6aa169df265",
+      "paragraph_unit_id": "1e497f21-3442-56ea-ae5f-1ba766a87eaf"
+    },
+    "position": 185,
+    "actual_tokens": 43
+  },
+  {
+    "map": {
+      "unit_id": "5259c414-0345-5795-b12b-3305900934e0",
+      "position": 186,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "1b9d7c6f-9000-592d-8ae8-ef730429bf5c"
+    },
+    "bytes": 9,
+    "is_new": false,
+    "reader": {
+      "id": "5259c414-0345-5795-b12b-3305900934e0",
+      "content": "19.598 kN",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "1b9d7c6f-9000-592d-8ae8-ef730429bf5c"
+    },
+    "sha256": "19d0ac58d176a507bce7a4fad0f9983b96992076efe62643c8db76b5974d0853",
+    "lineage": [],
+    "version": {
+      "id": "1b9d7c6f-9000-592d-8ae8-ef730429bf5c",
+      "body_hash": "c67290dd08ca9b7fa0feaa7b11ee4aac",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "19.598 kN",
+      "base_version_id": null,
+      "paragraph_unit_id": "5259c414-0345-5795-b12b-3305900934e0"
+    },
+    "position": 186,
+    "actual_tokens": 2
+  },
+  {
+    "map": {
+      "unit_id": "cf2a4292-f60a-5c8b-a5d7-a36bc2641471",
+      "position": 187,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5fd4f9d2-ed1c-4b82-88ce-f629bf46ea06"
+    },
+    "bytes": 37,
+    "is_new": true,
+    "reader": {
+      "id": "cf2a4292-f60a-5c8b-a5d7-a36bc2641471",
+      "content": "\"Building believes again,\" Aris said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "5fd4f9d2-ed1c-4b82-88ce-f629bf46ea06"
+    },
+    "sha256": "267be8a8750fcc7cbf737fb9c2bdd32dc5eb7b1174df8b2511a840ba38c6aa7d",
+    "lineage": [
+      {
+        "id": "9b090103-1e0a-4f0f-bea4-31d8e22ae757",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "5fd4f9d2-ed1c-4b82-88ce-f629bf46ea06",
+        "parent_version_id": "be14be28-213e-5ace-8f9a-f03c17cf4794"
+      }
+    ],
+    "version": {
+      "id": "5fd4f9d2-ed1c-4b82-88ce-f629bf46ea06",
+      "body_hash": "bdfe0e13c60f9b3a689684f439001ef4",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 5,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"Building believes again,\" Aris said.",
+      "base_version_id": "be14be28-213e-5ace-8f9a-f03c17cf4794",
+      "paragraph_unit_id": "cf2a4292-f60a-5c8b-a5d7-a36bc2641471"
+    },
+    "position": 187,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "2e199cf6-daac-5628-b366-03342283a16d",
+      "position": 188,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "df7207fc-bdf6-4218-9cb3-eb6ba4a0e4ed"
+    },
+    "bytes": 21,
+    "is_new": true,
+    "reader": {
+      "id": "2e199cf6-daac-5628-b366-03342283a16d",
+      "content": "\"Repeat,\" Sarah said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "df7207fc-bdf6-4218-9cb3-eb6ba4a0e4ed"
+    },
+    "sha256": "3f9d47dba943837761ca3d8ceaed372cf361e3142f21bbbec910d3e9e16b2979",
+    "lineage": [
+      {
+        "id": "55d8d5ea-0d52-4c7d-b871-7bb29cc1b87c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "df7207fc-bdf6-4218-9cb3-eb6ba4a0e4ed",
+        "parent_version_id": "7981c85f-78b8-53e0-b6cf-91c95b12e762"
+      },
+      {
+        "id": "45729cb8-1ea5-4edf-bd12-5965df23e4da",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "df7207fc-bdf6-4218-9cb3-eb6ba4a0e4ed",
+        "parent_version_id": "751cb6c7-b8b0-52f6-ac63-dd747dcf2be1"
+      }
+    ],
+    "version": {
+      "id": "df7207fc-bdf6-4218-9cb3-eb6ba4a0e4ed",
+      "body_hash": "370923bc1069c2b0d8500b4f22ce7167",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 3,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "\"Repeat,\" Sarah said.",
+      "base_version_id": "7981c85f-78b8-53e0-b6cf-91c95b12e762",
+      "paragraph_unit_id": "2e199cf6-daac-5628-b366-03342283a16d"
+    },
+    "position": 188,
+    "actual_tokens": 3
+  },
+  {
+    "map": {
+      "unit_id": "51cde49f-d103-5122-aaf9-ad80523f3cf1",
+      "position": 189,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934"
+    },
+    "bytes": 300,
+    "is_new": true,
+    "reader": {
+      "id": "51cde49f-d103-5122-aaf9-ad80523f3cf1",
+      "content": "The second full ramp took another hour. Near maximum it left 0.12 kN; the third left 0.07. Each returned to its bias-on baseline. The large unloading reproduced. The seventy-to-one-hundred-and-twenty-newton residuals remained measurements, not a newly declared zero or a numerical uncertainty budget.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "a2b394a7-d9fd-47b0-addc-fbe2514fc934"
+    },
+    "sha256": "fc5a31c1f0c170f31bb9a6a9ea65256b62791a0dee8f2f0beae715a555972494",
+    "lineage": [
+      {
+        "id": "9741b47d-7102-45ab-8b50-f2b29db0b3b8",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "ecd0a8ae-a495-5360-850a-93cf7ca07367"
+      },
+      {
+        "id": "50899916-9b30-4916-a214-4b528ac77092",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "b38df61f-ad59-5823-8f9b-0ffa2598b823"
+      },
+      {
+        "id": "02b67cd9-c28b-4462-889a-acafdc5ad3bf",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "357dde2d-f054-5630-80dd-9561902e9a85"
+      },
+      {
+        "id": "da9e59ee-9996-471a-bd57-9dc1fd329d65",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "b0be357f-65ce-50df-a260-45fdb33e4685"
+      },
+      {
+        "id": "1ab1090c-53bb-4d8e-bca9-1613bd1b3f8b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "31d823d0-35d8-50d4-bc17-48509889366c"
+      },
+      {
+        "id": "ab9a2bdd-5cb5-45d6-af04-7083d9479855",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "7161c570-38e7-5135-b95a-a218bd54c06e"
+      },
+      {
+        "id": "55afa303-4a2c-4f2d-b09d-1a5880118779",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "82f62562-4eae-5feb-a3c9-b35b72b1ea41"
+      },
+      {
+        "id": "4a8e4525-f54d-445d-9eea-811f1c48069a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "c48ff18a-f50d-59b8-831b-7db9b2b42cb2"
+      },
+      {
+        "id": "6d7db59b-4617-4d76-8c0b-1923eaa37717",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "13e4e304-9a5b-5adb-b52b-831d97e265bf"
+      },
+      {
+        "id": "a1c47ae4-a318-44b3-a7fa-971c5be2e741",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 10,
+        "relation_type": "merged_from",
+        "child_version_id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+        "parent_version_id": "239755ac-66f4-577b-afe7-9457d03f288a"
+      }
+    ],
+    "version": {
+      "id": "a2b394a7-d9fd-47b0-addc-fbe2514fc934",
+      "body_hash": "3777fc817de466535a73e77848cb6976",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 42,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "The second full ramp took another hour. Near maximum it left 0.12 kN; the third left 0.07. Each returned to its bias-on baseline. The large unloading reproduced. The seventy-to-one-hundred-and-twenty-newton residuals remained measurements, not a newly declared zero or a numerical uncertainty budget.",
+      "base_version_id": "ecd0a8ae-a495-5360-850a-93cf7ca07367",
+      "paragraph_unit_id": "51cde49f-d103-5122-aaf9-ad80523f3cf1"
+    },
+    "position": 189,
+    "actual_tokens": 42
+  },
+  {
+    "map": {
+      "unit_id": "be79d219-b3b5-5258-b67b-8c06166d2394",
+      "position": 190,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "0ffac8bb-2020-4814-bd59-7013546c01e6"
+    },
+    "bytes": 275,
+    "is_new": true,
+    "reader": {
+      "id": "be79d219-b3b5-5258-b67b-8c06166d2394",
+      "content": "Nothing in the inspections indicated physical loss of tungsten, a corresponding temperature change, or an unexplained release of energy. Those checks were not a complete energy balance, and a mass certificate could not certify the object's inertial response inside the field.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "0ffac8bb-2020-4814-bd59-7013546c01e6"
+    },
+    "sha256": "f03e41be1e3755815c34dfa534ceced6fb386c02bdec5273355de3dafc95d199",
+    "lineage": [
+      {
+        "id": "b2deedcd-927c-49ae-833f-b4b7ba76dcac",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "0ffac8bb-2020-4814-bd59-7013546c01e6",
+        "parent_version_id": "9ff8beef-decb-5eb7-8c7e-f38de1272659"
+      },
+      {
+        "id": "5a2aec50-863a-4141-9d55-2fbeb29aa4a1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "0ffac8bb-2020-4814-bd59-7013546c01e6",
+        "parent_version_id": "aa31b82c-2995-501e-a2f6-c1f248f7be53"
+      },
+      {
+        "id": "3290bd90-5940-4623-bc1f-80db89add438",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "0ffac8bb-2020-4814-bd59-7013546c01e6",
+        "parent_version_id": "3d6a45df-44c0-5047-bc3e-679c71683e92"
+      },
+      {
+        "id": "99f4825e-17c6-4934-bac9-d9a515f6b04b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "0ffac8bb-2020-4814-bd59-7013546c01e6",
+        "parent_version_id": "756c5117-dae2-55c7-891a-98981be6ce39"
+      },
+      {
+        "id": "2b8a1357-f325-439e-b078-30aaabed6358",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "0ffac8bb-2020-4814-bd59-7013546c01e6",
+        "parent_version_id": "49645111-580b-558e-af4b-f4bf4fc11bf7"
+      },
+      {
+        "id": "7bdbf016-5398-4a4f-8590-598ea9e03b9a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "0ffac8bb-2020-4814-bd59-7013546c01e6",
+        "parent_version_id": "21ff42ce-41e7-510e-a345-14786627c872"
+      }
+    ],
+    "version": {
+      "id": "0ffac8bb-2020-4814-bd59-7013546c01e6",
+      "body_hash": "2033663e9420c5464aba0e6a813edb43",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 41,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Nothing in the inspections indicated physical loss of tungsten, a corresponding temperature change, or an unexplained release of energy. Those checks were not a complete energy balance, and a mass certificate could not certify the object's inertial response inside the field.",
+      "base_version_id": "9ff8beef-decb-5eb7-8c7e-f38de1272659",
+      "paragraph_unit_id": "be79d219-b3b5-5258-b67b-8c06166d2394"
+    },
+    "position": 190,
+    "actual_tokens": 41
+  },
+  {
+    "map": {
+      "unit_id": "2ead531e-8fd4-5748-a61c-2e31d41715b6",
+      "position": 191,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "a1ec04c8-cb0d-419f-844c-f6be94276b25"
+    },
+    "bytes": 195,
+    "is_new": true,
+    "reader": {
+      "id": "2ead531e-8fd4-5748-a61c-2e31d41715b6",
+      "content": "One stage remained. Aris had wanted the recovery runs first. Now the signed release sequence could test whether the remaining mechanical contacts were concealing what the load readings suggested.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "a1ec04c8-cb0d-419f-844c-f6be94276b25"
+    },
+    "sha256": "95d2f54292c17dce0e908991e44c762ff82a50455135a6ee83a6abd5e1251b3f",
+    "lineage": [
+      {
+        "id": "763b36a1-b590-4fd4-9098-17287e2a88e6",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "a1ec04c8-cb0d-419f-844c-f6be94276b25",
+        "parent_version_id": "c5793cd2-3ee4-517c-b726-db6f67dd5b0b"
+      },
+      {
+        "id": "f5d2ef48-82c7-445f-a66f-e7a0a0ff4a04",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "a1ec04c8-cb0d-419f-844c-f6be94276b25",
+        "parent_version_id": "a64e8d8b-5224-5332-84c7-2799c926ea94"
+      },
+      {
+        "id": "e4dce93b-a73a-4ab5-a16e-cd1e5c9b6bfd",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "a1ec04c8-cb0d-419f-844c-f6be94276b25",
+        "parent_version_id": "5e291ebe-7078-51d9-87a1-9de4db1094ef"
+      }
+    ],
+    "version": {
+      "id": "a1ec04c8-cb0d-419f-844c-f6be94276b25",
+      "body_hash": "3f8f201e88264cfea5d343c91de09c67",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 29,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "One stage remained. Aris had wanted the recovery runs first. Now the signed release sequence could test whether the remaining mechanical contacts were concealing what the load readings suggested.",
+      "base_version_id": "c5793cd2-3ee4-517c-b726-db6f67dd5b0b",
+      "paragraph_unit_id": "2ead531e-8fd4-5748-a61c-2e31d41715b6"
+    },
+    "position": 191,
+    "actual_tokens": 29
+  },
+  {
+    "map": {
+      "unit_id": "07b435b4-af48-5b2d-ba0f-d4813583b7e9",
+      "position": 192,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b"
+    },
+    "bytes": 361,
+    "is_new": true,
+    "reader": {
+      "id": "07b435b4-af48-5b2d-ba0f-d4813583b7e9",
+      "content": "The chains would become slack, not be removed. Their take-up mechanisms retained the catch connections above the energy-absorbing cradle. The primary assembly would remain attached while its compliant load-bearing contact opened. No one entered the bay, and the displacement limits remained active. The plan was not permission to assume the mass would stay put.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "eae74530-18cf-4228-8970-63b1df57fc7b"
+    },
+    "sha256": "33391a9d797a4fc7c246dc6bf30e0878e656ab65e5ecafa80bdd92fd8ed6eb23",
+    "lineage": [
+      {
+        "id": "45981a37-1723-478c-90a4-180d0c30ef7a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+        "parent_version_id": "b6f0dcc7-2f17-561e-bd1f-28f99ad5aa32"
+      },
+      {
+        "id": "4b87c26a-7d34-408e-87a4-5b61499ec92a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+        "parent_version_id": "2660b3a5-6d3f-54a3-b079-0644d8cbe4b6"
+      },
+      {
+        "id": "8c49108c-a818-4b51-8357-1671f0f81a41",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+        "parent_version_id": "3bb6d4c4-0b08-5d4a-8313-717c121a0f81"
+      },
+      {
+        "id": "7fd0bcac-5c7f-47b2-ba81-1358e1f7e6e9",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+        "parent_version_id": "5a0746df-fd60-5e1f-9810-8ba367155a5b"
+      },
+      {
+        "id": "dbe029a1-7d5a-4f4f-b0fb-53830a0ee9ba",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+        "parent_version_id": "4079fc56-8152-573b-983b-22ba519f239d"
+      },
+      {
+        "id": "24a1010d-3a64-4e76-b1c6-df7c02c19b84",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+        "parent_version_id": "c2ff68a5-512b-5bee-94a0-816c2bb02bdb"
+      },
+      {
+        "id": "67a506ef-ebd4-4902-848d-9b36fae3c341",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+        "parent_version_id": "5e4a8bfb-4b8e-5d1b-8263-3b1402be8143"
+      },
+      {
+        "id": "f7e72d26-a278-4345-b5b2-2e2fe44656cd",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+        "parent_version_id": "f84faa32-4ecd-5b0b-84a3-052d07c1ab9c"
+      },
+      {
+        "id": "7f41d2ff-a50c-4af7-851c-f77c13247ff7",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+        "parent_version_id": "9203c969-51ec-513e-8f32-ce2f0cfc4487"
+      }
+    ],
+    "version": {
+      "id": "eae74530-18cf-4228-8970-63b1df57fc7b",
+      "body_hash": "1cd549bb9771ed700bbbc9ac77be9d67",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 54,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "The chains would become slack, not be removed. Their take-up mechanisms retained the catch connections above the energy-absorbing cradle. The primary assembly would remain attached while its compliant load-bearing contact opened. No one entered the bay, and the displacement limits remained active. The plan was not permission to assume the mass would stay put.",
+      "base_version_id": "b6f0dcc7-2f17-561e-bd1f-28f99ad5aa32",
+      "paragraph_unit_id": "07b435b4-af48-5b2d-ba0f-d4813583b7e9"
+    },
+    "position": 192,
+    "actual_tokens": 54
+  },
+  {
+    "map": {
+      "unit_id": "41cd6725-c88b-5a4f-9129-fc5a663871ec",
+      "position": 193,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "d9281c81-ee1b-48c2-b919-c9e8b27d90f0"
+    },
+    "bytes": 147,
+    "is_new": true,
+    "reader": {
+      "id": "41cd6725-c88b-5a4f-9129-fc5a663871ec",
+      "content": "In the release run, support read 0.08 kN. Chain preloads and take-up positions were recorded afresh rather than carried over from the earlier ramp.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "d9281c81-ee1b-48c2-b919-c9e8b27d90f0"
+    },
+    "sha256": "2521022ef8fc2c9211b9dd703a8ab9e56f311b4423d31a695a655a44d81bd221",
+    "lineage": [
+      {
+        "id": "927adfb7-9f2e-4999-a48a-02a991486a6c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "d9281c81-ee1b-48c2-b919-c9e8b27d90f0",
+        "parent_version_id": "fc5bb62a-5dbe-5437-bf8f-ecf9c6e7b32c"
+      },
+      {
+        "id": "9fee4b08-33d1-46dc-b03a-21f363cb49e8",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "d9281c81-ee1b-48c2-b919-c9e8b27d90f0",
+        "parent_version_id": "53d8bb8f-21d3-5b2e-8fa0-a7f5a984f888"
+      }
+    ],
+    "version": {
+      "id": "d9281c81-ee1b-48c2-b919-c9e8b27d90f0",
+      "body_hash": "8266f0a9e53dfc186bf320e890f0bc46",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 24,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "In the release run, support read 0.08 kN. Chain preloads and take-up positions were recorded afresh rather than carried over from the earlier ramp.",
+      "base_version_id": "fc5bb62a-5dbe-5437-bf8f-ecf9c6e7b32c",
+      "paragraph_unit_id": "41cd6725-c88b-5a4f-9129-fc5a663871ec"
+    },
+    "position": 193,
+    "actual_tokens": 24
+  },
+  {
+    "map": {
+      "unit_id": "f6aa1237-42c0-596d-9752-7b11387a6fc5",
+      "position": 194,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "dc87c647-648b-5d90-ae4e-21c1f7e219a7"
+    },
+    "bytes": 24,
+    "is_new": false,
+    "reader": {
+      "id": "f6aa1237-42c0-596d-9752-7b11387a6fc5",
+      "content": "\"Chain preload release.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "dc87c647-648b-5d90-ae4e-21c1f7e219a7"
+    },
+    "sha256": "92cf0f5989fa65d5d52249836da110d21ed54eaf9a04a195f8f238a5706c8bb7",
+    "lineage": [],
+    "version": {
+      "id": "dc87c647-648b-5d90-ae4e-21c1f7e219a7",
+      "body_hash": "f3dbe586586695726f6911bdbc65898c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 3,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Chain preload release.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "f6aa1237-42c0-596d-9752-7b11387a6fc5"
+    },
+    "position": 194,
+    "actual_tokens": 3
+  },
+  {
+    "map": {
+      "unit_id": "4fca5add-cb62-536f-9e44-fae4df670c91",
+      "position": 195,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec"
+    },
+    "bytes": 137,
+    "is_new": true,
+    "reader": {
+      "id": "4fca5add-cb62-536f-9e44-fae4df670c91",
+      "content": "The take-up paid out. Chain A passed twenty newtons, ten, five, then no resolved tension. Chain B followed. On camera both chains curved.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec"
+    },
+    "sha256": "035d530e799e9ff3881f725a7db64ff90a5dade576d7597115ca79ca4f0ef164",
+    "lineage": [
+      {
+        "id": "e5b9d82a-9357-4f4d-9e29-a683fd0d4f67",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+        "parent_version_id": "e42e8f7f-b9a2-5c64-9887-9b0efa1ac874"
+      },
+      {
+        "id": "7c0dd067-bb90-4047-8d6e-deca9981a9b0",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+        "parent_version_id": "59de614d-6d52-5748-a246-5a763677871d"
+      },
+      {
+        "id": "4b096621-75ec-4f1f-be26-7df2378f7b14",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+        "parent_version_id": "ee35d6eb-60a9-5aec-9152-9eae1c1443e3"
+      },
+      {
+        "id": "726df9d2-947f-47cd-8ae9-8dbca83ba12e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+        "parent_version_id": "be31c78b-9f0b-531e-9450-d8096643c4c0"
+      },
+      {
+        "id": "470bb667-0e32-46f9-be41-482456f9df05",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+        "parent_version_id": "2b123d7a-8c2f-5577-b9ea-e8b5f68130e5"
+      },
+      {
+        "id": "fa34cd43-7499-4dd9-b42f-697c0ba13a5f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+        "parent_version_id": "a1ee9d58-f8b8-5950-ad8a-937b65f0648f"
+      },
+      {
+        "id": "917f37dc-fba6-43b8-9bf0-49e82ea9cae2",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+        "parent_version_id": "3adb122f-8b3f-58a9-a41d-9f6b2a4153ea"
+      },
+      {
+        "id": "87be45fd-0b79-4f20-9524-63fd5e4c737a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 8,
+        "relation_type": "merged_from",
+        "child_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+        "parent_version_id": "d23c5b01-0bc6-51c3-9ed0-1b2301c08375"
+      },
+      {
+        "id": "c4e339e3-4e64-4206-a3bc-64942f7a3a24",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 9,
+        "relation_type": "merged_from",
+        "child_version_id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+        "parent_version_id": "d54c49ed-85bf-5b62-8542-dfda42813d5a"
+      }
+    ],
+    "version": {
+      "id": "00289b15-40e7-4efb-b5a1-fa8583e4f3ec",
+      "body_hash": "f53b48cb1c51b8a57170c1667dcb3167",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 23,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "The take-up paid out. Chain A passed twenty newtons, ten, five, then no resolved tension. Chain B followed. On camera both chains curved.",
+      "base_version_id": "e42e8f7f-b9a2-5c64-9887-9b0efa1ac874",
+      "paragraph_unit_id": "4fca5add-cb62-536f-9e44-fae4df670c91"
+    },
+    "position": 195,
+    "actual_tokens": 23
+  },
+  {
+    "map": {
+      "unit_id": "b248dfab-bd4b-5cd7-afc4-79e5b6707e84",
+      "position": 196,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c90eb1bf-c18a-5e6a-b54c-cc4b3a8234b3"
+    },
+    "bytes": 19,
+    "is_new": false,
+    "reader": {
+      "id": "b248dfab-bd4b-5cd7-afc4-79e5b6707e84",
+      "content": "\"Primary coupling.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "c90eb1bf-c18a-5e6a-b54c-cc4b3a8234b3"
+    },
+    "sha256": "39a5a74f8648eca1219da4e0ce88fc9bc2097b33e4bb5cfd40528a726ba96c2d",
+    "lineage": [],
+    "version": {
+      "id": "c90eb1bf-c18a-5e6a-b54c-cc4b3a8234b3",
+      "body_hash": "773f82c458b68a6e1fe1c285072f4332",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Primary coupling.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "b248dfab-bd4b-5cd7-afc4-79e5b6707e84"
+    },
+    "position": 196,
+    "actual_tokens": 2
+  },
+  {
+    "map": {
+      "unit_id": "badcd085-bceb-56a8-8582-c913634e8003",
+      "position": 197,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "3c5989ed-060a-4042-92e1-bfbe1ee56d26"
+    },
+    "bytes": 130,
+    "is_new": true,
+    "reader": {
+      "id": "badcd085-bceb-56a8-8582-c913634e8003",
+      "content": "Sarah lowered the upper contact by one millimeter. Under ordinary loading the cylinder would have followed until tension returned.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "3c5989ed-060a-4042-92e1-bfbe1ee56d26"
+    },
+    "sha256": "eb29d1586befbcb4e83807361366fc9e6c5cfbd138c77000f5c01bc946e2c9be",
+    "lineage": [
+      {
+        "id": "c18a6e29-32c0-4d6e-badf-84a497d19daa",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "3c5989ed-060a-4042-92e1-bfbe1ee56d26",
+        "parent_version_id": "0f81a639-eca8-5a3c-a91f-120643b3c1bc"
+      },
+      {
+        "id": "9697553b-400f-4af9-ac77-a887c92e2c4b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "3c5989ed-060a-4042-92e1-bfbe1ee56d26",
+        "parent_version_id": "01620aa8-0b7d-5a09-98aa-5765e16c2627"
+      }
+    ],
+    "version": {
+      "id": "3c5989ed-060a-4042-92e1-bfbe1ee56d26",
+      "body_hash": "ee064b30dc1d47ef8a34b91fcbfebfd3",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 19,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Sarah lowered the upper contact by one millimeter. Under ordinary loading the cylinder would have followed until tension returned.",
+      "base_version_id": "0f81a639-eca8-5a3c-a91f-120643b3c1bc",
+      "paragraph_unit_id": "badcd085-bceb-56a8-8582-c913634e8003"
+    },
+    "position": 197,
+    "actual_tokens": 19
+  },
+  {
+    "map": {
+      "unit_id": "ae53870a-9148-531d-91e0-4b1134b04f17",
+      "position": 198,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e00fb25c-4169-4187-9f7a-bf2d82e7da0b"
+    },
+    "bytes": 40,
+    "is_new": true,
+    "reader": {
+      "id": "ae53870a-9148-531d-91e0-4b1134b04f17",
+      "content": "The contact moved. The cylinder did not.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "e00fb25c-4169-4187-9f7a-bf2d82e7da0b"
+    },
+    "sha256": "edd8d0ba252ac221cda13f62a0f03b37ad95e6c74c3cfe9a23110dc33a3fc8b9",
+    "lineage": [
+      {
+        "id": "8edf723d-dece-44c2-b028-c7c04e3244f5",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "e00fb25c-4169-4187-9f7a-bf2d82e7da0b",
+        "parent_version_id": "0649d476-baf2-560c-85ef-bad1cc4ee4f7"
+      },
+      {
+        "id": "7cb6f41d-4432-463b-add5-6021ef84fd3e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "e00fb25c-4169-4187-9f7a-bf2d82e7da0b",
+        "parent_version_id": "5bb9ae08-d5d6-5629-8b80-f1d6db6c2930"
+      }
+    ],
+    "version": {
+      "id": "e00fb25c-4169-4187-9f7a-bf2d82e7da0b",
+      "body_hash": "18306762188c4b0d454b14a0d6e4748f",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 7,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "The contact moved. The cylinder did not.",
+      "base_version_id": "0649d476-baf2-560c-85ef-bad1cc4ee4f7",
+      "paragraph_unit_id": "ae53870a-9148-531d-91e0-4b1134b04f17"
+    },
+    "position": 198,
+    "actual_tokens": 7
+  },
+  {
+    "map": {
+      "unit_id": "98fe2be9-d48f-5c6f-9c50-4e5ceb563b16",
+      "position": 199,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3"
+    },
+    "bytes": 171,
+    "is_new": true,
+    "reader": {
+      "id": "98fe2be9-d48f-5c6f-9c50-4e5ceb563b16",
+      "content": "A gap opened in the linkage. The primary cell passed 0.01 kN and fluctuated around zero. Both chains were slack. The cradle remained twenty centimeters below the tungsten.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3"
+    },
+    "sha256": "c660cd3510285b1510cab9fe206e7bf92ef810093ebaf21ff1902cb115814c16",
+    "lineage": [
+      {
+        "id": "129c078e-59bc-46b6-8c4e-bbb9b4da0d9d",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3",
+        "parent_version_id": "e78f7c82-d77f-5940-a420-2669366d365d"
+      },
+      {
+        "id": "fe63e1e4-0a3f-4172-b18b-27061841a35f",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3",
+        "parent_version_id": "3a170a27-770a-595f-8237-bdc8db8f8213"
+      },
+      {
+        "id": "9745c06d-44b8-4c08-aac3-4c846bf85203",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3",
+        "parent_version_id": "e1f83a03-54a4-528c-a48d-9a6e6f6a19ef"
+      },
+      {
+        "id": "fa3baf62-0498-4a76-b2d7-fd4afaf39c8a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3",
+        "parent_version_id": "94f4cdc3-4595-5c9e-ae9f-688e87805d65"
+      },
+      {
+        "id": "389f40b2-1ce0-48e1-ab94-296859147c15",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3",
+        "parent_version_id": "2c8f2bb0-1547-5176-b377-2dea28954628"
+      },
+      {
+        "id": "2cda9685-3f70-4671-8fe5-038ed8776512",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3",
+        "parent_version_id": "b2c57d91-5a61-5b84-914e-7d3dde4d84c7"
+      },
+      {
+        "id": "ee1a17d1-27f1-40b4-8e02-e4311ae44ec5",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3",
+        "parent_version_id": "83eff64f-fd93-5988-9022-15ad44b9d1f5"
+      }
+    ],
+    "version": {
+      "id": "5e45a3cb-19ed-41cc-999a-cd487ce0c6c3",
+      "body_hash": "4e01488065d61953c143615999c941ba",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 28,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "A gap opened in the linkage. The primary cell passed 0.01 kN and fluctuated around zero. Both chains were slack. The cradle remained twenty centimeters below the tungsten.",
+      "base_version_id": "e78f7c82-d77f-5940-a420-2669366d365d",
+      "paragraph_unit_id": "98fe2be9-d48f-5c6f-9c50-4e5ceb563b16"
+    },
+    "position": 199,
+    "actual_tokens": 28
+  },
+  {
+    "map": {
+      "unit_id": "730f293a-1e8e-57bc-9190-961e9d3d0cd3",
+      "position": 200,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "0f6e5c9e-1b73-53a5-98be-d0a6543ee570"
+    },
+    "bytes": 17,
+    "is_new": false,
+    "reader": {
+      "id": "730f293a-1e8e-57bc-9190-961e9d3d0cd3",
+      "content": "\"Vertical drift.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "0f6e5c9e-1b73-53a5-98be-d0a6543ee570"
+    },
+    "sha256": "0ab0b9f483ac3551dbae67679a80243f8accb737e071816d3afce884a2c7805b",
+    "lineage": [],
+    "version": {
+      "id": "0f6e5c9e-1b73-53a5-98be-d0a6543ee570",
+      "body_hash": "6ae17537d531b3041b3b77100ec9cb83",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Vertical drift.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "730f293a-1e8e-57bc-9190-961e9d3d0cd3"
+    },
+    "position": 200,
+    "actual_tokens": 2
+  },
+  {
+    "map": {
+      "unit_id": "d963fad2-97c5-55c1-8d6f-bbe4c810d2d2",
+      "position": 201,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "6e18980b-9350-4339-acfb-ffe1fc8df612"
+    },
+    "bytes": 151,
+    "is_new": true,
+    "reader": {
+      "id": "d963fad2-97c5-55c1-8d6f-bbe4c810d2d2",
+      "content": "Twenty micrometers, then thirty. No falling trajectory over the observed interval. Small lateral motion remained in the record without a settled cause.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "6e18980b-9350-4339-acfb-ffe1fc8df612"
+    },
+    "sha256": "dc8b8f2aaddb3855ce576d4971312fa77fb7c4b42111d0c64d2323b72b32242f",
+    "lineage": [
+      {
+        "id": "5788a86b-6a07-4c2f-93ee-0154494aa9f6",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "6e18980b-9350-4339-acfb-ffe1fc8df612",
+        "parent_version_id": "d5895034-4795-5c8b-bef8-b76d6eaa9725"
+      },
+      {
+        "id": "cb3da1ac-cbf3-40a9-932d-5bfd88d41368",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "6e18980b-9350-4339-acfb-ffe1fc8df612",
+        "parent_version_id": "dda7192c-e2b8-5bfa-9aa0-73cbd4fb4f20"
+      },
+      {
+        "id": "7c798b12-3563-45cb-9b15-e6e34596c6c0",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "6e18980b-9350-4339-acfb-ffe1fc8df612",
+        "parent_version_id": "dad3e56d-fbbe-5ae7-8ce0-50b2ca24ed25"
+      },
+      {
+        "id": "ed2bc0b4-1afc-421f-b8fd-eed68d2de416",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "6e18980b-9350-4339-acfb-ffe1fc8df612",
+        "parent_version_id": "135b169f-c4b2-51d5-88b2-47a4eecc94a4"
+      }
+    ],
+    "version": {
+      "id": "6e18980b-9350-4339-acfb-ffe1fc8df612",
+      "body_hash": "e58262fd99f61b4566fce7ff6bb4736b",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 22,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Twenty micrometers, then thirty. No falling trajectory over the observed interval. Small lateral motion remained in the record without a settled cause.",
+      "base_version_id": "d5895034-4795-5c8b-bef8-b76d6eaa9725",
+      "paragraph_unit_id": "d963fad2-97c5-55c1-8d6f-bbe4c810d2d2"
+    },
+    "position": 201,
+    "actual_tokens": 22
+  },
+  {
+    "map": {
+      "unit_id": "06951a13-9e10-55e8-bfc0-065113e6113d",
+      "position": 202,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "34a078a9-0453-4f8d-86f4-f0de0109afcb"
+    },
+    "bytes": 208,
+    "is_new": true,
+    "reader": {
+      "id": "06951a13-9e10-55e8-bfc0-065113e6113d",
+      "content": "Ian had imagined a rise, a clean displacement that would make the explanation visible. Instead the cylinder stayed beside its fiducial marks. The evidence was in the gap above it and the curves of the chains.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "34a078a9-0453-4f8d-86f4-f0de0109afcb"
+    },
+    "sha256": "c51da688fe0e3c2d798f3c19767c5edaeb7370f69c7a64fd18c278a7ffe59cb3",
+    "lineage": [
+      {
+        "id": "185ce78d-aa53-4f90-ab7f-bc4c48274797",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "34a078a9-0453-4f8d-86f4-f0de0109afcb",
+        "parent_version_id": "39961ebc-a2ca-5824-b2b1-cf6c94660b3e"
+      },
+      {
+        "id": "33a7173c-b202-4c57-abe4-cb312f4d6fb6",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "34a078a9-0453-4f8d-86f4-f0de0109afcb",
+        "parent_version_id": "ea1cb6f5-5d90-5acf-90f1-2905e3702058"
+      },
+      {
+        "id": "4d27aa0e-124b-40ac-909f-0ba9631c1072",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "34a078a9-0453-4f8d-86f4-f0de0109afcb",
+        "parent_version_id": "789f24ac-f045-533f-a316-0492a879005c"
+      },
+      {
+        "id": "54b10b5a-5a42-491b-9596-dc54078d27b4",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "34a078a9-0453-4f8d-86f4-f0de0109afcb",
+        "parent_version_id": "72c78eb3-8b49-5f6a-aa50-30bd110cbb7a"
+      }
+    ],
+    "version": {
+      "id": "34a078a9-0453-4f8d-86f4-f0de0109afcb",
+      "body_hash": "33caa891140ccb2eab41f8329d81180e",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 36,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Ian had imagined a rise, a clean displacement that would make the explanation visible. Instead the cylinder stayed beside its fiducial marks. The evidence was in the gap above it and the curves of the chains.",
+      "base_version_id": "39961ebc-a2ca-5824-b2b1-cf6c94660b3e",
+      "paragraph_unit_id": "06951a13-9e10-55e8-bfc0-065113e6113d"
+    },
+    "position": 202,
+    "actual_tokens": 36
+  },
+  {
+    "map": {
+      "unit_id": "62e064d4-8998-5e71-b9f1-2f739293a5d8",
+      "position": 203,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "5b5e5d2f-5d84-4566-9608-574464d86801"
+    },
+    "bytes": 162,
+    "is_new": true,
+    "reader": {
+      "id": "62e064d4-8998-5e71-b9f1-2f739293a5d8",
+      "content": "His hand rested beside the control keyboard. There was no higher approved state to request. The next action was not more field. He moved his hand to the notebook.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "5b5e5d2f-5d84-4566-9608-574464d86801"
+    },
+    "sha256": "03fd31e2bb80204ab7983edd2c8379199f8cb9fccf897a493fe21ac54d9e8a69",
+    "lineage": [
+      {
+        "id": "fd1cfb32-0b57-429c-b2db-a05154b364bc",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "5b5e5d2f-5d84-4566-9608-574464d86801",
+        "parent_version_id": "12ba06a8-11d6-5d81-9958-d1c602c5fa4f"
+      },
+      {
+        "id": "39edc915-6642-4b4f-8e65-14c6c4cfb500",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "5b5e5d2f-5d84-4566-9608-574464d86801",
+        "parent_version_id": "9c60d3d1-e746-51f5-9aa5-fd19da5e03ee"
+      },
+      {
+        "id": "323f2041-8dad-4a64-8a91-fdd2f2cd1f60",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "5b5e5d2f-5d84-4566-9608-574464d86801",
+        "parent_version_id": "5e12ddfc-ce95-547c-8609-691052ee7124"
+      },
+      {
+        "id": "f50bae89-6299-4602-841c-20534b258ffe",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "5b5e5d2f-5d84-4566-9608-574464d86801",
+        "parent_version_id": "cf81a7ab-0def-553e-957a-da4873a79a2a"
+      },
+      {
+        "id": "be4c3255-d8aa-4a1a-ae88-d7b63e77360c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "5b5e5d2f-5d84-4566-9608-574464d86801",
+        "parent_version_id": "4a3fb1a2-68d1-58a6-bf8d-ff1e1d5523ab"
+      },
+      {
+        "id": "6cfcc056-da00-4d02-83b0-dd33bbcd4588",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "5b5e5d2f-5d84-4566-9608-574464d86801",
+        "parent_version_id": "2da51927-d169-5a49-bb0b-f2d2024f28d2"
+      },
+      {
+        "id": "0878b047-fb55-43a2-9929-bc0060ef370c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "5b5e5d2f-5d84-4566-9608-574464d86801",
+        "parent_version_id": "c94f8373-4f19-5670-b7de-854914d6765e"
+      }
+    ],
+    "version": {
+      "id": "5b5e5d2f-5d84-4566-9608-574464d86801",
+      "body_hash": "8e4bca25ee835b91120d48ab21e4d26d",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 29,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "His hand rested beside the control keyboard. There was no higher approved state to request. The next action was not more field. He moved his hand to the notebook.",
+      "base_version_id": "12ba06a8-11d6-5d81-9958-d1c602c5fa4f",
+      "paragraph_unit_id": "62e064d4-8998-5e71-b9f1-2f739293a5d8"
+    },
+    "position": 203,
+    "actual_tokens": 29
+  },
+  {
+    "map": {
+      "unit_id": "3283e592-6a4c-55a6-857c-92a1a7f2fd34",
+      "position": 204,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "513d4d4f-50b2-4367-a021-087bd412a6fc"
+    },
+    "bytes": 26,
+    "is_new": true,
+    "reader": {
+      "id": "3283e592-6a4c-55a6-857c-92a1a7f2fd34",
+      "content": "\"Observation,\" Sarah said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "513d4d4f-50b2-4367-a021-087bd412a6fc"
+    },
+    "sha256": "49d4a1a5cffb23cb260704214e36112e85b41d2249610a1f141995bcf2ee2782",
+    "lineage": [
+      {
+        "id": "012bbe9a-1bb9-4d7d-ac75-8fd50ab88525",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "513d4d4f-50b2-4367-a021-087bd412a6fc",
+        "parent_version_id": "c13430f7-1a96-5a5c-b1bc-673ca0d30c99"
+      }
+    ],
+    "version": {
+      "id": "513d4d4f-50b2-4367-a021-087bd412a6fc",
+      "body_hash": "72fb53a14c621de2e056ad0a3e58e9d1",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 3,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"Observation,\" Sarah said.",
+      "base_version_id": "c13430f7-1a96-5a5c-b1bc-673ca0d30c99",
+      "paragraph_unit_id": "3283e592-6a4c-55a6-857c-92a1a7f2fd34"
+    },
+    "position": 204,
+    "actual_tokens": 3
+  },
+  {
+    "map": {
+      "unit_id": "e026b2db-8d3c-54a4-950c-f236c1908072",
+      "position": 205,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "47078d96-7c21-4858-abed-139b7de6f3ec"
+    },
+    "bytes": 193,
+    "is_new": true,
+    "reader": {
+      "id": "e026b2db-8d3c-54a4-950c-f236c1908072",
+      "content": "\"At this control state, the test mass remains approximately fixed in height while the designed mechanical support paths carry no resolved load. Within the channel limits and observed interval.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "47078d96-7c21-4858-abed-139b7de6f3ec"
+    },
+    "sha256": "8bdf35ffa94eac40b6f1727617fc07cd66a7bed283f6d544d1ce68e7967e3ac7",
+    "lineage": [
+      {
+        "id": "d531e073-39e0-4775-bcf2-0bde35c6dd01",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "47078d96-7c21-4858-abed-139b7de6f3ec",
+        "parent_version_id": "d86c33be-78ae-5000-9359-b23a453dec4f"
+      },
+      {
+        "id": "d5629f81-373b-4fa4-9c49-b15a7b86e8a9",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "47078d96-7c21-4858-abed-139b7de6f3ec",
+        "parent_version_id": "82bed383-d3a0-5de7-9a78-3afc74c7b555"
+      },
+      {
+        "id": "577a10a7-cfea-4ebf-9703-3be55f63eb19",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "47078d96-7c21-4858-abed-139b7de6f3ec",
+        "parent_version_id": "44a6de33-d8b6-5a73-9b14-32375106528a"
+      }
+    ],
+    "version": {
+      "id": "47078d96-7c21-4858-abed-139b7de6f3ec",
+      "body_hash": "c32317add65e555ff1d32f74cfe3be76",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 29,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "\"At this control state, the test mass remains approximately fixed in height while the designed mechanical support paths carry no resolved load. Within the channel limits and observed interval.\"",
+      "base_version_id": "d86c33be-78ae-5000-9359-b23a453dec4f",
+      "paragraph_unit_id": "e026b2db-8d3c-54a4-950c-f236c1908072"
+    },
+    "position": 205,
+    "actual_tokens": 29
+  },
+  {
+    "map": {
+      "unit_id": "c2b692b1-4061-5042-9490-e49216f4ec27",
+      "position": 206,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "bfa706c5-f1cf-4665-a0d1-1681b96099f6"
+    },
+    "bytes": 44,
+    "is_new": true,
+    "reader": {
+      "id": "c2b692b1-4061-5042-9490-e49216f4ec27",
+      "content": "\"That is ugly enough to be true,\" Aris said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "bfa706c5-f1cf-4665-a0d1-1681b96099f6"
+    },
+    "sha256": "df7a9a068a9e46c060e50b3fa98df6de44e5d92e76b98748acf4d93522cbb270",
+    "lineage": [
+      {
+        "id": "a3ed9e7d-37b8-4a79-8ce4-891f20fd016c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "bfa706c5-f1cf-4665-a0d1-1681b96099f6",
+        "parent_version_id": "3bdfbde7-3411-5ca1-91b7-6772eef18767"
+      },
+      {
+        "id": "5ae676d0-63d8-40b7-b958-d9efcc712497",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "bfa706c5-f1cf-4665-a0d1-1681b96099f6",
+        "parent_version_id": "151fc89b-a600-5387-9879-ce2f0b5aa565"
+      }
+    ],
+    "version": {
+      "id": "bfa706c5-f1cf-4665-a0d1-1681b96099f6",
+      "body_hash": "0a5371eed0129b2d3849c890aa4bcc7c",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 9,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "\"That is ugly enough to be true,\" Aris said.",
+      "base_version_id": "3bdfbde7-3411-5ca1-91b7-6772eef18767",
+      "paragraph_unit_id": "c2b692b1-4061-5042-9490-e49216f4ec27"
+    },
+    "position": 206,
+    "actual_tokens": 9
+  },
+  {
+    "map": {
+      "unit_id": "9865baae-a01c-5fc1-abcc-5b2159e43011",
+      "position": 207,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "ca0b532d-204a-4622-a966-09896049ad60"
+    },
+    "bytes": 39,
+    "is_new": true,
+    "reader": {
+      "id": "9865baae-a01c-5fc1-abcc-5b2159e43011",
+      "content": "Vance asked, \"Does it still have mass?\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "ca0b532d-204a-4622-a966-09896049ad60"
+    },
+    "sha256": "9261fddfb80e7b35962cf2ba08638a41fd9251637a6bc63e1edd2c0d354b8244",
+    "lineage": [
+      {
+        "id": "f56fdb0b-5e78-4c1f-a4ca-b62920efe479",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "ca0b532d-204a-4622-a966-09896049ad60",
+        "parent_version_id": "9c9b5d01-011d-5fde-8e24-35c20eeb4a1d"
+      }
+    ],
+    "version": {
+      "id": "ca0b532d-204a-4622-a966-09896049ad60",
+      "body_hash": "bbedb6613416ca96e1f3950858784a6c",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 7,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "Vance asked, \"Does it still have mass?\"",
+      "base_version_id": "9c9b5d01-011d-5fde-8e24-35c20eeb4a1d",
+      "paragraph_unit_id": "9865baae-a01c-5fc1-abcc-5b2159e43011"
+    },
+    "position": 207,
+    "actual_tokens": 7
+  },
+  {
+    "map": {
+      "unit_id": "ddef4d33-92b3-5b95-9509-ff881d3bfc29",
+      "position": 208,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "be8cc771-88d4-59e7-87d7-73317554bd0b"
+    },
+    "bytes": 6,
+    "is_new": false,
+    "reader": {
+      "id": "ddef4d33-92b3-5b95-9509-ff881d3bfc29",
+      "content": "\"Yes.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "be8cc771-88d4-59e7-87d7-73317554bd0b"
+    },
+    "sha256": "cf87b23d0f70cff8f9ce62b411ad616fd9be0b93edeba67c70f647e5a4b848e1",
+    "lineage": [],
+    "version": {
+      "id": "be8cc771-88d4-59e7-87d7-73317554bd0b",
+      "body_hash": "f1a73e3663a39416778adb917df4e5c3",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Yes.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "ddef4d33-92b3-5b95-9509-ff881d3bfc29"
+    },
+    "position": 208,
+    "actual_tokens": 1
+  },
+  {
+    "map": {
+      "unit_id": "3cf5f555-d791-5aab-90a2-5e37aed14075",
+      "position": 209,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "7f03e10f-ceb0-416f-9afa-98fc91cfe524"
+    },
+    "bytes": 29,
+    "is_new": true,
+    "reader": {
+      "id": "3cf5f555-d791-5aab-90a2-5e37aed14075",
+      "content": "\"How do you know? Right now.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "7f03e10f-ceb0-416f-9afa-98fc91cfe524"
+    },
+    "sha256": "562e0d3f4305129fd9449fbd32f10f38b80db654dcde3fc5445a583bd45af42c",
+    "lineage": [
+      {
+        "id": "9379fd71-6e40-4f97-8acb-221ecc102362",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "7f03e10f-ceb0-416f-9afa-98fc91cfe524",
+        "parent_version_id": "bbdf7e5d-da5d-52a4-a1af-b0050a66ed75"
+      }
+    ],
+    "version": {
+      "id": "7f03e10f-ceb0-416f-9afa-98fc91cfe524",
+      "body_hash": "1c2b1caaf8544c1e6a43ebc547c17a4a",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 6,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"How do you know? Right now.\"",
+      "base_version_id": "bbdf7e5d-da5d-52a4-a1af-b0050a66ed75",
+      "paragraph_unit_id": "3cf5f555-d791-5aab-90a2-5e37aed14075"
+    },
+    "position": 209,
+    "actual_tokens": 6
+  },
+  {
+    "map": {
+      "unit_id": "c17a5472-bb35-52fa-96bf-872d657329b8",
+      "position": 210,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "6bba82fa-76d8-4ffa-8e95-0fa06f6d1267"
+    },
+    "bytes": 241,
+    "is_new": true,
+    "reader": {
+      "id": "c17a5472-bb35-52fa-96bf-872d657329b8",
+      "content": "Ian looked at the certificate beside the live position trace. It described the object outside this state. His model retained internal stress-energy while changing a proposed coupling; that was not a measurement of resistance to acceleration.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "6bba82fa-76d8-4ffa-8e95-0fa06f6d1267"
+    },
+    "sha256": "261f88d97a5627f5076c0950f971cb360ccd3e39a7b66cb551cfba16c13c7205",
+    "lineage": [
+      {
+        "id": "64620f0a-7883-43e7-b1c0-ab6739d5aec4",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "6bba82fa-76d8-4ffa-8e95-0fa06f6d1267",
+        "parent_version_id": "d5fa49f7-8d81-5925-946c-fbad8bf936a3"
+      },
+      {
+        "id": "e5e69311-a24d-4597-9a50-de6af6e5b8ed",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "6bba82fa-76d8-4ffa-8e95-0fa06f6d1267",
+        "parent_version_id": "6b98461a-9131-501f-9cf5-c8329963b8ca"
+      },
+      {
+        "id": "1f3e5c5c-722b-4580-a1e0-fa0e2d7a0005",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "6bba82fa-76d8-4ffa-8e95-0fa06f6d1267",
+        "parent_version_id": "7e2c0106-6973-517f-a3ec-605c9652d5ff"
+      },
+      {
+        "id": "63c9d625-07ba-4724-a57c-6624e227c096",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "6bba82fa-76d8-4ffa-8e95-0fa06f6d1267",
+        "parent_version_id": "1a7e1007-b995-5934-b44f-cc4173e81257"
+      },
+      {
+        "id": "96064476-f5b1-4e26-b63f-9d8212573801",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "6bba82fa-76d8-4ffa-8e95-0fa06f6d1267",
+        "parent_version_id": "bd972872-c69c-537c-bfd5-8eb2c0228502"
+      },
+      {
+        "id": "1f2a99c3-754f-4787-96a8-8dd4f5f0c041",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "6bba82fa-76d8-4ffa-8e95-0fa06f6d1267",
+        "parent_version_id": "4b33b84f-2715-520c-8e37-db6500a6e5d4"
+      }
+    ],
+    "version": {
+      "id": "6bba82fa-76d8-4ffa-8e95-0fa06f6d1267",
+      "body_hash": "f469861a1db871871340db35cc9bbae5",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 36,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Ian looked at the certificate beside the live position trace. It described the object outside this state. His model retained internal stress-energy while changing a proposed coupling; that was not a measurement of resistance to acceleration.",
+      "base_version_id": "d5fa49f7-8d81-5925-946c-fbad8bf936a3",
+      "paragraph_unit_id": "c17a5472-bb35-52fa-96bf-872d657329b8"
+    },
+    "position": 210,
+    "actual_tokens": 36
+  },
+  {
+    "map": {
+      "unit_id": "27ac2465-9a18-5031-8bca-e88c89f47755",
+      "position": 211,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "9cc163f3-9e05-4438-b3fd-cf83451e2510"
+    },
+    "bytes": 42,
+    "is_new": true,
+    "reader": {
+      "id": "27ac2465-9a18-5031-8bca-e88c89f47755",
+      "content": "\"We haven't measured inertia,\" Sarah said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "9cc163f3-9e05-4438-b3fd-cf83451e2510"
+    },
+    "sha256": "d1ba7af330bcc509245b76299c305c702c0c7c83d73d95fb8f0f09c5840f434d",
+    "lineage": [
+      {
+        "id": "e0c4242c-b810-4cef-a9c2-38142004368a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "9cc163f3-9e05-4438-b3fd-cf83451e2510",
+        "parent_version_id": "ff31257b-b89b-5569-9cc0-81eb478bd80e"
+      }
+    ],
+    "version": {
+      "id": "9cc163f3-9e05-4438-b3fd-cf83451e2510",
+      "body_hash": "2b6c86cac8680fb928cfc6f9857b80c6",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 6,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"We haven't measured inertia,\" Sarah said.",
+      "base_version_id": "ff31257b-b89b-5569-9cc0-81eb478bd80e",
+      "paragraph_unit_id": "27ac2465-9a18-5031-8bca-e88c89f47755"
+    },
+    "position": 211,
+    "actual_tokens": 6
+  },
+  {
+    "map": {
+      "unit_id": "7bcb48de-26e4-5308-a334-05d66bae39a9",
+      "position": 212,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "d8b5e436-8b7b-4f67-b97d-a808f53d326c"
+    },
+    "bytes": 38,
+    "is_new": true,
+    "reader": {
+      "id": "7bcb48de-26e4-5308-a334-05d66bae39a9",
+      "content": "\"Then tomorrow we push it,\" Aris said.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "d8b5e436-8b7b-4f67-b97d-a808f53d326c"
+    },
+    "sha256": "6e94f59f072713a76c94cb9a2c6efaafb65bfaf307330c1e6cb44789b3207030",
+    "lineage": [
+      {
+        "id": "883c9ede-bacd-4901-9ba6-d81f2444de05",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "d8b5e436-8b7b-4f67-b97d-a808f53d326c",
+        "parent_version_id": "08b4b4bc-633b-57c4-a62f-025b39fd83bb"
+      }
+    ],
+    "version": {
+      "id": "d8b5e436-8b7b-4f67-b97d-a808f53d326c",
+      "body_hash": "dc49bafeb6c277dd3e4fb4086bac6d1e",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 7,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"Then tomorrow we push it,\" Aris said.",
+      "base_version_id": "08b4b4bc-633b-57c4-a62f-025b39fd83bb",
+      "paragraph_unit_id": "7bcb48de-26e4-5308-a334-05d66bae39a9"
+    },
+    "position": 212,
+    "actual_tokens": 7
+  },
+  {
+    "map": {
+      "unit_id": "48229be3-d141-5c6b-b663-f6cb1f37c541",
+      "position": 213,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f"
+    },
+    "bytes": 251,
+    "is_new": true,
+    "reader": {
+      "id": "48229be3-d141-5c6b-b663-f6cb1f37c541",
+      "content": "Ian left the certificate beside the trace. Neither could answer the other question. A smaller inertial response would make even a modest force dangerous; an ordinary response would leave him explaining why support and acceleration behaved differently.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f"
+    },
+    "sha256": "265ac8729b509ab4939d2dcdbc6f5b0c59b01b87c47ee3018ea63e4688d694b0",
+    "lineage": [
+      {
+        "id": "494d112a-fecc-4108-89fa-437897bd56eb",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f",
+        "parent_version_id": "fc1f527f-6e9b-55ce-a66d-0537fccf9d0f"
+      },
+      {
+        "id": "237c2cf6-d0a9-4502-bf31-148b40c2902e",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f",
+        "parent_version_id": "72de7a7d-0643-556c-9854-7b7af41e3653"
+      },
+      {
+        "id": "7a4291ea-5dc3-443b-b86c-dedd67ed93bf",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f",
+        "parent_version_id": "8861821d-236f-5a5b-a145-9fcec1dc2f83"
+      },
+      {
+        "id": "c59a68df-f149-4a6d-ba5a-ef0a65185d3c",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f",
+        "parent_version_id": "20acdf67-d01e-5b31-b9c8-d04d926ad2e6"
+      },
+      {
+        "id": "cdc33725-96af-4fa3-9077-3faae9f66087",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f",
+        "parent_version_id": "b6fc130c-d382-5f71-a655-6e382a0df607"
+      },
+      {
+        "id": "5b3ca9b2-675f-4adf-b1cd-ecd857adc16a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f",
+        "parent_version_id": "c0a10721-b387-51a4-a1bb-6403d3054812"
+      },
+      {
+        "id": "e2ca1fb0-66f3-4e88-9d0a-393804d9e829",
+        "note": "A2-CH3-SC3-RESTART-D1 | Context-position replacement mapping, not a claim of direct textual derivation.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f",
+        "parent_version_id": "9abbc168-f1b6-59cf-bb8c-fa196d0e86fa"
+      }
+    ],
+    "version": {
+      "id": "689cbfe2-8cd8-4bc0-9c88-dfb738b1296f",
+      "body_hash": "e0581a4c359121a6775e29588bf14e23",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 37,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Ian left the certificate beside the trace. Neither could answer the other question. A smaller inertial response would make even a modest force dangerous; an ordinary response would leave him explaining why support and acceleration behaved differently.",
+      "base_version_id": "fc1f527f-6e9b-55ce-a66d-0537fccf9d0f",
+      "paragraph_unit_id": "48229be3-d141-5c6b-b663-f6cb1f37c541"
+    },
+    "position": 213,
+    "actual_tokens": 37
+  },
+  {
+    "map": {
+      "unit_id": "3b12209e-a81f-5c79-a9ab-047d98f08763",
+      "position": 214,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2346be2a-62ce-42cb-b0fb-429f87d8e50a"
+    },
+    "bytes": 221,
+    "is_new": true,
+    "reader": {
+      "id": "3b12209e-a81f-5c79-a9ab-047d98f08763",
+      "content": "They restored the catch and primary support connections before withdrawing phase control. Load returned through two, eight, fifteen, and nineteen-point-six kilonewtons. The frame strained under it again. No one applauded.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "2346be2a-62ce-42cb-b0fb-429f87d8e50a"
+    },
+    "sha256": "1bf75da3774ffc99cfc0f121bce83ac48040c32a6af123a891fb1bc10c130093",
+    "lineage": [
+      {
+        "id": "01b2beca-814e-4909-8cd3-361d4df4a966",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "2346be2a-62ce-42cb-b0fb-429f87d8e50a",
+        "parent_version_id": "ca9b51a1-794d-557b-b76d-10f406f4ef2c"
+      },
+      {
+        "id": "108af284-5910-440b-88be-c66c272dea51",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "2346be2a-62ce-42cb-b0fb-429f87d8e50a",
+        "parent_version_id": "9bbd8b1e-df19-5925-975e-8d2ba354d16b"
+      },
+      {
+        "id": "e78ea481-03c8-404d-9dac-85cc8c989b66",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "2346be2a-62ce-42cb-b0fb-429f87d8e50a",
+        "parent_version_id": "572463ba-acbd-508b-be6d-e75002d05f93"
+      },
+      {
+        "id": "579ad9eb-adcd-43ba-bb77-d83ca22a63da",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "2346be2a-62ce-42cb-b0fb-429f87d8e50a",
+        "parent_version_id": "c1ed1972-3137-5d60-b349-25220490b701"
+      },
+      {
+        "id": "925fb796-80ad-40d7-8bd3-47202b377ce2",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "2346be2a-62ce-42cb-b0fb-429f87d8e50a",
+        "parent_version_id": "ab73de00-6f3d-5463-a217-e4b70f6d1e2d"
+      },
+      {
+        "id": "61d4a30b-0545-4cc8-8c8a-7134b29d3a43",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "2346be2a-62ce-42cb-b0fb-429f87d8e50a",
+        "parent_version_id": "6f30eb8d-4ffd-5e37-a4ee-4257168357c1"
+      },
+      {
+        "id": "565f64fb-4d2b-432b-88de-6aaa594a01af",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 7,
+        "relation_type": "merged_from",
+        "child_version_id": "2346be2a-62ce-42cb-b0fb-429f87d8e50a",
+        "parent_version_id": "deb71599-41fa-515b-9164-192e55d5984d"
+      }
+    ],
+    "version": {
+      "id": "2346be2a-62ce-42cb-b0fb-429f87d8e50a",
+      "body_hash": "94e16e5a913664a88611d810d1fc77b0",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 30,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "They restored the catch and primary support connections before withdrawing phase control. Load returned through two, eight, fifteen, and nineteen-point-six kilonewtons. The frame strained under it again. No one applauded.",
+      "base_version_id": "ca9b51a1-794d-557b-b76d-10f406f4ef2c",
+      "paragraph_unit_id": "3b12209e-a81f-5c79-a9ab-047d98f08763"
+    },
+    "position": 214,
+    "actual_tokens": 30
+  },
+  {
+    "map": {
+      "unit_id": "0a10c21a-6ebb-551c-8d74-ee763999c761",
+      "position": 215,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "2d007317-9adb-4b88-9769-f3b2501889f5"
+    },
+    "bytes": 24,
+    "is_new": true,
+    "reader": {
+      "id": "0a10c21a-6ebb-551c-8d74-ee763999c761",
+      "content": "\"Same mass?\" Aris asked.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "2d007317-9adb-4b88-9769-f3b2501889f5"
+    },
+    "sha256": "a33d848f0055eed9ed2c3f47a674b21de25aec57e5b5e64181c06c02d24e8d31",
+    "lineage": [
+      {
+        "id": "475a2197-0a83-4b12-b71b-7730641f1beb",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "2d007317-9adb-4b88-9769-f3b2501889f5",
+        "parent_version_id": "11ca8e07-c707-50f3-9121-5d2db7b03938"
+      }
+    ],
+    "version": {
+      "id": "2d007317-9adb-4b88-9769-f3b2501889f5",
+      "body_hash": "6bb84693313b8fec7a5d3401bc2ccaf5",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 4,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"Same mass?\" Aris asked.",
+      "base_version_id": "11ca8e07-c707-50f3-9121-5d2db7b03938",
+      "paragraph_unit_id": "0a10c21a-6ebb-551c-8d74-ee763999c761"
+    },
+    "position": 215,
+    "actual_tokens": 4
+  },
+  {
+    "map": {
+      "unit_id": "0f122a99-22f8-5759-bb4e-0fc889d682d9",
+      "position": 216,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b2c7305f-d2ca-568f-9279-ebc66d260d3e"
+    },
+    "bytes": 14,
+    "is_new": false,
+    "reader": {
+      "id": "0f122a99-22f8-5759-bb4e-0fc889d682d9",
+      "content": "\"Same weight.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "b2c7305f-d2ca-568f-9279-ebc66d260d3e"
+    },
+    "sha256": "799f4a8e66ac8ce3ce73b0d79468f5d1887f7bbb730430a31af3915f66ed1050",
+    "lineage": [],
+    "version": {
+      "id": "b2c7305f-d2ca-568f-9279-ebc66d260d3e",
+      "body_hash": "84fce42d209ec107b423c1b0b58f7097",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "\"Same weight.\"",
+      "base_version_id": null,
+      "paragraph_unit_id": "0f122a99-22f8-5759-bb4e-0fc889d682d9"
+    },
+    "position": 216,
+    "actual_tokens": 2
+  },
+  {
+    "map": {
+      "unit_id": "3eabece4-af80-544d-847f-acc2d510bdaa",
+      "position": 217,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e23dfbe5-cd2b-441c-a430-24f39dc19ef8"
+    },
+    "bytes": 38,
+    "is_new": true,
+    "reader": {
+      "id": "3eabece4-af80-544d-847f-acc2d510bdaa",
+      "content": "Ian heard the limit of his own answer.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "e23dfbe5-cd2b-441c-a430-24f39dc19ef8"
+    },
+    "sha256": "7119b7871123084727b57b5103fc8dc1e5cafadebdbf9bcf6466925602a24726",
+    "lineage": [
+      {
+        "id": "b4868d65-e080-467a-95f6-3bac5957ea23",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "e23dfbe5-cd2b-441c-a430-24f39dc19ef8",
+        "parent_version_id": "eafa08b2-d788-57bf-94d9-4559ddccdcdf"
+      }
+    ],
+    "version": {
+      "id": "e23dfbe5-cd2b-441c-a430-24f39dc19ef8",
+      "body_hash": "2e058f16d1b07c9b821a5af40d0624c3",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 8,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "Ian heard the limit of his own answer.",
+      "base_version_id": "eafa08b2-d788-57bf-94d9-4559ddccdcdf",
+      "paragraph_unit_id": "3eabece4-af80-544d-847f-acc2d510bdaa"
+    },
+    "position": 217,
+    "actual_tokens": 8
+  },
+  {
+    "map": {
+      "unit_id": "a1406460-4f1d-5fc5-87e9-0f53f0264154",
+      "position": 218,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "6b3e384f-a3fe-4ca4-be1d-53ef2dac0383"
+    },
+    "bytes": 11,
+    "is_new": true,
+    "reader": {
+      "id": "a1406460-4f1d-5fc5-87e9-0f53f0264154",
+      "content": "\"Tomorrow.\"",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "6b3e384f-a3fe-4ca4-be1d-53ef2dac0383"
+    },
+    "sha256": "918f980fec962c8af4a88a9316394dfa035228a23f493bc51926c5b72fc3cee3",
+    "lineage": [
+      {
+        "id": "58b6826d-9fba-4b1d-83bd-75d09fe1ea25",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "6b3e384f-a3fe-4ca4-be1d-53ef2dac0383",
+        "parent_version_id": "7fee5400-6a7d-58bf-889a-231ac1dfbf65"
+      }
+    ],
+    "version": {
+      "id": "6b3e384f-a3fe-4ca4-be1d-53ef2dac0383",
+      "body_hash": "2719b0cb1677ae146d5462ffbf2e589a",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 1,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "\"Tomorrow.\"",
+      "base_version_id": "7fee5400-6a7d-58bf-889a-231ac1dfbf65",
+      "paragraph_unit_id": "a1406460-4f1d-5fc5-87e9-0f53f0264154"
+    },
+    "position": 218,
+    "actual_tokens": 1
+  },
+  {
+    "map": {
+      "unit_id": "7edaab74-2c79-5e58-901a-d79817e554fa",
+      "position": 219,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "d6ca08df-7032-4627-916f-34b4a229c847"
+    },
+    "bytes": 149,
+    "is_new": true,
+    "reader": {
+      "id": "7edaab74-2c79-5e58-901a-d79817e554fa",
+      "content": "That evening the cylinder rested in the cradle. No control field, no suspension load, no visible difference in the tungsten. Ian opened his notebook.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "d6ca08df-7032-4627-916f-34b4a229c847"
+    },
+    "sha256": "2cfd7ead1c4778ff157ec607b18c56c2055ebec6a672697fdc7e1a528156185f",
+    "lineage": [
+      {
+        "id": "1e7c3746-c83a-4c1e-a2d1-1912abe49cf1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "d6ca08df-7032-4627-916f-34b4a229c847",
+        "parent_version_id": "0bd4ecfe-f59a-54c4-98c8-6bf421bac2ff"
+      },
+      {
+        "id": "00a3c2f0-d3ca-4ed1-8f13-6b34ccdd4de7",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "d6ca08df-7032-4627-916f-34b4a229c847",
+        "parent_version_id": "dc46b500-2e06-5cfd-a75f-b364e8c217cd"
+      },
+      {
+        "id": "5d0550ad-e6aa-41d1-92ca-f4dc22dfda3a",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "d6ca08df-7032-4627-916f-34b4a229c847",
+        "parent_version_id": "ce8e2c9f-5d8e-5f66-bd12-e1f048779071"
+      },
+      {
+        "id": "59c20be9-ad10-45c8-bb88-f808286949aa",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "d6ca08df-7032-4627-916f-34b4a229c847",
+        "parent_version_id": "e7c8e4cc-ef43-5687-b96b-437dd2981c1d"
+      },
+      {
+        "id": "58de81c9-883c-47f1-8a30-60928fcacddb",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 5,
+        "relation_type": "merged_from",
+        "child_version_id": "d6ca08df-7032-4627-916f-34b4a229c847",
+        "parent_version_id": "98759e3c-b3ad-58bf-9c66-114b0a471607"
+      },
+      {
+        "id": "48e7d382-a760-4c3d-ae2f-9a2298431f74",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 6,
+        "relation_type": "merged_from",
+        "child_version_id": "d6ca08df-7032-4627-916f-34b4a229c847",
+        "parent_version_id": "81350eb3-cda4-5008-a263-2986c7c628ee"
+      }
+    ],
+    "version": {
+      "id": "d6ca08df-7032-4627-916f-34b4a229c847",
+      "body_hash": "1a8ad47c759ac2493c2e3c74e857a4ef",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 24,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "That evening the cylinder rested in the cradle. No control field, no suspension load, no visible difference in the tungsten. Ian opened his notebook.",
+      "base_version_id": "0bd4ecfe-f59a-54c4-98c8-6bf421bac2ff",
+      "paragraph_unit_id": "7edaab74-2c79-5e58-901a-d79817e554fa"
+    },
+    "position": 219,
+    "actual_tokens": 24
+  },
+  {
+    "map": {
+      "unit_id": "aabc10d0-3733-5a5c-9812-7ff0f90dbe4d",
+      "position": 220,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "4fe4707e-37c3-59a7-8693-2b086d9ba230"
+    },
+    "bytes": 14,
+    "is_new": false,
+    "reader": {
+      "id": "aabc10d0-3733-5a5c-9812-7ff0f90dbe4d",
+      "content": "TEST FORTY-TWO",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "4fe4707e-37c3-59a7-8693-2b086d9ba230"
+    },
+    "sha256": "d5c776456e8459fb8c59f2838c1657ae4d9ddc85c7eb76d1f22d418a02e5bf0f",
+    "lineage": [],
+    "version": {
+      "id": "4fe4707e-37c3-59a7-8693-2b086d9ba230",
+      "body_hash": "c321e3b63c3847aed6d31e9ff05e765f",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 2,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "TEST FORTY-TWO",
+      "base_version_id": null,
+      "paragraph_unit_id": "aabc10d0-3733-5a5c-9812-7ff0f90dbe4d"
+    },
+    "position": 220,
+    "actual_tokens": 2
+  },
+  {
+    "map": {
+      "unit_id": "9746219d-eee0-5dba-b573-4fcb719767b1",
+      "position": 221,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "e7996659-d532-5edf-b7e9-3152c77690e3"
+    },
+    "bytes": 11,
+    "is_new": false,
+    "reader": {
+      "id": "9746219d-eee0-5dba-b573-4fcb719767b1",
+      "content": "OBSERVATION",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "e7996659-d532-5edf-b7e9-3152c77690e3"
+    },
+    "sha256": "4f89ca8b4090c7befb1fc3f0f965289f3347058482a4e34be84b8d2a266b3c19",
+    "lineage": [],
+    "version": {
+      "id": "e7996659-d532-5edf-b7e9-3152c77690e3",
+      "body_hash": "bfd5c5fb89fa9ebc81903c06925ecb9c",
+      "created_at": "2026-09-03T01:57:07.834158+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 1,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "OBSERVATION",
+      "base_version_id": null,
+      "paragraph_unit_id": "9746219d-eee0-5dba-b573-4fcb719767b1"
+    },
+    "position": 221,
+    "actual_tokens": 1
+  },
+  {
+    "map": {
+      "unit_id": "168e94d4-9f3c-58a7-8de6-e1fef24fe512",
+      "position": 222,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "f7d2a852-00fb-45af-8efb-e00dfcc761ac"
+    },
+    "bytes": 233,
+    "is_new": true,
+    "reader": {
+      "id": "168e94d4-9f3c-58a7-8de6-e1fef24fe512",
+      "content": "Ordinary combined mechanical support: approximately 19.61 kN. At maximum tested control, attached-support runs left approximately 0.07–0.12 kN. These residuals do not by themselves establish zero support or zero gravitational mass.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "f7d2a852-00fb-45af-8efb-e00dfcc761ac"
+    },
+    "sha256": "b91ed2e7c3029991c04b0b1fa401c771a8e078f8b40b4dc65c8d62883983d8bc",
+    "lineage": [
+      {
+        "id": "f191a9e8-a54a-4d56-b291-fcb02f468206",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "f7d2a852-00fb-45af-8efb-e00dfcc761ac",
+        "parent_version_id": "4b55cba4-48ed-5ed1-9d53-5758576d7f40"
+      },
+      {
+        "id": "6a25439c-a981-473a-a7c9-96e5decfc3ce",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "f7d2a852-00fb-45af-8efb-e00dfcc761ac",
+        "parent_version_id": "4ffe9936-e462-5601-9663-9bf95ebe4cf4"
+      }
+    ],
+    "version": {
+      "id": "f7d2a852-00fb-45af-8efb-e00dfcc761ac",
+      "body_hash": "35e26a9f287acf904a8332f71a698713",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 30,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Ordinary combined mechanical support: approximately 19.61 kN. At maximum tested control, attached-support runs left approximately 0.07–0.12 kN. These residuals do not by themselves establish zero support or zero gravitational mass.",
+      "base_version_id": "4b55cba4-48ed-5ed1-9d53-5758576d7f40",
+      "paragraph_unit_id": "168e94d4-9f3c-58a7-8de6-e1fef24fe512"
+    },
+    "position": 222,
+    "actual_tokens": 30
+  },
+  {
+    "map": {
+      "unit_id": "f89677fd-d3b2-5a88-a794-507f0a787c81",
+      "position": 223,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "770d40ce-9a78-4db4-bc92-706cbbab9af5"
+    },
+    "bytes": 274,
+    "is_new": true,
+    "reader": {
+      "id": "f89677fd-d3b2-5a88-a794-507f0a787c81",
+      "content": "Redundant load sensing and frame strain confirmed unloading of the measured mechanical paths. Tested magnetic, thermal, vibrational, buoyant, electrostatic, and instrumentation effects did not account for the full phase-correlated reduction within the comparisons performed.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "770d40ce-9a78-4db4-bc92-706cbbab9af5"
+    },
+    "sha256": "f027f4d73ea840037c039312030be2fdd06567d156ba5464eb87538bd16c8007",
+    "lineage": [
+      {
+        "id": "6a89ab93-7455-47fd-b41b-a602364fb6e5",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "770d40ce-9a78-4db4-bc92-706cbbab9af5",
+        "parent_version_id": "e3ee2373-9d74-57a8-adf5-894a829b8ccd"
+      },
+      {
+        "id": "799e8ae8-ba78-47a7-b6bf-cb8ea5f3aa80",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "770d40ce-9a78-4db4-bc92-706cbbab9af5",
+        "parent_version_id": "53177fb5-b9e3-54e7-b427-b540c5130085"
+      }
+    ],
+    "version": {
+      "id": "770d40ce-9a78-4db4-bc92-706cbbab9af5",
+      "body_hash": "4a1d933a5a87466868994d0986ff8ab2",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 34,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "Redundant load sensing and frame strain confirmed unloading of the measured mechanical paths. Tested magnetic, thermal, vibrational, buoyant, electrostatic, and instrumentation effects did not account for the full phase-correlated reduction within the comparisons performed.",
+      "base_version_id": "e3ee2373-9d74-57a8-adf5-894a829b8ccd",
+      "paragraph_unit_id": "f89677fd-d3b2-5a88-a794-507f0a787c81"
+    },
+    "position": 223,
+    "actual_tokens": 34
+  },
+  {
+    "map": {
+      "unit_id": "1498b276-6083-5489-943f-a6420edf3062",
+      "position": 224,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "341cd43d-7d1d-47fd-976a-dd5566450884"
+    },
+    "bytes": 249,
+    "is_new": true,
+    "reader": {
+      "id": "1498b276-6083-5489-943f-a6420edf3062",
+      "content": "After the chains became slack and the primary load-bearing contact opened, the specimen characterized as 1999.6 kg remained approximately stationary over the observed interval. Designed mechanical support loads were unresolved at the channel limits.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "341cd43d-7d1d-47fd-976a-dd5566450884"
+    },
+    "sha256": "14740a2259eb10d03f79e9f5e37bdc0ff71a71be1edf42afe44a2ede62f9ffd3",
+    "lineage": [
+      {
+        "id": "d1c08e12-9b77-4e9b-97c9-928dd3c2e967",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "341cd43d-7d1d-47fd-976a-dd5566450884",
+        "parent_version_id": "c1d950ee-4907-5732-99fe-88770dedfb40"
+      }
+    ],
+    "version": {
+      "id": "341cd43d-7d1d-47fd-976a-dd5566450884",
+      "body_hash": "14ef8c8be45ad338168d7bfb06d50d15",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 34,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "After the chains became slack and the primary load-bearing contact opened, the specimen characterized as 1999.6 kg remained approximately stationary over the observed interval. Designed mechanical support loads were unresolved at the channel limits.",
+      "base_version_id": "c1d950ee-4907-5732-99fe-88770dedfb40",
+      "paragraph_unit_id": "1498b276-6083-5489-943f-a6420edf3062"
+    },
+    "position": 224,
+    "actual_tokens": 34
+  },
+  {
+    "map": {
+      "unit_id": "60955182-da1c-595f-991c-1d4879f4d952",
+      "position": 225,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "b2c3cccf-b0e8-534f-9e10-101ba1276708"
+    },
+    "bytes": 68,
+    "is_new": false,
+    "reader": {
+      "id": "60955182-da1c-595f-991c-1d4879f4d952",
+      "content": "No direct measurement of gravitational field strength was performed.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "b2c3cccf-b0e8-534f-9e10-101ba1276708"
+    },
+    "sha256": "c38f93cf9dbeb30b28d3c766e146ef18a43a655e8b4ff027346008572c2db8a3",
+    "lineage": [],
+    "version": {
+      "id": "b2c3cccf-b0e8-534f-9e10-101ba1276708",
+      "body_hash": "1b6c878d3cde1d530c4ccaf30f455ef2",
+      "created_at": "2026-09-03T01:57:07.914621+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 9,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No direct measurement of gravitational field strength was performed.",
+      "base_version_id": null,
+      "paragraph_unit_id": "60955182-da1c-595f-991c-1d4879f4d952"
+    },
+    "position": 225,
+    "actual_tokens": 9
+  },
+  {
+    "map": {
+      "unit_id": "b3dbb6e8-394d-5a03-8405-5cd3f199261e",
+      "position": 226,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "cb5bb2fc-1fe0-5422-8046-58846d52778b"
+    },
+    "bytes": 53,
+    "is_new": false,
+    "reader": {
+      "id": "b3dbb6e8-394d-5a03-8405-5cd3f199261e",
+      "content": "No direct measurement of inertial mass was performed.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "cb5bb2fc-1fe0-5422-8046-58846d52778b"
+    },
+    "sha256": "45e1cf2b53ac23cf188763df37b7afa1c0382466f7dfb3f118082892d4e16325",
+    "lineage": [],
+    "version": {
+      "id": "cb5bb2fc-1fe0-5422-8046-58846d52778b",
+      "body_hash": "adbc4c9b3cb2e9b7e13aac696ceb93e1",
+      "created_at": "2026-09-03T01:57:07.914621+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 8,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No direct measurement of inertial mass was performed.",
+      "base_version_id": null,
+      "paragraph_unit_id": "b3dbb6e8-394d-5a03-8405-5cd3f199261e"
+    },
+    "position": 226,
+    "actual_tokens": 8
+  },
+  {
+    "map": {
+      "unit_id": "0a715b96-63ef-5e2f-abab-a54ca91ab7fc",
+      "position": 227,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "92ae1c87-3324-5eee-91af-d0a1de1f7b47"
+    },
+    "bytes": 79,
+    "is_new": false,
+    "reader": {
+      "id": "0a715b96-63ef-5e2f-abab-a54ca91ab7fc",
+      "content": "No claim of zero gravitational mass is justified from support-force data alone.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "92ae1c87-3324-5eee-91af-d0a1de1f7b47"
+    },
+    "sha256": "66a9173695573502a1028a59de5802d1be0ca746a8f2ee558ff3c68171fbcb80",
+    "lineage": [],
+    "version": {
+      "id": "92ae1c87-3324-5eee-91af-d0a1de1f7b47",
+      "body_hash": "4e7a9448186444f5e19e909746646f0f",
+      "created_at": "2026-09-03T01:57:07.914621+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 12,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "No claim of zero gravitational mass is justified from support-force data alone.",
+      "base_version_id": null,
+      "paragraph_unit_id": "0a715b96-63ef-5e2f-abab-a54ca91ab7fc"
+    },
+    "position": 227,
+    "actual_tokens": 12
+  },
+  {
+    "map": {
+      "unit_id": "880178da-1775-5e49-9168-7d9a56b0f26b",
+      "position": 228,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "bcefdfaf-deec-4c4b-8f3e-7255080083c3"
+    },
+    "bytes": 92,
+    "is_new": true,
+    "reader": {
+      "id": "880178da-1775-5e49-9168-7d9a56b0f26b",
+      "content": "He left the last sentence with the successful result. It did not belong on a different page.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "bcefdfaf-deec-4c4b-8f3e-7255080083c3"
+    },
+    "sha256": "b3cd737f978a083572041ac09c620b86ebd580c9e528a15544ba1f89be613224",
+    "lineage": [
+      {
+        "id": "bad0de9a-7c84-4780-b32a-360c5c81b18b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "bcefdfaf-deec-4c4b-8f3e-7255080083c3",
+        "parent_version_id": "a1d39388-18bd-5eb4-ad14-bc75060c0dad"
+      },
+      {
+        "id": "a02ee5e2-73f7-49ad-a574-bdffa2ea4786",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "bcefdfaf-deec-4c4b-8f3e-7255080083c3",
+        "parent_version_id": "1ee3bc37-1974-55f5-9108-0b7371b40a4f"
+      }
+    ],
+    "version": {
+      "id": "bcefdfaf-deec-4c4b-8f3e-7255080083c3",
+      "body_hash": "5e12edbba79ecd4342e608822b1b904e",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 17,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "He left the last sentence with the successful result. It did not belong on a different page.",
+      "base_version_id": "a1d39388-18bd-5eb4-ad14-bc75060c0dad",
+      "paragraph_unit_id": "880178da-1775-5e49-9168-7d9a56b0f26b"
+    },
+    "position": 228,
+    "actual_tokens": 17
+  },
+  {
+    "map": {
+      "unit_id": "bcb17799-421e-5454-8c79-f610fee48e50",
+      "position": 229,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "42ce5db4-af7a-5d87-846f-d2b50ae6da50"
+    },
+    "bytes": 111,
+    "is_new": false,
+    "reader": {
+      "id": "bcb17799-421e-5454-8c79-f610fee48e50",
+      "content": "Working interpretation: controlled suppression of coupling responsible for ordinary gravitational support load.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "42ce5db4-af7a-5d87-846f-d2b50ae6da50"
+    },
+    "sha256": "18675e6165f9daf2c7215e0cc6d253d8791580a36d2e2f1dc8246bb2bde71a11",
+    "lineage": [],
+    "version": {
+      "id": "42ce5db4-af7a-5d87-846f-d2b50ae6da50",
+      "body_hash": "f2c1533238a8c3d5cae2060baaced61d",
+      "created_at": "2026-09-03T01:57:07.914621+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 12,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Working interpretation: controlled suppression of coupling responsible for ordinary gravitational support load.",
+      "base_version_id": null,
+      "paragraph_unit_id": "bcb17799-421e-5454-8c79-f610fee48e50"
+    },
+    "position": 229,
+    "actual_tokens": 12
+  },
+  {
+    "map": {
+      "unit_id": "c7a085a4-4f14-5fd4-9a06-eb578dfafc52",
+      "position": 230,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c54afbf2-a4f5-5fa3-971e-00bb4ec95646"
+    },
+    "bytes": 49,
+    "is_new": false,
+    "reader": {
+      "id": "c7a085a4-4f14-5fd4-9a06-eb578dfafc52",
+      "content": "Alternative physical interpretation remains open.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "c54afbf2-a4f5-5fa3-971e-00bb4ec95646"
+    },
+    "sha256": "7d67c41dec30f049113200a5d8616185e0e18bda90db0da0ad6188c447e26076",
+    "lineage": [],
+    "version": {
+      "id": "c54afbf2-a4f5-5fa3-971e-00bb4ec95646",
+      "body_hash": "e6db4d392d63c6907e6c213568cc98e2",
+      "created_at": "2026-09-03T01:57:07.914621+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 5,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Alternative physical interpretation remains open.",
+      "base_version_id": null,
+      "paragraph_unit_id": "c7a085a4-4f14-5fd4-9a06-eb578dfafc52"
+    },
+    "position": 230,
+    "actual_tokens": 5
+  },
+  {
+    "map": {
+      "unit_id": "e06e3210-8fd7-56df-8753-fa67775d33ea",
+      "position": 231,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "13f2740c-b6b5-4762-9f40-af70962bfed7"
+    },
+    "bytes": 252,
+    "is_new": true,
+    "reader": {
+      "id": "e06e3210-8fd7-56df-8753-fa67775d33ea",
+      "content": "The optical result had survived scrutiny without fixing its cause. The conductor had failed and been replaced. Now the cylinder had remained above the cradle with its mechanical supports unloaded. None of those results supplied tomorrow's acceleration.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "13f2740c-b6b5-4762-9f40-af70962bfed7"
+    },
+    "sha256": "cce98497c115653ede7764ed43ad4b4864023007ca91931bb51071f9a27cd961",
+    "lineage": [
+      {
+        "id": "6a31f6a3-a0c6-49a3-ba4a-f1573d853e3b",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "merged_from",
+        "child_version_id": "13f2740c-b6b5-4762-9f40-af70962bfed7",
+        "parent_version_id": "3f73e7e5-7cb5-56ae-81a6-d243ec1c3c83"
+      },
+      {
+        "id": "e474a4bb-391e-4fe4-9ed5-e40a784208d1",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 2,
+        "relation_type": "merged_from",
+        "child_version_id": "13f2740c-b6b5-4762-9f40-af70962bfed7",
+        "parent_version_id": "e989fe6b-dc69-5323-9f3f-b1bbb6371379"
+      },
+      {
+        "id": "acf98237-e753-4dc5-88f0-6918376a7e67",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 3,
+        "relation_type": "merged_from",
+        "child_version_id": "13f2740c-b6b5-4762-9f40-af70962bfed7",
+        "parent_version_id": "590f3ece-09f8-5659-9eab-af35cdd08b84"
+      },
+      {
+        "id": "2e130bd8-e5ac-4e5f-b731-503fe167f446",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 4,
+        "relation_type": "merged_from",
+        "child_version_id": "13f2740c-b6b5-4762-9f40-af70962bfed7",
+        "parent_version_id": "bee2aca0-2076-55b2-893d-20bda376c2b6"
+      }
+    ],
+    "version": {
+      "id": "13f2740c-b6b5-4762-9f40-af70962bfed7",
+      "body_hash": "5f278032052beff9828fa6a45ff42ea1",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 37,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "merge",
+      "body_markdown": "The optical result had survived scrutiny without fixing its cause. The conductor had failed and been replaced. Now the cylinder had remained above the cradle with its mechanical supports unloaded. None of those results supplied tomorrow's acceleration.",
+      "base_version_id": "3f73e7e5-7cb5-56ae-81a6-d243ec1c3c83",
+      "paragraph_unit_id": "e06e3210-8fd7-56df-8753-fa67775d33ea"
+    },
+    "position": 231,
+    "actual_tokens": 37
+  },
+  {
+    "map": {
+      "unit_id": "81876c27-e4c9-5c93-8982-e08d4d6702af",
+      "position": 232,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "6a2fd9b1-3e3e-427b-9334-de50e03d6c60"
+    },
+    "bytes": 79,
+    "is_new": true,
+    "reader": {
+      "id": "81876c27-e4c9-5c93-8982-e08d4d6702af",
+      "content": "Ian drew a horizontal arrow beside the cylinder and left the force value blank.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "6a2fd9b1-3e3e-427b-9334-de50e03d6c60"
+    },
+    "sha256": "61477437fb67d625483cebecd97189ad94177794fdd115ea94a4505cd76c3c6a",
+    "lineage": [
+      {
+        "id": "5ac0ab00-25ca-43fc-989a-11f7115141e2",
+        "note": "A2-CH3-SC3-RESTART-D1 | Source-scene contextual block mapping; approved text and boundaries unchanged.",
+        "created_at": "2026-09-12T16:18:58.991162+00:00",
+        "sequence_no": 1,
+        "relation_type": "rewritten_from",
+        "child_version_id": "6a2fd9b1-3e3e-427b-9334-de50e03d6c60",
+        "parent_version_id": "6fbd3f7b-f96d-51bf-ad8a-0b4a360d8d96"
+      }
+    ],
+    "version": {
+      "id": "6a2fd9b1-3e3e-427b-9334-de50e03d6c60",
+      "body_hash": "8a2e8f2e79385a156dca2491c8d6e3c9",
+      "created_at": "2026-09-12T16:18:58.991162+00:00",
+      "created_by": null,
+      "version_no": 2,
+      "word_count": 14,
+      "change_note": "A2-CH3-SC3-RESTART-D1 | approved exact manuscript; contextual storage lineage",
+      "change_type": "rewrite",
+      "body_markdown": "Ian drew a horizontal arrow beside the cylinder and left the force value blank.",
+      "base_version_id": "6fbd3f7b-f96d-51bf-ad8a-0b4a360d8d96",
+      "paragraph_unit_id": "81876c27-e4c9-5c93-8982-e08d4d6702af"
+    },
+    "position": 232,
+    "actual_tokens": 14
+  },
+  {
+    "map": {
+      "unit_id": "9de32eb0-5e0d-5181-9161-7ffc7372b0bf",
+      "position": 233,
+      "is_included": true,
+      "snapshot_id": "66cda81f-6a3a-4c8b-a226-c7169ffd2710",
+      "parent_unit_id": "ab3816ac-7ba0-5dc7-a779-26ddf714fb0e",
+      "title_override": null,
+      "metadata_override": null,
+      "paragraph_version_id": "c7e0735c-9224-5193-aa04-e0c9b50b2101"
+    },
+    "bytes": 47,
+    "is_new": false,
+    "reader": {
+      "id": "9de32eb0-5e0d-5181-9161-7ffc7372b0bf",
+      "content": "Tomorrow they would give it a horizontal force.",
+      "activeVersion": "A2-CH3-SC3-RESTART-D1",
+      "revisionVersionId": "c7e0735c-9224-5193-aa04-e0c9b50b2101"
+    },
+    "sha256": "3b3edbe2892340e68361c7ef5aa71e2a6be6dbb528348750cfe09ec2b059a088",
+    "lineage": [],
+    "version": {
+      "id": "c7e0735c-9224-5193-aa04-e0c9b50b2101",
+      "body_hash": "bf214171550e31795e082f7dcfcaf019",
+      "created_at": "2026-09-03T01:57:07.914621+00:00",
+      "created_by": null,
+      "version_no": 1,
+      "word_count": 8,
+      "change_note": "Initial import from v1.0 locked JSON",
+      "change_type": "import",
+      "body_markdown": "Tomorrow they would give it a horizontal force.",
+      "base_version_id": null,
+      "paragraph_unit_id": "9de32eb0-5e0d-5181-9161-7ffc7372b0bf"
+    },
+    "position": 233,
+    "actual_tokens": 8
+  }
+]

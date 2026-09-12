@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "mode": "post-commit",
+  "blocks": 274,
+  "words_excluding_standalone_math_delimiters": 3931,
+  "raw_whitespace_tokens": 3935,
+  "bytes": 26368,
+  "math_positions": [
+    87,
+    147
+  ],
+  "sha256": "026da5d88335cb54a36a62ff7c415307018d8d460e49bf3bb339264bfb7464b4",
+  "reused_versions": 83,
+  "new_versions": 191,
+  "new_rewrite": 74,
+  "new_merge": 117,
+  "lineages": 581,
+  "excluded_maps": 762,
+  "workingEqualsApproved": true,
+  "readerEqualsApproved": true,
+  "historyEqualsOld": true,
+  "backupMapHashEqualsOld": true,
+  "outsideSceneUnchanged": true,
+  "versionLinksVerified": true,
+  "previous_scene_sha256": "5eb0175eb339f7d6987c85c931650493db8c7ad7aa92cbdf280d9c0cce0a0910",
+  "verification_basis": "verify-local.cjs post-commit invocation and additional read-only local inspection; independent DB readback at 2026-09-09T11:18:40.776904Z. Not a second DB commit."
+}

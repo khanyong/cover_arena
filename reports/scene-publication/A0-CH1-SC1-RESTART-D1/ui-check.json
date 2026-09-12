@@ -1,0 +1,39 @@
+{
+  "version": "A0-CH1-SC1-RESTART-D1",
+  "verification_completed_at_utc": "2026-09-06 12:16:33 UTC",
+  "method": "Existing logged-in native Chrome, localhost continuous Reader, refreshed after independent committed DB readback; accessibility tree and screenshots observed",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en",
+  "first_sentence": "The compass had belonged to Ian's grandfather before it belonged to his father.",
+  "second_block": "Made from dull silver-colored steel, it was heavier than the plastic compasses issued at school. A knurled adjustment wheel sat between the legs. One held graphite; the other ended in a needle polished by decades of use.",
+  "text_messages": [
+    "Don't stab the desk. Your mother will blame me.",
+    "The desk has measurable tolerance.",
+    "That sentence is why people avoid engineers at parties."
+  ],
+  "last_sentence": "Then refuse to move it.",
+  "previous_boundary_last_sentence": "The cartridge could not tell him whether anything had propagated beyond the stabilized interaction region.",
+  "next_scene_title": "[Scene 2: The Collapse]",
+  "next_scene_first_sentence": "The first warning was a vibration nobody on the street understood.",
+  "checks": {
+    "first_and_second_blocks_displayed": true,
+    "act_chapter_scene_titles_displayed": true,
+    "individual_paragraph_spacing_observed": true,
+    "three_text_messages_in_separate_approved_blocks": true,
+    "final_sentence_and_next_scene_boundary_displayed": true,
+    "previous_scene_end_and_act0_start_displayed": true,
+    "literal_backslash_n_not_displayed_in_observed_sections": true,
+    "editorial_or_handoff_markers_not_displayed_in_observed_sections": true
+  },
+  "chapter_counter": {
+    "displayed": 5108,
+    "scope": "Whole Chapter 1: The Silver Compass + The Collapse",
+    "approved_target_scene": 2091,
+    "untouched_next_scene": 3017
+  },
+  "screenshots": "Observed directly in tool responses; no separate screenshot files saved.",
+  "limitations": [
+    "Visual observation is not an all-character text equivalence proof; independent DB readback and byte comparison provide that proof.",
+    "External logged-in Reader rendering/cache and token/API access paths were not tested.",
+    "No app code, deployment, main merge, access permission or auth state copy performed."
+  ]
+}

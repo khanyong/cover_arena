@@ -1,0 +1,143 @@
+{
+  "task_id": "LOCAL_SCHEMA_BASELINE_CAPTURE_AUTHORIZATION_20260907",
+  "reviewed_handoff": "LOCAL_SCHEMA_BASELINE_CAPTURE_REVIEW_20260907",
+  "phase": "PRE_CAPTURE_STOP_AT_REMOTE_MUTATION_BOUNDARY",
+  "started_at_utc": "2026-09-07 14:39:10 UTC",
+  "environment_review_closed_at_utc": "2026-09-07 14:45:22 UTC",
+  "time_zone_for_report": "Asia/Seoul (UTC+09:00)",
+  "workdir": "/Users/M2proMini/Documents/khanyong_projects",
+  "branch": "chore/supabase-migration-baseline",
+  "authorization": {
+    "path": "/Volumes/ACASIS/Downloads_ACASIS/Office/LOCAL_SCHEMA_BASELINE_CAPTURE_AUTHORIZATION_20260907_COPY_ALL.txt",
+    "bytes": 18033,
+    "sha256": "fb200252c187647140bae35966fca30b84cf0bd1a3dddab1af445bc1bf287988"
+  },
+  "handoff": {
+    "path": "/Volumes/ACASIS/Downloads_ACASIS/Office/LOCAL_SCHEMA_BASELINE_CAPTURE_REVIEW_20260907_COPY_ALL.txt",
+    "bytes": 15361,
+    "sha256": "4d6b1353a6722b87f0e88ca1a44279b20555a3d76d2b5de2e9fefe7f7080c76c"
+  },
+  "git_before": [
+    "?? reports/scene-publication/A0-CH1-SC1-RESTART-D1/",
+    "?? reports/scene-publication/A0-CH1-SC2-RESTART-D1/",
+    "?? reports/scene-publication/A0-CH2-SC1-RESTART-D1/",
+    "?? reports/scene-publication/PRO-CH2-SC1-RESTART-D1/",
+    "?? reports/scene-publication/PRO-CH3-SC1-RESTART-D1/",
+    "?? reports/scene-publication/PRO-CH3-SC2-RESTART-D1/"
+  ],
+  "tracked_name_status_before": "",
+  "tracked_diff_stat_before": "",
+  "cli": {
+    "npx_command": "npx --no-install supabase --version",
+    "npx_result": "NO_OUTPUT_INTERRUPTED_EXIT_130",
+    "install_or_upgrade_performed": false,
+    "selected_binary": "/usr/local/bin/supabase",
+    "version": "2.22.6",
+    "link_help": "Link to a Supabase project\n\nUsage:\n  supabase link [flags]\n\nFlags:\n  -h, --help                 help for link\n  -p, --password string      Password to your remote Postgres database.\n      --project-ref string   Project ref of the Supabase project.\n\nGlobal Flags:\n      --create-ticket                                  create a support ticket for any CLI error\n      --debug                                          output debug logs to stderr\n      --dns-resolver [ native | https ]                lookup domain names using the specified resolver (default native)\n      --experimental                                   enable experimental features\n      --network-id string                              use the specified docker network instead of a generated one\n  -o, --output [ env | pretty | json | toml | yaml ]   output format of status variables (default pretty)\n      --workdir string                                 path to a Supabase project directory\n",
+    "pull_help": "Pull schema from the remote database\n\nUsage:\n  supabase db pull [migration name] [flags]\n\nFlags:\n      --db-url string     Pulls from the database specified by the connection string (must be percent-encoded).\n  -h, --help              help for pull\n      --linked            Pulls from the linked project. (default true)\n      --local             Pulls from the local database.\n  -p, --password string   Password to your remote Postgres database.\n  -s, --schema strings    Comma separated list of schema to include.\n\nGlobal Flags:\n      --create-ticket                                  create a support ticket for any CLI error\n      --debug                                          output debug logs to stderr\n      --dns-resolver [ native | https ]                lookup domain names using the specified resolver (default native)\n      --experimental                                   enable experimental features\n      --network-id string                              use the specified docker network instead of a generated one\n  -o, --output [ env | pretty | json | toml | yaml ]   output format of status variables (default pretty)\n      --workdir string                                 path to a Supabase project directory\n",
+    "migration_list_help": "List local and remote migrations\n\nUsage:\n  supabase migration list [flags]\n\nFlags:\n      --db-url string     Lists migrations of the database specified by the connection string (must be percent-encoded).\n  -h, --help              help for list\n      --linked            Lists migrations applied to the linked project. (default true)\n      --local             Lists migrations applied to the local database.\n  -p, --password string   Password to your remote Postgres database.\n\nGlobal Flags:\n      --create-ticket                                  create a support ticket for any CLI error\n      --debug                                          output debug logs to stderr\n      --dns-resolver [ native | https ]                lookup domain names using the specified resolver (default native)\n      --experimental                                   enable experimental features\n      --network-id string                              use the specified docker network instead of a generated one\n  -o, --output [ env | pretty | json | toml | yaml ]   output format of status variables (default pretty)\n      --workdir string                                 path to a Supabase project directory\n"
+  },
+  "docker": {
+    "initial_sandbox_check": "SOCKET_PERMISSION_DENIED",
+    "read_only_check_outside_sandbox": "SUCCESS",
+    "client": "28.1.1",
+    "server": "28.1.1",
+    "desktop": "4.41.2 (191736)",
+    "context": "desktop-linux",
+    "server_platform": "linux/arm64",
+    "containers_created_or_changed": 0
+  },
+  "config": {
+    "path": "supabase/config.toml",
+    "bytes": 492,
+    "sha256_before_and_after": "036acf9475213ca71f725ab15fc2605cd17277ced6ba8d19a0aa2a9c748c7a19",
+    "explicit_project_id": null,
+    "explicit_db_major_version": null,
+    "observed_setting_keys": [
+      "enabled",
+      "verify_jwt",
+      "import_map",
+      "entrypoint"
+    ],
+    "automatic_initialization_or_replacement": false
+  },
+  "migrations": {
+    "path": "supabase/migrations",
+    "files_before": [],
+    "files_after": [],
+    "baseline_generated": false,
+    "baseline_path": null,
+    "baseline_bytes": null,
+    "baseline_sha256": null
+  },
+  "local_cli_metadata": {
+    "project_ref_file_exists": false,
+    "linked_project_ref": null,
+    "cli_latest": {
+      "path": "supabase/.temp/cli-latest",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "birthtime_utc": "2025-07-24T13:02:18.772Z",
+      "observed_mtime_utc": "2026-09-07T14:40:32.402Z",
+      "pre_task_mtime_not_measured": true,
+      "newly_created_by_task": false
+    }
+  },
+  "remote_project_ref": "iklsghevdtqqkjuaympc",
+  "remote_before": {
+    "observed_at_utc": "2026-09-07 14:42:26.311699+00",
+    "postgres_version": "15.8",
+    "history_schema_exists": false,
+    "migration_table_exists": false,
+    "seed_history_table_exists": false
+  },
+  "remote_after": {
+    "observed_at_utc": "2026-09-07 14:44:54.791166+00",
+    "postgres_version": "15.8",
+    "history_schema_exists": false,
+    "migration_table_exists": false,
+    "seed_history_table_exists": false
+  },
+  "remote_read_only_query": "BEGIN READ ONLY; SET LOCAL statement_timeout='10s'; SELECT clock_timestamp() AS observed_at_utc,current_setting('server_version') AS postgres_version,to_regnamespace('supabase_migrations') IS NOT NULL AS history_schema_exists,to_regclass('supabase_migrations.schema_migrations') IS NOT NULL AS migration_table_exists,to_regclass('supabase_migrations.seed_files') IS NOT NULL AS seed_history_table_exists; COMMIT;",
+  "link": {
+    "executed": false,
+    "db_authentication_tested": false,
+    "credential_presence_checked": false,
+    "stop_reason": "Installed v2.22.6 link calls CreateMigrationTable and CreateSeedTable if a non-empty database password resolves. Remote management schema/tables are absent. Authorization forbids these mutations."
+  },
+  "db_pull": {
+    "executed": false,
+    "history_update_prompt_seen": false,
+    "history_update_prompt_answer": null
+  },
+  "p0_static_review": {
+    "status": "NOT_STARTED",
+    "reason": "No baseline candidate was captured; no current P0 ACL/policy/function audit was performed."
+  },
+  "secret_scan": {
+    "initial_scope": [
+      "supabase/config.toml"
+    ],
+    "patterns": [
+      "JWT",
+      "Supabase access token",
+      "Supabase key",
+      "password-bearing PostgreSQL URL",
+      "sensitive literal assignment"
+    ],
+    "findings": 0,
+    "limitations": "Pattern-based review only. No baseline exists; remote function bodies/defaults/comments were not fetched or scanned."
+  },
+  "prohibited_operations_performed": [],
+  "manuscript_or_reader_rows_read": false,
+  "manuscript_or_reader_mutation_by_task": "NONE",
+  "schema_or_acl_mutation_by_task": "NONE",
+  "migration_management_mutation_by_task": "NONE",
+  "global_concurrent_mutation_absence_proven": false,
+  "sources": [
+    "https://github.com/supabase/cli/blob/v2.22.6/internal/link/link.go#L45-L54",
+    "https://github.com/supabase/cli/blob/v2.22.6/internal/link/link.go#L196-L210",
+    "https://github.com/supabase/cli/blob/v2.22.6/pkg/migration/history.go",
+    "https://supabase.com/docs/reference/cli/supabase-db-pull"
+  ]
+}

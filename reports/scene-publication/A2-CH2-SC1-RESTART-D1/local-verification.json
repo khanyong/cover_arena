@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "mode": "post-commit",
+  "blocks": 230,
+  "words_excluding_formula_blocks": 2836,
+  "raw_tokens": 2847,
+  "bytes": 19375,
+  "math_positions": [
+    44,
+    46
+  ],
+  "sha256": "eab6063f30b70bf22fb905a85e07117cdba34070fdfa163ab66a2935bec5457a",
+  "reused": 60,
+  "new": 170,
+  "lineages": 490,
+  "checks": {
+    "payloadEqualsApproved": true,
+    "oldLayersEqual": true,
+    "adjacentBoundaryVerified": true,
+    "workingEqualsApproved": true,
+    "readerEqualsApproved": true,
+    "historyEqualsOld": true,
+    "backupMapEqualsOld": true,
+    "outsideSceneUnchanged": true,
+    "versionLinksVerified": true,
+    "aggregatesVerified": true
+  }
+}

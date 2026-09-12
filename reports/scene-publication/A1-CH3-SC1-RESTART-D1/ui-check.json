@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "user_final_review": "PENDING",
+  "completed_by": "2026-09-09T13:27:39Z",
+  "url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-b8ced2bc",
+  "method": "Existing logged-in Chrome refresh; native CUA accessibility tree and direct screenshots. agent-browser executable unavailable. No authentication copying, login or tokens.",
+  "checks": {
+    "v1_sidebar_and_body": true,
+    "first_two_blocks": true,
+    "previous_boundary": true,
+    "eight_packet_fields": true,
+    "five_rules": true,
+    "equation_66": true,
+    "equation_68": true,
+    "equation_142": true,
+    "equation_156": true,
+    "support_68_no_95_yes": true,
+    "counters_100000_63": true,
+    "final_two_conclusions": true,
+    "last_sentence_next_title_and_first_two_sentences": true,
+    "paragraph_spacing": true,
+    "raw_delimiters_not_visible_in_observed_equation_views": true
+  },
+  "chapter_counter": 8715,
+  "chapter_counter_scope": "Whole Chapter 3, not current Scene. Current Scene contributes 2369 raw tokens; remaining 6346 belong to other Scenes.",
+  "left_at": "Scene opening",
+  "limitations": [
+    "Screenshots observed in tool responses, no separate image files saved.",
+    "Complete text equality relies on independent database readback, not sampled visual inspection.",
+    "External domain access/caches/API authorization not tested."
+  ]
+}

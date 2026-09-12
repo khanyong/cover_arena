@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-09-12T15:52:09+09:00",
+  "status": "PARTIAL",
+  "target_url": "http://localhost:3000/novel/quantum-vibration-novel/en#scene-2571b97a",
+  "browser": "existing authenticated Google Chrome",
+  "observed": [
+    "The English Reader page remained loaded after refresh.",
+    "The ACT 2: THE IMPOSSIBLE INVESTMENT and Chapter 2 navigation entry was visible.",
+    "The local Node process was listening on TCP port 3000."
+  ],
+  "not_verified_on_screen": [
+    "The [v1] Scene 2: The Phase Fold badge and title",
+    "The previous-scene-to-target start boundary",
+    "The nine display equations and three working labels",
+    "The approved final two sentences and the Test Fourteen boundary"
+  ],
+  "limitations": [
+    "Native Chrome CUA could read the refreshed page but repeated click and navigation actions failed with noWindowsAvailable.",
+    "The in-app verification browser was unavailable.",
+    "A sandboxed curl probe could not reach the host listener and was not treated as evidence that the host server was down."
+  ],
+  "database_effect": "none",
+  "authentication_changes": false,
+  "automatic_restore_or_reapply": false
+}

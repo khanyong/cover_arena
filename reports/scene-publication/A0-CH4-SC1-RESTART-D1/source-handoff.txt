@@ -1,0 +1,671 @@
+A0-CH4-SC1-RESTART-D1 — Departure Horizon
+최종승인본 · 작업본·Reader 실제 반영 지시·위치·검증·영문 본문 통합 TXT
+D1 검토안 작성일: 2026-09-08
+최종 전달서 작성일: 2026-09-08
+문안 상태: APPROVED — FINAL MANUSCRIPT
+전달서 상태: APPROVED_EXECUTION_HANDOFF_H02
+
+0. 요청란 — 최종 승인 및 실제 반영 지시 / 현재 효력
+
+문안 A0-CH4-SC1-RESTART-D1의 아래 영문 본문 전체를 최종 승인한다. 이 전달서는 검토나 계획 작성만을 요청하는 문서가 아니라, ACT 0 / Chapter 4 — Escape Velocity / Scene 1 — Departure Horizon의 승인 본문을 지정 작업본과 기존 Reader 원격 DB에 실제 반영하라는 지시다.
+기술 담당자는 실제 대상·현행 원문·기존 적용 여부를 대조하고 변경 전 작업본과 Reader를 각각 보존한 뒤, 사전조건을 충족하면 승인 범위의 반영을 진행한다. 추가 요청란이 비어 있다는 이유나 사용자 localhost 검수가 아직 끝나지 않았다는 이유로 동일 범위의 착수 승인을 반복 요구하지 않는다.
+
+문안 확정: APPROVED.
+B1_v1.1_STRUCT_DRAFT 작업본 저장: AUTHORIZED — 대상·사전조건·보존 검사 통과 후 실행.
+localhost가 실제로 읽는 기존 Reader의 해당 Scene 원격 DB 반영: AUTHORIZED — 동일한 승인 본문만 저장.
+커밋 후 독립 재조회·본문 동일성 검증·localhost 기술 확인: 이번 반영 절차에 포함.
+사용자 localhost 최종 검수: DB 반영 후 별도 정독 단계 / PENDING.
+실제 DB 반영 완료 여부: 이 전달서 작성 과정에서 실행하거나 확인하지 않음. 기술 담당자가 결과를 보고한다.
+Notion 갱신·별도 배포·접근 권한 확대·Scene 자동 잠금: NOT AUTHORIZED.
+
+실행 순서:
+대상·현행 작업본/Reader 대조 → 기존본 각각 보존 → Supabase 작업본과 Reader 반영 → 커밋 후 독립 재조회 → localhost 기술 확인 → 사용자 최종 정독·검수.
+로컬 파일만 저장하거나 관계형 작업본만 갱신하고 localhost가 읽는 Reader를 갱신하지 않은 상태는 이번 기술 반영 완료가 아니다.
+이미 같은 D1 본문이 양쪽에 정확히 반영되어 있으면 중복 Version·lineage·체크포인트를 만들지 않고 독립 재조회와 화면 확인으로 진행한다. 대상 불명확, 설명되지 않는 사전 원문 차이, 기존본 보존 불가, 인증·권한 오류 등 실제 차단 사유가 있을 때만 해당 단계에서 중단하고 구체적인 문제를 보고한다.
+
+영문 원고는 뒤의 두 독립 마커 사이에만 있다. 지시문·원천·작가용 연속성 메모·제목·마커를 소설 본문에 저장하지 않는다.
+이 최종 전달서는 기존 DRAFT 원파일을 보존하고 승인 상태·효력·실행 지시만 바꾼 별도 파일이다. 마커 사이 영문은 기존 D1과 바이트 단위로 동일하다.
+2–6절의 원천 조사·편집·한정 항공 검토 내용은 D1 작성 당시 기록을 승계한다. 최종 전환 과정에서 이를 새로 조사하거나 현실 규정의 적합성을 추가 검증했다는 뜻이 아니다. 5절의 미확정 설정 조건은 그대로 남으며 기술 담당자에게 문안 수정 권한을 부여하지 않는다.
+
+1. 대상과 앞뒤 경계
+
+작품: The Resonance of Space: Architects of Spacetime — English / Book I
+구간: ACT 0: THE BROKEN VARIABLE
+Chapter: Chapter 4 — Escape Velocity
+Scene: Scene 1 — Departure Horizon
+문안 식별자: A0-CH4-SC1-RESTART-D1
+승인 본문 첫 문장: The decision to leave Korea was not made in panic.
+승인 본문 마지막 문장: Then he closed the notebook without labeling it at all.
+역사적 원문 마지막 문장: It would be absolute.
+
+직전 Scene: ACT 0 / Chapter 3 / Scene 2 — The Inverted Logistics.
+직전 승인 문안: A0-CH3-SC2-RESTART-D1.
+직전 마지막 문장: He had learned how to distrust a timeline without inventing a replacement.
+직전 첨부 승인 TXT의 본문을 이번 편집에서 실제 재추출·계산한 SHA-256: fde75311c37b9458d4ad9909b2d9a83dfc707b54813e788a033a3b9b6fa87f30.
+직전 본문: 3,902단어 / 24,808 bytes. 이번 계산은 로컬 첨부 승인 파일에 대한 검사이며 운영 DB 재조회가 아니다.
+
+직후 Scene: ACT 0 / Chapter 4 / Scene 2 — The Absolute Boundary.
+직후 역사적 원문 첫 문장: Dawn reached the aircraft somewhere over Central Asia.
+직후 장면은 읽어서 경계와 보호 문장의 귀속을 대조했으나 편집·저장하지 않았다. 다음 장면의 모든 지리·시간·항공 서술을 검증 완료로 선언하지 않는다.
+
+실제 반영 대상 프로젝트(대화의 기존 기록 승계): khanyong_projects / iklsghevdtqqkjuaympc.
+작업 Snapshot: B1_v1.1_STRUCT_DRAFT.
+Snapshot ID(기존 기록 승계): 66cda81f-6a3a-4c8b-a226-c7169ffd2710.
+Reader 문서(기존 Act 0 기록 승계): quantum-vibration-novel-en-act-3.
+대상 관계형 Scene UUID, Reader Scene ID, 현재 JSON 경로, 현행 본문·매핑 해시: D1 편집 및 이번 최종본 전환에서 조회하지 않음. 기술 담당자가 실제 제목·계층·원문·앞뒤 경계로 확인하며, 배열 위치나 UUID를 추정해서 적용하지 않는다.
+
+2. 실제 편집 원천과 확인 범위
+
+가. 역사적 Scene 원문
+업로드된 The Resonance of Space20260828_1559.pdf의 현지 사본 The Resonance of Space20260828_1559(2).pdf를 사용했다.
+PDF 전체 크기: 2,058,930 bytes.
+PDF 전체 SHA-256: 12f9a83db0f78892323750f34752900ace4dbe1772f7d2b0da94e2a8c7befa1b.
+본문 범위: PDF 물리 페이지 195–216 / 인쇄 페이지 194–215. Departure Horizon 제목 직후부터 The Absolute Boundary 제목 직전까지.
+원문 전체의 텍스트를 읽고 해당 범위의 페이지 렌더링도 확인했다. OCR은 사용하지 않았다.
+독해용 추출 과정에서 페이지 번호와 제목을 제외하고 PDF 블록 내부의 조판 줄바꿈을 공백으로 연결했다. 추출된 ﬀ 합자를 ff로 복원하고, assignment·documentation·supernumeraries·concourse에서 조판으로 나뉜 단어를 연결했다. 이는 PDF 독해본 생성 처리이며 현행 DB 문자열 정규화 규칙이 아니다.
+독해본: 3,236단어 / PDF 추출 블록 644개 / 23,147 bytes.
+독해본 SHA-256: 80ca2deecfa05301f24034f75ebc4737cfae58069236c5955896eb4cf3b6fbc4.
+이 독해본 해시는 PDF에서 만든 편집용 텍스트의 해시다. 기존 관계형·Reader 원문의 바이트 해시나 문단 Unit 수로 사용하지 않는다.
+
+나. 이미 승인된 앞선 장면
+A0-CH3-SC2-RESTART-D1_APPROVED_COPY_ALL.txt를 실제로 읽고 본문을 재추출하여 직전 결말과 사건 범위를 대조했다.
+A0-CH1-SC1-RESTART-D1_APPROVED_COPY_ALL.txt의 본문에서 아버지의 정확한 문장 “The building exists before your model does.”를 확인했다.
+의료실 대면 및 가족의 믿음은 대화에서 확정한 The Official Verdict D3·H02의 최신 계약을 따른다. 오래된 영안실·대체 시신 해결안과 역사적 이름을 현행 Canon보다 우선하지 않는다.
+
+다. 검증 기준
+사용자 제공 영문 원고 통합 검증 가이드라인과 Act 0 감사의 Scene 7/8 보호 문장 귀속을 참조했다. 해당 과거 감사의 현재 DB 상태·작업 승인·시신 대체 가설은 이번 문안의 근거로 재활용하지 않았다.
+핵심 적용: 증거와 해석 구분, 서연의 기록·물류 전문성, 인물에게만 귀속되는 결정론적 비약, 실패와 미확인 상태 보존, 감정은 행동으로 표현, 다음 Scene의 발견을 앞당기지 않기.
+운영 DB·Reader·Notion·Git·localhost는 이번 편집에서 조회하거나 변경하지 않았다.
+
+3. 편집의 중심과 사건 보존
+
+장면의 역할은 두 가지다. 밖에서는 서연이 불완전한 정보 아래 합법적인 출국 조건을 하나씩 확보한다. 안에서는 Ian이 그 조건부 성공에서 출발해, 모든 변수를 알면 모호함이 사라지리라는 증명되지 않은 확신을 적는다.
+사전 준비가 출국을 가능하게 하지만 위험·불확실성·기관의 독립된 권한을 제거하지는 않는다. 성공한 이동과 진상규명 성공을 같은 것으로 만들지 않는다.
+
+보존한 흐름:
+- 06:18의 다섯 열 계획표와 여러 이동 경로 검토.
+- 변호사가 확인한 출국 제한 부재와, 신원을 모르는 사람들로부터 느끼는 압박.
+- Choi Jae-hyun에게 요청한 다음 날 Incheon–Frankfurt 747-8F편의 정식 동승 가능성 확인.
+- 실제 metrology modules 화물의 escort·인계 업무와 Ian의 별도 동반 심사.
+- Min-seok의 반론, 세 암호화 사본 분산, 남아 있는 의료기록 요청, 가족 물품 정리.
+- 14:22 서연의 업무 승인, 16:07 추가 가족 서류 요청, 17:31 Ian에 대한 별도 승인 통보.
+- 다음 날 Chief Inspector Park와의 통화, 출국 전 면담, 16:49 종료, 책임·정보의 분리.
+- 공항 장애 중에도 개별 확인을 마치고 출국심사 통과.
+- 여섯 좌석·두 침상 구역, 안전 설명, 컴퍼스, 22:58 문 닫힘, 23:19 지연 안내, 23:43 이동.
+- 이륙과 의료실 기억, 어머니와의 대화, 기내의 불완전한 관측, 세 문장과 남기지 않은 분류.
+
+4. 주요 수정과 명시적인 편집 선택
+
+4.1 서연의 정보 통제를 절대화하지 않음
+“A passenger reservation announces intent before movement”나 “We controlled when the intent became visible”를 모든 시스템의 정보 제공 시각을 통제한다는 뜻으로 사용하지 않는다. 어떤 절차를 선택할지와 언제 자료를 제출할지는 결정할 수 있지만, 다른 기관이 언제 무엇을 아는지까지 장악하지 않는다.
+현재 대화: “Another clock.” / “Not one I can set.”
+Park가 이미 manifest를 보았을 가능성도 부정하지 않는다. 문서상 여행과 실제 심사·이동은 구분한다.
+
+4.2 cargo escort와 미성년 동반의 근거를 분리
+서연에게 갑자기 반도체 장비의 제조사 기술자 능력을 부여하지 않는다. 봉인·운송 상태·인계 서류 확인은 담당하지만 commissioning은 제조사 담당자가 한다고 구분했다.
+17세 Ian을 직원·승무원으로 허위 표시하지 않는다. 서연의 직무 승인과 Ian에 대한 해당 편의 별도 carriage 승인·보안 심사·출입국 조건을 분리했다. Jae-hyun의 호의만으로 확정하지 않고 승인을 거부당하면 다른 경로를 택하도록 했다.
+이는 원문의 개별 동승 승인 설정을 다듬은 허구적 조건이다. 아래 5절의 항공 규정 미확정 사항이 남으며, 현재 법적 적합성이 전부 입증됐다고 말하지 않는다.
+12시간 제출 조건은 “For this flight”로 한정하여 세계 공통 규칙처럼 서술하지 않았다.
+
+4.3 사본의 존재와 실제 보관 완료를 구분
+변호사 금고, London 외부 변호사에게 가는 보험부 문서 courier, 가족 소지의 세 사본 구조는 보존한다. London 배송 준비와 실제 수령을 구분했다. 암호화만으로 전부 안전하다는 선언을 넣지 않았다.
+Min-seok의 미회신 임상기록 요청을 남겨, 떠나는 선택이 유지만의 죽음을 조사하는 일을 포기하는 선택이 아님을 보완했다.
+
+4.4 면담 시각과 경과 시간
+원문은 약속 “Sixteen hundred”, 면담 “fifty-three minutes”, 종료 16:49를 모두 기록하지만 실제 시작 시각은 명시하지 않는다. 따라서 앞당겨 시작했을 수도 있어 절대적 불가능으로 판정하지 않았다.
+D1은 약속 시각과 16:49 종료를 유지하고 근거가 모호한 53분 경과 표현만 덜어냈다. 실제 시작 15:56 또는 16:00을 새 확정 사실로 만들지 않았다.
+
+4.5 공항 장애가 출국 허가를 대신하지 않음
+원문의 cyber incident를 공항 안내에 귀속하고, Helios와 “무관함”이 독립적으로 확인됐다는 전지적 단정을 삭제했다. 관련 있다는 복선으로 반대로 확정하지도 않았다.
+수동 처리 기회를 개인정보 조회 부재·경보 우회로 바꾸지 않았다. cargo 문서 확인과 출입국 심사를 구분하고, 첫 terminal이 응답하지 않자 작동하는 다른 terminal에서 확인을 마친 뒤 여권을 돌려주는 순서를 새로 구체화했다.
+terminal 대기 중 모자의 동작은 이번 편집에서 보완한 장면화이며 원문에 있던 새 증거로 주장하지 않는다.
+현재 핵심 대사: “We're not cleared because a machine is down.”
+
+4.6 익명의 두 사람과 Park의 정보 범위
+호텔에서 본 두 사람은 신원·소속 미확인이다. Ian의 자료 부족을 감시 부재의 증명으로도, 경찰 관여의 증명으로도 사용하지 않는다. 변호사가 우려를 면담 기록에 남기도록 보완했다.
+Park의 compartmented inquiry 발언은 당사자의 설명으로 남는다. 이 말이 국가적 배후의 실체를 설명하거나 모든 개인의 책임을 면제하는 결론은 아니다.
+
+4.7 출발 예정과 실제 이동·이륙의 구분
+예정 23:40, 문 닫힘 22:58, 안내 23:19, 움직이기 시작한 23:43을 유지했다.
+원문의 “fifteen-minute delay” 예고는 후속 실제 3분 지연과 연결이 불명확하므로 D1에서 수치 예고를 덜어냈다. flow restriction 안내 자체는 유지했다.
+23:43은 주기장에서 출발하여 지상 이동을 시작한 시각이다. 이륙 시각이라고 표시하지 않으며, 이후 taxi·runway 대기·이륙을 순서대로 기술한다. 다음 Scene의 “Departure — 23:43 KST”도 이 의미로 대조할 필요가 있으나 해당 Scene 본문은 이번에 고치지 않았다.
+이륙 23분 후의 난기류와 침상 사용 안내는 유지하면서 안내를 intercom으로 전달하고 기상·벨트 조건 해제 후 침상을 쓰게 했다.
+
+4.8 유지만의 몸·위치·생존 정보를 앞당기지 않음
+아버지가 현재 어느 나라에 있는지, 유골의 정체가 무엇인지, 생물학적 죽음이 확정됐는지를 서술자가 선언하지 않는다. 기존 “His father remained in Korea. Not physically.”의 전지적 표현은 사용하지 않았다.
+Ian은 의료실에서 아버지의 실제 손을 잡고 반응을 기다렸던 기억을 떠올린다. 가족이 죽음을 받아들였다는 상태는 유지하며, 미세한 생체징후·대체 시신 의혹·소생 의료진·정보기관 개입을 새로운 관측으로 넣지 않는다.
+사진, 이름을 적는 손, 폴더를 놓지 못하는 동작은 슬픔을 구체화하기 위한 새 문학적 보완이다.
+
+4.9 결정론적 비약의 위치와 강도
+다음 두 정확한 보호 문장은 독립 블록으로 보존했다.
+One reality. Incomplete observation.
+Uncertainty belongs to the observer, not necessarily to the event.
+다음 arc 보호 문장도 정확히 유지했다.
+If all relevant variables were known, the ambiguity would disappear.
+세 문장은 Ian의 노트이며 작품의 입증된 물리 법칙이나 논문의 실증 결과가 아니다. 마지막 문장은 무엇으로도 검증되지 않았음을 Ian도 알고 있다. UNCONFIRMED는 그가 붙여야 한다고 생각하는 제목이지 실제로 적어 확정한 분류가 아니다. 그는 쓸 자리가 있음에도 노트를 닫는다.
+기존의 다음 경계를 예언하는 결말을 제거하고 “Then he closed the notebook without labeling it at all.”로 끝냈다.
+다음 Scene의 “You are using physics to escape philosophy.”, “Neither of us taught you certainty.”, “At complete information, uncertainty = 0.”, “Find the variables no institution can rewrite.”는 가져오지 않았다.
+
+5. 항공 관련 한정 확인과 남은 설정 조건
+
+이번 장면은 원문의 cargo 이동 방식 자체가 개연성에 중요하여, 미국 공식 eCFR의 14 CFR 121.583만 한정적으로 참조했다. 참고 문서는 필요한 화물 관련 업무자와 일정한 조건의 employee dependent를 별도 범주로 다룬다. 특히 dependent 예외는 certificate holder 직원의 업무 이동 및 정기 여객편이 충분하지 않은 외곽 station 등 제한된 조건을 가진다.
+이 미국 규칙은 항공사·인가 국가가 특정되지 않은 작품 속 Incheon–Frankfurt편에 자동 적용되지 않는다. 외부 물류업체 직원의 17세 아들이라는 이유만으로 해당 예외에 들어간다고 보지 않았다.
+원문과 이번 D1에는 운항사, 인가 당국, 실제로 이 동반을 허용하는 운항 승인 근거가 아직 특정되지 않았다. 따라서 별도 허가가 완성됐다는 서술은 현재 작가가 검토할 허구적 설정이며, 현실 규정 전체에 따른 검증 완료 판정이 아니다. 회사 보안실 서명만으로 법적 제한을 무효로 만든다는 의미도 아니다.
+이 한정 확인으로 한국 출입국법·독일 입국 조건·개별 항공사 매뉴얼·현재 항로를 전수 검증했다고 주장하지 않는다. 이번 편집은 적용 국가·운항사의 규정을 새로 창작하거나 현실 절차를 우회하는 지침을 만들지 않는다.
+참조: eCFR, 14 CFR 121.583(a)(4), (a)(8), (b)–(d).
+URL: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-T/section-121.583
+확인일: 2026-09-08. 화면상 Title 14 갱신 기준 2026-09-03.
+
+6. 후속권 보호와 이번 범위 밖
+
+유지만의 실제 생존·의료회복·미국 정보기관 활동은 현재 모자가 알 수 없다. 서연은 죽음의 이유와 책임을 추적하며, 생존 찾기나 신원 바꿔치기 추정으로 이동하지 않는다.
+미국·한국 정치 거래, Helios의 기획·실행자, 이란 파병 목적, 한국 지형과 맞지 않았던 연합훈련의 실체, Operation Crimson Wedge의 전투는 이 장면에서 확정·해설하지 않는다.
+이전 물류 기록은 준비·예약·지시·가용성에 관한 자료이며 붕괴 기획이나 공모를 독립적으로 입증한 자료가 아니다. 이번 가족의 출국 또한 군사 파병 경로와 동일시하지 않는다.
+시리즈의 미래 기술·최종 우주 원인·완전한 정보 확보 가능성을 기내 사색에서 증명하지 않는다.
+이 메모는 작가·편집용이며 독자용 영문 본문과 분리한다.
+
+7. 본문 검증값 — 이 파일의 마커 사이만 계산
+
+문안: A0-CH4-SC1-RESTART-D1.
+본문 단어 수: 2,705 — Python str.split()에 해당하는 공백 구분. 노트 표제·시각 포함.
+콘텐츠 블록: 218 — 실제 LF LF로 구분. 산문·대화·노트·표제 포함.
+독립 $$ 수식: 0.
+본문 UTF-8 크기: 16,872 bytes.
+본문 SHA-256: a8ef637b2cf6f1b15450d696f6cd4d5572f43080b6abeb29b3b500b8fe7a6ade.
+인코딩: UTF-8, BOM 없음.
+블록 경계: LF LF. 본문 끝: LF 정확히 1개.
+문자형 역슬래시 n 문단 구분자: 없음.
+원문 독해본 대비 단어 변화: 3,236 → 2,705, -531단어, 약 16.41%.
+본문의 HH:mm 표기 종류: 06:18 / 14:22 / 16:07 / 16:49 / 17:31 / 22:58 / 23:19 / 23:43. 원문 종류와 같다. 각 시각의 사건 귀속과 보존·변경 판단은 4절을 따른다.
+
+218개는 승인 본문의 블록 수이지 새 paragraph Version 생성 수가 아니다. 원문 PDF의 644개 추출 블록도 현재 DB 매핑 수로 간주하지 않는다. 실제 단위별 재사용·교체·병합 대응과 신규 Version 수는 아직 산출하지 않았다.
+
+8. 기술 반영 규칙 — 현재 승인 범위에서 실제 실행
+
+아래는 이번 최종 승인 본문에 적용할 저장·보존·검증 규칙이다. 0절의 명시적 실행 지시에 따라 사전조건을 충족한 해당 Scene만 반영한다.
+
+(1) 대상 식별과 사전 대조
+작품·Act·Chapter·Scene·실제 ID·앞뒤 경계를 함께 확인한다. 현행 작업본과 Reader 원문을 각각 확보하고 해시·매핑·이전 적용 여부를 검사한다. 역사적 이름과 Canon 정규화 차이가 있다면 승인된 기존 Version 이력으로 정확히 설명되는 범위만 별도로 기록하고 서로 다른 사전 원문을 각각 보존한다. 설명되지 않는 차이가 있으면 그 부분만 중단·보고한다.
+이 파일의 PDF 독해본 해시로 현행 DB 동일성을 대신 검증하지 않는다.
+
+(2) 원문 저장의 범위
+최종 승인된 마커 사이 본문만 저장한다. 철자·따옴표·대시·시각·수식·문장부호·문단 경계를 자동 정규화하지 않는다. 표제나 노트도 승인된 독립 블록으로 보존한다. 요청은 명시된 한 Scene 전체이며 제목 수정이나 Scene 이동 승인이 아니다.
+
+(3) 기존본과 계보 보존
+적용 직전 작업본 매핑과 Reader Scene 전체를 기존 지원 방식으로 각각 보존한다. 매핑 체크포인트를 전체 시스템 백업이라고 표현하지 않는다. 기존 Version·lineage·잠긴 Snapshot·publicationHistory를 소급 수정하지 않는다.
+같은 문구라도 문맥과 위치가 다르면 단위 동일성으로 단정하지 않는다. 변경 없는 적절한 Version은 재사용하고 변경이 필요한 블록만 새 Version으로 만든다. 모든 기준 Version과 부모를 대상 Scene에서 확인하고, 저장 위치 대체 관계를 문학적 직접 유래로 과장하지 않는다. 포함 해제할 행은 삭제하지 않고 보존한다.
+
+(4) 한정된 실제 반영과 검증
+승인된 사전조건·보존·동시성 검사를 갖춘 원자적 반영을 사용한다. 가능하면 동일 적용의 ROLLBACK 시험과 시험 후 독립 미반영 확인을 거쳐 COMMIT한다. 기존 P0/Gateway/Recovery SQL이나 다른 Scene의 성공 apply.sql을 그대로 재실행하지 않는다.
+B1_v1.1_STRUCT_DRAFT뿐 아니라 localhost가 실제로 읽는 기존 Reader의 해당 Scene까지 반영한다. 커밋 후 별도 읽기 전용 재조회로 저장된 포함 블록을 실제 순서대로 LF LF로 연결하고 끝 LF 1개를 붙여, 승인 파일의 본문과 바이트·SHA-256·개수·Version 연결을 대조한다.
+다른 Scene·제목·다른 문서·기존 기준본·기존 Version의 보존도 검사한다. 필요한 해당 Scene publication 메타데이터와 작업 Snapshot 집계 갱신은 별도 명시한다. 새로운 스키마나 보안 체계 설치를 원고 반영의 전제로 만들지 않는다.
+
+(5) localhost와 사용자 검수
+Supabase 반영 → 독립 재조회 → localhost 기술 확인 → 사용자 최종 정독 순서다. 사용자 검수 전이라는 이유로 승인된 DB 반영을 보류하지 않는다. 실제 localhost의 첫·마지막 문장, 다섯 계획 표제, 연락처 표제, 세 노트 문장과 UNCONFIRMED 표시, 앞뒤 장면 경계를 확인한다.
+본문에 노트의 UNCONFIRMED가 나타나는 것과 그 인물이 실제로 그 제목을 썼다는 해석은 구분한다. 문맥을 바꾸는 UI 추가 표시는 하지 않는다.
+DB 인증·권한 장애는 실제 반영의 차단 사유로 보고한다. DB 반영과 독립 재조회가 성공한 뒤 localhost 브라우저의 로그인 세션 부재·화면 도구 장애만 발생하면 화면 단계만 PARTIAL로 남긴다. 정확히 저장된 원고를 자동 복원하거나 중복 적용하지 않는다. 사용자 확인 전 최종 상태는 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”다.
+
+(6) 중복 방지와 별도 범위
+같은 문안·본문 해시가 이미 정확히 저장됐다면 중복 Version·lineage·체크포인트 없이 독립 재조회와 표시 확인만 한다. 0·9절에 명시된 최종 승인·실행 지시를 근거로 진행하며, 동일 범위의 요청란 확인이나 새 승인 파일을 반복 요구하지 않는다.
+본문 재편집, 다른 Scene·제목·이력 변경, 권한·RLS·스키마 변경, Migration/Gateway·보안 작업, Git 커밋·푸시·main 병합·배포, Notion 갱신, Scene 자동 잠금은 별도 지시 없이는 제외한다.
+기존 공유 Reader 갱신은 현재 접근 가능한 외부 독자 화면에도 영향을 줄 수 있다. localhost만의 별도 저장이라고 보고하지 않는다. 공개 권한 확대는 승인하지 않는다.
+
+9. 최종 승인 문구 — 현재 발효 / 기술 담당자 전달용
+
+“문안 A0-CH4-SC1-RESTART-D1의 아래 영문 본문 전체를 최종 승인하며, 이 전달서에 따라 ACT 0 / Chapter 4 — Escape Velocity / Scene 1 — Departure Horizon을 Supabase의 B1_v1.1_STRUCT_DRAFT 작업본과 localhost가 사용하는 기존 Reader 원격 DB에 지금 실제 반영하도록 지시한다. 본문 SHA-256은 a8ef637b2cf6f1b15450d696f6cd4d5572f43080b6abeb29b3b500b8fe7a6ade이며, 218개 블록·2,705단어·16,872 bytes다. 실제 대상·현행 원문·기존 적용 여부를 대조하고 변경 전 작업본과 Reader를 각각 보존한 뒤, 승인된 문자·문단 경계를 변경 없이 저장한다. 커밋 후 독립 재조회와 localhost 기술 확인을 수행하여 사용자 최종 검수가 가능한 상태로 결과를 보고한다. 동일 문안이 이미 반영되어 있다면 중복 적용하지 않는다. 별도 배포·접근 권한 확대·다른 Scene 변경·Notion 갱신·Scene 자동 잠금은 승인하지 않는다.”
+
+이번 본문 승인은 5절의 현실 항공 규정 및 개별 운항 승인 근거에 대한 미확정 사항이 새로 입증됐다는 선언이 아니다. 해당 기록은 보존하며, 본문을 바꾸는 추가 편집은 사용자와 별도로 결정한다.
+다음 기술 보고는 착수 여부를 다시 묻는 질문이 아니라 실제 반영·독립 재조회·localhost 확인 결과 또는 실제로 발견된 차단 사유로 제출한다.
+
+10. 최종 전달서 전환 범위와 파일 보존
+
+기존 D1 편집 단계에서 수행한 원문·이웃 장면·보호 문장 독해 및 한정 항공 자료 검토 기록은 2–6절에 보존했다. 이번 최종 전환에서 해당 외부 조사나 운영 상태 확인을 새로 수행한 것은 아니다.
+이번 수행: 첨부 DRAFT TXT 직접 읽기, 마커 사이 본문 추출, 해시·블록·단어·bytes·개행 확인, 본문 변경 없는 최종승인본 생성, 저장 후 원파일과 본문 바이트 동일성 재검사.
+원본 DRAFT 파일: A0-CH4-SC1-RESTART-D1_COPY_ALL.txt
+원본 DRAFT 전체 크기: 40,318 bytes.
+원본 DRAFT 전체 SHA-256: 591189fd36a7ef46208c331a834bb0bf04ad7cb52e0861be2071a3fad300f020
+최종 전달 파일: A0-CH4-SC1-RESTART-D1_APPROVED_COPY_ALL.txt
+문안 버전 D1 유지 / 전달서 H01 → H02. 기존 DRAFT는 변경 없이 보존한다.
+
+미수행: 운영 DB·Reader 조회/수정, 실제 Unit·Version·lineage 매핑 산출, 새 DB 환경 생성, localhost 화면 확인, 사용자 최종 정독, Notion 갱신, Git·배포·권한 변경.
+문안 확정과 지정 DB 반영은 0·9절에서 승인하는 요청 범위다. 요청이 있다는 것과 실제 반영을 완료했다는 것은 구분한다.
+기술 담당자는 적용 후 “기술 반영 완료 / 사용자 localhost 최종 검수 대기”로 보고하며, 사용자의 실제 화면 확인을 대신 완료 처리하지 않는다.
+다음은 내용 변경 없이 승인한 전체 영문 본문이다.
+
+BEGIN MANUSCRIPT
+The decision to leave Korea was not made in panic.
+
+It was made in a spreadsheet.
+
+At 06:18 on the sixth morning after they reconstructed the national logistics timeline, Jeon Seo-yeon opened a blank worksheet on Min-seok's laptop. She made five columns.
+
+ROUTE
+
+LEGAL STATUS
+
+DEPENDENCIES
+
+FAILURE POINTS
+
+TIME TO DEPARTURE
+
+"You're making a shipping plan," Ian said behind her.
+
+"A movement plan."
+
+"Where?"
+
+"Out."
+
+"That's not a destination."
+
+"It's the first requirement."
+
+She listed a commercial flight from Incheon, a ferry to Japan, a maritime departure through Busan, a passenger connection through Jeju. Then she added a cargo flight.
+
+Ian followed her from row to row. Every route had an empty field. She left them empty rather than make the sheet look finished.
+
+"Are we trying to disappear?"
+
+"We are trying to leave legally before someone decides we shouldn't."
+
+Min-seok had checked twice. Neither of them had been charged; their passports remained valid, and he had found no exit restriction. The Joint Investigation Team had asked them to remain reachable.
+
+Investigators knew the hotel. Their devices had been seized once already. Reporters now waited outside Ian's school. The previous evening, two men Seo-yeon could not identify had spent nearly three hours in the lobby without checking in.
+
+She did not know who they were. She was not waiting to find out before making a plan.
+
+"Why not just buy tickets?" Ian asked.
+
+"A passenger booking puts our intention into several systems now. A company movement has a different chain of approvals. I need to know which we can complete."
+
+"Immigration sees us either way."
+
+"Yes. A cargo manifest doesn't make us invisible."
+
+She had spent nineteen years moving things across borders. Customs, airlines, terminals, insurers, forwarders: each saw a different part, on a different schedule. Border authorities still saw the people.
+
+"Another clock," Ian said.
+
+"Not one I can set."
+
+She opened her contacts.
+
+CHOI JAE-HYUN — NORTH ASIA CARGO OPERATIONS
+
+"Can he put us on a plane?"
+
+"He can tell me who can."
+
+Jae-hyun answered on the fourth ring. Seo-yeon asked him to call back from operations. When he did, she named the Incheon-Frankfurt freighter scheduled for the following night.
+
+"Two authorized supernumeraries," she said.
+
+"You don't work for an airline. Neither does your son."
+
+"I know."
+
+"Those seats aren't for customers."
+
+The 747-8F had limited accommodation behind the cockpit, above the freight deck. Having room for someone was not the same as having authority to carry them.
+
+"No false names," Seo-yeon said. "No altered passports. No bypassing immigration."
+
+"Then what are you asking for?"
+
+"A shipper escort assignment. Three crated metrology modules cleared export insurance yesterday. Someone has to complete the handover in Frankfurt."
+
+"Your company isn't handling that consignment."
+
+"Subcontract the escort work."
+
+"You don't service metrology equipment."
+
+"I can check seals, transport condition, and handover documents. The manufacturer's people do the commissioning."
+
+Jae-hyun went quiet.
+
+"And Ian?"
+
+"An accompanying dependent."
+
+"He's seventeen. Your assignment doesn't authorize him."
+
+"Then tell me whether there's a separate approval we can apply for. I won't put him down as crew."
+
+Ian pulled out a chair. Her name could enter the plan without his.
+
+"Both of us," Seo-yeon said. "Or we use another route."
+
+"Security has to clear you, and operations has to establish a basis for carrying him. Neither is my decision."
+
+"Send me the requirements."
+
+"For this flight we need the request at least twelve hours before departure. Earlier if they ask for more screening. Scheduled departure is tomorrow, twenty-three forty."
+
+More than forty hours remained. Seo-yeon entered the deadline beside the route, not a confirmation.
+
+"This won't be quiet," Jae-hyun said.
+
+"I didn't ask for quiet. I asked for a clean departure."
+
+The forms arrived eight minutes later: passport copies, emergency contact, corporate authorization, security declaration, reasons for carriage, insurance acknowledgment, a medical fitness statement, and immigration information.
+
+Ian read them.
+
+"You always have another route."
+
+"No."
+
+She marked his approval as unresolved.
+
+"I know which dependency we have to test next."
+
+Min-seok objected to the timing.
+
+"Leave now and they'll say you're avoiding questioning."
+
+"We've answered every formal request."
+
+"That won't stop them saying it."
+
+Seo-yeon placed a folder between them. It contained the crematorium chronology, the logistics records, Ji-man's preliminary forensic findings, and the requests for records that still had not arrived.
+
+"Staying hasn't given us access. They've already taken our devices once. I won't keep everything where it can all be taken again."
+
+"That doesn't establish evidence tampering."
+
+"It establishes why I need copies somewhere else. You can keep asking here. I can keep answering."
+
+He opened the folder.
+
+"Leaving doesn't protect a digital copy."
+
+"I'm not relying on one. Three encrypted copies, on separate drives. One in your office safe. One by insured courier to outside counsel in London. One with us."
+
+"London is arranged?"
+
+"Since yesterday. The dispatch is arranged. I don't have a delivery receipt yet."
+
+Min-seok looked from the papers to her worksheet.
+
+"You really are a freight forwarder."
+
+Ian looked at the folder Min-seok would keep.
+
+"You'll still ask for the treatment records?"
+
+"I'll keep asking. Leaving doesn't withdraw the request."
+
+Seo-yeon pushed the unanswered correspondence across to him. Those pages would remain in Korea with someone responsible for following them. Ian had imagined departure as abandoning the table. His mother was dividing the work.
+
+They did not return to the apartment. Seo-yeon asked her sister to collect clothing, Ian's school records, family photographs, and the few notebooks the police had returned. Nothing was to be removed secretly. Each item would have an account of who had taken it and why.
+
+Ian packed the photographs between his school papers. One showed his father leaning out of frame to pass something to his mother. Ian held it while Seo-yeon folded a sweater, then slid it back between the papers.
+
+At 14:22, airline operations approved Seo-yeon's temporary escort assignment. Ian's request remained pending.
+
+At 16:07, security asked for additional parental documentation. Seo-yeon prepared the family relation certificate and the documents establishing her guardianship.
+
+She paused over the field for the other parent, then copied Ji-man's name and the official status from their papers. Ian watched her check the spelling twice.
+
+She compared their own names with the passports and sent the documents.
+
+At 17:31, the airline returned the completed approval packet. Ian was named in a separate exceptional-carriage authorization, as an accompanying dependent on this flight, not as an employee. Security clearance and immigration requirements were recorded separately.
+
+Two of the six available supernumerary seats were assigned to them. Seo-yeon printed the packet.
+
+"We're actually leaving," Ian said.
+
+"Not until the aircraft moves."
+
+He almost smiled. She had never accepted a booking as a departure.
+
+The next morning, Chief Inspector Park called. Seo-yeon answered with Min-seok beside her.
+
+"Ms. Jeon, we need you and your son for follow-up interviews tomorrow."
+
+"We won't be available tomorrow. We're traveling to Germany."
+
+"For what purpose?"
+
+"Work. My son is accompanying me."
+
+"You agreed to remain reachable."
+
+"Through counsel. Is there an exit restriction against either of us?"
+
+Park paused.
+
+"No. But leaving during a national-security investigation may complicate matters."
+
+"Have we been ordered to remain, or failed to attend a required appearance?"
+
+"No. We'd prefer to speak before you go."
+
+"Is that a request?"
+
+"Yes. Sixteen hundred."
+
+Seo-yeon looked at Min-seok. He nodded.
+
+"Our airport reporting time is nineteen thirty. One hour."
+
+"Understood."
+
+After the call, Ian looked at the printed approvals.
+
+"You told him. I thought timing was the point."
+
+"The approvals are in place. Now we know what he is asking for."
+
+"He could have seen the manifest already."
+
+"He could. We haven't hidden the flight."
+
+She put the papers in order for the interview. Ian had wanted a route nobody could see. His mother had made one she could explain.
+
+Min-seok attended. Park asked about Ji-man's last call, the crematorium records, the military logistics, and the contact with foreign counsel. He asked why Germany and whether they intended to return. The answers were recorded.
+
+At 16:49, he closed the folder.
+
+"You're free to go."
+
+Ian stayed seated.
+
+"That's it?"
+
+"There is no legal restriction on your travel."
+
+"Then why have people been following us?"
+
+"Who?"
+
+"The men at the hotel."
+
+"Names? Photographs?"
+
+Ian had neither. He had no vehicle plate or observation placing either man anywhere else. He could describe their stay in the lobby. He could not connect it to the police.
+
+"Then I can't tell you who they were," Park said.
+
+Min-seok asked that Ian's concern be included in the interview record. Park noted it without confirming the men were police. The question remained when they stood to leave.
+
+Park asked them to send any further evidence through counsel.
+
+"Will records about my husband's death come back through the same channel?" Seo-yeon asked.
+
+"They should."
+
+"They haven't."
+
+Park looked at the closed folder.
+
+"No."
+
+He let the admission stand.
+
+"Some parts of the inquiry were compartmented before Helios. Some still are. People refusing you an answer may not be refusing for the same reason."
+
+Seo-yeon lifted her bag.
+
+"Then put the requests in front of whoever can answer them."
+
+Park made no promise.
+
+At Incheon, queues filled the passenger-processing area. A notice referred to a cyber incident; several automated passport gates were out of service while staff checked database integrity.
+
+Ian looked toward the manual desks.
+
+"Does that help us?"
+
+"Only if they can complete the checks. We're not cleared because a machine is down."
+
+They went to the cargo-crew processing area. The cargo desk had the approvals filed the previous night. Seo-yeon presented their passports, her assignment, and Ian's separate authorization. The clerk compared the names and consignment number.
+
+Immigration still had to clear them.
+
+"This feels less like escaping," Ian said.
+
+"We aren't escaping from prison."
+
+"It feels like it."
+
+"Don't upgrade the story because it makes you feel important."
+
+He almost laughed. Then they reached the next desk.
+
+The officer checked his passport against the papers.
+
+"First time on a freighter?"
+
+Ian nodded.
+
+"Not comfortable."
+
+"That's fine."
+
+The terminal stopped responding before the officer could finish. Ian watched him wait, try again, then move to another terminal with both passports.
+
+Seo-yeon kept her hand on the document folder. She did not begin packing it away.
+
+Ian glanced at her, waiting for some sign that this was expected. She was watching the officer. For the first time that day, she had no form to send and no one left to call. They had to wait for a decision neither of them controlled.
+
+The second terminal returned a result. The officer completed the checks and stamped their passports.
+
+Ian stood for a moment after they were handed back. He had rehearsed being stopped so often that he had to remember what came next.
+
+Seo-yeon checked that she had both passports before closing the folder. Only then did he see how tightly she had been holding it.
+
+They went to the stand.
+
+The 747-8F waited under floodlights in the rain. Its nose door was shut; loading equipment remained alongside the main deck. Without rows of passenger windows, the fuselage looked almost unfinished to Ian.
+
+They climbed the mobile stairs. Behind the cockpit were six seats, two bunks, and storage compartments. The air smelled of coffee and dry cabin ventilation, with an oily trace carried in on wet clothing.
+
+Before departure, the loadmaster showed them the belts, oxygen equipment, and exits. They were to stay seated during taxi, takeoff, turbulence, and whenever instructed. Access to the cargo deck was not theirs to decide.
+
+Seo-yeon matched the handover report to the shipment reference in her packet. The modules were real. So was the work awaiting her in Frankfurt. Carrying Ian had needed another authorization; her job had not supplied it by implication.
+
+The compass pressed against his thigh. He put it in his backpack, then checked the pocket where it had been.
+
+"Keep it with you," his mother said.
+
+He returned it to the pocket. She had seen him check.
+
+At 22:58, the doors closed, forty-two minutes before scheduled departure.
+
+Rain moved sideways across the window. Ian checked the time. Five minutes passed, then ten. His mother continued reading the handover report.
+
+He thought of an immigration flag, a police request, a security hold, a manifest error. Then a fault in the aircraft. He watched the door, as if each explanation required someone to open it.
+
+At 23:19, the captain announced a westbound air-traffic-flow restriction. They were waiting for release.
+
+Ian exhaled. Seo-yeon lowered the report.
+
+"You had us stopped for several different reasons."
+
+"You don't know what I was thinking."
+
+"I watched you watch the door."
+
+He turned back to the window.
+
+The aircraft began moving at 23:43, three minutes past its scheduled departure from the stand. Ian wrote the time down. It was not the takeoff time. They still had to taxi and wait at the runway.
+
+When the engines rose, he felt the change through his seat. Airport lights moved across the glass. Somewhere beyond them were the empty apartment, the hospital room, and the walls where he and his mother had laid out their records.
+
+He remembered his father's hand resting in his, and the way he had waited for the fingers to close. His own hand closed over the compass.
+
+The aircraft accelerated. Runway lights ran together. Then the vibration changed and the wheels left the ground.
+
+Seo-yeon shut her eyes. The folder stayed beneath her palm.
+
+Twenty-three minutes after takeoff, scattered turbulence still kept the seat-belt sign lit. Over the intercom, the loadmaster told them they could use the bunks in rotation once conditions allowed.
+
+Through a break in cloud, Ian saw lights near the edge of the dark water. From this height he could no longer separate a port from the roads feeding it.
+
+"You can make anything look simple from far enough away."
+
+Seo-yeon opened her eyes.
+
+"The map," he said. "Fuel, ships, units. One arrow for thousands of decisions."
+
+"And if you need to know what happened, you have to go back to the records behind the arrow."
+
+He looked down until the cloud covered the lights.
+
+"What if we never find out?"
+
+She drew the airline blanket across her knees. This time he waited for her answer.
+
+"We keep the records. We keep checking. We correct what can be corrected."
+
+"And if nobody admits it?"
+
+"Truth does not require confession. But our knowledge does require evidence."
+
+"That could mean never."
+
+"It could. I can't promise you otherwise."
+
+Her hand was still on the folder. She moved it only when he reached for the report beneath it.
+
+"Appa said reality only happens one way."
+
+"He said, 'The building exists before your model does.'"
+
+"Same thing."
+
+"He was warning you about the model."
+
+Ian left the report where it was.
+
+At cruise, after the seat-belt sign went out, Seo-yeon took the first bunk. Ian stayed in his seat. No flight map was displayed in the supernumerary area. He had the departure time and a general heading, not a position.
+
+The aircraft was somewhere whether he could place it on a map or not. There had been a sequence that brought his father to the hospital bed, too. There had been orders, and people who carried them out. His ignorance did not make those events cease to have happened.
+
+He opened his notebook to the national chronology. The labels beside the sources made the page difficult to read. He turned to a clean one.
+
+One reality. Incomplete observation.
+
+Then:
+
+Uncertainty belongs to the observer, not necessarily to the event.
+
+He read it while the engines held their steady note. For a moment the distance between him and the records seemed bearable. Something had happened. He needed to know enough to reconstruct it.
+
+He added:
+
+If all relevant variables were known, the ambiguity would disappear.
+
+Ian stopped. Nothing they had found established that claim. The departure record did not. Neither did the hospital confirmation or the conflicting accounts from the crematorium.
+
+He knew where his mother would put it.
+
+UNCONFIRMED
+
+There was room for the heading. He held the pen above the page until the pressure of his grip hurt.
+
+Then he closed the notebook without labeling it at all.
+END MANUSCRIPT

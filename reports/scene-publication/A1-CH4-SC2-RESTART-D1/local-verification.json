@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "mode": "post-commit",
+  "blocks": 248,
+  "words": 3307,
+  "raw_tokens": 3321,
+  "bytes": 21947,
+  "math_positions": [
+    18,
+    23,
+    34,
+    95,
+    102,
+    108,
+    120
+  ],
+  "sha256": "df85ad6a379e7f6b0974fb13b475c6c2039997fe6a1acb21af73e87ac0fa4d37",
+  "reused": 66,
+  "new": 182,
+  "lineages": 536,
+  "previous_scene_sha256": "262fb3980a834db7dc5358e1ed5a9385022198770afa976cc2294f2076ec7d49",
+  "workingEqualsApproved": true,
+  "readerEqualsApproved": true,
+  "historyEqualsOld": true,
+  "backupMapEqualsOld": true,
+  "outsideSceneUnchanged": true,
+  "versionLinksVerified": true
+}
