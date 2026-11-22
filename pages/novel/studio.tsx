@@ -41,7 +41,7 @@ function NovelDashboardContent() {
   const handleCreateNewVolume = async () => {
     const newSlug = window.prompt("Enter the slug (English URL) for the new volume.\ne.g., quantum-vibration-vol2");
     if (!newSlug) return;
-    
+
     const newTitle = window.prompt("Enter the title for the new volume.\ne.g., Quantum Vibration Vol 2");
     if (!newTitle) return;
 
