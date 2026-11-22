@@ -93,7 +93,7 @@ function run() {
     acts: acts
   };
 
-  const outPath = path.join(process.cwd(), 'public', 'quantum-vibration-novel-en.json');
+  const outPath = path.join(process.cwd(), 'assets', 'novel-author-archive', 'quantum-vibration-novel-en.json');
   fs.writeFileSync(outPath, JSON.stringify({ id: enData.id, slug: enData.slug, title: enData.title, data: enData }));
   console.log('Successfully wrote to ' + outPath);
 }

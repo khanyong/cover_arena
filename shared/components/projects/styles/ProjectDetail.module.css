@@ -347,3 +347,8 @@
     padding: 2rem 1.5rem;
   }
 }
+
+/* Match the Korean reader and volume entrance typography. */
+.novelProject {
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+}

@@ -1,3 +1,4 @@
+import {AuthorStudioBoundary} from '../../components/NovelPlatform/AuthorStudioBoundary';
 import React, { useState, useEffect } from 'react';
 import { SceneRevisionBadge } from '../../components/NovelPlatform/SceneRevisionBadge';
 import { KoreanTranslationBadge } from '../../components/NovelPlatform/KoreanTranslationBadge';
@@ -61,7 +62,7 @@ type ReaderLoadState =
   | { status: 'error'; requestedSlug: string; message: string };
 
 export default function NovelStudioPage() {
-  return <ReaderSessionBoundary><NovelStudioContent /></ReaderSessionBoundary>;
+  return <AuthorStudioBoundary><NovelStudioContent /></AuthorStudioBoundary>;
 }
 
 function NovelStudioContent() {

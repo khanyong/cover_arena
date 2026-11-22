@@ -47,9 +47,9 @@ export interface TranslationComparison {
 
 const buttonClass = 'rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs text-zinc-200 hover:bg-zinc-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400 disabled:opacity-40 disabled:cursor-not-allowed';
 
-export function BilingualBlockText({ body }: { body: string }) {
+export function BilingualBlockText({ body, readerOnly = false }: { body: string; readerOnly?: boolean }) {
   return <div className="novel-math-prose prose prose-invert max-w-none whitespace-pre-wrap break-words leading-relaxed">
-    <ReactMarkdown remarkPlugins={[remarkMath, remarkEquationCommentary]} rehypePlugins={[rehypeKatex]}>{normalizeDisplayMath(body)}</ReactMarkdown>
+    <ReactMarkdown components={readerOnly ? {a: ({href,children}) => href?.startsWith('/novel') ? <span title="상세 해설은 별도 제공 예정입니다.">{children}</span> : <a href={href} rel="noreferrer">{children}</a>} : undefined} remarkPlugins={[remarkMath, remarkEquationCommentary]} rehypePlugins={[rehypeKatex]}>{normalizeDisplayMath(body)}</ReactMarkdown>
   </div>;
 }
 

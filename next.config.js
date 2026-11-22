@@ -10,6 +10,7 @@ const nextConfig = {
   turbopack: { root: process.cwd() },
   serverExternalPackages: ['@sparticuz/chromium', 'puppeteer-core'],
   outputFileTracingIncludes: {
+    '/api/novel-reader': ['./assets/novel-reader/**'],
     '/api/novel-book-epub': ['./assets/book-covers/**', './assets/book-fonts/**', './node_modules/@sparticuz/chromium/bin/**', './node_modules/katex/dist/katex.min.css', './node_modules/katex/dist/fonts/*.woff2'],
     '/api/temsco/equity-report': ['./private/temsco/equity-report.enc.json'],
     '/api/temsco/pre-nda-pdf': ['./public/temsco/pre-nda/pdf/manifest.json'],

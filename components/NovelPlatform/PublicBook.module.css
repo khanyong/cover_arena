@@ -1,0 +1,43 @@
+.book { --book-leading: 1.95; --book-measure: 720px; }
+.column { max-width: var(--book-measure); }
+.book :global(.novel-math-prose),
+.book :global(.novel-math-prose p),
+.book :global(.novel-math-prose li) {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: var(--book-leading);
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+.book :global(.novel-math-prose p) { margin-block: 0 1.1em; }
+.book :global(.katex-display) { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: .3em; }
+.book :global(.equation-commentary) {
+  border: 1px solid #a8a29e;
+  border-radius: .65rem;
+  padding: 1.1em 1.3em;
+  margin: 1.6em 0;
+  background: rgba(168,162,158,.09);
+  font-style: normal;
+  quotes: none;
+  white-space: normal;
+  break-inside: avoid;
+}
+.book :global(.equation-commentary p)::before,
+.book :global(.equation-commentary p)::after { content: none; }
+.book :global(.equation-commentary p:last-child) { margin-bottom: 0; }
+.book :global(.equation-commentary-links) { font-size: .82em; opacity: .75; }
+.book figure { break-inside: avoid; }
+.book img { display: block; }
+@media (max-width: 640px) {
+  .book :global(.equation-commentary) { padding: .9em; }
+}
+@media print {
+  .book header, .book aside, .book nav, .book [data-reading-controls] { display: none; }
+  .book { color: #171717 !important; background: white !important; }
+  .column { max-width: none; }
+}
+
+/* Korean reader uses a Gothic sans-serif face; English and KaTeX keep their fonts. */
+.book:lang(ko) :global(.font-serif) {
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+}

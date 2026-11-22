@@ -18,7 +18,8 @@ export function remarkEquationCommentary(options = {}) {
     for (const node of tree.children || []) {
       if (node.type === 'blockquote') {
         const heading = plain(node.children?.[0]);
-        const group = index.groups.find(g => Object.values(g.titles).includes(heading));
+        const aliases = { '수식 해설 24–25: 다른 측정에서 겹치는 주파수': 24, '수식 해설 17: 모드 간격 비교하기': 17, '수식 해설 19–20: 각도가 거리가 되는 조건': 19 };
+        const group = index.groups.find(g => Object.values(g.titles).includes(heading) || aliases[heading] === g.number);
         if (!group || node.children?.[0]?.children?.[0]?.type !== 'strong') continue;
         const language = heading === group.titles.en ? 'en' : 'ko';
         node.data = { ...node.data, hProperties: { className: ['equation-commentary'], 'data-equation-note': group.number } };

@@ -8,7 +8,7 @@
   "previewHash": "d162f08d3a85d59627f4519fb026f62a9e31859ae649ec9b9794881b1656a461",
   "buildCompatibility": {
     "baseSourceHash": "d0323629b5fc69a7fcd1ce6ea53fe15472c43c10db18117d25698ff8df822b01",
-    "sourceHash": "c0c6e0fde513b61ee482fe4d8142108162091862065ebf1bb484203ea4b314dd",
-    "reason": "ROS PDF and EPUB exports only: Node 24, pinned Chromium/Puppeteer and JSZip dependencies, API asset tracing. Existing TEMSCO source content and PDF/preview bytes are unchanged; only package.json, package-lock.json and next.config.js differ in the source graph."
+    "sourceHash": "a0bddeb8d46543258f0b01c9acc53b069f5f17771482b59693fff7d0fa50c49f",
+    "reason": "Only next.config.js asset tracing adds server-only novel reader illustrations. All TEMSCO source content, PDF and preview bytes remain unchanged."
   }
 }

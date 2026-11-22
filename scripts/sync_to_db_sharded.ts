@@ -85,8 +85,8 @@ async function syncFileToDB(filePath: string, slug: string) {
 
 async function run() {
   // Sync English
-  if (fs.existsSync(path.join(process.cwd(), 'public/quantum-vibration-novel-en.json'))) {
-     await syncFileToDB('public/quantum-vibration-novel-en.json', 'quantum-vibration-novel-en');
+  if (fs.existsSync(path.join(process.cwd(), 'assets/novel-author-archive/quantum-vibration-novel-en.json'))) {
+     await syncFileToDB('assets/novel-author-archive/quantum-vibration-novel-en.json', 'quantum-vibration-novel-en');
   } else {
      console.log("English JSON not found.");
   }

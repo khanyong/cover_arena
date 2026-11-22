@@ -73,3 +73,8 @@ test('rejects external, unlisted, normalized, and encoded path tricks', () => {
     assert.equal(getSafeAuthReturnPath(value), '/', value)
   }
 })
+
+test('public reading login return keeps scene and language but rejects foreign paths',()=>{
+ for(const path of ['/read','/read/quantum-vibration-novel?lang=en&scene=A1-C03-S01','/novel/reader-access','/novel/studio'])assert.equal(getSafeAuthReturnPath(path),path);
+ for(const path of ['/read/another-book','//evil.test/read','/read/../admin'])assert.equal(getSafeAuthReturnPath(path),'/');
+});
