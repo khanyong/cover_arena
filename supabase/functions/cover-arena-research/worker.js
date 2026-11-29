@@ -1,8 +1,8 @@
-import { isHumanCover } from './eligibility.js'
+import { isHumanCover, humanCoverExclusionReason } from './eligibility.js'
 const numeric = value => Math.max(0, Math.min(Number.parseInt(value, 10) || 0, 2147483647))
 const score = video => video.views + video.likes * 100
 
-export async function runResearch({ db, youtubeKey, fetcher = fetch, force = false }) {
+export async function runResearch({ db, youtubeKey, fetcher = fetch, force = false, seedVideoIds = [] }) {
   const { data: claim, error: claimError } = await db.rpc('cover_arena_claim_research', { p_force: force })
   if (claimError) throw claimError
   if (!claim) return { skipped: true }
@@ -26,10 +26,17 @@ export async function runResearch({ db, youtubeKey, fetcher = fetch, force = fal
     const parts = claim.searchTitle.split(',').map(term => term.trim()).filter(Boolean)
     const title = parts.length > 1 && parts.every(term => /cover|커버/i.test(term)) ? parts.join('|') : claim.searchTitle
     const query = /cover|커버/i.test(title) ? title : `"${title}" cover`
-    // Two searches per daily run: relevant established covers and fresh uploads.
-    const searches = await Promise.all(['relevance', 'date'].map(order => youtube('search', {
-      part: 'snippet', q: query, type: 'video', maxResults: '50', order, videoEmbeddable: 'true'
-    })))
+    // Two pages per ordering cover more than the former first-page-only search.
+    const searches = (await Promise.all(['relevance', 'date'].map(async order => {
+      const pages = []; const seen = new Set(); let pageToken
+      for (let page = 1; page <= 2; page++) {
+        const result = await youtube('search', {part:'snippet', q:query, type:'video', maxResults:'50', order, videoEmbeddable:'true', ...(pageToken ? {pageToken} : {})})
+        pages.push({page, order, result})
+        if (!result.nextPageToken || seen.has(result.nextPageToken)) break
+        pageToken = result.nextPageToken; seen.add(pageToken)
+      }
+      return pages
+    }))).flat()
     stage = 'previous-list'
     let previous = []
     if (claim.previousTitle === claim.searchTitle) {
@@ -37,7 +44,7 @@ export async function runResearch({ db, youtubeKey, fetcher = fetch, force = fal
       if (error) throw error
       previous = data || []
     }
-    const ids = [...new Set([...searches.flatMap(s => (s.items || []).map(i => i.id?.videoId)), ...previous.map(v => v.youtube_id)].filter(Boolean))].slice(0, 400)
+    const ids = [...new Set([...seedVideoIds, ...searches.flatMap(s => (s.result.items || []).map(i => i.id?.videoId)), ...previous.map(v => v.youtube_id)].filter(Boolean))].slice(0, 600)
     const batches = []
     for (let i = 0; i < ids.length; i += 50) batches.push(ids.slice(i, i + 50))
     stage = 'video-details'
@@ -53,7 +60,14 @@ export async function runResearch({ db, youtubeKey, fetcher = fetch, force = fal
     stage = 'publish'
     const { data, error } = await db.rpc('cover_arena_publish_research', { p_token: claim.token, p_revision: claim.revision, p_videos: [...selected.values()] })
     if (error) throw error
-    return { skipped: false, ...data }
+    const inspections = seedVideoIds.map(id => {
+      const item = details.flatMap(d => d.items || []).find(v => v.id === id)
+      const exclusionReason = !item ? 'unavailable' : item.status?.privacyStatus !== 'public' ? 'not-public' : item.status?.embeddable === false ? 'not-embeddable' : item.snippet?.liveBroadcastContent === 'live' ? 'live' : humanCoverExclusionReason(item, claim.searchTitle)
+      return {youtubeId:id,title:item?.snippet?.title,channel:item?.snippet?.channelTitle,channelId:item?.snippet?.channelId,exclusionReason,
+        foundInFirstPages:searches.some(s => s.page === 1 && (s.result.items || []).some(v => v.id?.videoId === id)),
+        foundInExpandedSearch:searches.some(s => (s.result.items || []).some(v => v.id?.videoId === id)),selected:selected.has(id)}
+    })
+    return { skipped: false, ...data, ...(inspections.length ? {inspections} : {}) }
   } catch (error) {
     const code = /^[A-Z0-9]{5}$/.test(error?.code || '') ? error.code : 'unknown'
     console.error('[cover-arena-research] stage:', stage, 'code:', code)

@@ -8,6 +8,7 @@ import {setupArenaDatabase} from './cover-arena-db.mjs';
 const db=await setupArenaDatabase(new PGlite());
 await db.exec(await fs.readFile(new URL('../../../supabase/migrations/20261129105909_cover_arena_daily_research.sql',import.meta.url),'utf8'));
 await db.exec(await fs.readFile(new URL('../../../supabase/migrations/20261129114233_cover_arena_research_safe_update.sql',import.meta.url),'utf8'));
+await db.exec(await fs.readFile(new URL('../../../supabase/migrations/20261129131523_cover_arena_research_video_metadata.sql',import.meta.url),'utf8'));
 const id=i=>`00000000-0000-4000-8000-${String(i).padStart(12,'0')}`;
 await db.exec(`ALTER TABLE public.profiles ADD COLUMN created_at timestamptz DEFAULT now(),ADD COLUMN email text,ADD COLUMN username text,ADD COLUMN status text DEFAULT 'active'; INSERT INTO public.profiles(id,is_admin,email,username) VALUES('${id(1)}',true,'admin@example.test','Admin'),('${id(2)}',false,'member@example.test','Member'); INSERT INTO public.coversong_config(key,value) VALUES('main_title','Browser verification'); UPDATE public.coversong_videos SET thumbnail='/test-thumbnail.svg'; CREATE TABLE public.coversong_review_summary(video_id text); CREATE TABLE public.coversong_reviews(id serial,video_id text,user_id uuid);`);
 const users={admin:{id:id(1),email:'admin@example.test',aud:'authenticated',role:'authenticated',created_at:new Date().toISOString()},member:{id:id(2),email:'member@example.test',aud:'authenticated',role:'authenticated',created_at:new Date().toISOString()}};

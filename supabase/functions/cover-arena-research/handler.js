@@ -32,7 +32,9 @@ export function createResearchHandler({ db, serviceKey, schedulerSecret, youtube
         return Response.json({ success: true, settings: data })
       }
       if (action !== 'run') return Response.json({ message: 'Unknown action' }, { status: 400 })
-      const result = await runResearch({ db, youtubeKey, fetcher, force: (isService || isAdmin) && body.force === true })
+      const seedVideoIds = body.seedVideoIds ?? []
+      if (!Array.isArray(seedVideoIds) || seedVideoIds.length > 10 || !seedVideoIds.every(id => typeof id === 'string' && /^[A-Za-z0-9_-]{11}$/.test(id))) return Response.json({message:'확인할 영상 ID를 확인해주세요.'},{status:400})
+      const result = await runResearch({ db, youtubeKey, fetcher, force: (isService || isAdmin) && body.force === true, seedVideoIds: [...new Set(seedVideoIds)] })
       return Response.json({ success: true, ...result })
     } catch (error) {
       const message = /^YouTube |^공개된|^자동 조사/.test(error.message || '') ? error.message : '자동 조사 처리에 실패했습니다.'

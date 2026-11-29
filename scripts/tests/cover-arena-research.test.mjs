@@ -5,7 +5,7 @@ import {createRequire} from 'node:module'
 import {setupArenaDatabase} from './fixtures/cover-arena-db.mjs'
 import {runResearch} from '../../supabase/functions/cover-arena-research/worker.js'
 const {PGlite}=createRequire(import.meta.url)(process.env.COVER_ARENA_PGLITE_PATH||'@electric-sql/pglite')
-const migration=(await Promise.all(['20261129105909_cover_arena_daily_research.sql','20261129114233_cover_arena_research_safe_update.sql'].map(name=>fs.readFile(new URL('../../supabase/migrations/'+name,import.meta.url),'utf8')))).join('\n')
+const migration=(await Promise.all(['20261129105909_cover_arena_daily_research.sql','20261129114233_cover_arena_research_safe_update.sql','20261129131523_cover_arena_research_video_metadata.sql'].map(name=>fs.readFile(new URL('../../supabase/migrations/'+name,import.meta.url),'utf8')))).join('\n')
 const video=(id,views=100)=>({youtubeId:id,title:'Cover '+id,channel:'Artist',channelId:'ch1',publishedAt:'2026-11-28T00:00:00Z',views,likes:10})
 async function fixture(){const db=await setupArenaDatabase(new PGlite());await db.exec(migration);return db}
 async function configure(db,title='new song'){await db.query('SELECT public.cover_arena_configure_research($1,true,24)',[title])}
@@ -43,6 +43,8 @@ test('same-title discovery can add round entries while retaining existing member
   const existing=(await db.query("SELECT arena_likes,guest_likes,views,site_score FROM public.coversong_videos WHERE id='old-video'")).rows[0]
   assert.deepEqual(existing,{arena_likes:7,guest_likes:3,views:500,site_score:5030})
   assert.equal((await db.query('SELECT count(*)::integer n FROM public.coversong_videos WHERE competition_id=1')).rows[0].n,2)
+  assert.equal((await db.query("SELECT published_at::text as date FROM public.coversong_videos WHERE youtube_id='fresh'")).rows[0].date.slice(0,10),'2026-11-28')
+  assert.equal((await db.query('SELECT total_participants FROM public.coversong_competitions WHERE id=1')).rows[0].total_participants,2)
  }finally{await db.close()}
 })
 test('anonymous clients can read filtered discovery but cannot configure or claim jobs',async()=>{
@@ -121,4 +123,19 @@ test('human cover screening rejects AI, originals, lyric videos, lessons and unr
  for(const name of ['꿈꾸던 어른이 되었나요? (Cover by 몰리)','꿈꾸던 어른이 되었나요 | 라이브 커버']) assert.equal(isHumanCover({snippet:{title:name}},title),true)
  for(const name of ['꿈꾸던 어른이 되었나요','꿈꾸던 어른이 되었나요 Lyrics','꿈꾸던 어른이 되었나요 AI Cover','꿈꾸던 어른이 되었나요 AI커버','꿈꾸던 어른이 되었나요 가사 cover','다른 노래 cover','꿈꾸던 어른이 되었나요 원곡자 등장']) assert.equal(isHumanCover({snippet:{title:name}},title),false,name)
  assert.equal(isHumanCover({snippet:{title:title+' cover',description:'AI voice model'}},title),false)
+})
+
+test('expanded research follows a second page and inspects a user-requested video outside search results',async()=>{
+ const calls=[];const requests=[]
+ const seed='4_dFURCdrdw'
+ const db={rpc:async(name,args)=>{calls.push({name,args});return{data:name==='cover_arena_claim_research'?{token:'t',revision:1,searchTitle:'꿈꾸던 어른이 되었나요',previousTitle:null}:{count:1,added:1}}}}
+ const fetcher=async url=>{const u=new URL(url);requests.push(u);return{ok:true,json:async()=>u.pathname.endsWith('/search')?{items:[],...(!u.searchParams.has('pageToken')?{nextPageToken:'page2'}:{})}:{items:[{id:seed,snippet:{title:'꿈꾸던 어른이 되었나요? COVER',channelTitle:'Singer',publishedAt:'2026-11-28T00:00:00Z'},statistics:{viewCount:'100',likeCount:'5'},status:{privacyStatus:'public',embeddable:true}}]}}}
+ const result=await runResearch({db,youtubeKey:'test',fetcher,seedVideoIds:[seed]})
+ assert.equal(requests.filter(u=>u.pathname.endsWith('/search')).length,4)
+ assert.equal(requests.filter(u=>u.searchParams.get('pageToken')==='page2').length,2)
+ assert.equal(result.inspections[0].exclusionReason,null);assert.equal(result.inspections[0].foundInFirstPages,false);assert.equal(result.inspections[0].selected,true)
+ assert.ok(calls.find(c=>c.name==='cover_arena_publish_research').args.p_videos.some(v=>v.youtubeId===seed))
+})
+test('malformed manual video IDs are rejected before claiming a research run',async()=>{
+ const f=handlerFixture();const response=await f.handler(request('admin-token',{action:'run',seedVideoIds:['https://bad.example/']}));assert.equal(response.status,400);assert.equal(f.calls.length,0)
 })
