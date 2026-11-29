@@ -8,6 +8,16 @@ import { getUserVideoReview } from '../../lib/reviewApi';
 
 export default function VideoDetailModal({ video, isOpen, onClose, user, onArenaLike, isVotingActive = false, isVotingPending = false, onNext, onPrevious, continuous = false, playbackMode = 'single', onPlaybackModeChange, autoPlay = false, onEnded, queuePosition, queueLength }) {
   const dialogRef = useRef(null);
+  const [expanded, setExpanded] = useState(false);
+  const [touchLandscape, setTouchLandscape] = useState(false);
+  useEffect(() => {
+    const query = window.matchMedia('(orientation: landscape) and (hover: none) and (pointer: coarse)');
+    const update = () => setTouchLandscape(query.matches);
+    update();
+    query.addEventListener('change', update);
+    return () => query.removeEventListener('change', update);
+  }, []);
+  useEffect(() => { if (!isOpen) setExpanded(false); }, [isOpen]);
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
   const [supported, setSupported] = useState({});
@@ -45,7 +55,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
     document.body.style.overflow = 'hidden'
     dialogRef.current?.focus()
     const keyboard = event => {
-      if (event.key === 'Escape') closeRef.current()
+      if (event.key === 'Escape') { if (expanded) setExpanded(false); else closeRef.current(); }
       if (event.key === 'Tab') {
         const nodes = [...(dialogRef.current?.querySelectorAll('button:not([disabled]), a[href], iframe, input, textarea, select') || [])].filter(node => node.getClientRects().length)
         const first = nodes[0], last = nodes[nodes.length - 1]
@@ -55,7 +65,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
     }
     document.addEventListener('keydown', keyboard)
     return () => {document.body.style.overflow = overflow;document.removeEventListener('keydown', keyboard);previous?.focus()}
-  }, [isOpen])
+  }, [isOpen, expanded])
   useEffect(() => {setActiveTab('info');setShowReviewForm(false);setExistingReview(null)}, [video?.id])
 
   const loadUserReview = async () => {
@@ -114,17 +124,20 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
   const rankBadge = getRankBadge(actualRank);
 
   return (
-    <div className={`${styles.overlay} fixed inset-0 bg-black/85 flex items-center justify-center z-50 sm:p-4`} onClick={event => {if(event.target === event.currentTarget) onClose()}}>
+    <div className={`${styles.overlay} ${expanded || touchLandscape ? styles.cinema : ''} fixed inset-0 bg-black/85 flex items-center justify-center z-50 sm:p-4`} onClick={event => {if(event.target === event.currentTarget) onClose()}}>
       <div ref={dialogRef} style={{paddingTop: 'env(safe-area-inset-top)', paddingBottom: 'env(safe-area-inset-bottom)'}} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="video-dialog-title" className={`${styles.dialog} ${landscapeDetails ? styles.detailsOpen : ''} bg-gray-950 sm:rounded-2xl max-w-5xl w-full h-full sm:h-auto sm:max-h-[92vh] overflow-y-auto border border-gray-700 shadow-2xl outline-none`}>
         {/* 헤더 */}
                   <div className={`${styles.header} flex justify-between items-center px-5 py-3 border-b border-neutral-700`}>
           <h2 id="video-dialog-title" className="text-lg font-bold text-white">커버 감상</h2>
+          <div className="flex items-center gap-4">
+          <button onClick={() => setExpanded(true)} className="min-h-[44px] px-3 text-sm text-gray-300">⛶ 전체화면 보기</button>
           <button
             aria-label="영상 닫기" onClick={onClose}
             className="text-gray-400 hover:text-white text-2xl font-bold"
           >
             ×
           </button>
+          </div>
         </div>
 
         <div className={`${styles.stage} p-3 sm:p-6 border-b border-gray-800`}>
@@ -149,6 +162,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
         </div>
         <aside className={styles.rail} aria-label="가로 화면 재생 조작">
           <div className={styles.railControls}>
+          {expanded && <button onClick={() => setExpanded(false)} aria-label="일반 보기로 돌아가기">⛶<span>일반 보기</span></button>}
           <button onClick={onClose} aria-label="영상 닫기">✕<span>닫기</span></button>
           <button disabled={!onPrevious} onClick={onPrevious} aria-label="이전 곡">⏮<span>이전</span></button>
           <button disabled={!onNext} onClick={onNext} aria-label="다음 곡">⏭<span>다음</span></button>
