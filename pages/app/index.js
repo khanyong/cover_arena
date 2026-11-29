@@ -16,9 +16,7 @@ import {
   useDiscoveryVideos,
   useCompetitionVideos,
   useMainTitle,
-  useCompetitionHistory,
-  useAnnouncedCompetition,
-  useFinalResults
+  useCompetitionHistory
 } from '../../shared/hooks/useCoverArena'
 import { useQueryClient } from '@tanstack/react-query'
 
@@ -42,7 +40,6 @@ export default function Home() {
   const [searchText, setSearchText] = useState('')
   const [activeFilter, setActiveFilter] = useState('all')
   const [showHistoryModal, setShowHistoryModal] = useState(false)
-  const [showAnnouncement, setShowAnnouncement] = useState(false)
 
   // React Query Hooks
   const { data: mainTitle } = useMainTitle();
@@ -54,8 +51,6 @@ export default function Home() {
   const videosLoading = isDiscovery ? discoveryLoading : competitionVideosLoading;
   const votingCompetition = isDiscovery ? null : activeCompetition;
   const { data: competitionHistory = [], isLoading: historyLoading } = useCompetitionHistory();
-  const { data: announcedCompetition } = useAnnouncedCompetition();
-  const { data: finalResults = [] } = useFinalResults(announcedCompetition?.id);
 
   // Derived State
   const votingPeriod = activeCompetition ? {
@@ -69,23 +64,6 @@ export default function Home() {
   };
 
   const isVotingActive = () => arenaVotingOpen(votingCompetition, now);
-
-  // Listen for announcement
-  useEffect(() => {
-    if (announcedCompetition) {
-      const isDismissed = localStorage.getItem(`announcement_${announcedCompetition.id}`);
-      if (!isDismissed) {
-        setShowAnnouncement(true);
-      }
-    }
-  }, [announcedCompetition]);
-
-  const dismissAnnouncement = () => {
-    if (announcedCompetition) {
-      localStorage.setItem(`announcement_${announcedCompetition.id}`, 'dismissed')
-      setShowAnnouncement(false)
-    }
-  }
 
   // Auth State
   useEffect(() => {
@@ -254,32 +232,6 @@ export default function Home() {
         <title>{mainTitle ? `${mainTitle} · Cover Arena` : 'Cover Arena · 새로운 목소리를 만나다'}</title>
         <meta name="description" content="같은 곡, 새로운 목소리. 좋아하는 노래의 커버를 발견하고 대회에서 응원하세요." />
       </Head>
-
-      {/* Announcement Modal */}
-      {showAnnouncement && announcedCompetition && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-75 backdrop-blur-sm">
-          <div className="relative max-w-4xl w-full mx-4 bg-gradient-to-br from-yellow-900/90 to-orange-900/90 backdrop-blur-md rounded-2xl border-2 border-yellow-500/50 shadow-2xl">
-            <button onClick={dismissAnnouncement} className="absolute top-4 right-4 text-white hover:text-yellow-300 z-10 text-2xl">×</button>
-            <div className="text-center py-8 px-6">
-              <div className="text-6xl mb-4">🏆</div>
-              <h1 className="text-3xl font-bold text-white mb-2">최종 순위 발표!</h1>
-              <div className="text-xl text-yellow-300 mb-4">{announcedCompetition.topic}</div>
-            </div>
-            <div className="px-6 pb-6">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                {finalResults.slice(0, 3).map((video, index) => (
-                  <div key={video.id} className={`p-4 rounded-xl border-2 ${index === 0 ? 'bg-yellow-600/30 border-yellow-400' : index === 1 ? 'bg-gray-600/30 border-gray-400' : 'bg-orange-600/30 border-orange-400'}`}>
-                    <div className="text-white font-bold text-lg mb-2">{index + 1}위</div>
-                    <img src={video.thumbnail} className="w-full h-32 object-cover rounded mb-2" />
-                    <div className="text-white text-sm truncate">{video.title}</div>
-                    <div className="text-yellow-400 font-bold">{video.site_score?.toLocaleString()}점</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
 
       <Header mainTitle={isDiscovery ? (videos[0]?.topic || mainTitle) : (activeCompetition?.topic || mainTitle)} onTopicChange={handleTopicChange} user={user} />
 
