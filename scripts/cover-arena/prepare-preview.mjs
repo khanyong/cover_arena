@@ -7,7 +7,7 @@ for(const name of ['react-dom','tailwindcss','postcss','autoprefixer'])deps[name
 const files=[];for(const relative of [...Object.keys(result.metafile.inputs),'tailwind.config.js','postcss.config.cjs','next.config.mjs'])files.push({file:relative,data:fs.readFileSync(path.join(dest,relative),'utf8'),encoding:'utf-8'});
 for(const name of fs.readdirSync(dest+'/public/cover-arena')) {const file='public/cover-arena/'+name;const binary=/\.png$/.test(name);files.push({file,data:fs.readFileSync(path.join(dest,file),binary?'base64':'utf8'),encoding:binary?'base64':'utf-8'})}
 files.push({file:'public/cover-arena-sw.js',data:fs.readFileSync(path.join(dest,'public/cover-arena-sw.js'),'utf8'),encoding:'utf-8'});
-files.push({file:'pages/index.js' ,data:"export { default } from './app'\n",encoding:'utf-8'});
+files.push({file:'pages/index.js' ,data:"export { default, getStaticProps } from './app'\n",encoding:'utf-8'});
 files.push({file:'package.json',data:JSON.stringify({name:'cover-arena',private:true,type:'module',scripts:{build:'next build --webpack'},dependencies:deps}),encoding:'utf-8'});
 files.push({file:'vercel.json',data:JSON.stringify({framework:'nextjs',buildCommand:'npm run build',installCommand:'npm install --legacy-peer-deps --no-audit --no-fund'}),encoding:'utf-8'});
 const output=process.argv[3]||'/private/tmp/cover-arena-preview-files.json';

@@ -1,3 +1,4 @@
+import { arenaShareMetadata } from '../../shared/lib/coverArenaShare'
 import { nextQueueVideo } from '../../shared/lib/coverArenaPlayer'
 import { arenaVotingOpen } from '../../shared/lib/coverArenaTime'
 import { useState, useEffect, useMemo, useRef } from 'react'
@@ -20,7 +21,8 @@ import {
 } from '../../shared/hooks/useCoverArena'
 import { useQueryClient } from '@tanstack/react-query'
 
-export default function Home() {
+export default function Home({ shareTitle = '' }) {
+  const share = arenaShareMetadata(shareTitle)
   const queryClient = useQueryClient();
   const [mounted, setMounted] = useState(false)
   const [now, setNow] = useState(() => Date.now())
@@ -229,8 +231,24 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-gray-950">
       <Head>
-        <title>{mainTitle ? `${mainTitle} · Cover Arena` : 'Cover Arena · 새로운 목소리를 만나다'}</title>
-        <meta name="description" content="같은 곡, 새로운 목소리. 좋아하는 노래의 커버를 발견하고 대회에서 응원하세요." />
+        <title>{mainTitle ? `${mainTitle} · Cover Arena` : share.title}</title>
+        <meta name="description" content={share.description} />
+        <link rel="canonical" href={share.url} />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Cover Arena" />
+        <meta property="og:locale" content="ko_KR" />
+        <meta property="og:title" content={share.title} />
+        <meta property="og:description" content={share.description} />
+        <meta property="og:url" content={share.url} />
+        <meta property="og:image" content={share.image} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:alt" content="Cover Arena — 같은 곡, 새로운 목소리. 커버 감상과 응원" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={share.title} />
+        <meta name="twitter:description" content={share.description} />
+        <meta name="twitter:image" content={share.image} />
       </Head>
 
       <Header mainTitle={isDiscovery ? (videos[0]?.topic || mainTitle) : (activeCompetition?.topic || mainTitle)} onTopicChange={handleTopicChange} user={user} />
@@ -328,4 +346,15 @@ export default function Home() {
       )}
     </div>
   )
+}
+// Link crawlers do not execute React effects. Put the current title in the
+// initial HTML, and refresh the public metadata without a new deployment.
+export async function getStaticProps() {
+  let shareTitle = ''
+  try {
+    const {data,error} = await supabase.from('coversong_config').select('value').eq('key','main_title')
+      .order('created_at',{ascending:false}).limit(1).maybeSingle().abortSignal(AbortSignal.timeout(3000))
+    if (!error) shareTitle = data?.value || ''
+  } catch { /* Keep the brand card available if the public config is unavailable. */ }
+  return {props:{shareTitle},revalidate:60}
 }

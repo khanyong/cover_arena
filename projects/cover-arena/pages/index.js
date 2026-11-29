@@ -1,1 +1,1 @@
-export { default } from '../../../pages/app/index'
+export { default, getStaticProps } from '../../../pages/app/index'
