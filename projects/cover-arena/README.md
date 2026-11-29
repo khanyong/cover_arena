@@ -35,7 +35,7 @@ node scripts/tests/prepare-cover-arena.mjs
 node node_modules/next/dist/bin/next build /private/tmp/cover-arena-isolated --webpack
 ```
 
-테스트 64개는 투표·DB·기간·수집·인증·PWA·큐·오프라인 분리를 검증합니다. 동시성 검증은 `npm run test:cover-arena:concurrency`이며 명시적인 loopback `cover_arena_verification` DB만 사용합니다.
+테스트 66개는 투표·DB·기간·수집·인증·PWA·큐·오프라인 분리를 검증합니다. 동시성 검증은 `npm run test:cover-arena:concurrency`이며 명시적인 loopback `cover_arena_verification` DB만 사용합니다.
 
 ## 분리 배포
 
@@ -62,9 +62,13 @@ COVER_ARENA_DEPLOY_PROJECT=cover-arena COVER_ARENA_DEPLOY_ENV=production node sc
 
 방문자는 브라우저 식별자를 기준으로 오늘(KST)·누적을 집계합니다. 새로고침과 같은 날의 재방문은 방문자 수를 추가하지 않습니다. 클라이언트는 30분 간격으로 방문을 기록합니다. 투표 참여는 대회별 고유 회원 계정과 기존 비회원 접속 해시 수를 합산하므로 실제 개인 수와 다를 수 있습니다. UI에 추정치 기준을 표시합니다. 새 방문 집계의 시작일을 표시하고, 방식이 다른 과거 페이지 조회 639건과 합치지 않습니다.
 
-추천·댓글·공감·추후 회원 전환·방문 중복 방지·서버 인증·RLS 검증을 포함한 테스트 64개를 사용합니다. 운영 검증 데이터는 트랜잭션에서 모두 롤백하여 공개 게시판과 집계를 부풀리지 않습니다.
+추천·댓글·공감·추후 회원 전환·방문 중복 방지·서버 인증·RLS 검증을 포함한 테스트 66개를 사용합니다. 운영 검증 데이터는 트랜잭션에서 모두 롤백하여 공개 게시판과 집계를 부풀리지 않습니다.
 
 ## 검색 범위 보완 (2026-11-29)
 관련도순·최신순을 각각 최대 두 페이지(페이지당 50개)까지 조회합니다. 이전 수집 영상도 상세정보를 재확인하며, 관리자 진단용 seedVideoIds(최대 10개)는 동일한 커버·공개·임베드 필터를 통과해야 반영됩니다. Fidan 피단의 `4_dFURCdrdw`는 첫 페이지에 없고 확장 검색에서 발견됐습니다. 이번 갱신은 새 영상 44개를 추가하여 대회 공개 목록 99개를 확인했습니다. YouTube 검색 결과 전체를 보장하는 것은 아닙니다.
 
 `20261129131523_cover_arena_research_video_metadata.sql`은 대회 동기화 시 게시일·설명과 후보 수를 갱신하며 기존 응원 기록은 보존합니다.
+
+## 균형 순위 (2026-11-29)
+진행 중 대회는 공개 후보 내 최고값 대비 로그 상대점수를 사용합니다: `30*ln(1+views)/ln(1+max_views)+70*ln(1+likes)/ln(1+max_likes)` (각 최고값이 0인 항목은 0점). `candidate_score`는 YouTube 기본점수, `site_score`는 기본점수에 `3*sqrt(2*arena_likes+guest_likes)`를 더한 종합 점수입니다. 동점은 기존과 같이 ID 오름차순입니다. 원본 지표와 응원 기록은 바꾸지 않습니다.
+`20261129144347_cover_arena_balanced_ranking.sql`이 현재 열린 대회만 재계산합니다. 자동 조사 때 기본점수를 전체 동기화하며, 응원 RPC는 캐시된 기본점수와 최신 응원 수를 사용합니다. 내부 재계산 함수는 service_role만 호출하며 종료 대회는 갱신하지 않습니다. 대회 목록은 30초마다 다시 조회합니다.

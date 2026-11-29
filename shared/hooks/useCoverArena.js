@@ -183,6 +183,7 @@ export const useAnnouncedCompetition = () => {
 export const useCompetitionVideos = (competitionId) => {
     return useQuery({
         queryKey: ['competitionVideos', competitionId],
+        refetchInterval: 30000,
         queryFn: async () => {
             if (!competitionId) return [];
 

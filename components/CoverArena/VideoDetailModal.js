@@ -219,18 +219,19 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
               {/* 점수 정보 */}
               <div className="bg-gradient-to-br from-blue-900/20 to-indigo-900/20 rounded-lg p-4 border border-blue-700/30">
                 <h4 className="text-lg font-bold text-white mb-3">📊 점수 정보</h4>
+                {isVotingActive && <p className="mb-3 text-xs leading-relaxed text-gray-400">YouTube 인기도 최대 100점에 응원 점수를 더합니다. 응원이 모일수록 점수는 오르며, 증가 폭은 점차 줄어듭니다.</p>}
                 <div className="grid grid-cols-2 gap-4">
                   <div className="text-center">
                     <div className="text-2xl font-bold text-blue-400">
                       {formatNumber(video.site_score)}
                     </div>
-                    <div className="text-sm text-gray-300">본선 점수</div>
+                    <div className="text-sm text-gray-300">종합 점수</div>
                   </div>
                   <div className="text-center">
                     <div className="text-2xl font-bold text-green-400">
                       {formatNumber(video.candidate_score)}
                     </div>
-                    <div className="text-sm text-gray-300">예선 점수</div>
+                    <div className="text-sm text-gray-300">YouTube 기본점수</div>
                   </div>
                 </div>
               </div>
