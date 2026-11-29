@@ -1,7 +1,8 @@
+import { findArenaSupportVideo } from '../../shared/lib/coverArenaSupport'
 import ParticipationStats from '../../components/CoverArena/ParticipationStats'
 import { arenaShareMetadata } from '../../shared/lib/coverArenaShare'
 import { nextQueueVideo, shufflePlaybackQueue } from '../../shared/lib/coverArenaPlayer'
-import { arenaVotingOpen } from '../../shared/lib/coverArenaTime'
+import { arenaVotingOpen, createArenaServerClock } from '../../shared/lib/coverArenaTime'
 import { useState, useEffect, useMemo, useRef } from 'react'
 import Head from 'next/head'
 import Header from '../../components/CoverArena/Header'
@@ -26,12 +27,29 @@ export default function Home({ shareTitle = '' }) {
   const share = arenaShareMetadata(shareTitle)
   const queryClient = useQueryClient();
   const [mounted, setMounted] = useState(false)
-  const [now, setNow] = useState(() => Date.now())
+  const [now, setNow] = useState(null)
   const pendingVotes = useRef(new Set())
   const [pendingVoteIds, setPendingVoteIds] = useState([])
   useEffect(() => {
-    const timer = setInterval(() => setNow(Date.now()), 1000)
-    return () => clearInterval(timer)
+    let disposed = false, clock = null, lastSync = 0;
+    const abort = new AbortController();
+    const sync = async () => {
+      try {
+        const response = await fetch('/api/arena-clock', {cache:'no-store', signal:AbortSignal.any([abort.signal, AbortSignal.timeout(10000)])});
+        if (!response.ok) throw new Error('Clock unavailable');
+        const data = await response.json();
+        if (disposed) return;
+        lastSync = performance.now();
+        clock = createArenaServerClock(data.now, lastSync);
+        setNow(clock(lastSync));
+      } catch { /* Keep the last server anchor briefly; never trust a local wall clock. */ }
+    };
+    const tick = () => setNow(clock && performance.now() - lastSync < 300000 ? clock(performance.now()) : null);
+    const onVisible = () => { if (!document.hidden) sync(); };
+    sync();
+    const timer = setInterval(tick, 1000), refresh = setInterval(sync, 30000);
+    document.addEventListener('visibilitychange', onVisible);
+    return () => {disposed=true;abort.abort();clearInterval(timer);clearInterval(refresh);document.removeEventListener('visibilitychange',onVisible);};
   }, [])
   const [user, setUser] = useState(null)
   const [selectedVideo, setSelectedVideo] = useState(null)
@@ -51,10 +69,9 @@ export default function Home({ shareTitle = '' }) {
   const { data: activeCompetition } = useActiveCompetition();
   const { data: competitionVideos = [], isLoading: competitionVideosLoading, error: competitionError, refetch: retryCompetition } = useCompetitionVideos(activeCompetition?.id);
   const { data: discoveryVideos = [], isLoading: discoveryLoading, error: discoveryError, refetch: retryDiscovery } = useDiscoveryVideos();
-  const isDiscovery = feedMode === 'discovery' || (feedMode === 'auto' && !arenaVotingOpen(activeCompetition, now));
+  const isDiscovery = feedMode === 'discovery' || (feedMode === 'auto' && (now === null ? !activeCompetition : !arenaVotingOpen(activeCompetition, now)));
   const videos = isDiscovery ? discoveryVideos : competitionVideos;
   const videosLoading = isDiscovery ? discoveryLoading : competitionVideosLoading;
-  const votingCompetition = isDiscovery ? null : activeCompetition;
   const { data: competitionHistory = [], isLoading: historyLoading } = useCompetitionHistory();
 
   // Derived State
@@ -68,7 +85,6 @@ export default function Home({ shareTitle = '' }) {
     status: 'ended'
   };
 
-  const isVotingActive = () => arenaVotingOpen(votingCompetition, now);
 
   // Auth State
   useEffect(() => {
@@ -126,7 +142,7 @@ export default function Home({ shareTitle = '' }) {
 
 
   const getRemainingTime = () => {
-    if (!mounted) return '...';
+    if (!mounted || now === null) return '시간 확인 중';
     if (isDiscovery) return '자동 조사 목록';
     if (!activeCompetition) return '대기 중';
 
@@ -161,6 +177,7 @@ export default function Home({ shareTitle = '' }) {
 
   const filteredVideos = useMemo(() => getFilteredVideos(), [videos, activeFilter, searchText]);
   const selectedVideoDetails = selectedVideo ? videos.find(video => video.id === selectedVideo.id) || selectedVideo : null;
+  const supportVideo = findArenaSupportVideo(selectedVideoDetails, activeCompetition, competitionVideos);
   const openVideo = (video, playAll = false) => {
     playbackSource.current = [...filteredVideos]
     setPlaybackQueue([...filteredVideos])
@@ -199,7 +216,7 @@ export default function Home({ shareTitle = '' }) {
 
   // 좋아요 핸들러
   const handleArenaLike = async (video) => {
-    if (!arenaVotingOpen(votingCompetition) || video.competition_id !== activeCompetition?.id) {
+    if (!arenaVotingOpen(activeCompetition, now) || video.competition_id !== activeCompetition?.id) {
       alert('현재 투표할 수 없는 대회입니다.');
       return;
     }
@@ -345,8 +362,10 @@ export default function Home({ shareTitle = '' }) {
           onClose={() => setSelectedVideo(null)}
           user={user}
           onArenaLike={handleArenaLike}
-          isVotingActive={isVotingActive()}
-          isVotingPending={pendingVoteIds.includes(selectedVideoDetails.id)}
+          supportVideo={supportVideo}
+          isVotingTimeReady={now !== null}
+          isVotingActive={arenaVotingOpen(activeCompetition, now)}
+          isVotingPending={pendingVoteIds.includes(supportVideo?.id)}
         />
       )}
 

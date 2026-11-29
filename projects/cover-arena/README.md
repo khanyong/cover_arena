@@ -35,7 +35,7 @@ node scripts/tests/prepare-cover-arena.mjs
 node node_modules/next/dist/bin/next build /private/tmp/cover-arena-isolated --webpack
 ```
 
-테스트 68개는 투표·DB·기간·수집·인증·PWA·큐·오프라인 분리를 검증합니다. 동시성 검증은 `npm run test:cover-arena:concurrency`이며 명시적인 loopback `cover_arena_verification` DB만 사용합니다.
+테스트 71개는 투표·DB·기간·수집·인증·PWA·큐·오프라인 분리를 검증합니다. 동시성 검증은 `npm run test:cover-arena:concurrency`이며 명시적인 loopback `cover_arena_verification` DB만 사용합니다.
 
 ## 분리 배포
 
@@ -62,7 +62,7 @@ COVER_ARENA_DEPLOY_PROJECT=cover-arena COVER_ARENA_DEPLOY_ENV=production node sc
 
 방문자는 브라우저 식별자를 기준으로 오늘(KST)·누적을 집계합니다. 새로고침과 같은 날의 재방문은 방문자 수를 추가하지 않습니다. 클라이언트는 30분 간격으로 방문을 기록합니다. 투표 참여는 대회별 고유 회원 계정과 기존 비회원 접속 해시 수를 합산하므로 실제 개인 수와 다를 수 있습니다. UI에 추정치 기준을 표시합니다. 새 방문 집계의 시작일을 표시하고, 방식이 다른 과거 페이지 조회 639건과 합치지 않습니다.
 
-추천·댓글·공감·추후 회원 전환·방문 중복 방지·서버 인증·RLS 검증을 포함한 테스트 68개를 사용합니다. 운영 검증 데이터는 트랜잭션에서 모두 롤백하여 공개 게시판과 집계를 부풀리지 않습니다.
+추천·댓글·공감·추후 회원 전환·방문 중복 방지·서버 인증·RLS 검증을 포함한 테스트 71개를 사용합니다. 운영 검증 데이터는 트랜잭션에서 모두 롤백하여 공개 게시판과 집계를 부풀리지 않습니다.
 
 ## 검색 범위 보완 (2026-11-29)
 관련도순·최신순을 각각 최대 두 페이지(페이지당 50개)까지 조회합니다. 이전 수집 영상도 상세정보를 재확인하며, 관리자 진단용 seedVideoIds(최대 10개)는 동일한 커버·공개·임베드 필터를 통과해야 반영됩니다. Fidan 피단의 `4_dFURCdrdw`는 첫 페이지에 없고 확장 검색에서 발견됐습니다. 이번 갱신은 새 영상 44개를 추가하여 대회 공개 목록 99개를 확인했습니다. YouTube 검색 결과 전체를 보장하는 것은 아닙니다.
@@ -74,3 +74,5 @@ COVER_ARENA_DEPLOY_PROJECT=cover-arena COVER_ARENA_DEPLOY_ENV=production node sc
 `20261129144347_cover_arena_balanced_ranking.sql`이 현재 열린 대회만 재계산합니다. 자동 조사 때 기본점수를 전체 동기화하며, 응원 RPC는 캐시된 기본점수와 최신 응원 수를 사용합니다. 내부 재계산 함수는 service_role만 호출하며 종료 대회는 갱신하지 않습니다. 대회 목록은 30초마다 다시 조회합니다.
 
 Windows Edge의 터치/hover 감지만으로 자동 확대되지 않도록 Windows 플랫폼을 제외합니다. 자동 시네마 모드는 Android/iOS/iPadOS의 터치 가로모드에서만 사용하고 PC는 전체화면 보기 버튼으로 진입합니다. 실제 Windows Edge 장치 검증은 별도로 필요합니다.
+
+응원 버튼은 감상 목록에서도 YouTube ID로 현재 대회 참가 항목에 연결합니다. 재생 큐 ID는 유지하고 투표·중복 방지 키만 대회 항목 ID를 사용합니다. 미참가 영상은 감상 전용으로 표시합니다. 기간 표시는 `/api/arena-clock`의 캐시 없는 서버 시간을 performance.now()에 고정하여 기기 날짜 오차 영향을 제거합니다. 30초 재동기화하며 5분간 동기화하지 못하면 시간 확인 중 상태로 전환합니다. 실제 투표 허용 여부는 기존 DB 함수가 별도로 검증합니다.

@@ -6,7 +6,7 @@ import { build } from 'esbuild'
 const root = fileURLToPath(new URL('../../', import.meta.url))
 const destination = process.argv[2] || '/private/tmp/cover-arena-isolated'
 const entries = ['projects/cover-arena/app-shell.js', 'projects/cover-arena/styles.css', 'pages/app/index.js', 'pages/admin.js', 'pages/auth.js',
-  ...['vote-video', 'vote-topic', 'close-active-competitions', 'announce-competition', 'execute-competition', 'blocked-channels', 'blocked-videos', 'update-main-title', 'trigger-update-videos', 'track-visitor', 'visitor-stats', 'rank-history', 'research-settings', 'research-now'].map(name => `pages/api/${name}.js`)]
+  ...['arena-clock', 'vote-video', 'vote-topic', 'close-active-competitions', 'announce-competition', 'execute-competition', 'blocked-channels', 'blocked-videos', 'update-main-title', 'trigger-update-videos', 'track-visitor', 'visitor-stats', 'rank-history', 'research-settings', 'research-now'].map(name => `pages/api/${name}.js`)]
 const result = await build({ absWorkingDir: root, entryPoints: entries, bundle: true, write: false,
   packages: 'external', platform: 'node', format: 'esm', outdir: path.join(destination, 'unused'),
   loader: { '.js': 'jsx', '.css': 'empty' }, metafile: true })

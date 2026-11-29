@@ -87,3 +87,32 @@ test('handheld landscape expands automatically; portrait never does',()=>{
  }
  assert.equal(usesAutomaticCinema({},true),false)
 })
+
+import {findArenaSupportVideo} from '../../shared/lib/coverArenaSupport.js'
+test('discovery playback resolves support to the same YouTube video in the current round',()=>{
+ const discovery={id:'discovery:x',youtube_id:'x'}
+ const entry={id:'8:x',youtube_id:'x',competition_id:8}
+ assert.equal(findArenaSupportVideo(discovery,{id:8},[entry]),entry)
+ assert.equal(discovery.id,'discovery:x')
+ assert.equal(findArenaSupportVideo(discovery,{id:9},[entry]),null)
+ assert.equal(findArenaSupportVideo({youtube_id:'other'},{id:8},[entry]),null)
+ assert.equal(findArenaSupportVideo(discovery,null,[entry]),null)
+})
+
+import {createArenaServerClock,arenaVotingOpen} from '../../shared/lib/coverArenaTime.js'
+import clockHandler from '../../pages/api/arena-clock.js'
+test('voting display uses server time across wrong device dates and exact end boundary',()=>{
+ const start=Date.parse('2026-11-29T12:00:00Z'),end=start+86400000
+ const competition={status:'active',start_time:new Date(start).toISOString(),end_time:new Date(end).toISOString()}
+ const clock=createArenaServerClock(start+1000,500)
+ assert.equal(arenaVotingOpen(competition,clock(500)),true)
+ assert.equal(arenaVotingOpen(competition,clock(86399500)),false)
+ assert.equal(clock(1500),start+2000)
+ assert.throws(()=>createArenaServerClock('bad',0))
+})
+test('server clock API is fresh, read-only and rejects other methods',()=>{
+ const res={headers:{},setHeader(k,v){this.headers[k]=v},status(code){this.code=code;return this},json(body){this.body=body;return this}}
+ const before=Date.now();clockHandler({method:'GET'},res)
+ assert.equal(res.code,200);assert.ok(res.body.now>=before && res.body.now<=Date.now());assert.match(res.headers['Cache-Control'],/no-store/)
+ clockHandler({method:'POST'},res);assert.equal(res.code,405)
+})

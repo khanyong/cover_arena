@@ -15,3 +15,9 @@ export function arenaVotingOpen(competition, now = Date.now()) {
   return Boolean(competition && competition.status === 'active'
     && now >= Date.parse(competition.start_time) && now < Date.parse(competition.end_time))
 }
+
+// Anchor server time to the monotonic browser clock, never the device wall clock.
+export function createArenaServerClock(serverNow, receivedAt) {
+  if (!Number.isFinite(serverNow) || !Number.isFinite(receivedAt)) throw new Error('Invalid server clock')
+  return elapsedNow => serverNow + Math.max(0, elapsedNow - receivedAt)
+}
