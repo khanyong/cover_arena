@@ -32,7 +32,7 @@
     width: 100%; aspect-ratio: auto; border-radius: 0;
   }
   .player > [role='status'] { flex: none; margin: 0; max-height: 96px; overflow: auto; }
-  .stage .trackTitle, .stage .transport, .stage .modes, .stage .status { display: none; }
+  .stage .trackTitle, .stage .supportRow, .stage .transport, .stage .modes, .stage .status { display: none; }
   .dialog .rail {
     grid-column: 2; grid-row: 1;
     display: flex; flex-direction: column; align-items: center;

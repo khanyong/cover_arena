@@ -130,6 +130,16 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
         <div className={`${styles.stage} p-3 sm:p-6 border-b border-gray-800`}>
           <YouTubePlayer className={styles.player} video={video} autoPlay={autoPlay} repeatOne={playbackMode === 'one'} onEnded={onEnded} />
           <p className={`${styles.trackTitle} mt-3 line-clamp-2 text-sm font-semibold leading-relaxed text-white`}>{video.title}</p>
+          <div className={`${styles.supportRow} mt-2 flex items-center justify-between gap-3`}>
+            <p className="min-w-0 flex-1 break-words text-sm text-gray-400">{video.channel}</p>
+            {video.competition_id != null && <button onClick={sendSupport}
+              disabled={!isVotingActive || isVotingPending || !!supported[supportKey]}
+              className="min-h-[48px] shrink-0 rounded-xl bg-violet-600 px-4 py-3 text-sm font-semibold text-white disabled:opacity-60"
+              aria-label={supported[supportKey] ? '응원 완료' : isVotingPending ? '응원 보내는 중' : isVotingActive ? '이 영상 응원하기' : '응원 기간 종료'}>
+              {supported[supportKey] ? '♥ 응원 완료' : isVotingPending ? '전송 중…' : isVotingActive ? '♡ 응원' : '기간 종료'}
+              <span className="ml-2">{formatNumber((video.arena_likes || 0) + (video.guest_likes || 0))}</span>
+            </button>}
+          </div>
           <div className={`${styles.transport} mt-4 grid grid-cols-2 gap-3`} aria-label="곡 이동">
             <button disabled={!onPrevious} onClick={onPrevious} className="min-h-[48px] rounded-xl border border-gray-600 px-4 py-3 text-sm text-white disabled:opacity-30">⏮ 이전 곡</button>
             <button disabled={!onNext} onClick={onNext} className="min-h-[48px] rounded-xl bg-violet-600 px-4 py-3 text-sm text-white disabled:opacity-30">다음 곡 ⏭</button>
@@ -264,19 +274,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
               </div>
 
               </>}
-              {/* 좋아요 버튼 */}
-              <div className="text-center">
-                {video.competition_id != null && <button
-                  onClick={sendSupport}
-                  disabled={!isVotingActive || isVotingPending || !!supported[supportKey]}
-                  className="disabled:opacity-50 disabled:cursor-not-allowed bg-gradient-to-r from-pink-500 to-purple-600 text-white px-6 py-3 rounded-lg font-bold hover:from-pink-600 hover:to-purple-700 transition-all duration-200 transform hover:scale-105"
-                >
-                  {supported[supportKey] ? '♥ 응원 완료' : isVotingPending ? '응원 보내는 중…' : isVotingActive ? `♡ 응원하기 (${user ? video.arena_likes || 0 : video.guest_likes || 0})` : '투표 기간이 아닙니다'}
-                </button>}
-                <p className="text-xs text-gray-400 mt-2">
-                  {video.competition_id == null ? '감상용 커버 목록입니다. 응원은 대회 참가 영상에서 할 수 있어요.' : user ? '회원 응원은 500점으로 반영됩니다.' : '비회원 응원 10점 · 로그인 후 회원 응원 500점'}
-                </p>
-              </div>
+
             </div>
               </div>
 
