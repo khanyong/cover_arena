@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "next lint",
     "sync-en": "tsx scripts/build_public_json.ts",
-    "test:cover-arena": "node --test scripts/tests/cover-arena.test.mjs scripts/tests/cover-arena-database.test.mjs scripts/tests/cover-arena-refresh.test.mjs scripts/tests/cover-arena-research.test.mjs scripts/tests/cover-arena-vote-edge.test.mjs scripts/tests/cover-arena-mobile.test.mjs",
+    "test:cover-arena": "node --test scripts/tests/cover-arena.test.mjs scripts/tests/cover-arena-database.test.mjs scripts/tests/cover-arena-refresh.test.mjs scripts/tests/cover-arena-research.test.mjs scripts/tests/cover-arena-vote-edge.test.mjs scripts/tests/cover-arena-mobile.test.mjs scripts/tests/cover-arena-community.test.mjs",
     "test:cover-arena:concurrency": "node --test scripts/tests/cover-arena-concurrency.test.mjs"
   },
   "dependencies": {

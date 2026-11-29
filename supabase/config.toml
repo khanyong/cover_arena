@@ -17,3 +17,6 @@ entrypoint = "./functions/cover-arena-research/index.ts"
 
 [functions.cover-arena-vote]
 verify_jwt = false
+
+[functions.cover-arena-community]
+verify_jwt = false

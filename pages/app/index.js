@@ -1,3 +1,4 @@
+import ParticipationStats from '../../components/CoverArena/ParticipationStats'
 import { arenaShareMetadata } from '../../shared/lib/coverArenaShare'
 import { nextQueueVideo, shufflePlaybackQueue } from '../../shared/lib/coverArenaPlayer'
 import { arenaVotingOpen } from '../../shared/lib/coverArenaTime'
@@ -234,6 +235,7 @@ export default function Home({ shareTitle = '' }) {
         // React Query가 실시간 구독 또는 invalidateQueries로 업데이트 처리함
         // 즉각적인 피드백을 위해 invalidate 호출
         queryClient.invalidateQueries({ queryKey: ['competitionVideos', activeCompetition?.id] });
+        queryClient.invalidateQueries({ queryKey: ['arenaCommunityStats'] });
       }
     } catch (e) {
       console.error(e);
@@ -287,6 +289,7 @@ export default function Home({ shareTitle = '' }) {
           {activeCompetition && <button onClick={() => {setFeedMode('competition');setSearchText('');setActiveFilter('all');document.getElementById('video-section')?.scrollIntoView({behavior:'smooth'})}} className="rounded-full border border-violet-400/40 px-5 py-3 text-sm text-violet-200">대회 확인하기 →</button>}
         </section>
 
+        <ParticipationStats competitionId={activeCompetition?.id} />
         {/* 메인 컨텐츠 */}
         {/* 메인 컨텐츠 */}
         <div className="space-y-12">

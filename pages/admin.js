@@ -1,3 +1,4 @@
+import CommunityManager from '../components/CoverArena/Admin/CommunityManager'
 import PwaSupport from '../components/CoverArena/PwaSupport'
 import ResearchManager from '../components/CoverArena/Admin/ResearchManager'
 import { arenaLocalDateTime, arenaDateTimeInstant } from '../shared/lib/coverArenaTime'
@@ -1352,6 +1353,7 @@ export default function Admin() {
 
         </div>
         <div hidden={adminSection !== 'members'}>
+        {adminSection === 'members' && <CommunityManager />}
         {/* 회원 관리 */}
         <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6">
           <h2 className="text-xl font-bold text-white mb-4">👥 회원 관리</h2>
