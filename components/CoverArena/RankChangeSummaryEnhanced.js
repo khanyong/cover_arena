@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { supabase } from '../../shared/lib/supabase';
+import { supabase } from '../../shared/lib/coverArenaSupabase';
 
 export default function RankChangeSummaryEnhanced({ videos, competitionId, excludeFirst = false, onVideoClick }) {
   const [activeTab, setActiveTab] = useState('daily'); // 'daily', 'weekly', 'new'

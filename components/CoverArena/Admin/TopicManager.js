@@ -1,5 +1,6 @@
+import ResearchManager from './ResearchManager'
 import { useState, useEffect } from 'react';
-import { supabase } from '../../../shared/lib/supabase';
+import { supabase, arenaFetch } from '../../../shared/lib/coverArenaSupabase';
 import { useSuggestedTopics, useMainTitle } from '../../../shared/hooks/useCoverArena';
 import { useQueryClient } from '@tanstack/react-query';
 
@@ -20,7 +21,7 @@ export default function TopicManager({ user, selectedTopics, setSelectedTopics }
 
     const handleManualTopicSave = async () => {
         try {
-            const response = await fetch('/api/update-main-title', {
+            const response = await arenaFetch('/api/update-main-title', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ userId: user.id, mainTitle: manualTopic })
@@ -31,7 +32,7 @@ export default function TopicManager({ user, selectedTopics, setSelectedTopics }
                 throw new Error(result.message || '저장 실패');
             }
             alert('메인 타이틀이 저장되었습니다!');
-            queryClient.invalidateQueries(['mainTitle']); // 캐시 갱신
+            queryClient.invalidateQueries({ queryKey: ['mainTitle'] }); // 캐시 갱신
         } catch (error) {
             alert('저장 실패: ' + error.message);
             console.error(error);
@@ -54,7 +55,7 @@ export default function TopicManager({ user, selectedTopics, setSelectedTopics }
                     alert('주제 추가에 실패했습니다: ' + error.message);
                 } else {
                     setNewTopic('');
-                    queryClient.invalidateQueries(['suggestedTopics']);
+                    queryClient.invalidateQueries({ queryKey: ['suggestedTopics'] });
                 }
             } catch (error) {
                 alert('주제 추가 중 오류가 발생했습니다.');
@@ -72,7 +73,7 @@ export default function TopicManager({ user, selectedTopics, setSelectedTopics }
             if (error) {
                 alert('주제 삭제에 실패했습니다: ' + error.message);
             } else {
-                queryClient.invalidateQueries(['suggestedTopics']);
+                queryClient.invalidateQueries({ queryKey: ['suggestedTopics'] });
             }
         } catch (error) {
             alert('주제 삭제 중 오류가 발생했습니다.');
@@ -89,7 +90,7 @@ export default function TopicManager({ user, selectedTopics, setSelectedTopics }
             if (error) {
                 alert('투표 수 변경에 실패했습니다: ' + error.message);
             } else {
-                queryClient.invalidateQueries(['suggestedTopics']);
+                queryClient.invalidateQueries({ queryKey: ['suggestedTopics'] });
             }
         } catch (error) {
             alert('투표 수 변경 중 오류가 발생했습니다.');
@@ -106,6 +107,7 @@ export default function TopicManager({ user, selectedTopics, setSelectedTopics }
 
     return (
         <div className="bg-white/10 backdrop-blur-md rounded-lg p-6 border border-white/20 mb-8">
+            <ResearchManager />
             <h2 className="text-2xl font-bold text-white mb-4">🎵 주제 관리</h2>
 
             <div className="mb-6 bg-black/20 p-4 rounded-lg">

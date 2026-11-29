@@ -1,0 +1,49 @@
+# Cover Arena
+
+노래별 커버 감상·대회·응원 서비스입니다. 사용자 홈은 `/app`, 운영 화면은 `/admin`입니다. 이 디렉터리의 기존 파일은 루트의 Cover Arena 구현을 재사용하는 호환 진입점입니다.
+
+## 운영 구성
+
+- 전용 Vercel 프로젝트: `cover-arena` (`prj_xqnX8r8XQLbpwbd6ajom5avOtFm3`). 기존 포트폴리오 및 다른 프로젝트는 교체하지 않습니다.
+- Supabase: `iklsghevdtqqkjuaympc`. 수집은 `cover-arena-research`, 투표는 `cover-arena-vote` Edge Function에서 실행합니다. n8n은 사용하지 않습니다.
+- 웹 배포에는 `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`만 등록합니다. YouTube 키와 서비스 역할 키는 Supabase 내부에 유지합니다.
+- 수집 Secret: `YOUTUBE_API_KEY`, `COVER_ARENA_RESEARCH_SECRET`. 값은 Git에 저장하지 않습니다.
+- `cover-arena-daily-research` Cron은 15분마다 예정 시각을 확인합니다. 성공 후 24시간 간격, 실패 시 1시간 후 재시도하며 동시 실행 및 오래된 결과 발행을 차단합니다. 실패 시 기존 목록을 유지합니다.
+- 운영 마이그레이션은 `20261129105909_cover_arena_daily_research.sql`, `20261129110147_cover_arena_research_schedule.sql`, `20261129114233_cover_arena_research_safe_update.sql`, `20261129120651_cover_arena_live_voting.sql`입니다. 저장소의 다른 프로젝트 마이그레이션을 일괄 적용하지 않습니다.
+
+전체 보안 개선안의 테스트 스키마는 `scripts/tests/fixtures/cover-arena-integrity.sql`에 보관합니다. 이 파일은 운영에 적용한 마이그레이션이 아닙니다. 운영에는 Cover Arena 범위의 투표 관련 부분만 적용했습니다. 기존 공통 profiles 트리거를 변경하지 않았습니다. 일부 이전 관리자 대회 생성·결과 발표 API는 전체 RPC 및 서버 설정이 필요하며 전용 웹 배포에서는 아직 완전히 연결되지 않았습니다. 현재 대회 개설은 승인된 DB 작업으로 수행했습니다. 영상 수집 설정은 관리자 세션을 Supabase 내부에서 검증합니다.
+
+## 현재 대회
+
+- 8번 대회: **꿈꾸던 어른이 되었나요?**
+- 최초 참가 영상 55개. 2026-11-29 21:11:57 ~ 2026-12-06 21:11:57 KST.
+- 사람의 커버 중심으로 제목·설명에 AI, 가사, 강의 등이 명시된 항목을 제외합니다. 메타데이터만으로 실제 가창 여부를 확정할 수 없어 공개 후보는 관리자가 검토해야 합니다.
+- 대회별 영상 ID, 원자적 점수·투표 이력 갱신, 회원 중복 방지, 비회원 HMAC 및 요청 빈도 제한을 사용합니다. 테스트 투표는 운영 기록에 남기지 않았습니다.
+
+## 모바일 설치와 감상
+
+PWA manifest, 180/192/512 PNG 아이콘, maskable 아이콘, 앱 설치 안내를 제공합니다. iOS Safari는 공유 → 홈 화면에 추가, Android Chrome은 앱 설치를 사용합니다. 앱 시작 URL은 `/app?source=homescreen`입니다. 서비스 워커는 `/app` 범위에서 오프라인 연결 안내만 제공하며 투표·인증·API·YouTube 미디어를 캐시하지 않습니다.
+
+연속재생은 시작 시의 검색·정렬 순서로 큐를 고정하고 공식 YouTube IFrame API로 다음 영상에 이동합니다. 마지막 영상에서 멈추고, 자동 재생 차단 시 수동 재생을 안내합니다. 앱 숨김 시 일시 정지합니다. 잠금 화면·백그라운드·오프라인 감상은 지원하지 않습니다. 실제 iPhone/Android 기기에서 설치와 재생 검증은 별도로 필요합니다.
+
+## 검증
+
+```sh
+npm ci --legacy-peer-deps
+npm run test:cover-arena
+node scripts/tests/prepare-cover-arena.mjs
+node node_modules/next/dist/bin/next build /private/tmp/cover-arena-isolated --webpack
+```
+
+테스트 50개는 투표·DB·기간·수집·인증·PWA·큐·오프라인 분리를 검증합니다. 동시성 검증은 `npm run test:cover-arena:concurrency`이며 명시적인 loopback `cover_arena_verification` DB만 사용합니다.
+
+## 분리 배포
+
+공용 저장소에는 다른 서비스가 있으므로 전체 루트를 이 프로젝트로 배포하지 않습니다. 커밋된 소스를 별도 체크아웃한 뒤 위의 준비 스크립트로 실제 의존 파일만 복사합니다. 테스트용 `.env.local`은 배포 파일에 포함되지 않습니다.
+
+```sh
+node scripts/tests/prepare-cover-arena.mjs
+COVER_ARENA_DEPLOY_PROJECT=cover-arena COVER_ARENA_DEPLOY_ENV=production node scripts/cover-arena/prepare-preview.mjs
+```
+
+이 스크립트는 `/private/tmp/cover-arena-preview-files.json`에 업로드 자료를 만들고 `preview-manifest.json`에 경로·해시를 기록합니다. 이름은 기존 호환용이며 운영 배포에도 같은 분리 로직을 사용합니다. Vercel에는 이 자료만 전송하고 생산 배포 대상 프로젝트 ID를 다시 확인합니다. 서비스 역할 키를 웹 호스팅으로 복사하지 않습니다.

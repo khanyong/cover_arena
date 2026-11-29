@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { supabase } from '../../shared/lib/supabase';
+import { supabase } from '../../shared/lib/coverArenaSupabase';
 
 export default function RankChangeSummary({ videos, competitionId }) {
   const [summary, setSummary] = useState({
