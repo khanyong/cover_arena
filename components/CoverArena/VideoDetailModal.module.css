@@ -37,8 +37,18 @@
     grid-column: 2; grid-row: 1;
     display: flex; flex-direction: column; align-items: center;
     gap: 4px; padding: 4px; min-height: 0;
-    overflow-y: auto; background: #111827;
+    overflow: hidden; background: #111827;
   }
+  .railControls {
+    display: flex; flex-direction: column; gap: 4px;
+    flex: 1; min-height: 0; overflow-y: auto; width: 100%; align-items: center;
+  }
+  .rail .supportButton {
+    margin-top: auto; min-height: 64px; flex-shrink: 0;
+    background: #7c3aed; color: #fff; border: 1px solid #a78bfa;
+  }
+  .rail .supportButton:disabled { opacity: .75; }
+  .supportHeart { font-size: 22px; line-height: 1; }
   .rail button {
     flex: none; display: flex; flex-direction: column;
     align-items: center; justify-content: center;

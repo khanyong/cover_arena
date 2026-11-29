@@ -236,6 +236,7 @@ export default function Home({ shareTitle = '' }) {
         // 즉각적인 피드백을 위해 invalidate 호출
         queryClient.invalidateQueries({ queryKey: ['competitionVideos', activeCompetition?.id] });
         queryClient.invalidateQueries({ queryKey: ['arenaCommunityStats'] });
+        return true;
       }
     } catch (e) {
       console.error(e);

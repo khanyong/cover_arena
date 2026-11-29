@@ -10,6 +10,22 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
   const dialogRef = useRef(null);
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
+  const [supported, setSupported] = useState({});
+  const supportInFlight = useRef(new Set());
+  const supporter = user?.id || 'guest';
+  const supportKey = `${supporter}:${video?.id}`;
+  useEffect(() => {
+    if (!user && video?.id) {
+      try { if (localStorage.getItem(`guest_likes_${video.id}`)) setSupported(value => ({...value, [supportKey]: true})); } catch {}
+    }
+  }, [supportKey, user, video?.id]);
+  const sendSupport = async () => {
+    if (!video || !isVotingActive || isVotingPending || supported[supportKey] || supportInFlight.current.has(supportKey)) return;
+    supportInFlight.current.add(supportKey);
+    try {
+      if (await onArenaLike?.(video)) setSupported(value => ({...value, [supportKey]: true}));
+    } finally { supportInFlight.current.delete(supportKey); }
+  };
   const [landscapeDetails, setLandscapeDetails] = useState(false);
   const [activeTab, setActiveTab] = useState('info');
   const [showReviewForm, setShowReviewForm] = useState(false);
@@ -122,11 +138,20 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
           <p className={`${styles.status} mt-3 text-xs leading-relaxed text-gray-400`} role="status">{queuePosition > 0 && `${queuePosition} / ${queueLength} · `}{playbackMode === 'shuffle' && '랜덤 순서 · '}{playbackMode === 'one' ? '현재 곡이 끝나면 처음부터 다시 재생합니다.' : continuous ? onNext ? '이 곡이 끝나면 다음 곡으로 이어집니다.' : '마지막 곡입니다. 재생이 끝나면 멈춥니다.' : '이 곡이 끝나면 재생을 멈춥니다.'}</p>
         </div>
         <aside className={styles.rail} aria-label="가로 화면 재생 조작">
+          <div className={styles.railControls}>
           <button onClick={onClose} aria-label="영상 닫기">✕<span>닫기</span></button>
           <button disabled={!onPrevious} onClick={onPrevious} aria-label="이전 곡">⏮<span>이전</span></button>
           <button disabled={!onNext} onClick={onNext} aria-label="다음 곡">⏭<span>다음</span></button>
           {onPlaybackModeChange && <><button aria-label="랜덤재생" aria-pressed={playbackMode === 'shuffle'} onClick={() => onPlaybackModeChange(playbackMode === 'shuffle' ? 'single' : 'shuffle')}>⇄<span>랜덤재생</span></button><button aria-label="한 곡 반복" aria-pressed={playbackMode === 'one'} onClick={() => onPlaybackModeChange(playbackMode === 'one' ? 'single' : 'one')}>↻ 1<span>한곡 반복</span></button><button aria-label="목록 연속재생" aria-pressed={playbackMode === 'queue'} onClick={() => onPlaybackModeChange(playbackMode === 'queue' ? 'single' : 'queue')}>☷<span>연속재생</span></button></>}
           <button aria-label="영상 정보와 리뷰" aria-expanded={landscapeDetails} aria-controls="arena-video-details" onClick={() => setLandscapeDetails(!landscapeDetails)}>ⓘ<span>정보</span></button>
+          </div>
+          {video.competition_id != null && <button className={styles.supportButton} onClick={sendSupport}
+            disabled={!isVotingActive || isVotingPending || !!supported[supportKey]}
+            aria-label={supported[supportKey] ? '응원 완료' : isVotingPending ? '응원 보내는 중' : isVotingActive ? '이 영상 응원하기' : '응원 기간 종료'}>
+            <span aria-hidden="true" className={styles.supportHeart}>{supported[supportKey] ? '♥' : '♡'}</span>
+            <span>{supported[supportKey] ? '응원 완료' : isVotingPending ? '전송 중…' : isVotingActive ? '응원' : '기간 종료'}</span>
+            <span>{formatNumber((video.arena_likes || 0) + (video.guest_likes || 0))}</span>
+          </button>}
         </aside>
         <div id="arena-video-details" className={styles.details}>
         {/* 탭 네비게이션 */}
@@ -242,11 +267,11 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
               {/* 좋아요 버튼 */}
               <div className="text-center">
                 {video.competition_id != null && <button
-                  onClick={() => onArenaLike?.(video)}
-                  disabled={!isVotingActive || isVotingPending}
+                  onClick={sendSupport}
+                  disabled={!isVotingActive || isVotingPending || !!supported[supportKey]}
                   className="disabled:opacity-50 disabled:cursor-not-allowed bg-gradient-to-r from-pink-500 to-purple-600 text-white px-6 py-3 rounded-lg font-bold hover:from-pink-600 hover:to-purple-700 transition-all duration-200 transform hover:scale-105"
                 >
-                  {isVotingPending ? '응원 보내는 중…' : isVotingActive ? `♡ 응원하기 (${user ? video.arena_likes || 0 : video.guest_likes || 0})` : '투표 기간이 아닙니다'}
+                  {supported[supportKey] ? '♥ 응원 완료' : isVotingPending ? '응원 보내는 중…' : isVotingActive ? `♡ 응원하기 (${user ? video.arena_likes || 0 : video.guest_likes || 0})` : '투표 기간이 아닙니다'}
                 </button>}
                 <p className="text-xs text-gray-400 mt-2">
                   {video.competition_id == null ? '감상용 커버 목록입니다. 응원은 대회 참가 영상에서 할 수 있어요.' : user ? '회원 응원은 500점으로 반영됩니다.' : '비회원 응원 10점 · 로그인 후 회원 응원 500점'}
