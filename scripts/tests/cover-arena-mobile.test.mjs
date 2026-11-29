@@ -54,3 +54,22 @@ test('a replayed song can repeat or advance again after entering playing state',
 test('hidden and stale video end events never repeat or skip the new selection',()=>{
  const f=playbackFixture(true);f.setHidden(true);f.emit(0);assert.equal(f.calls.length,0);f.setHidden(false);f.setCurrent({video:{youtube_id:'song-b'},repeatOne:false,onEnded:()=>f.calls.push('wrong')});f.emit(0);assert.equal(f.calls.length,0)
 })
+
+import {shufflePlaybackQueue} from '../../shared/lib/coverArenaPlayer.js'
+test('random playback shuffles a copy, contains each entry once, and navigation follows that fixed order',()=>{
+ const source=[{id:'a'},{id:'b'},{id:'c'},{id:'a'}]
+ const queue=shufflePlaybackQueue(source,null,()=>0)
+ assert.deepEqual(queue.map(v=>v.id),['b','c','a'])
+ assert.deepEqual(source.map(v=>v.id),['a','b','c','a'])
+ assert.equal(nextQueueVideo(queue,'b').id,'c');assert.equal(nextQueueVideo(queue,'c',-1).id,'b');assert.equal(nextQueueVideo(queue,'a'),null)
+})
+test('enabling random mode preserves the current song at the front and shuffles the remaining entries',()=>{
+ const queue=shufflePlaybackQueue([{id:'a'},{id:'b'},{id:'c'}],'b',()=>0)
+ assert.deepEqual(queue.map(v=>v.id),['b','c','a'])
+ assert.equal(nextQueueVideo(queue,'b',-1),null)
+})
+test('random playback handles empty and single-item lists and an unknown current entry',()=>{
+ assert.deepEqual(shufflePlaybackQueue([]),[])
+ assert.deepEqual(shufflePlaybackQueue([{id:'a'}],'a').map(v=>v.id),['a'])
+ assert.deepEqual(shufflePlaybackQueue([{id:'a'}],'missing').map(v=>v.id),['a'])
+})

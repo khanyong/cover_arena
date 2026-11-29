@@ -37,3 +37,14 @@ export function createPlaybackStateHandler({ getCurrent, isHidden = () => false 
     } else current.onEnded?.()
   }
 }
+
+export function shufflePlaybackQueue(videos, currentId = null, random = Math.random) {
+  const unique = [...new Map(videos.map(video => [video.id, video])).values()]
+  const current = unique.find(video => video.id === currentId)
+  const shuffled = unique.filter(video => video !== current)
+  for (let index = shuffled.length - 1; index > 0; index--) {
+    const other = Math.floor(random() * (index + 1))
+    ;[shuffled[index], shuffled[other]] = [shuffled[other], shuffled[index]]
+  }
+  return current ? [current, ...shuffled] : shuffled
+}

@@ -1,5 +1,5 @@
 import { arenaShareMetadata } from '../../shared/lib/coverArenaShare'
-import { nextQueueVideo } from '../../shared/lib/coverArenaPlayer'
+import { nextQueueVideo, shufflePlaybackQueue } from '../../shared/lib/coverArenaPlayer'
 import { arenaVotingOpen } from '../../shared/lib/coverArenaTime'
 import { useState, useEffect, useMemo, useRef } from 'react'
 import Head from 'next/head'
@@ -34,9 +34,10 @@ export default function Home({ shareTitle = '' }) {
   }, [])
   const [user, setUser] = useState(null)
   const [selectedVideo, setSelectedVideo] = useState(null)
+  const playbackSource = useRef([])
   const [playbackQueue, setPlaybackQueue] = useState([])
   const [playbackMode, setPlaybackMode] = useState('single')
-  const continuous = playbackMode === 'queue'
+  const continuous = playbackMode === 'queue' || playbackMode === 'shuffle'
   const [autoPlay, setAutoPlay] = useState(false)
   const [viewMode, setViewMode] = useState('grid')
   const [feedMode, setFeedMode] = useState('auto')
@@ -160,10 +161,26 @@ export default function Home({ shareTitle = '' }) {
   const filteredVideos = useMemo(() => getFilteredVideos(), [videos, activeFilter, searchText]);
   const selectedVideoDetails = selectedVideo ? videos.find(video => video.id === selectedVideo.id) || selectedVideo : null;
   const openVideo = (video, playAll = false) => {
+    playbackSource.current = [...filteredVideos]
     setPlaybackQueue([...filteredVideos])
     setPlaybackMode(playAll ? 'queue' : 'single')
     setAutoPlay(playAll)
     setSelectedVideo(video)
+  }
+  const startRandomPlayback = () => {
+    const queue = shufflePlaybackQueue(filteredVideos)
+    if (!queue.length) return
+    playbackSource.current = [...filteredVideos]
+    setPlaybackQueue(queue)
+    setPlaybackMode('shuffle')
+    setAutoPlay(true)
+    setSelectedVideo(queue[0])
+  }
+  const changePlaybackMode = mode => {
+    if (mode === 'shuffle' && playbackMode !== 'shuffle') {
+      setPlaybackQueue(shufflePlaybackQueue(playbackSource.current, selectedVideo?.id))
+    } else if (mode === 'queue') setPlaybackQueue([...playbackSource.current])
+    setPlaybackMode(mode)
   }
   const moveVideo = direction => {
     const next = nextQueueVideo(playbackQueue, selectedVideo?.id, direction)
@@ -287,7 +304,7 @@ export default function Home({ shareTitle = '' }) {
             </div>
 
             <label className="mb-5 block"><span className="sr-only">목록에서 제목 또는 채널 검색</span><input value={searchText} onChange={e => setSearchText(e.target.value)} placeholder="제목이나 채널로 찾아보세요" className="w-full md:max-w-md rounded-xl border border-gray-700 bg-gray-900 px-4 py-3 text-white focus:border-violet-400" /></label>
-            <div className="mb-5 flex flex-wrap items-center gap-3"><button disabled={!filteredVideos.length || videosLoading} onClick={() => openVideo(filteredVideos[0], true)} className="rounded-full bg-violet-600 px-5 py-3 font-semibold text-white disabled:opacity-40">▶ 연속재생</button><p className="text-xs text-gray-400">현재 정렬·검색 순서로 {filteredVideos.length}개 커버를 이어 들어요.</p></div>
+            <div className="mb-5 flex flex-wrap items-center gap-3"><button disabled={!filteredVideos.length || videosLoading} onClick={() => openVideo(filteredVideos[0], true)} className="rounded-full bg-violet-600 px-5 py-3 font-semibold text-white disabled:opacity-40">▶ 연속재생</button><button disabled={!filteredVideos.length || videosLoading} onClick={startRandomPlayback} className="rounded-full border border-violet-400/50 px-5 py-3 font-semibold text-violet-200 disabled:opacity-40">⇄ 랜덤재생</button><p className="text-xs text-gray-400">현재 목록 {filteredVideos.length}개 · 순서대로 또는 무작위로 이어 들어요.</p></div>
             <VideoFilters activeFilter={activeFilter} onFilterChange={setActiveFilter} isDiscovery={isDiscovery} totalVideos={videos.length} filteredCount={filteredVideos.length} />
 
             {(isDiscovery ? discoveryError : competitionError) ? (
@@ -315,7 +332,7 @@ export default function Home({ shareTitle = '' }) {
           onPrevious={previousVideo ? () => moveVideo(-1) : undefined}
           continuous={continuous}
           playbackMode={playbackMode}
-          onPlaybackModeChange={setPlaybackMode}
+          onPlaybackModeChange={changePlaybackMode}
           autoPlay={autoPlay}
           onEnded={() => {if (continuous && nextVideo) {setAutoPlay(true);setSelectedVideo(nextVideo)}}}
           queuePosition={playbackQueue.findIndex(v => v.id === selectedVideoDetails.id) + 1}

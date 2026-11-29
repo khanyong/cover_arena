@@ -35,7 +35,7 @@ node scripts/tests/prepare-cover-arena.mjs
 node node_modules/next/dist/bin/next build /private/tmp/cover-arena-isolated --webpack
 ```
 
-테스트 54개는 투표·DB·기간·수집·인증·PWA·큐·오프라인 분리를 검증합니다. 동시성 검증은 `npm run test:cover-arena:concurrency`이며 명시적인 loopback `cover_arena_verification` DB만 사용합니다.
+테스트 57개는 투표·DB·기간·수집·인증·PWA·큐·오프라인 분리를 검증합니다. 동시성 검증은 `npm run test:cover-arena:concurrency`이며 명시적인 loopback `cover_arena_verification` DB만 사용합니다.
 
 ## 분리 배포
 
@@ -51,3 +51,5 @@ COVER_ARENA_DEPLOY_PROJECT=cover-arena COVER_ARENA_DEPLOY_ENV=production node sc
 ### 모바일 가로 감상
 
 모바일/터치 태블릿 가로 화면과 높이 600px 이하의 가로 창은 영상 우선 레이아웃을 사용합니다. 100dvh와 노치 safe area를 반영해 플레이어를 최대화하며, 오른쪽 60px 조작 막대에 닫기·이전·다음·한 곡 반복·목록 연속재생·정보를 제공합니다. 기본 상세 패널은 접고 ‘정보’로 옆에 펼칩니다. YouTube 영상 위에 별도 버튼을 덮지 않습니다. CSS만 레이아웃을 전환하므로 회전 때 iframe/플레이어를 다시 만들지 않습니다. 세로 화면에서는 기존 상세 화면으로 복귀합니다. 실제 기기 회전 검증은 별도로 필요합니다.
+
+랜덤재생은 현재 검색 결과의 고유 영상들을 Fisher–Yates 방식으로 섞어 고정 큐를 생성합니다. 한 바퀴 안에서 같은 영상을 중복 재생하지 않으며 마지막 곡에서 멈춥니다. 감상 중 랜덤 모드로 전환하면 현재 곡을 맨 앞에 유지하고 나머지를 섞는 새 큐를 시작합니다. 이전/다음 이동은 이 큐를 따르고, 목록 연속재생을 선택하면 시작 시의 원래 목록 순서로 돌아갑니다. 모바일 가로 조작 막대에서도 랜덤 모드를 선택할 수 있습니다.
