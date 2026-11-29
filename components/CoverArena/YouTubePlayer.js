@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { loadYouTubeApi, createPlaybackStateHandler } from '../../shared/lib/coverArenaPlayer'
 
-export default function YouTubePlayer({ video, autoPlay = false, repeatOne = false, onEnded }) {
+export default function YouTubePlayer({ video, autoPlay = false, repeatOne = false, onEnded, className }) {
   const host = useRef(null)
   const player = useRef(null)
   const latest = useRef({ video, autoPlay, repeatOne, onEnded })
@@ -42,8 +42,8 @@ export default function YouTubePlayer({ video, autoPlay = false, repeatOne = fal
     document.addEventListener('visibilitychange', pauseWhenHidden)
     return () => document.removeEventListener('visibilitychange', pauseWhenHidden)
   }, [])
-  return <section aria-label="YouTube 영상 플레이어">
-    <div ref={host} className="aspect-video min-h-[200px] w-full overflow-hidden rounded-xl bg-black [&>iframe]:h-full [&>iframe]:w-full" />
+  return <section className={className} aria-label="YouTube 영상 플레이어">
+    <div ref={host} data-arena-player-frame className="aspect-video min-h-[200px] w-full overflow-hidden rounded-xl bg-black [&>iframe]:h-full [&>iframe]:w-full" />
     {message && <div role="status" className="mt-3 rounded-xl border border-amber-400/30 p-3 text-sm text-gray-200"><p>{message}</p><button onClick={() => player.current?.playVideo()} className="mt-2 rounded-full bg-violet-600 px-4 py-2">▶ 재생하기</button></div>}
   </section>
 }

@@ -1,0 +1,63 @@
+.rail { display: none; }
+
+/* Phone rotation and touch-tablet landscape use a cinema layout. The player
+   stays mounted: rotation never reloads YouTube or resets the current song. */
+@media (orientation: landscape) and (max-height: 600px), (orientation: landscape) and (pointer: coarse) {
+  .overlay { padding: 0; }
+  .overlay .dialog {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 60px;
+    grid-template-rows: minmax(0, 1fr);
+    width: 100%; max-width: none;
+    height: 100vh; height: 100dvh; max-height: none;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+    border: 0; border-radius: 0;
+    overflow: hidden; background: #000;
+  }
+  .dialog.detailsOpen { grid-template-columns: minmax(0, 1fr) 60px clamp(200px, 32vw, 360px); }
+  .dialog .header { display: none; }
+  .dialog .stage {
+    grid-column: 1; grid-row: 1;
+    display: flex; flex-direction: column;
+    min-width: 0; min-height: 0;
+    margin: 0; padding: 0; border: 0;
+  }
+  .stage .player {
+    display: flex; flex-direction: column;
+    flex: 1; min-width: 0; min-height: 0; height: 100%;
+  }
+  .player [data-arena-player-frame] {
+    flex: 1 1 0; min-height: 0; height: auto;
+    width: 100%; aspect-ratio: auto; border-radius: 0;
+  }
+  .player > [role='status'] { flex: none; margin: 0; max-height: 96px; overflow: auto; }
+  .stage .trackTitle, .stage .transport, .stage .modes, .stage .status { display: none; }
+  .dialog .rail {
+    grid-column: 2; grid-row: 1;
+    display: flex; flex-direction: column; align-items: center;
+    gap: 4px; padding: 4px; min-height: 0;
+    overflow-y: auto; background: #111827;
+  }
+  .rail button {
+    flex: none; display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    width: 48px; min-height: 44px; padding: 4px;
+    border-radius: 8px; font-size: 11px; line-height: 1.3;
+    color: #e5e7eb; background: #1f2937;
+  }
+  .rail button[aria-pressed='true'], .rail button[aria-expanded='true'] { background: #7c3aed; color: #fff; }
+  .rail button:disabled { opacity: .3; }
+  .rail button:focus-visible { outline: 2px solid #c4b5fd; outline-offset: -2px; }
+  .dialog .details { display: none; }
+  .details .tabbar { flex-wrap: wrap; }
+  .details .tabbar button { padding: 12px; font-size: 13px; }
+  .details .footer { flex-wrap: wrap; gap: 8px; padding: 12px; }
+  .details .footer > div:last-child { display: flex; flex-wrap: wrap; gap: 8px; }
+  .details .footer button { margin: 0; }
+  .dialog.detailsOpen .details {
+    display: block; grid-column: 3; grid-row: 1;
+    min-width: 0; min-height: 0; overflow-y: auto;
+    overflow-x: hidden; background: #030712;
+  }
+}

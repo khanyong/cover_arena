@@ -1,3 +1,4 @@
+import styles from './VideoDetailModal.module.css'
 import YouTubePlayer from './YouTubePlayer'
 import React, { useState, useEffect, useRef } from 'react';
 import ReviewForm from './ReviewForm';
@@ -9,6 +10,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
   const dialogRef = useRef(null);
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
+  const [landscapeDetails, setLandscapeDetails] = useState(false);
   const [activeTab, setActiveTab] = useState('info');
   const [showReviewForm, setShowReviewForm] = useState(false);
   const [existingReview, setExistingReview] = useState(null);
@@ -96,10 +98,10 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
   const rankBadge = getRankBadge(actualRank);
 
   return (
-    <div className="fixed inset-0 bg-black/85 flex items-center justify-center z-50 sm:p-4" onClick={event => {if(event.target === event.currentTarget) onClose()}}>
-      <div ref={dialogRef} style={{paddingTop: 'env(safe-area-inset-top)', paddingBottom: 'env(safe-area-inset-bottom)'}} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="video-dialog-title" className="bg-gray-950 sm:rounded-2xl max-w-5xl w-full h-full sm:h-auto sm:max-h-[92vh] overflow-y-auto border border-gray-700 shadow-2xl outline-none">
+    <div className={`${styles.overlay} fixed inset-0 bg-black/85 flex items-center justify-center z-50 sm:p-4`} onClick={event => {if(event.target === event.currentTarget) onClose()}}>
+      <div ref={dialogRef} style={{paddingTop: 'env(safe-area-inset-top)', paddingBottom: 'env(safe-area-inset-bottom)'}} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="video-dialog-title" className={`${styles.dialog} ${landscapeDetails ? styles.detailsOpen : ''} bg-gray-950 sm:rounded-2xl max-w-5xl w-full h-full sm:h-auto sm:max-h-[92vh] overflow-y-auto border border-gray-700 shadow-2xl outline-none`}>
         {/* 헤더 */}
-                  <div className="flex justify-between items-center px-5 py-3 border-b border-neutral-700">
+                  <div className={`${styles.header} flex justify-between items-center px-5 py-3 border-b border-neutral-700`}>
           <h2 id="video-dialog-title" className="text-lg font-bold text-white">커버 감상</h2>
           <button
             aria-label="영상 닫기" onClick={onClose}
@@ -109,18 +111,26 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
           </button>
         </div>
 
-        <div className="p-3 sm:p-6 border-b border-gray-800">
-          <YouTubePlayer video={video} autoPlay={autoPlay} repeatOne={playbackMode === 'one'} onEnded={onEnded} />
-          <p className="mt-3 line-clamp-2 text-sm font-semibold leading-relaxed text-white">{video.title}</p>
-          <div className="mt-4 grid grid-cols-2 gap-3" aria-label="곡 이동">
+        <div className={`${styles.stage} p-3 sm:p-6 border-b border-gray-800`}>
+          <YouTubePlayer className={styles.player} video={video} autoPlay={autoPlay} repeatOne={playbackMode === 'one'} onEnded={onEnded} />
+          <p className={`${styles.trackTitle} mt-3 line-clamp-2 text-sm font-semibold leading-relaxed text-white`}>{video.title}</p>
+          <div className={`${styles.transport} mt-4 grid grid-cols-2 gap-3`} aria-label="곡 이동">
             <button disabled={!onPrevious} onClick={onPrevious} className="min-h-[48px] rounded-xl border border-gray-600 px-4 py-3 text-sm text-white disabled:opacity-30">⏮ 이전 곡</button>
             <button disabled={!onNext} onClick={onNext} className="min-h-[48px] rounded-xl bg-violet-600 px-4 py-3 text-sm text-white disabled:opacity-30">다음 곡 ⏭</button>
           </div>
-          {onPlaybackModeChange && <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="재생 방식">{[['single','한 곡 재생'],['queue','목록 연속재생'],['one','한 곡 반복']].map(([mode,label]) => <button key={mode} aria-pressed={playbackMode === mode} onClick={() => onPlaybackModeChange(mode)} className={`min-h-[44px] rounded-full px-4 py-2 text-sm ${playbackMode === mode ? 'bg-violet-600 text-white' : 'border border-gray-600 text-gray-300'}`}>{label}</button>)}</div>}
-          <p className="mt-3 text-xs leading-relaxed text-gray-400" role="status">{queuePosition > 0 && `${queuePosition} / ${queueLength} · `}{playbackMode === 'one' ? '현재 곡이 끝나면 처음부터 다시 재생합니다.' : continuous ? onNext ? '이 곡이 끝나면 다음 곡으로 이어집니다.' : '마지막 곡입니다. 재생이 끝나면 멈춥니다.' : '이 곡이 끝나면 재생을 멈춥니다.'}</p>
+          {onPlaybackModeChange && <div className={`${styles.modes} mt-4 flex flex-wrap gap-2`} role="group" aria-label="재생 방식">{[['single','한 곡 재생'],['queue','목록 연속재생'],['one','한 곡 반복']].map(([mode,label]) => <button key={mode} aria-pressed={playbackMode === mode} onClick={() => onPlaybackModeChange(mode)} className={`min-h-[44px] rounded-full px-4 py-2 text-sm ${playbackMode === mode ? 'bg-violet-600 text-white' : 'border border-gray-600 text-gray-300'}`}>{label}</button>)}</div>}
+          <p className={`${styles.status} mt-3 text-xs leading-relaxed text-gray-400`} role="status">{queuePosition > 0 && `${queuePosition} / ${queueLength} · `}{playbackMode === 'one' ? '현재 곡이 끝나면 처음부터 다시 재생합니다.' : continuous ? onNext ? '이 곡이 끝나면 다음 곡으로 이어집니다.' : '마지막 곡입니다. 재생이 끝나면 멈춥니다.' : '이 곡이 끝나면 재생을 멈춥니다.'}</p>
         </div>
+        <aside className={styles.rail} aria-label="가로 화면 재생 조작">
+          <button onClick={onClose} aria-label="영상 닫기">✕<span>닫기</span></button>
+          <button disabled={!onPrevious} onClick={onPrevious} aria-label="이전 곡">⏮<span>이전</span></button>
+          <button disabled={!onNext} onClick={onNext} aria-label="다음 곡">⏭<span>다음</span></button>
+          {onPlaybackModeChange && <><button aria-label="한 곡 반복" aria-pressed={playbackMode === 'one'} onClick={() => onPlaybackModeChange(playbackMode === 'one' ? 'single' : 'one')}>↻ 1<span>한곡 반복</span></button><button aria-label="목록 연속재생" aria-pressed={playbackMode === 'queue'} onClick={() => onPlaybackModeChange(playbackMode === 'queue' ? 'single' : 'queue')}>☷<span>연속재생</span></button></>}
+          <button aria-label="영상 정보와 리뷰" aria-expanded={landscapeDetails} aria-controls="arena-video-details" onClick={() => setLandscapeDetails(!landscapeDetails)}>ⓘ<span>정보</span></button>
+        </aside>
+        <div id="arena-video-details" className={styles.details}>
         {/* 탭 네비게이션 */}
-        <div className="flex border-b border-neutral-700">
+        <div className={`${styles.tabbar} flex border-b border-neutral-700`}>
           <button
             onClick={() => setActiveTab('info')}
             className={`px-6 py-3 font-semibold transition-colors ${
@@ -341,7 +351,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
         </div>
 
         {/* 푸터 */}
-        <div className="flex justify-between items-center p-6 border-t border-neutral-700">
+        <div className={`${styles.footer} flex justify-between items-center p-6 border-t border-neutral-700`}>
           <div className="text-sm text-gray-400">
             영상 ID: {video.youtube_id}
           </div>
@@ -359,6 +369,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
               닫기
             </button>
           </div>
+        </div>
         </div>
       </div>
     </div>

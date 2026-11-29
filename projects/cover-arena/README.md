@@ -47,3 +47,7 @@ COVER_ARENA_DEPLOY_PROJECT=cover-arena COVER_ARENA_DEPLOY_ENV=production node sc
 ```
 
 이 스크립트는 `/private/tmp/cover-arena-preview-files.json`에 업로드 자료를 만들고 `preview-manifest.json`에 경로·해시를 기록합니다. 이름은 기존 호환용이며 운영 배포에도 같은 분리 로직을 사용합니다. Vercel에는 이 자료만 전송하고 생산 배포 대상 프로젝트 ID를 다시 확인합니다. 서비스 역할 키를 웹 호스팅으로 복사하지 않습니다.
+
+### 모바일 가로 감상
+
+모바일/터치 태블릿 가로 화면과 높이 600px 이하의 가로 창은 영상 우선 레이아웃을 사용합니다. 100dvh와 노치 safe area를 반영해 플레이어를 최대화하며, 오른쪽 60px 조작 막대에 닫기·이전·다음·한 곡 반복·목록 연속재생·정보를 제공합니다. 기본 상세 패널은 접고 ‘정보’로 옆에 펼칩니다. YouTube 영상 위에 별도 버튼을 덮지 않습니다. CSS만 레이아웃을 전환하므로 회전 때 iframe/플레이어를 다시 만들지 않습니다. 세로 화면에서는 기존 상세 화면으로 복귀합니다. 실제 기기 회전 검증은 별도로 필요합니다.
