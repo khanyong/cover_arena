@@ -1,10 +1,11 @@
-import { useState, useEffect } from 'react';
-import { supabase } from '../../../shared/lib/supabase';
-import { searchVideosByTopic } from '../../../lib/youtube';
+import { arenaLocalDateTime, arenaDateTimeInstant } from '../../../shared/lib/coverArenaTime'
+import { useState } from 'react';
+import { arenaFetch } from '../../../shared/lib/coverArenaSupabase';
+
 import { useCurrentCompetition, useCompetitionHistory, useFinalResults } from '../../../shared/hooks/useCoverArena';
 import { useQueryClient } from '@tanstack/react-query';
 
-export default function CompetitionManager({ user, selectedTopics, setManualTopic }) {
+export default function CompetitionManager({ selectedTopics }) {
     const queryClient = useQueryClient();
     const { data: currentCompetition } = useCurrentCompetition();
     const { data: competitionHistory = [] } = useCompetitionHistory();
@@ -18,17 +19,10 @@ export default function CompetitionManager({ user, selectedTopics, setManualTopi
     const [isScraping, setIsScraping] = useState(false);
     const [isAnnouncing, setIsAnnouncing] = useState(false);
 
-    // 현재 Competition 상태 동기화 (필요시)
-    useEffect(() => {
-        if (currentCompetition) {
-            // 이미 진행중이면 시간 정보를 가져올 수도 있음
-        }
-    }, [currentCompetition]);
-
     const handleVotingPeriodChange = (field, value) => {
         setVotingPeriod(prev => ({
             ...prev,
-            [field]: value
+            [field]: arenaDateTimeInstant(value)
         }));
     };
 
@@ -42,95 +36,13 @@ export default function CompetitionManager({ user, selectedTopics, setManualTopi
 
         setIsScraping(true);
         try {
-            // 0. 기존 Active Competition 종료
-            await fetch('/api/close-active-competitions', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ userId: user.id })
+            const response = await arenaFetch('/api/execute-competition', {
+              method: 'POST', body: JSON.stringify({ selectedTopics, votingPeriod })
             });
-
-            // 1. competition 생성
-            const currentStartTime = new Date().toISOString();
-            const { data: compData, error: compError } = await supabase
-                .from('coversong_competitions')
-                .insert({
-                    topic: selectedTopics.join(', '),
-                    start_time: currentStartTime,
-                    end_time: votingPeriod.endTime,
-                    status: 'active'
-                })
-                .select()
-                .single();
-
-            if (compError || !compData) {
-                alert('Competition 생성 실패: ' + (compError?.message || '')); return;
-            }
-
-            const competitionId = compData.id;
-
-            // 2. coversong_competition_topics에 연결
-            const topicRows = selectedTopics.map(topic => ({ competition_id: competitionId, topic }));
-            const { error: topicError } = await supabase
-                .from('coversong_competition_topics')
-                .insert(topicRows);
-
-            if (topicError) {
-                alert('competition_topics 저장 실패: ' + topicError.message); return;
-            }
-
-            // 3. 각 topic별 영상 스크랩 및 저장
-            let totalVideos = 0;
-            for (let i = 0; i < selectedTopics.length; i++) {
-                const topic = selectedTopics[i];
-                console.log(`[스크랩] ${i + 1}/${selectedTopics.length}:`, topic);
-                let videos = await searchVideosByTopic(topic, 200);
-                videos = videos.slice(0, 100);
-                const videoRows = videos.map(v => ({
-                    id: v.id,
-                    title: v.title,
-                    channel: v.channel,
-                    thumbnail: v.thumbnail,
-                    youtube_id: v.youtubeId,
-                    views: v.views,
-                    likes: v.likes,
-                    arena_likes: 0,
-                    topic,
-                    competition_id: competitionId
-                }));
-
-                const { error: videoError } = await supabase
-                    .from('coversong_videos')
-                    .upsert(videoRows, { onConflict: ['id'] });
-
-                if (videoError) {
-                    alert(`'${topic}' 영상 저장 실패: ` + videoError.message); return;
-                }
-                totalVideos += videoRows.length;
-            }
-
-            // 4. 메인 타이틀 업데이트
-            const newMainTitle = selectedTopics.join(', ');
-            try {
-                const configResponse = await fetch('/api/update-main-title', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ userId: user.id, mainTitle: newMainTitle })
-                });
-
-                if (configResponse.ok) {
-                    if (setManualTopic) setManualTopic(newMainTitle);
-                    queryClient.invalidateQueries(['mainTitle']);
-                } else {
-                    console.error('메인 타이틀 업데이트 실패:', await configResponse.json());
-                }
-            } catch (err) {
-                console.error('메인 타이틀 업데이트 오류:', err);
-            }
-
-            queryClient.invalidateQueries(['currentCompetition', 'competitionHistory']);
-
-            alert(`스크랩 완료!\n총 ${selectedTopics.length}개 주제, ${totalVideos}개 영상이 저장되었습니다.\n메인 타이틀이 "${newMainTitle}"(으)로 변경되었습니다.`);
-            window.location.href = `/?competition_id=${competitionId}`;
+            const result = await response.json();
+            if (!response.ok) throw new Error(result.message || '대회 생성 실패');
+            alert(`대회가 준비되었습니다. 총 ${result.totalVideos}개 영상`);
+            window.location.href = `/app?competition_id=${result.competitionId}`;
 
         } catch (error) {
             alert('스크랩 실행 중 오류: ' + error.message);
@@ -155,26 +67,13 @@ export default function CompetitionManager({ user, selectedTopics, setManualTopi
         setIsAnnouncing(true);
 
         try {
-            // 1. 순위 확정
-            const updatePromises = finalResults.map((video, index) =>
-                supabase
-                    .from('coversong_videos')
-                    .update({ final_rank: index + 1 })
-                    .eq('id', video.id)
-            );
-
-            await Promise.all(updatePromises);
-
-            // 2. 결과 집계 RPC
-            const { data: roundNumber, error: updateError } = await supabase
-                .rpc('update_competition_results', {
-                    p_competition_id: currentCompetition.id
-                });
-
-            if (updateError) {
-                console.error('Competition 업데이트 오류:', updateError);
-                throw updateError;
-            }
+            const response = await arenaFetch('/api/announce-competition', {
+              method: 'POST', body: JSON.stringify({ competitionId: currentCompetition.id })
+            });
+            const result = await response.json();
+            if (!response.ok) throw new Error(result.message || '결과 발표 실패');
+            const roundNumber = result.roundNumber;
+            const finalResults = result.results;
 
             const top3 = finalResults.slice(0, 3);
             const message = `🏆 ${roundNumber}회차 최종 순위 발표 완료!\n\n` +
@@ -186,7 +85,7 @@ export default function CompetitionManager({ user, selectedTopics, setManualTopi
 
             alert(message);
 
-            queryClient.invalidateQueries(['currentCompetition', 'competitionHistory', 'finalResults']);
+            await Promise.all(['currentCompetition', 'competitionHistory', 'finalResults', 'activeCompetition', 'announcedCompetition'].map(key => queryClient.invalidateQueries({ queryKey: [key] })));
 
         } catch (error) {
             console.error('발표 오류:', error);
@@ -208,7 +107,7 @@ export default function CompetitionManager({ user, selectedTopics, setManualTopi
                             <label className="block text-gray-300 mb-2">시작 시간</label>
                             <input
                                 type="datetime-local"
-                                value={votingPeriod.startTime.slice(0, 16)}
+                                value={arenaLocalDateTime(votingPeriod.startTime)}
                                 onChange={(e) => handleVotingPeriodChange('startTime', e.target.value)}
                                 className="w-full px-4 py-2 bg-white/5 border border-white/10 rounded text-white"
                             />
@@ -217,7 +116,7 @@ export default function CompetitionManager({ user, selectedTopics, setManualTopi
                             <label className="block text-gray-300 mb-2">종료 시간</label>
                             <input
                                 type="datetime-local"
-                                value={votingPeriod.endTime.slice(0, 16)}
+                                value={arenaLocalDateTime(votingPeriod.endTime)}
                                 onChange={(e) => handleVotingPeriodChange('endTime', e.target.value)}
                                 className="w-full px-4 py-2 bg-white/5 border border-white/10 rounded text-white"
                             />

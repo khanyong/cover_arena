@@ -1,4 +1,4 @@
-import { supabaseAdmin, supabase } from '../../shared/lib/supabase';
+import { supabase } from '../../shared/lib/coverArenaSupabase';
 
 export default async function handler(req, res) {
   if (req.method !== 'GET') {
@@ -7,7 +7,7 @@ export default async function handler(req, res) {
 
   try {
     // Service role client 사용 (RLS 우회) 또는 일반 client 사용
-    const dbClient = supabaseAdmin || supabase;
+    const dbClient = supabase;
     
     // 차단된 영상 목록 가져오기
     const { data: blockedVideos, error: videosError } = await dbClient

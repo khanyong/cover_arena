@@ -1,7 +1,7 @@
 import React from 'react';
 import VideoCard from './VideoCard';
 
-export default function ChampionsPodium({ videos = [], onVideoClick, onLike, isVotingActive = true, user }) {
+export default function ChampionsPodium({ videos = [], onVideoClick, onLike, isVotingActive = false, pendingVoteIds = [] }) {
     // Top 5 영상만 추출
     const topVideos = videos.slice(0, 5);
     const rank1Video = topVideos[0];
@@ -60,7 +60,7 @@ export default function ChampionsPodium({ videos = [], onVideoClick, onLike, isV
 
                             <button
                                 onClick={e => { e.stopPropagation(); if (onLike) onLike(rank1Video); }}
-                                disabled={!isVotingActive}
+                                disabled={!isVotingActive || pendingVoteIds.includes(rank1Video.id)}
                                 className="w-full py-3 rounded-xl font-bold text-white bg-gradient-to-r from-yellow-600 to-orange-600 hover:from-yellow-500 hover:to-orange-500 shadow-lg transform active:scale-95 transition-all flex items-center justify-center gap-2"
                             >
                                 <span>👍 1위에게 투표하기</span>
@@ -105,6 +105,7 @@ export default function ChampionsPodium({ videos = [], onVideoClick, onLike, isV
                                         </div>
                                         <button
                                             onClick={e => { e.stopPropagation(); if (onLike) onLike(video); }}
+                                            disabled={!isVotingActive || pendingVoteIds.includes(video.id)}
                                             className={`px-3 py-1 rounded text-[10px] font-bold transition-colors ${!isVotingActive ? 'bg-gray-700 text-gray-500' : 'bg-white/10 hover:bg-white/20 text-white'
                                                 }`}
                                         >

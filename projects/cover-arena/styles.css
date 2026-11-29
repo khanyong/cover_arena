@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background: #111827;
+  color: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+/* Leave room for the home indicator when launched from a mobile home screen. */
+body { padding-bottom: env(safe-area-inset-bottom); }
+button, a { -webkit-tap-highlight-color: transparent; }

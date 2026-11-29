@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { getVideoReviewSummary } from '../../lib/reviewApi';
 
-export default function VideoTable({ videos, onVideoClick }) {
+export default React.memo(function VideoTable({ videos, onVideoClick }) {
   const [reviewSummaries, setReviewSummaries] = useState({});
   
   // 리뷰 요약 정보 일괄 로드
@@ -36,18 +36,9 @@ export default function VideoTable({ videos, onVideoClick }) {
   // rank와 previous_rank를 사용한 순위변동 표시
   const getRankChangeDisplay = (video) => {
     // 디버깅: rank 데이터 확인
-    console.log('Video rank debug:', {
-      id: video.id,
-      title: video.title,
-      displayRank: video.displayRank,
-      displayPreviousRank: video.displayPreviousRank,
-      originalRank: video.originalRank,
-      originalPreviousRank: video.originalPreviousRank
-    });
     
     // displayPreviousRank가 없으면 신규
     if (video.displayPreviousRank === null || video.displayPreviousRank === undefined) {
-      console.log('New video (no displayPreviousRank):', video.id);
       return { 
         text: '신규', 
         color: 'text-white font-bold',
@@ -61,7 +52,6 @@ export default function VideoTable({ videos, onVideoClick }) {
     
     // displayRank가 없으면 표시 불가
     if (!video.displayRank) {
-      console.log('No displayRank for video:', video.id);
       return null;
     }
     
@@ -70,7 +60,6 @@ export default function VideoTable({ videos, onVideoClick }) {
     
     if (rankChange > 0) {
       // 순위 상승 (displayPreviousRank > displayRank)
-      console.log('Rank up:', video.id, `${video.displayPreviousRank} -> ${video.displayRank} (+${rankChange})`);
       return { 
         text: `+${rankChange}`, 
         color: 'text-white font-bold',
@@ -82,7 +71,6 @@ export default function VideoTable({ videos, onVideoClick }) {
       };
     } else if (rankChange < 0) {
       // 순위 하락 (displayPreviousRank < displayRank)
-      console.log('Rank down:', video.id, `${video.displayPreviousRank} -> ${video.displayRank} (${rankChange})`);
       return { 
         text: `${rankChange}`, 
         color: 'text-white font-bold',
@@ -94,7 +82,6 @@ export default function VideoTable({ videos, onVideoClick }) {
       };
     } else {
       // 순위 유지 (displayPreviousRank = displayRank)
-      console.log('Rank same:', video.id, `${video.displayPreviousRank} -> ${video.displayRank}`);
       return { 
         text: '유지', 
         color: 'text-white font-bold',
@@ -265,4 +252,4 @@ export default function VideoTable({ videos, onVideoClick }) {
       </div>
     </div>
   );
-} 
+});

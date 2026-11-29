@@ -1,10 +1,14 @@
-import React, { useState, useEffect } from 'react';
+import YouTubePlayer from './YouTubePlayer'
+import React, { useState, useEffect, useRef } from 'react';
 import ReviewForm from './ReviewForm';
 import ReviewList from './ReviewList';
 import ReviewStats from './ReviewStats';
 import { getUserVideoReview } from '../../lib/reviewApi';
 
-export default function VideoDetailModal({ video, isOpen, onClose, user, onArenaLike }) {
+export default function VideoDetailModal({ video, isOpen, onClose, user, onArenaLike, isVotingActive = false, isVotingPending = false, onNext, onPrevious, continuous = false, onContinuousChange, autoPlay = false, onEnded, queuePosition, queueLength }) {
+  const dialogRef = useRef(null);
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
   const [activeTab, setActiveTab] = useState('info');
   const [showReviewForm, setShowReviewForm] = useState(false);
   const [existingReview, setExistingReview] = useState(null);
@@ -15,6 +19,26 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
       loadUserReview();
     }
   }, [isOpen, video, user]);
+
+  useEffect(() => {
+    if (!isOpen) return
+    const previous = document.activeElement
+    const overflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    dialogRef.current?.focus()
+    const keyboard = event => {
+      if (event.key === 'Escape') closeRef.current()
+      if (event.key === 'Tab') {
+        const nodes = [...(dialogRef.current?.querySelectorAll('button:not([disabled]), a[href], iframe, input, textarea, select') || [])].filter(node => node.getClientRects().length)
+        const first = nodes[0], last = nodes[nodes.length - 1]
+        if (event.shiftKey && (document.activeElement === first || document.activeElement === dialogRef.current)) {event.preventDefault(); last?.focus()}
+        else if (!event.shiftKey && document.activeElement === last) {event.preventDefault(); first?.focus()}
+      }
+    }
+    document.addEventListener('keydown', keyboard)
+    return () => {document.body.style.overflow = overflow;document.removeEventListener('keydown', keyboard);previous?.focus()}
+  }, [isOpen])
+  useEffect(() => {setActiveTab('info');setShowReviewForm(false);setExistingReview(null)}, [video?.id])
 
   const loadUserReview = async () => {
     if (!user || !video) return;
@@ -47,7 +71,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
     } else if (num >= 1000) {
       return (num / 1000).toFixed(1) + 'K';
     }
-    return num.toLocaleString();
+    return (num || 0).toLocaleString();
   };
 
   const formatDate = (dateString) => {
@@ -69,28 +93,30 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
 
   // displayRank가 있으면 우선 사용, 없으면 rank 사용
   const actualRank = video.displayRank || video.rank;
-  console.log('VideoDetailModal - rank debug:', {
-    title: video.title,
-    displayRank: video.displayRank,
-    rank: video.rank,
-    actualRank: actualRank
-  });
   const rankBadge = getRankBadge(actualRank);
 
   return (
-    <div className="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 p-4">
-      <div className="bg-gradient-to-br from-neutral-900 to-neutral-800 rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto border border-neutral-700 shadow-2xl">
+    <div className="fixed inset-0 bg-black/85 flex items-center justify-center z-50 sm:p-4" onClick={event => {if(event.target === event.currentTarget) onClose()}}>
+      <div ref={dialogRef} style={{paddingTop: 'env(safe-area-inset-top)', paddingBottom: 'env(safe-area-inset-bottom)'}} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="video-dialog-title" className="bg-gray-950 sm:rounded-2xl max-w-5xl w-full h-full sm:h-auto sm:max-h-[92vh] overflow-y-auto border border-gray-700 shadow-2xl outline-none">
         {/* 헤더 */}
-                  <div className="flex justify-between items-center p-6 border-b border-neutral-700">
-          <h2 className="text-2xl font-bold text-white">🎬 영상 상세 정보</h2>
+                  <div className="flex justify-between items-center px-5 py-3 border-b border-neutral-700">
+          <h2 id="video-dialog-title" className="text-lg font-bold text-white">커버 감상</h2>
           <button
-            onClick={onClose}
+            aria-label="영상 닫기" onClick={onClose}
             className="text-gray-400 hover:text-white text-2xl font-bold"
           >
             ×
           </button>
         </div>
 
+        <div className="p-3 sm:p-6 border-b border-gray-800">
+          <YouTubePlayer video={video} autoPlay={autoPlay} onEnded={onEnded} />
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+            <p className="text-xs text-gray-400">{queuePosition > 0 && `${queuePosition} / ${queueLength} · `}{continuous ? '연속재생 켜짐' : '한 곡씩 감상'}</p>
+            {onContinuousChange && <button role="switch" aria-checked={continuous} onClick={() => onContinuousChange(!continuous)} className={`rounded-full px-4 py-2 text-sm ${continuous ? 'bg-violet-600 text-white' : 'border border-gray-600 text-gray-300'}`}>연속재생 {continuous ? '켜짐' : '꺼짐'}</button>}
+          </div>
+          {continuous && !onNext && <p className="mt-2 text-xs text-gray-400">목록의 마지막 커버입니다. 재생이 끝나면 멈춥니다.</p>}
+        </div>
         {/* 탭 네비게이션 */}
         <div className="flex border-b border-neutral-700">
           <button
@@ -101,7 +127,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
                 : 'text-gray-400 hover:text-white'
             }`}
           >
-            📊 정보
+            감상 · 응원
           </button>
           <button
             onClick={() => setActiveTab('reviews')}
@@ -111,30 +137,18 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
                 : 'text-gray-400 hover:text-white'
             }`}
           >
-            💬 리뷰 & 평가
+            리뷰
           </button>
         </div>
 
         {/* 메인 콘텐츠 */}
-        <div className="p-6">
+        <div className="p-4 sm:p-6">
           {/* 정보 탭 */}
           {activeTab === 'info' && (
             <>
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 gap-6">
             {/* 왼쪽: 썸네일 및 기본 정보 */}
             <div>
-              {/* 썸네일 */}
-              <div className="relative mb-4">
-                <img
-                  src={video.thumbnail}
-                  alt={video.title}
-                  className="w-full rounded-lg shadow-lg"
-                />
-                <div className={`absolute top-2 left-2 px-3 py-1 rounded-full text-white font-bold text-sm bg-gradient-to-r ${rankBadge.bgColor}`}>
-                  {rankBadge.text}
-                </div>
-              </div>
-
               {/* 기본 정보 */}
               <div className="space-y-3">
                 <h3 className="text-xl font-bold text-white leading-tight">
@@ -147,13 +161,14 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
                   <span className="font-semibold">주제:</span> {video.topic}
                 </p>
                 <p className="text-gray-300">
-                  <span className="font-semibold">업로드:</span> {formatDate(video.created_at)}
+                  <span className="font-semibold">업로드:</span> {formatDate(video.published_at || video.created_at)}
                 </p>
               </div>
             </div>
 
             {/* 오른쪽: 통계 및 점수 */}
             <div className="space-y-6">
+              {video.competition_id != null && <>
               {/* 점수 정보 */}
               <div className="bg-gradient-to-br from-blue-900/20 to-indigo-900/20 rounded-lg p-4 border border-blue-700/30">
                 <h4 className="text-lg font-bold text-white mb-3">📊 점수 정보</h4>
@@ -211,21 +226,28 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
                 </div>
               </div>
 
+              </>}
               {/* 좋아요 버튼 */}
               <div className="text-center">
-                <button
-                  onClick={() => onArenaLike(video)}
-                  className="bg-gradient-to-r from-pink-500 to-purple-600 text-white px-6 py-3 rounded-lg font-bold hover:from-pink-600 hover:to-purple-700 transition-all duration-200 transform hover:scale-105"
+                {video.competition_id != null && <button
+                  onClick={() => onArenaLike?.(video)}
+                  disabled={!isVotingActive || isVotingPending}
+                  className="disabled:opacity-50 disabled:cursor-not-allowed bg-gradient-to-r from-pink-500 to-purple-600 text-white px-6 py-3 rounded-lg font-bold hover:from-pink-600 hover:to-purple-700 transition-all duration-200 transform hover:scale-105"
                 >
-                  ❤️ 좋아요 ({video.arena_likes || 0})
-                </button>
+                  {isVotingPending ? '응원 보내는 중…' : isVotingActive ? `♡ 응원하기 (${user ? video.arena_likes || 0 : video.guest_likes || 0})` : '투표 기간이 아닙니다'}
+                </button>}
                 <p className="text-xs text-gray-400 mt-2">
-                  {user ? '회원 좋아요로 반영됩니다' : '로그인하면 회원 좋아요로 반영됩니다'}
+                  {video.competition_id == null ? '감상용 커버 목록입니다. 응원은 대회 참가 영상에서 할 수 있어요.' : user ? '회원 응원은 500점으로 반영됩니다.' : '비회원 응원 10점 · 로그인 후 회원 응원 500점'}
                 </p>
               </div>
             </div>
               </div>
 
+              <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-gray-800 pt-5">
+                <button disabled={!onPrevious} onClick={onPrevious} className="rounded-full border border-gray-700 px-4 py-3 text-sm text-white disabled:opacity-30">← 이전 커버</button>
+                <button disabled={!onNext} onClick={onNext} className="rounded-full bg-violet-600 px-5 py-3 text-sm text-white disabled:opacity-30">다음 커버 →</button>
+                <a href={`https://www.youtube.com/watch?v=${encodeURIComponent(video.youtube_id)}`} target="_blank" rel="noopener noreferrer" className="px-3 py-3 text-sm text-gray-300">YouTube에서 보기 ↗</a>
+              </div>
               {/* 추가 정보 (YouTube API에서 가져온 모든 정보) */}
               {video.description && (
             <div className="mt-6 bg-gradient-to-br from-neutral-800/30 to-neutral-900/30 rounded-lg p-4 border border-neutral-700/50">

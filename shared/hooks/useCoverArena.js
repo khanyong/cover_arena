@@ -1,9 +1,11 @@
+import { loadArenaResults } from '../lib/coverArenaResults'
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
-import { supabase } from '../lib/supabase';
+import { supabase } from '../lib/coverArenaSupabase';
 
 // 1. 메인 타이틀 (Config)
 export const useMainTitle = () => {
     return useQuery({
+        refetchInterval: 30000,
         queryKey: ['mainTitle'],
         queryFn: async () => {
             const { data, error } = await supabase
@@ -55,6 +57,7 @@ export const useCurrentCompetition = () => {
 // 3-1. 활성화된 Competition (Consumer용 - status='active')
 export const useActiveCompetition = () => {
     return useQuery({
+        refetchInterval: 30000,
         queryKey: ['activeCompetition'],
         queryFn: async () => {
             const { data, error } = await supabase
@@ -145,22 +148,7 @@ export const useFinalResults = (competitionId) => {
         queryFn: async () => {
             if (!competitionId) return [];
 
-            // 차단 목록 가져오기 (API 호출은 느릴 수 있으므로 여기서는 생략하거나 별도 처리)
-            // consumer 쪽에서는 API로 가져오지만 admin은 DB 접근 가능.
-            // 여기서는 단순화하여 videos 조회
-
-            const { data, error } = await supabase
-                .from('coversong_videos')
-                .select('*')
-                .eq('competition_id', competitionId)
-                .order('site_score', { ascending: false })
-                .limit(100);
-
-            if (error) throw error;
-            return data.map((video, index) => ({
-                ...video,
-                final_rank: index + 1
-            }));
+            return loadArenaResults(supabase, competitionId);
         },
         enabled: !!competitionId
     });
@@ -169,6 +157,7 @@ export const useFinalResults = (competitionId) => {
 // 9. 최근 발표된 Competition 확인
 export const useAnnouncedCompetition = () => {
     return useQuery({
+        refetchInterval: 30000,
         queryKey: ['announcedCompetition'],
         queryFn: async () => {
             const { data, error } = await supabase
@@ -197,46 +186,22 @@ export const useCompetitionVideos = (competitionId) => {
         queryFn: async () => {
             if (!competitionId) return [];
 
-            // 차단 목록 (API)
-            let blockedIds = [];
-            try {
-                const response = await fetch('/api/blocked-videos');
-                const data = await response.json();
-                blockedIds = data.blockedIds || [];
-            } catch (error) {
-                console.error('Failed to fetch blocked videos:', error);
-            }
-
-            let query = supabase
-                .from('coversong_videos_filtered')
-                .select('*')
+            const { data, error } = await supabase
+                .from('coversong_videos_filtered').select('*')
                 .eq('competition_id', competitionId)
-                .order('rank', { ascending: true });
-
-            let videos = [];
-            if (blockedIds.length > 0) {
-                const { data, error } = await query.not('youtube_id', 'in', `(${blockedIds.map(id => `"${id}"`).join(',')})`);
-                if (error) throw error;
-                videos = data || [];
-            } else {
-                const { data, error } = await query;
-                if (error) throw error;
-                videos = data || [];
-            }
+                .order('site_score', { ascending: false, nullsFirst: false })
+                .order('id', { ascending: true });
+            if (error) throw error;
+            const videos = data || [];
+            const previousRanks = [...new Set(videos.map(v => v.previous_rank).filter(r => r != null))].sort((a, b) => a - b);
+            const previousPositions = new Map(previousRanks.map((rank, index) => [rank, index + 1]));
 
             // 순위 재계산 로직
             const processedVideos = videos.map((video, index) => {
                 const displayRank = index + 1;
                 let displayPreviousRank = null;
 
-                if (video.previous_rank != null) {
-                    const allPreviousRanks = videos
-                        .filter(v => v.previous_rank != null)
-                        .map(v => v.previous_rank)
-                        .sort((a, b) => a - b);
-                    const idx = allPreviousRanks.indexOf(video.previous_rank);
-                    if (idx !== -1) displayPreviousRank = idx + 1;
-                }
+                if (video.previous_rank != null) displayPreviousRank = previousPositions.get(video.previous_rank) ?? null;
 
                 return {
                     ...video,
@@ -252,3 +217,14 @@ export const useCompetitionVideos = (competitionId) => {
         enabled: !!competitionId
     });
 };
+
+// Published discovery is independent of the lifetime of a voting competition.
+export const useDiscoveryVideos = () => useQuery({
+    queryKey: ['discoveryVideos'],
+    refetchInterval: 60000,
+    queryFn: async () => {
+        const { data, error } = await supabase.from('coversong_discovery_videos_public').select('*').order('rank', { ascending: true }).limit(300);
+        if (error) throw error;
+        return (data || []).map((video, index) => ({ ...video, displayRank: index + 1, displayPreviousRank: video.previous_rank, originalRank: video.rank }));
+    }
+});

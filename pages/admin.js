@@ -1,10 +1,16 @@
+import PwaSupport from '../components/CoverArena/PwaSupport'
+import ResearchManager from '../components/CoverArena/Admin/ResearchManager'
+import { arenaLocalDateTime, arenaDateTimeInstant } from '../shared/lib/coverArenaTime'
+import { loadArenaResults } from '../shared/lib/coverArenaResults'
 import { useState, useEffect } from 'react'
 import Head from 'next/head'
 import Link from 'next/link'
-import { auth, topics, competitions, supabase } from '../shared/lib/supabase'
-import { searchVideosByTopic } from '../lib/youtube'
+import { auth, topics, competitions, supabase, arenaFetch } from '../shared/lib/coverArenaSupabase'
+
 
 export default function Admin() {
+  const [adminSection, setAdminSection] = useState('overview')
+  const adminSections = [['overview','운영 현황'],['research','영상 수집'],['competition','대회 관리'],['content','콘텐츠 관리'],['members','회원·제안']]
   const [isAuthenticated, setIsAuthenticated] = useState(false)
   const [user, setUser] = useState(null)
   const [loading, setLoading] = useState(true)
@@ -81,7 +87,7 @@ export default function Admin() {
   }, []);
   const handleManualTopicSave = async () => {
     try {
-      const response = await fetch('/api/update-main-title', {
+      const response = await arenaFetch('/api/update-main-title', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ userId: user.id, mainTitle: manualTopic })
@@ -194,7 +200,7 @@ export default function Admin() {
   const handleVotingPeriodChange = (field, value) => {
     setVotingPeriod(prev => ({
       ...prev,
-      [field]: value
+      [field]: arenaDateTimeInstant(value)
     }))
   }
 
@@ -280,36 +286,13 @@ export default function Admin() {
     setIsAnnouncing(true)
 
     try {
-      // 1. 최종 결과 계산
-      const { data: finalResults, error: resultsError } = await supabase
-        .from('coversong_videos')
-        .select('*')
-        .eq('competition_id', currentCompetition.id)
-        .order('site_score', { ascending: false })
-        .limit(100)
-
-      if (resultsError) throw resultsError
-
-      // 2. final_rank 업데이트
-      const updatePromises = finalResults.map((video, index) =>
-        supabase
-          .from('coversong_videos')
-          .update({ final_rank: index + 1 })
-          .eq('id', video.id)
-      )
-
-      await Promise.all(updatePromises)
-
-      // 3. Competition 결과 자동 업데이트 (PostgreSQL 함수 호출)
-      const { data: roundNumber, error: updateError } = await supabase
-        .rpc('update_competition_results', {
-          p_competition_id: currentCompetition.id
-        })
-
-      if (updateError) {
-        console.error('Competition 업데이트 오류:', updateError)
-        throw updateError
-      }
+      const response = await arenaFetch('/api/announce-competition', {
+        method: 'POST', body: JSON.stringify({ competitionId: currentCompetition.id })
+      });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.message || '결과 발표 실패');
+      const roundNumber = result.roundNumber;
+      const finalResults = result.results;
 
       // 4. 성공 메시지
       const top3 = finalResults.slice(0, 3)
@@ -341,89 +324,18 @@ export default function Admin() {
       alert('실행할 주제를 1개 이상 선택해주세요.');
       return;
     }
-    const confirmed = confirm(`선택된 ${selectedTopics.length}개 주제로 스크랩을 실행하시겠습니까?\n\n이 작업은 몇 분 정도 소요될 수 있습니다.`);
+    const confirmed = confirm(`다음 설정으로 대회를 시작할까요?\n\n주제: ${selectedTopics.join(', ')}\n시작: ${new Date(votingPeriod.startTime).toLocaleString('ko-KR')}\n종료: ${new Date(votingPeriod.endTime).toLocaleString('ko-KR')}\n\n공개할 참가 영상을 검색합니다. 기존 대회가 있다면 종료됩니다.`);
     if (!confirmed) return;
     setIsScraping(true);
     try {
-      // 0. 기존 Active Competition 종료 (API 호출)
-      await fetch('/api/close-active-competitions', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ userId: user.id })
+      const response = await arenaFetch('/api/execute-competition', {
+        method: 'POST', body: JSON.stringify({ selectedTopics, votingPeriod })
       });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.message || '대회 생성 실패');
+      alert(`대회가 준비되었습니다. 총 ${result.totalVideos}개 영상`);
+      window.location.href = `/app?competition_id=${result.competitionId}`;
 
-      // 1. competition 생성
-      const currentStartTime = new Date().toISOString(); // 현재 시간으로 강제 업데이트 (페이지 로드 시점 시간 방지)
-
-      const { data: compData, error: compError } = await supabase
-        .from('coversong_competitions')
-        .insert({
-          topic: selectedTopics.join(', '), // 선택된 주제를 topic 필드에 저장
-          start_time: currentStartTime,
-          end_time: votingPeriod.endTime, // 종료 시간은 유지 (필요시 이것도 재계산 가능)
-          status: 'active' // 명시적으로 active 설정
-        })
-        .select()
-        .single();
-      if (compError || !compData) {
-        alert('Competition 생성 실패: ' + (compError?.message || '')); return;
-      }
-      const competitionId = compData.id;
-      // 2. coversong_competition_topics에 연결
-      const topicRows = selectedTopics.map(topic => ({ competition_id: competitionId, topic }));
-      const { error: topicError } = await supabase
-        .from('coversong_competition_topics')
-        .insert(topicRows);
-      if (topicError) {
-        alert('competition_topics 저장 실패: ' + topicError.message); return;
-      }
-      // 3. 각 topic별 영상 스크랩 및 저장
-      let totalVideos = 0;
-      for (let i = 0; i < selectedTopics.length; i++) {
-        const topic = selectedTopics[i];
-        console.log(`[스크랩] ${i + 1}/${selectedTopics.length}:`, topic); // 반복 로그 추가
-        let videos = await searchVideosByTopic(topic, 200);
-        videos = videos.slice(0, 100);
-        const videoRows = videos.map(v => ({
-          id: v.id,
-          title: v.title,
-          channel: v.channel,
-          thumbnail: v.thumbnail,
-          youtube_id: v.youtubeId,
-          views: v.views,
-          likes: v.likes,
-          arena_likes: 0,
-          topic,
-          competition_id: competitionId
-        }));
-        const { error: videoError } = await supabase
-          .from('coversong_videos')
-          .upsert(videoRows, { onConflict: ['id'] });
-        if (videoError) {
-          alert(`'${topic}' 영상 저장 실패: ` + videoError.message); return;
-        }
-        totalVideos += videoRows.length;
-      }
-      // 4. 메인 타이틀 업데이트 (API 호출)
-      const newMainTitle = selectedTopics.join(', ');
-      try {
-        const configResponse = await fetch('/api/update-main-title', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ userId: user.id, mainTitle: newMainTitle })
-        });
-
-        if (configResponse.ok) {
-          setManualTopic(newMainTitle);
-        } else {
-          console.error('메인 타이틀 업데이트 실패:', await configResponse.json());
-        }
-      } catch (err) {
-        console.error('메인 타이틀 업데이트 오류:', err);
-      }
-
-      alert(`스크랩 완료!\n총 ${selectedTopics.length}개 주제, ${totalVideos}개 영상이 저장되었습니다.\n메인 타이틀이 "${newMainTitle}"(으)로 변경되었습니다.`);
-      window.location.href = `/?competition_id=${competitionId}`;
     } catch (error) {
       alert('스크랩 실행 중 오류: ' + error.message);
     } finally {
@@ -456,22 +368,7 @@ export default function Admin() {
   // 최종 결과 계산
   const calculateFinalResults = async (competitionId) => {
     try {
-      const { data, error } = await supabase
-        .from('coversong_videos')
-        .select('*')
-        .eq('competition_id', competitionId)
-        .order('site_score', { ascending: false })
-        .limit(100)
-
-      if (error) {
-        console.error('결과 계산 오류:', error)
-      } else {
-        const results = data.map((video, index) => ({
-          ...video,
-          final_rank: index + 1
-        }))
-        setFinalResults(results)
-      }
+      setFinalResults(await loadArenaResults(supabase, competitionId))
     } catch (error) {
       console.error('결과 계산 오류:', error)
     }
@@ -518,7 +415,7 @@ export default function Admin() {
   // 차단된 채널 목록 로드
   const loadBlockedChannels = async () => {
     try {
-      const response = await fetch('/api/blocked-channels')
+      const response = await arenaFetch('/api/blocked-channels')
       const data = await response.json()
       setBlockedChannels(data.blockedChannels || [])
     } catch (error) {
@@ -671,7 +568,7 @@ export default function Admin() {
     }
 
     try {
-      const response = await fetch('/api/blocked-channels', {
+      const response = await arenaFetch('/api/blocked-channels', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -712,7 +609,7 @@ export default function Admin() {
       // channelIdentifier가 채널명인지 채널ID인지 판단
       const isChannelId = channelIdentifier && channelIdentifier.startsWith('UC');
 
-      const response = await fetch('/api/blocked-channels', {
+      const response = await arenaFetch('/api/blocked-channels', {
         method: 'DELETE',
         headers: {
           'Content-Type': 'application/json',
@@ -786,7 +683,7 @@ export default function Admin() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900 flex items-center justify-center">
+      <div className="min-h-screen bg-gray-950 flex items-center justify-center">
         <div className="text-white text-xl">로딩 중...</div>
       </div>
     )
@@ -794,8 +691,9 @@ export default function Admin() {
 
   if (!isAuthenticated) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900 flex items-center justify-center">
-        <Head>
+      <div className="min-h-screen bg-gray-950 flex items-center justify-center">
+        <PwaSupport />
+      <Head>
           <title>Admin - Cover Battle Arena 100</title>
         </Head>
 
@@ -825,7 +723,7 @@ export default function Admin() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900">
+    <div className="min-h-screen bg-gray-950">
       <Head>
         <title>Admin - Cover Battle Arena 100</title>
       </Head>
@@ -837,12 +735,12 @@ export default function Admin() {
             <div className="flex items-center space-x-3">
               <div className="text-3xl">👨‍💼</div>
               <div>
-                <h1 className="text-xl font-bold text-white">Admin Panel</h1>
-                <p className="text-sm text-gray-300">Cover Battle Arena 100 관리</p>
+                <h1 className="text-xl font-bold text-white">Cover Arena 운영</h1>
+                <p className="text-sm text-gray-300">검색부터 대회 발표까지 한 곳에서</p>
               </div>
             </div>
             <div className="flex items-center space-x-4">
-              <Link href="/" className="text-gray-300 hover:text-white">
+              <Link href="/app" className="text-gray-300 hover:text-white">
                 메인 페이지
               </Link>
               <button
@@ -857,16 +755,23 @@ export default function Admin() {
       </header>
 
       <main className="container mx-auto px-4 py-8">
+        <nav aria-label="관리 메뉴" className="mb-8 flex flex-wrap gap-2 border-b border-gray-800 pb-5">{adminSections.map(([key,label]) => <button key={key} aria-current={adminSection === key ? 'page' : undefined} onClick={() => setAdminSection(key)} className={`rounded-full px-5 py-3 text-sm font-semibold ${adminSection === key ? 'bg-violet-600 text-white' : 'bg-gray-900 text-gray-300 hover:bg-gray-800'}`}>{label}</button>)}</nav>
+        {adminSection === 'overview' && <section className="mb-8 space-y-6"><div><p className="text-violet-300 text-sm">운영 대시보드</p><h2 className="mt-2 text-3xl font-bold text-white">오늘의 Cover Arena</h2><p className="mt-3 text-gray-400">영상 수집 상태와 대회를 확인하고 다음 작업을 시작하세요.</p></div><ResearchManager summary />
+          <div className="rounded-2xl border border-gray-700 bg-gray-900 p-6"><p className="text-xs text-violet-300">대회 운영</p><h3 className="mt-2 text-xl text-white">{currentCompetition?.topic || '다음 대회를 준비하세요'}</h3><p className="mt-2 text-sm text-gray-400">{currentCompetition ? '기간과 참가 영상을 확인한 뒤 결과를 발표하세요.' : '검색된 커버를 확인하고 주제와 투표 기간을 정해 시작할 수 있습니다.'}</p><button onClick={() => setAdminSection('competition')} className="mt-5 rounded-full bg-violet-600 px-5 py-3 text-white text-sm">대회 관리하기 →</button><button onClick={() => setAdminSection('research')} className="mt-5 ml-3 rounded-full border border-gray-600 px-5 py-3 text-white text-sm">검색 설정 →</button></div>
+        </section>}
+        {adminSection === 'research' && <ResearchManager onPrepare={title => {setSelectedTopics([title]);setAdminSection('competition')}} />}
+        <div hidden={adminSection !== 'competition'}>
+
         {/* 통합된 주제 및 투표 관리 */}
         <div className="mb-8 bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6">
-          <h2 className="text-xl font-bold text-white mb-6">🎯 주제 및 투표 관리</h2>
+          <h2 className="text-xl font-bold text-white mb-6">대회 준비 · 주제와 일정</h2>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* 왼쪽: 주제 선택 및 현재 주제 */}
             <div className="space-y-6">
               {/* 현재 주제 표시 */}
               <div>
-                <label className="block text-gray-300 text-sm mb-2">현재 진행 중인 주제</label>
+                <label className="block text-gray-300 text-sm mb-2">홈 화면 표시 제목</label>
                 <div className="flex space-x-2">
                   <input
                     type="text"
@@ -886,7 +791,7 @@ export default function Admin() {
 
               {/* 새 주제 선택 */}
               <div>
-                <label className="block text-gray-300 text-sm mb-3">새 주제 선택 (실행할 주제)</label>
+                <label className="block text-gray-300 text-sm mb-3">1. 대회 주제 선택</label>
 
                 {/* 빠른 선택 버튼 */}
                 <div className="mb-3">
@@ -951,17 +856,17 @@ export default function Admin() {
               </div>
             </div>
 
-            {/* 오른쪽: 투표 기간 설정 */}
+            {/* 오른쪽: 2. 투표 기간 설정 */}
             <div className="space-y-6">
               <div>
-                <label className="block text-gray-300 text-sm mb-3">투표 기간 설정</label>
+                <label className="block text-gray-300 text-sm mb-3">2. 투표 기간 설정</label>
 
                 <div className="space-y-4">
                   <div>
                     <label className="block text-gray-300 text-xs mb-1">시작 시간</label>
                     <input
                       type="datetime-local"
-                      value={votingPeriod.startTime.slice(0, 16)}
+                      value={arenaLocalDateTime(votingPeriod.startTime)}
                       onChange={(e) => handleVotingPeriodChange('startTime', e.target.value)}
                       className="w-full px-3 py-2 rounded-lg bg-white bg-opacity-20 text-white border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-blue-500"
                     />
@@ -971,7 +876,7 @@ export default function Admin() {
                     <label className="block text-gray-300 text-xs mb-1">종료 시간</label>
                     <input
                       type="datetime-local"
-                      value={votingPeriod.endTime.slice(0, 16)}
+                      value={arenaLocalDateTime(votingPeriod.endTime)}
                       onChange={(e) => handleVotingPeriodChange('endTime', e.target.value)}
                       className="w-full px-3 py-2 rounded-lg bg-white bg-opacity-20 text-white border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-blue-500"
                     />
@@ -1039,7 +944,7 @@ export default function Admin() {
 
         {/* Competition 히스토리 */}
         <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6">
-          <h2 className="text-xl font-bold text-white mb-4">🏆 Competition 히스토리</h2>
+          <h2 className="text-xl font-bold text-white mb-4">지난 대회</h2>
 
           {historyLoading ? (
             <div className="text-center text-gray-300 py-4">로딩 중...</div>
@@ -1157,9 +1062,11 @@ export default function Admin() {
           )}
         </div>
 
+        </div>
+        <div hidden={adminSection !== 'content'}>
         {/* 차단 관리 탭 */}
         <div className="mb-8 bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6">
-          <h2 className="text-xl font-bold text-white mb-4">🚫 차단 관리</h2>
+          <h2 className="text-xl font-bold text-white mb-4">영상·채널 제외 관리</h2>
 
           {/* 탭 메뉴 */}
           <div className="flex space-x-4 mb-6 border-b border-white border-opacity-20 pb-2">
@@ -1443,6 +1350,8 @@ export default function Admin() {
           </div>
         </div>
 
+        </div>
+        <div hidden={adminSection !== 'members'}>
         {/* 회원 관리 */}
         <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6">
           <h2 className="text-xl font-bold text-white mb-4">👥 회원 관리</h2>
@@ -1694,9 +1603,11 @@ export default function Admin() {
           </div>
         </div>
 
+        </div>
+        <div hidden={adminSection !== 'competition'}>
         {/* 최종 순위 발표 */}
         <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6">
-          <h2 className="text-xl font-bold text-white mb-4">🏆 최종 순위 발표</h2>
+          <h2 className="text-xl font-bold text-white mb-4">최종 결과 발표</h2>
 
           {currentCompetition ? (
             <div className="space-y-4">
@@ -1778,7 +1689,7 @@ export default function Admin() {
                     </span>
                   ) : (
                     <span className="flex items-center">
-                      🏆 최종 순위 발표
+                      최종 결과 발표
                     </span>
                   )}
                 </button>
@@ -1791,6 +1702,7 @@ export default function Admin() {
               <div className="text-xs text-gray-400 mt-1">새로운 Competition을 시작하면 여기에 표시됩니다.</div>
             </div>
           )}
+        </div>
         </div>
       </main>
     </div>

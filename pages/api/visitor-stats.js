@@ -1,4 +1,4 @@
-import { supabase } from '../../shared/lib/supabase'
+import { supabase } from '../../shared/lib/coverArenaSupabase'
 
 export default async function handler(req, res) {
   if (req.method !== 'GET') {

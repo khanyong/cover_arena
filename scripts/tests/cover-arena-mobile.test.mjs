@@ -1,0 +1,36 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import fs from 'node:fs/promises'
+import vm from 'node:vm'
+import sharp from 'sharp'
+import {nextQueueVideo,loadYouTubeApi} from '../../shared/lib/coverArenaPlayer.js'
+const root = new URL('../../public/',import.meta.url)
+test('install manifest launches Cover Arena with real normal and maskable PNG icons',async()=>{
+ const manifest=JSON.parse(await fs.readFile(new URL('cover-arena/manifest.webmanifest',root),'utf8'))
+ assert.equal(new URL(manifest.start_url,'https://example.com').pathname,'/app')
+ assert.equal(manifest.display,'standalone');assert.equal(manifest.id,'/app')
+ assert.ok(manifest.icons.some(i=>i.purpose==='maskable'))
+ for(const icon of manifest.icons){const data=await sharp(await fs.readFile(new URL(icon.src.slice(1),root))).metadata();assert.equal(`${data.width}x${data.height}`,icon.sizes);assert.equal(data.format,'png')}
+})
+test('playback respects queue order, handles empty or missing selections and stops at the last song',()=>{
+ const queue=[{id:'b'},{id:'a'},{id:'c'}]
+ assert.equal(nextQueueVideo(queue,'b').id,'a')
+ assert.equal(nextQueueVideo(queue,'a',-1).id,'b')
+ assert.equal(nextQueueVideo(queue,'c'),null)
+ assert.equal(nextQueueVideo(queue,'missing'),null)
+ assert.equal(nextQueueVideo([],'b'),null)
+})
+test('YouTube API is loaded once for simultaneous players and reuses an available player API',async()=>{
+ const scripts=[];globalThis.window={};globalThis.document={querySelector:()=>null,createElement:()=>({addEventListener(){}}),head:{appendChild:script=>scripts.push(script)}}
+ try {const first=loadYouTubeApi(),second=loadYouTubeApi();assert.equal(first,second);assert.equal(scripts.length,1);window.YT={Player:class{}};window.onYouTubeIframeAPIReady();assert.equal(await first,window.YT);assert.equal(await loadYouTubeApi(),window.YT)} finally{delete globalThis.window;delete globalThis.document}
+})
+async function worker(){const handlers={};const context={self:{location:{origin:'https://arena.example'},addEventListener:(name,fn)=>handlers[name]=fn},URL,caches:{match:async()=>({offline:true})},fetch:async()=>{throw Error('offline')}};vm.runInNewContext(await fs.readFile(new URL('cover-arena-sw.js',root),'utf8'),context);return handlers}
+test('service worker never intercepts votes, APIs, admin pages or YouTube media',async()=>{
+ const handlers=await worker()
+ for(const [url,mode] of [['https://arena.example/api/vote-video','cors'],['https://arena.example/admin','navigate'],['https://youtube.com/media','cors']]) handlers.fetch({request:{url,mode},respondWith:()=>assert.fail('Unexpected interception')})
+})
+test('offline navigation receives a connection notice instead of cached competition or vote data',async()=>{
+ const handlers=await worker();let response
+ handlers.fetch({request:{url:'https://arena.example/app?source=homescreen',mode:'navigate'},respondWith:value=>response=value})
+ assert.deepEqual(await response,{offline:true})
+})

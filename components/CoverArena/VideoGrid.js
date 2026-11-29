@@ -8,7 +8,8 @@ const minSize = 100; // 최하위 크기 (감소)
 const packingWidth = 1200; // 가로 packing 너비 조정
 
 
-export default function VideoGrid({ videos, allVideos, setVideos, user, setSelectedVideo }) {
+export default React.memo(function VideoGrid({ videos = [], onVideoClick, setSelectedVideo }) {
+  const selectVideo = onVideoClick || setSelectedVideo;
   const arenaRef = useRef(null);
   // 드래그/터치 스크롤 상태
   const isDragging = useRef(false);
@@ -23,8 +24,6 @@ export default function VideoGrid({ videos, allVideos, setVideos, user, setSelec
   const sorted = [...videos]
     .sort((a, b) => (b.site_score || 0) - (a.site_score || 0))
     .slice(0, 100);
-  
-  console.log('VideoGrid - videos:', videos.length, 'First video displayRank:', videos[0]?.displayRank);
     
   const videoWithRankAndSize = sorted.map((v, idx) => {
     // displayRank를 사용 (index.js에서 이미 계산됨)
@@ -108,8 +107,7 @@ export default function VideoGrid({ videos, allVideos, setVideos, user, setSelec
       // 클릭으로 간주 → 영상 재생
       const videoWithRank = positions.find(v => v.id === dragVideoId.current);
       if (videoWithRank) {
-        console.log('Clicked video rank:', videoWithRank.rank, 'Title:', videoWithRank.title);
-        setSelectedVideo(videoWithRank);
+        selectVideo?.(videoWithRank);
       }
     }
     isDragging.current = false;
@@ -144,7 +142,7 @@ export default function VideoGrid({ videos, allVideos, setVideos, user, setSelec
     const dy = lastPos.current.y - dragStart.current.y;
     if (!isTouching.current && Math.abs(dx) < dragThreshold && Math.abs(dy) < dragThreshold) {
       const videoWithRank = positions.find(v => v.id === videoId);
-      if (videoWithRank) setSelectedVideo(videoWithRank);
+      if (videoWithRank) selectVideo?.(videoWithRank);
     }
     isTouching.current = false;
     dragVideoId.current = null;
@@ -272,4 +270,4 @@ export default function VideoGrid({ videos, allVideos, setVideos, user, setSelec
 
     </div>
   );
-} 
+});

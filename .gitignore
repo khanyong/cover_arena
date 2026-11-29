@@ -23,3 +23,6 @@ build/
 
 # Agent Scratch Files
 scratch/
+
+# Generated Cover Arena deployment manifest
+/projects/cover-arena/preview-manifest.json

@@ -1,4 +1,4 @@
-import { supabase, supabaseAdmin } from '../../shared/lib/supabase';
+import { supabase } from '../../shared/lib/coverArenaSupabase';
 
 export default async function handler(req, res) {
   if (req.method !== 'GET') {
@@ -17,7 +17,7 @@ export default async function handler(req, res) {
     const to = from + limitNum - 1;
 
     // Service role client 사용 (RLS 우회)
-    const dbClient = supabaseAdmin || supabase;
+    const dbClient = supabase;
 
     // coversong_videos_filtered 뷰 사용 (차단된 영상/채널 자동 필터링)
     const { data: videos, error, count } = await supabase

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { supabase } from '../../../shared/lib/supabase';
+import { supabase } from '../../../shared/lib/coverArenaSupabase';
 import { useUsers } from '../../../shared/hooks/useCoverArena';
 import { useQueryClient } from '@tanstack/react-query';
 
@@ -23,7 +23,7 @@ export default function UserManager() {
                 alert('회원 상태 변경에 실패했습니다: ' + error.message);
             } else {
                 alert('회원 상태가 변경되었습니다.');
-                queryClient.invalidateQueries(['users']); // 목록 새로고침
+                queryClient.invalidateQueries({ queryKey: ['users'] }); // 목록 새로고침
             }
         } catch (error) {
             alert('회원 상태 변경 중 오류가 발생했습니다.');
@@ -46,7 +46,7 @@ export default function UserManager() {
                         </button>
                     ))}
                     <button
-                        onClick={() => queryClient.invalidateQueries(['users'])}
+                        onClick={() => queryClient.invalidateQueries({ queryKey: ['users'] })}
                         className="ml-2 px-3 py-1 bg-gray-700 hover:bg-gray-600 text-white rounded text-sm"
                     >
                         새로고침

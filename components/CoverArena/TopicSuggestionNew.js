@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { topics, auth, supabase } from '../../shared/lib/supabase'
+import { topics, auth } from '../../shared/lib/coverArenaSupabase'
 import dynamic from 'next/dynamic';
 const ReactWordcloud = dynamic(() => import('react-wordcloud'), { ssr: false });
 
@@ -50,7 +50,7 @@ export default function TopicSuggestionNew() {
 
     setLoading(true);
     try {
-      const { error } = await topics.addTopic(newTopic.trim(), '', user.id);
+      const { error } = await topics.addTopic(newTopic.trim());
       if (error) {
         alert('주제 제안에 실패했습니다: ' + error.message);
       } else {
@@ -73,26 +73,8 @@ export default function TopicSuggestionNew() {
     }
 
     try {
-      // 중복 투표 방지를 위해 coversong_topic_votes 테이블에 기록
-      const { error: voteError } = await supabase
-        .from('coversong_topic_votes')
-        .insert([{ user_id: user.id, topic_id: topicId }])
-      
-      if (voteError) {
-        if (voteError.code === '23505') { // 중복 키 오류
-          alert('이미 투표한 주제입니다.')
-        } else {
-        alert('투표에 실패했습니다: ' + voteError.message)
-        }
-        return
-      }
-      
-      // 주제 투표 수 증가
-      const { error } = await supabase
-        .from('coversong_topics')
-        .update({ votes_count: supabase.sql`votes_count + 1` })
-        .eq('id', topicId)
-      
+      const { error } = await topics.voteTopic(topicId)
+
       if (error) {
         alert('투표에 실패했습니다: ' + error.message)
       } else {

@@ -1,0 +1,17 @@
+{
+  "id": "/app",
+  "name": "Cover Arena",
+  "short_name": "Cover Arena",
+  "description": "같은 곡, 새로운 목소리. 커버를 감상하고 응원하세요.",
+  "lang": "ko",
+  "start_url": "/app?source=homescreen",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#111827",
+  "icons": [
+    {"src":"/cover-arena/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"/cover-arena/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"/cover-arena/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

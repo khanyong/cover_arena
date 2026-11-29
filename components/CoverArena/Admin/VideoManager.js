@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { supabase } from '../../../shared/lib/supabase';
+import { supabase, arenaFetch } from '../../../shared/lib/coverArenaSupabase';
 import { useBlockedVideos, useBlockedChannels } from '../../../shared/hooks/useCoverArena';
 import { useQueryClient } from '@tanstack/react-query';
 
@@ -65,7 +65,7 @@ export default function VideoManager({ user }) {
                 }
             } else {
                 alert('영상이 차단되었습니다.');
-                queryClient.invalidateQueries(['blockedVideos']);
+                queryClient.invalidateQueries({ queryKey: ['blockedVideos'] });
                 setSearchResults([]);
                 setVideoSearchQuery('');
             }
@@ -88,7 +88,7 @@ export default function VideoManager({ user }) {
                 alert('차단 해제에 실패했습니다: ' + error.message);
             } else {
                 alert('차단이 해제되었습니다.');
-                queryClient.invalidateQueries(['blockedVideos']);
+                queryClient.invalidateQueries({ queryKey: ['blockedVideos'] });
             }
         } catch (error) {
             alert('차단 해제 중 오류가 발생했습니다.');
@@ -123,7 +123,7 @@ export default function VideoManager({ user }) {
 
             alert(`차단 완료: ${successCount}개 성공${failCount > 0 ? `, ${failCount}개 실패` : ''}`);
 
-            queryClient.invalidateQueries(['blockedVideos']);
+            queryClient.invalidateQueries({ queryKey: ['blockedVideos'] });
             setSearchResults([]);
             setSelectedVideosForBlock([]);
             setVideoSearchQuery('');
@@ -150,7 +150,7 @@ export default function VideoManager({ user }) {
         }
 
         try {
-            const response = await fetch('/api/blocked-channels', {
+            const response = await arenaFetch('/api/blocked-channels', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -171,7 +171,7 @@ export default function VideoManager({ user }) {
                 setChannelToBlock('');
                 setChannelIdToBlock('');
                 setBlockReason('');
-                queryClient.invalidateQueries(['blockedChannels']);
+                queryClient.invalidateQueries({ queryKey: ['blockedChannels'] });
             } else {
                 console.error('Channel block error:', result);
                 const errorMsg = result.details
@@ -189,7 +189,7 @@ export default function VideoManager({ user }) {
         try {
             const isChannelId = channelIdentifier && channelIdentifier.startsWith('UC');
 
-            const response = await fetch('/api/blocked-channels', {
+            const response = await arenaFetch('/api/blocked-channels', {
                 method: 'DELETE',
                 headers: {
                     'Content-Type': 'application/json',
@@ -203,7 +203,7 @@ export default function VideoManager({ user }) {
 
             if (response.ok) {
                 alert(`채널 "${channelIdentifier}"의 차단이 해제되었습니다.`);
-                queryClient.invalidateQueries(['blockedChannels']);
+                queryClient.invalidateQueries({ queryKey: ['blockedChannels'] });
             } else {
                 alert('채널 차단 해제에 실패했습니다.');
             }
