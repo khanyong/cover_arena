@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import fs from 'node:fs/promises'
-const schema = await fs.readFile(new URL('../../../supabase/migrations/20260911052131_remote_schema.sql', import.meta.url), 'utf8')
+const schema = await fs.readFile(new URL('./cover-arena-legacy.sql', import.meta.url), 'utf8')
 const migration = await fs.readFile(new URL('./cover-arena-integrity.sql', import.meta.url), 'utf8')
 export async function setupArenaDatabase(db) {
   await db.exec(`DO $$ BEGIN

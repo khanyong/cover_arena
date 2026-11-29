@@ -34,3 +34,23 @@ test('offline navigation receives a connection notice instead of cached competit
  handlers.fetch({request:{url:'https://arena.example/app?source=homescreen',mode:'navigate'},respondWith:value=>response=value})
  assert.deepEqual(await response,{offline:true})
 })
+
+import {createPlaybackStateHandler} from '../../shared/lib/coverArenaPlayer.js'
+function playbackFixture(repeatOne=false){
+ const calls=[];let current={video:{youtube_id:'song-a'},repeatOne,onEnded:()=>calls.push('next')};let hidden=false
+ const player={getVideoData:()=>({video_id:'song-a'}),seekTo:(...args)=>calls.push(['seek',...args]),playVideo:()=>calls.push('play')}
+ const state=createPlaybackStateHandler({getCurrent:()=>current,isHidden:()=>hidden})
+ return {calls,player,emit:data=>state({data,target:player}),setCurrent:value=>current=value,setHidden:value=>hidden=value}
+}
+test('repeat-one rewinds and plays the current song without advancing the queue',()=>{
+ const f=playbackFixture(true);f.emit(0);assert.deepEqual(f.calls,[['seek',0,true],'play'])
+})
+test('queue end advances once, ignoring duplicate end events',()=>{
+ const f=playbackFixture();f.emit(0);f.emit(0);assert.deepEqual(f.calls,['next'])
+})
+test('a replayed song can repeat or advance again after entering playing state',()=>{
+ const f=playbackFixture(true);f.emit(0);f.emit(1);f.emit(0);assert.equal(f.calls.filter(c=>c==='play').length,2)
+})
+test('hidden and stale video end events never repeat or skip the new selection',()=>{
+ const f=playbackFixture(true);f.setHidden(true);f.emit(0);assert.equal(f.calls.length,0);f.setHidden(false);f.setCurrent({video:{youtube_id:'song-b'},repeatOne:false,onEnded:()=>f.calls.push('wrong')});f.emit(0);assert.equal(f.calls.length,0)
+})

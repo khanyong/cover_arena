@@ -24,7 +24,7 @@
 
 PWA manifest, 180/192/512 PNG 아이콘, maskable 아이콘, 앱 설치 안내를 제공합니다. iOS Safari는 공유 → 홈 화면에 추가, Android Chrome은 앱 설치를 사용합니다. 앱 시작 URL은 `/app?source=homescreen`입니다. 서비스 워커는 `/app` 범위에서 오프라인 연결 안내만 제공하며 투표·인증·API·YouTube 미디어를 캐시하지 않습니다.
 
-연속재생은 시작 시의 검색·정렬 순서로 큐를 고정하고 공식 YouTube IFrame API로 다음 영상에 이동합니다. 마지막 영상에서 멈추고, 자동 재생 차단 시 수동 재생을 안내합니다. 앱 숨김 시 일시 정지합니다. 잠금 화면·백그라운드·오프라인 감상은 지원하지 않습니다. 실제 iPhone/Android 기기에서 설치와 재생 검증은 별도로 필요합니다.
+플레이어 바로 아래에서 이전/다음 곡으로 이동하고, 한 곡 재생·목록 연속재생·현재 곡 반복 중 선택합니다. 한 곡 반복은 종료 시 seekTo(0)와 playVideo로 같은 영상을 다시 재생합니다. 연속재생은 시작 시의 검색·정렬 순서로 큐를 고정하고 공식 YouTube IFrame API로 다음 영상에 이동합니다. 마지막 영상에서 멈추고, 자동 재생 차단 시 수동 재생을 안내합니다. 앱 숨김 시 일시 정지합니다. 잠금 화면·백그라운드·오프라인 감상은 지원하지 않습니다. 실제 iPhone/Android 기기에서 설치와 재생 검증은 별도로 필요합니다.
 
 ## 검증
 
@@ -35,7 +35,7 @@ node scripts/tests/prepare-cover-arena.mjs
 node node_modules/next/dist/bin/next build /private/tmp/cover-arena-isolated --webpack
 ```
 
-테스트 50개는 투표·DB·기간·수집·인증·PWA·큐·오프라인 분리를 검증합니다. 동시성 검증은 `npm run test:cover-arena:concurrency`이며 명시적인 loopback `cover_arena_verification` DB만 사용합니다.
+테스트 54개는 투표·DB·기간·수집·인증·PWA·큐·오프라인 분리를 검증합니다. 동시성 검증은 `npm run test:cover-arena:concurrency`이며 명시적인 loopback `cover_arena_verification` DB만 사용합니다.
 
 ## 분리 배포
 

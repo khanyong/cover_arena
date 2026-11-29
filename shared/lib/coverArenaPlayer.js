@@ -19,3 +19,21 @@ export function nextQueueVideo(queue, currentId, direction = 1) {
   const index = queue.findIndex(video => video.id === currentId)
   return index < 0 ? null : queue[index + direction] || null
 }
+
+// YouTube can emit duplicate/stale state events while a new video is loading.
+// Only the currently selected, visible video may repeat or advance the queue.
+export function createPlaybackStateHandler({ getCurrent, isHidden = () => false }) {
+  let endedId = null
+  return event => {
+    const current = getCurrent()
+    const id = current.video.youtube_id
+    if (event.target.getVideoData()?.video_id !== id) return
+    if (event.data === 1) { endedId = null; return }
+    if (event.data !== 0 || isHidden() || endedId === id) return
+    endedId = id
+    if (current.repeatOne) {
+      event.target.seekTo(0, true)
+      event.target.playVideo()
+    } else current.onEnded?.()
+  }
+}

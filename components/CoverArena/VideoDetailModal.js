@@ -5,7 +5,7 @@ import ReviewList from './ReviewList';
 import ReviewStats from './ReviewStats';
 import { getUserVideoReview } from '../../lib/reviewApi';
 
-export default function VideoDetailModal({ video, isOpen, onClose, user, onArenaLike, isVotingActive = false, isVotingPending = false, onNext, onPrevious, continuous = false, onContinuousChange, autoPlay = false, onEnded, queuePosition, queueLength }) {
+export default function VideoDetailModal({ video, isOpen, onClose, user, onArenaLike, isVotingActive = false, isVotingPending = false, onNext, onPrevious, continuous = false, playbackMode = 'single', onPlaybackModeChange, autoPlay = false, onEnded, queuePosition, queueLength }) {
   const dialogRef = useRef(null);
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
@@ -110,12 +110,14 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
         </div>
 
         <div className="p-3 sm:p-6 border-b border-gray-800">
-          <YouTubePlayer video={video} autoPlay={autoPlay} onEnded={onEnded} />
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-            <p className="text-xs text-gray-400">{queuePosition > 0 && `${queuePosition} / ${queueLength} · `}{continuous ? '연속재생 켜짐' : '한 곡씩 감상'}</p>
-            {onContinuousChange && <button role="switch" aria-checked={continuous} onClick={() => onContinuousChange(!continuous)} className={`rounded-full px-4 py-2 text-sm ${continuous ? 'bg-violet-600 text-white' : 'border border-gray-600 text-gray-300'}`}>연속재생 {continuous ? '켜짐' : '꺼짐'}</button>}
+          <YouTubePlayer video={video} autoPlay={autoPlay} repeatOne={playbackMode === 'one'} onEnded={onEnded} />
+          <p className="mt-3 line-clamp-2 text-sm font-semibold leading-relaxed text-white">{video.title}</p>
+          <div className="mt-4 grid grid-cols-2 gap-3" aria-label="곡 이동">
+            <button disabled={!onPrevious} onClick={onPrevious} className="min-h-[48px] rounded-xl border border-gray-600 px-4 py-3 text-sm text-white disabled:opacity-30">⏮ 이전 곡</button>
+            <button disabled={!onNext} onClick={onNext} className="min-h-[48px] rounded-xl bg-violet-600 px-4 py-3 text-sm text-white disabled:opacity-30">다음 곡 ⏭</button>
           </div>
-          {continuous && !onNext && <p className="mt-2 text-xs text-gray-400">목록의 마지막 커버입니다. 재생이 끝나면 멈춥니다.</p>}
+          {onPlaybackModeChange && <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="재생 방식">{[['single','한 곡 재생'],['queue','목록 연속재생'],['one','한 곡 반복']].map(([mode,label]) => <button key={mode} aria-pressed={playbackMode === mode} onClick={() => onPlaybackModeChange(mode)} className={`min-h-[44px] rounded-full px-4 py-2 text-sm ${playbackMode === mode ? 'bg-violet-600 text-white' : 'border border-gray-600 text-gray-300'}`}>{label}</button>)}</div>}
+          <p className="mt-3 text-xs leading-relaxed text-gray-400" role="status">{queuePosition > 0 && `${queuePosition} / ${queueLength} · `}{playbackMode === 'one' ? '현재 곡이 끝나면 처음부터 다시 재생합니다.' : continuous ? onNext ? '이 곡이 끝나면 다음 곡으로 이어집니다.' : '마지막 곡입니다. 재생이 끝나면 멈춥니다.' : '이 곡이 끝나면 재생을 멈춥니다.'}</p>
         </div>
         {/* 탭 네비게이션 */}
         <div className="flex border-b border-neutral-700">
@@ -244,8 +246,6 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
               </div>
 
               <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-gray-800 pt-5">
-                <button disabled={!onPrevious} onClick={onPrevious} className="rounded-full border border-gray-700 px-4 py-3 text-sm text-white disabled:opacity-30">← 이전 커버</button>
-                <button disabled={!onNext} onClick={onNext} className="rounded-full bg-violet-600 px-5 py-3 text-sm text-white disabled:opacity-30">다음 커버 →</button>
                 <a href={`https://www.youtube.com/watch?v=${encodeURIComponent(video.youtube_id)}`} target="_blank" rel="noopener noreferrer" className="px-3 py-3 text-sm text-gray-300">YouTube에서 보기 ↗</a>
               </div>
               {/* 추가 정보 (YouTube API에서 가져온 모든 정보) */}

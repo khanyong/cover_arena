@@ -35,7 +35,8 @@ export default function Home({ shareTitle = '' }) {
   const [user, setUser] = useState(null)
   const [selectedVideo, setSelectedVideo] = useState(null)
   const [playbackQueue, setPlaybackQueue] = useState([])
-  const [continuous, setContinuous] = useState(false)
+  const [playbackMode, setPlaybackMode] = useState('single')
+  const continuous = playbackMode === 'queue'
   const [autoPlay, setAutoPlay] = useState(false)
   const [viewMode, setViewMode] = useState('grid')
   const [feedMode, setFeedMode] = useState('auto')
@@ -160,13 +161,13 @@ export default function Home({ shareTitle = '' }) {
   const selectedVideoDetails = selectedVideo ? videos.find(video => video.id === selectedVideo.id) || selectedVideo : null;
   const openVideo = (video, playAll = false) => {
     setPlaybackQueue([...filteredVideos])
-    setContinuous(playAll)
+    setPlaybackMode(playAll ? 'queue' : 'single')
     setAutoPlay(playAll)
     setSelectedVideo(video)
   }
   const moveVideo = direction => {
     const next = nextQueueVideo(playbackQueue, selectedVideo?.id, direction)
-    if (next) {setAutoPlay(continuous);setSelectedVideo(next)}
+    if (next) {setAutoPlay(true);setSelectedVideo(next)}
   }
   const nextVideo = nextQueueVideo(playbackQueue, selectedVideo?.id)
   const previousVideo = nextQueueVideo(playbackQueue, selectedVideo?.id, -1)
@@ -313,7 +314,8 @@ export default function Home({ shareTitle = '' }) {
           onNext={nextVideo ? () => moveVideo(1) : undefined}
           onPrevious={previousVideo ? () => moveVideo(-1) : undefined}
           continuous={continuous}
-          onContinuousChange={setContinuous}
+          playbackMode={playbackMode}
+          onPlaybackModeChange={setPlaybackMode}
           autoPlay={autoPlay}
           onEnded={() => {if (continuous && nextVideo) {setAutoPlay(true);setSelectedVideo(nextVideo)}}}
           queuePosition={playbackQueue.findIndex(v => v.id === selectedVideoDetails.id) + 1}
