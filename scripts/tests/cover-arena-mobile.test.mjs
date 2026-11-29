@@ -73,3 +73,17 @@ test('random playback handles empty and single-item lists and an unknown current
  assert.deepEqual(shufflePlaybackQueue([{id:'a'}],'a').map(v=>v.id),['a'])
  assert.deepEqual(shufflePlaybackQueue([{id:'a'}],'missing').map(v=>v.id),['a'])
 })
+
+import {usesAutomaticCinema} from '../../shared/lib/coverArenaViewport.js'
+test('Windows Edge never automatically expands even with touch, no hover and a landscape viewport',()=>{
+ assert.equal(usesAutomaticCinema({userAgent:'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/142',platform:'Win32',maxTouchPoints:10},true),false)
+ assert.equal(usesAutomaticCinema({userAgentData:{platform:'Windows',mobile:true},maxTouchPoints:10},true),false)
+ assert.equal(usesAutomaticCinema({userAgent:'Macintosh',platform:'MacIntel',maxTouchPoints:0},true),false)
+})
+test('handheld landscape expands automatically; portrait never does',()=>{
+ for(const device of [{userAgent:'iPhone',maxTouchPoints:5},{userAgent:'Android Mobile',maxTouchPoints:5},{userAgent:'Macintosh',platform:'MacIntel',maxTouchPoints:5},{userAgent:'iPad',maxTouchPoints:5}]){
+  assert.equal(usesAutomaticCinema(device,true),true)
+  assert.equal(usesAutomaticCinema(device,false),false)
+ }
+ assert.equal(usesAutomaticCinema({},true),false)
+})

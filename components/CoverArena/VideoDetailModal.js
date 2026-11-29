@@ -1,3 +1,4 @@
+import { usesAutomaticCinema } from '../../shared/lib/coverArenaViewport'
 import styles from './VideoDetailModal.module.css'
 import YouTubePlayer from './YouTubePlayer'
 import React, { useState, useEffect, useRef } from 'react';
@@ -12,7 +13,7 @@ export default function VideoDetailModal({ video, isOpen, onClose, user, onArena
   const [touchLandscape, setTouchLandscape] = useState(false);
   useEffect(() => {
     const query = window.matchMedia('(orientation: landscape) and (hover: none) and (pointer: coarse)');
-    const update = () => setTouchLandscape(query.matches);
+    const update = () => setTouchLandscape(usesAutomaticCinema(window.navigator, query.matches));
     update();
     query.addEventListener('change', update);
     return () => query.removeEventListener('change', update);
