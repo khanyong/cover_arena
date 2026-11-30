@@ -11,7 +11,7 @@ export default function YouTubePlayer({ video, autoPlay = false, repeatOne = fal
   useEffect(() => {
     let disposed = false
     let instance
-    const onStateChange = createPlaybackStateHandler({ getCurrent: () => latest.current, isHidden: () => document.hidden })
+    const onStateChange = createPlaybackStateHandler({ getCurrent: () => latest.current, isHidden: () => document.hidden, onPlaying: () => { if (!disposed) setMessage('') } })
     const mount = document.createElement('div')
     host.current.replaceChildren(mount)
     loadYouTubeApi().then(YT => {
@@ -23,7 +23,7 @@ export default function YouTubePlayer({ video, autoPlay = false, repeatOne = fal
         events: {
           onReady: event => { if (disposed) return; event.target.getIframe().setAttribute('allow','accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen'); player.current = event.target; setReady(true) },
           onStateChange,
-          onAutoplayBlocked: () => { if (!disposed) setMessage('자동 재생이 차단됐어요. 아래 재생 버튼을 눌러 이어 들으세요.') },
+          onAutoplayBlocked: event => { if (!disposed && event.target.getPlayerState() !== 1) setMessage('재생을 시작하려면 아래 ‘재생하기’를 눌러주세요.') },
           onError: () => { if (!disposed) setMessage('이 영상은 여기서 재생할 수 없어요. 다음 커버를 선택하거나 YouTube에서 열어주세요.') }
         }
       })

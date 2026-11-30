@@ -116,3 +116,14 @@ test('server clock API is fresh, read-only and rejects other methods',()=>{
  assert.equal(res.code,200);assert.ok(res.body.now>=before && res.body.now<=Date.now());assert.match(res.headers['Cache-Control'],/no-store/)
  clockHandler({method:'POST'},res);assert.equal(res.code,405)
 })
+
+test('actual playback clears the notice, while buffering and stale track events do not',()=>{
+ let notice='Tap to play',current={video:{youtube_id:'current'}}
+ const handler=createPlaybackStateHandler({getCurrent:()=>current,onPlaying:()=>{notice=''}})
+ const target={getVideoData:()=>({video_id:'current'})}
+ handler({data:3,target});assert.equal(notice,'Tap to play')
+ handler({data:1,target:{getVideoData:()=>({video_id:'previous'})}});assert.equal(notice,'Tap to play')
+ handler({data:1,target});assert.equal(notice,'')
+ notice='Tap to play again';handler({data:2,target});assert.equal(notice,'Tap to play again')
+ handler({data:1,target});assert.equal(notice,'')
+})
