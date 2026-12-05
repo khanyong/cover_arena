@@ -41,3 +41,24 @@
 .book:lang(ko) :global(.font-serif) {
   font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
 }
+
+/* Reading surfaces share the library palette; dark mode remains available. */
+.book{--surface:#fff;--line:#dce2e7;--muted:#667085;--accent:#264f47;--soft:#edf4ee}
+.book[data-book-theme="dark"]{--surface:#1b2029;--line:#3d4654;--muted:#b1bbc9;--accent:#b7d6c5;--soft:#243e34}
+.book>header{background:var(--surface);border-color:var(--line)}
+.book>header a,.book>header button{font-size:13px;min-height:36px;display:inline-flex;align-items:center}
+.book>header a[aria-current="page"]{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:6px}
+.book [data-reading-controls]{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:12px;color:var(--muted)}
+.book [data-reading-controls] button,.book [data-reading-controls] select{background:var(--surface);border:1px solid var(--line);border-radius:8px;min-height:40px;color:inherit}
+.book aside{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;align-self:start}
+.book aside h2{color:var(--accent);font-size:13px}
+.book aside a{padding:8px 10px;border-radius:8px}
+.book aside a[aria-current="page"]{background:var(--soft);color:var(--accent);font-weight:600}
+.column{align-self:start;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,48px)}
+.book .column>section>div>a{border-color:var(--line);border-radius:10px;font-size:13px}
+.book .column>section>div>a:first-child{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+.book button:focus-visible,.book a:focus-visible,.book select:focus-visible{outline:3px solid #73a58f;outline-offset:3px}
+.book[data-book-theme="light"] :global(.novel-math-prose){color:#344054}
+.book[data-book-theme="light"] :global(.novel-math-prose blockquote){color:#526171;border-color:#ccddd2}
+@media(max-width:640px){.column{border-radius:12px;padding:22px 18px}.book [data-reading-controls]{gap:8px;padding:12px}.book aside{padding:18px}}
+@media print{.column{border:0;padding:0;border-radius:0}}

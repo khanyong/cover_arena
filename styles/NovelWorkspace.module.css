@@ -1,0 +1,42 @@
+/* Route-scoped palette for the existing editor and comparison tools. */
+.workspace{background:#f7f8fa;color:#1d2939;min-height:100vh;font-family:Arial,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;--tw-prose-body:#344054;--tw-prose-headings:#1d2939;--tw-prose-bold:#1d2939}
+.workspace :global([class*="bg-zinc-95"]),.workspace :global([class*="bg-stone-95"]),.workspace :global([class*="bg-gray-95"]){background-color:#f7f8fa!important}
+.workspace :global([class*="bg-zinc-9"]),.workspace :global([class*="bg-stone-9"]),.workspace :global([class*="bg-gray-9"]){background-color:#fff!important}
+.workspace :global([class*="bg-zinc-8"]),.workspace :global([class*="bg-zinc-7"]),.workspace :global([class*="bg-stone-8"]),.workspace :global([class*="bg-gray-8"]){background-color:#edf1f3!important}
+.workspace :global([class*="text-zinc-1"]),.workspace :global([class*="text-zinc-2"]),.workspace :global([class*="text-stone-1"]),.workspace :global([class*="text-stone-2"]),.workspace :global([class~="text-white"]){color:#1d2939!important}
+.workspace :global([class*="text-zinc-3"]),.workspace :global([class*="text-zinc-4"]),.workspace :global([class*="text-stone-3"]),.workspace :global([class*="text-stone-4"]),.workspace :global([class*="text-gray-3"]),.workspace :global([class*="text-gray-4"]){color:#667085!important}
+.workspace :global([class*="border-zinc-"]),.workspace :global([class*="border-stone-"]),.workspace :global([class*="border-gray-"]){border-color:#dce2e7!important}
+.workspace :global([class*="text-amber-"]){color:#376951!important}
+.workspace :global([class*="border-amber-"]){border-color:#ccddd2!important}
+.workspace :global([class*="bg-amber-"]){background-color:#edf4ee!important}
+.workspace :global([class~="bg-amber-500"]),.workspace :global([class~="bg-amber-400"]),.workspace :global([class~="bg-amber-600"]){background-color:#264f47!important;color:white!important}
+.workspace :global([class~="bg-amber-500"]):hover,.workspace :global([class~="bg-amber-400"]):hover{background-color:#193e36!important}
+.workspace :global([class*="bg-gradient-"]){background-image:none!important}
+.workspace :global([class~="text-transparent"]){color:#264f47!important}
+.workspace :global([class*="shadow-2xl"]),.workspace :global([class*="shadow-lg"]){box-shadow:0 8px 28px #1d293908!important}
+.workspace :global(.prose){--tw-prose-body:#344054;--tw-prose-headings:#1d2939;--tw-prose-bold:#1d2939;--tw-prose-links:#264f47;--tw-prose-quotes:#526171;--tw-prose-invert-body:#344054;--tw-prose-invert-headings:#1d2939;--tw-prose-invert-bold:#1d2939;--tw-prose-invert-links:#264f47;--tw-prose-invert-quotes:#526171;color:#344054}
+.workspace :global([class*="text-emerald-"]),.workspace :global([class*="text-green-3"]),.workspace :global([class*="text-green-4"]){color:#286044!important}
+.workspace :global([class*="text-rose-3"]),.workspace :global([class*="text-rose-4"]),.workspace :global([class*="text-red-3"]),.workspace :global([class*="text-red-4"]){color:#ad3434!important}
+.workspace :global([class*="text-blue-3"]),.workspace :global([class*="text-blue-4"]),.workspace :global([class*="text-sky-3"]),.workspace :global([class*="text-sky-4"]),.workspace :global([class*="text-cyan-3"]),.workspace :global([class*="text-cyan-4"]){color:#276389!important}
+.workspace :global([class*="text-purple-3"]),.workspace :global([class*="text-purple-4"]){color:#70508a!important}
+.workspace :global(input),.workspace :global(textarea),.workspace :global(select){color-scheme:light;accent-color:#264f47}
+.workspace :global(input::placeholder),.workspace :global(textarea::placeholder){color:#8c95a2}
+.workspace :global(button:focus-visible),.workspace :global(a:focus-visible),.workspace :global(input:focus-visible),.workspace :global(textarea:focus-visible),.workspace :global(select:focus-visible){outline:3px solid #73a58f;outline-offset:3px}
+.workspace :global(::selection){background:#d9e9df;color:#193e36}
+.workspace :global(.local-review){background:#fff!important;color:#344054!important;border-color:#dce2e7!important;border-radius:16px!important}
+.workspace :global(.local-review button),.workspace :global(.local-review select),.workspace :global(.local-review textarea){background:#f7f8fa!important;color:#344054!important;border-color:#dce2e7!important}
+.workspace :global(.local-review .selected-version){background:#edf4ee!important;border-color:#60967a!important}
+.workspace :global(.local-review .version-label){background:#edf1f3!important;color:#344054!important}
+.workspace :global(.local-review .selected-badge){color:#286044!important}
+.workspace :global(.local-review header p),.workspace :global(.local-review summary),.workspace :global(.local-review .version-label span){color:#667085!important}
+
+.workspace :global([class*="bg-slate-9"]){background-color:#fff!important}
+.workspace :global([class*="bg-slate-8"]){background-color:#edf1f3!important}
+.workspace :global([class*="text-slate-1"]),.workspace :global([class*="text-slate-2"]){color:#1d2939!important}
+.workspace :global([class*="text-slate-3"]),.workspace :global([class*="text-slate-4"]){color:#667085!important}
+.workspace :global([class*="border-slate-"]){border-color:#dce2e7!important}
+.workspace :global([class~="bg-blue-500"]),.workspace :global([class~="bg-blue-600"]),.workspace :global([class~="bg-indigo-600"]),.workspace :global([class~="bg-emerald-600"]),.workspace :global([class~="bg-green-600"]){background-color:#264f47!important;color:#fff!important}
+.workspace :global([class~="bg-red-500"]),.workspace :global([class~="bg-red-600"]),.workspace :global([class~="bg-rose-600"]){color:#fff!important}
+
+/* Keep the page canvas distinct from the white editor surfaces. */
+.workspace :global([class*="bg-zinc-950"]),.workspace :global([class*="bg-stone-950"]),.workspace :global([class*="bg-gray-950"]){background-color:#f7f8fa!important}

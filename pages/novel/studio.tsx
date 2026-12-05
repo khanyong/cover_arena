@@ -1,3 +1,4 @@
+import NovelWorkspace from '../../components/NovelPlatform/NovelWorkspace';
 import {AuthorStudioBoundary} from '../../components/NovelPlatform/AuthorStudioBoundary';
 import React, { useState, useEffect } from 'react';
 import Head from 'next/head';
@@ -7,7 +8,7 @@ import { initialNovelData } from '../../components/NovelPlatform/novelData';
 import { novels } from '../../shared/lib/supabase';
 import { ReaderAccountControls, ReaderSessionBoundary } from '../../components/NovelPlatform/ReaderSessionBoundary';
 
-export default function NovelDashboard() {
+function NovelDashboard() {
   return <AuthorStudioBoundary><NovelDashboardContent /></AuthorStudioBoundary>;
 }
 
@@ -78,29 +79,29 @@ function NovelDashboardContent() {
       {/* Navigation Bar */}
       <nav className="border-b border-zinc-800 bg-zinc-900/80 backdrop-blur sticky top-0 z-50">
         <ReaderAccountControls />
-        <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-6 min-h-16 py-4 flex flex-wrap gap-4 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link href="/" className="text-xl font-black tracking-tight text-amber-400 hover:text-amber-300 transition-colors">
               N O V E L <span className="text-xs px-2 py-0.5 rounded bg-amber-500/20 border border-amber-500/30 text-amber-300 font-mono">STUDIO</span>
             </Link>
             <span className="text-zinc-600">|</span>
-            <span className="text-xs text-zinc-400 font-medium">Paper-based Novel Version Control Platform</span>
+            <span className="text-xs text-zinc-400 font-medium">원고 · 버전 · 작품 관리</span>
           </div>
           <div className="flex items-center gap-4 text-xs">
             <Link
               href="/tools/novel-diff"
               className="bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 px-3 py-1.5 rounded-lg transition-colors font-semibold flex items-center gap-1.5"
             >
-              <span>⚖️</span> Version Comparison Studio
+              <span>⚖️</span> 버전 비교 작업실
             </Link>
             <Link href="/papers" className="text-zinc-400 hover:text-zinc-200 transition-colors font-semibold">
-              📄 Paper Research Vault (/papers)
+              📄 연구 자료실
             </Link>
           </div>
         </div>
       </nav>
 
-      <div className="max-w-7xl mx-auto px-6 pt-6 flex flex-wrap gap-5 text-amber-200"><Link href="/novel">독자·작가 입구</Link><Link href="/novel/reader-access">독자 제공본·열람 권한 관리</Link><Link href="/read/quantum-vibration-novel">독자 화면</Link></div>
+      <div className="max-w-7xl mx-auto px-6 pt-6 flex flex-wrap gap-5 text-amber-200"><Link href="/novel">소설 서재</Link><Link href="/novel/reader-access">독자 제공본·열람 권한 관리</Link><Link href="/read/quantum-vibration-novel">독자 화면 ↗</Link></div>
       {/* Main Content */}
       <main className="max-w-7xl mx-auto px-6 py-12">
         {/* Header Banner */}
@@ -108,16 +109,16 @@ function NovelDashboardContent() {
           <div className="absolute right-0 top-0 w-96 h-96 bg-amber-500/5 rounded-full blur-3xl -z-0 pointer-events-none"></div>
           <div className="relative z-10 max-w-3xl">
             <span className="inline-block text-xs font-bold text-amber-400 bg-amber-500/10 px-3 py-1 rounded-full border border-amber-500/20 mb-4">
-              ✨ Independent Version Control for Acts, Chapters & Paragraphs
+              WRITING WORKSPACE
             </span>
-            <h1 className="text-4xl font-extrabold tracking-tight text-white mb-4 leading-tight">
-              Paper-based Sci-Fi Novel Writing & <br />
+            <h1 className="text-3xl font-semibold tracking-tight text-white mb-4 leading-tight">
+              작가 작업실<br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">
-                Version Comparison Studio for the Master Draft
+                원고를 정리하고, 다음 이야기를 만드세요
               </span>
             </h1>
             <p className="text-zinc-300 text-sm leading-relaxed mb-6">
-              Construct your novel based on core theoretical formulas from original papers such as Node singularities, chameleon mechanisms, and the Gertsenshtein effect. Manage <strong>independent versions for each paragraph (v1.0, v1.1, v2.0...)</strong>, compare them in real-time, and combine them to complete your master draft.
+              작품을 선택해 원고를 편집하고, 버전별 변화를 비교하세요. 막·장·단락 단위로 작업을 이어갈 수 있습니다.
             </p>
           </div>
         </div>
@@ -126,23 +127,23 @@ function NovelDashboardContent() {
         <div>
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-xl font-bold text-white flex items-center gap-2">
-              <span>📚</span> Novel Projects in Progress
+              <span>📚</span> 작업 중인 작품
             </h2>
             <button
               onClick={handleCreateNewVolume}
               className="bg-amber-500 hover:bg-amber-600 text-zinc-950 px-4 py-2 text-sm font-bold rounded-lg transition-colors shadow-lg shadow-amber-500/20"
             >
-              + Create New Volume
+              + 새 작품 만들기
             </button>
           </div>
 
           {loading ? (
             <div className="text-center text-zinc-400 py-20 animate-pulse">
-              Loading data...
+              작품을 불러오고 있습니다.
             </div>
           ) : novelList.filter(n => !(n.slug?.endsWith('-en'))).length === 0 ? (
             <div className="text-center text-zinc-400 py-20 bg-zinc-900/50 rounded-2xl border border-zinc-800">
-              No projects created yet. Click '+ Create New Volume' to begin.
+              등록된 작품이 없습니다. 새 작품을 만들어 시작하세요.
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -154,9 +155,9 @@ function NovelDashboardContent() {
                 <div>
                   <div className="flex items-center justify-between mb-3 text-xs text-zinc-400">
                     <span className="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-2.5 py-0.5 rounded font-mono font-semibold">
-                      Latest Version: {novel.versionHistory && novel.versionHistory.length > 0 ? novel.versionHistory[novel.versionHistory.length - 1] : 'v1.0'}
+                      최근 버전: {novel.versionHistory && novel.versionHistory.length > 0 ? novel.versionHistory[novel.versionHistory.length - 1] : 'v1.0'}
                     </span>
-                    <span>Last Updated: {novel.updatedAt || 'Unknown'}</span>
+                    <span>수정일: {novel.updatedAt || '미등록'}</span>
                   </div>
 
                   <h3 className="text-2xl font-bold text-white group-hover:text-amber-400 transition-colors mb-2">
@@ -171,7 +172,7 @@ function NovelDashboardContent() {
                   {/* Logline Preview Box */}
                   {novel.logline && (
                     <div className="bg-amber-500/10 border border-amber-500/20 rounded-xl p-3.5 mb-4 text-xs">
-                      <span className="font-bold text-amber-400 block mb-1">💡 Logline:</span>
+                      <span className="font-bold text-amber-400 block mb-1">작품 소개</span>
                       <p className="text-zinc-200 leading-relaxed italic">
                         "{novel.logline}"
                       </p>
@@ -181,7 +182,7 @@ function NovelDashboardContent() {
                   {/* Characters Preview */}
                   {novel.characters && (
                     <div className="mb-4">
-                      <span className="text-[11px] font-bold text-zinc-400 block mb-2">👥 Key Characters:</span>
+                      <span className="text-[11px] font-bold text-zinc-400 block mb-2">주요 인물</span>
                       <div className="flex flex-wrap gap-1.5 text-[11px]">
                         {novel.characters.map((c: any) => (
                           <span key={c.id} className="bg-zinc-950 border border-zinc-800 text-zinc-300 px-2 py-0.5 rounded">
@@ -195,8 +196,8 @@ function NovelDashboardContent() {
 
                 <div>
                   <div className="flex items-center justify-between text-xs text-zinc-400 pb-4 mb-4 border-b border-zinc-800">
-                    <span>Author: {novel.author}</span>
-                    <span>Structure: {novel.acts ? novel.acts.length : 0} Acts / {novel.chapterCount ? novel.chapterCount : (novel.acts ? novel.acts.reduce((acc: number, a: any) => acc + (a.chapters ? a.chapters.length : 0), 0) : 0)} Chapters</span>
+                    <span>작가: {novel.author}</span>
+                    <span>구성: {novel.acts ? novel.acts.length : 0}막 / {novel.chapterCount ? novel.chapterCount : (novel.acts ? novel.acts.reduce((acc: number, a: any) => acc + (a.chapters ? a.chapters.length : 0), 0) : 0)}장</span>
                   </div>
 
                   <div className="flex gap-2">
@@ -204,13 +205,13 @@ function NovelDashboardContent() {
                       href={`/novel/${novel.slug}`}
                       className="flex-1 bg-amber-500 hover:bg-amber-600 text-zinc-950 font-bold text-sm py-3 rounded-xl transition-colors flex items-center justify-center gap-2 shadow-lg shadow-amber-500/10"
                     >
-                      <span>📖 KOR Studio</span>
+                      <span>한국어 원고 열기</span>
                     </Link>
                     <Link
                       href={`/novel/${novel.slug}/en`}
                       className="flex-1 bg-zinc-800 hover:bg-zinc-700 text-amber-400 border border-amber-500/30 font-bold text-sm py-3 rounded-xl transition-colors flex items-center justify-center gap-2"
                     >
-                      <span>🌐 ENG Studio</span>
+                      <span>영문 원고 열기</span>
                     </Link>
                   </div>
                 </div>
@@ -222,4 +223,8 @@ function NovelDashboardContent() {
       </main>
     </div>
   );
+}
+
+export default function ThemedNovelPage() {
+  return <NovelWorkspace><NovelDashboard /></NovelWorkspace>;
 }
