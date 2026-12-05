@@ -427,3 +427,37 @@ for (const state of [{ loading: true, error: '' }, { loading: false, error: 'Syn
     if (state.error) assert.match(html, /다시 확인/);
   });
 }
+
+test('reader defaults to a real light palette and separates theme choices from layout', () => {
+  const html = renderReader();
+  assert.match(html, /data-reading-sheet[^>]*data-reader-theme="light"/);
+  const themes = html.match(/<div role="group" aria-label="본문 화면 테마"[\s\S]*?<\/div>/)?.[0];
+  assert.ok(themes);
+  assert.match(themes, /aria-pressed="true"[^>]*>밝은 화면<\/button>/);
+  assert.match(themes, /aria-pressed="false"[^>]*>따뜻한 화면<\/button>/);
+  assert.match(themes, /aria-pressed="false"[^>]*>어두운 화면<\/button>/);
+  assert.doesNotMatch(html, />책 모드<\/button>/);
+  const edit = renderReader(novel(), { readingOnly: false });
+  assert.match(edit, />스크롤<\/button>/);
+  assert.match(edit, />책 모드<\/button>/);
+});
+
+test('all sheet palettes and selected review buttons retain readable contrast', async () => {
+  const luminance = hex => {
+    const raw = hex.replace('#', '');
+    const normalized = raw.length === 3 ? [...raw].map(v => v + v).join('') : raw;
+    const values = normalized.match(/../g).map(v => parseInt(v, 16) / 255).map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
+    return values[0] * .2126 + values[1] * .7152 + values[2] * .0722;
+  };
+  const contrast = (a, b) => (Math.max(luminance(a), luminance(b)) + .05) / (Math.min(luminance(a), luminance(b)) + .05);
+  for (const theme of ['light', 'warm', 'dark']) {
+    const rule = css.match(new RegExp(`\\[data-reader-theme="${theme}"\\]\\{([^}]+)`))?.[1];
+    assert.ok(rule, theme);
+    const bg = rule.match(/--sheet-bg:(#[a-f0-9]+)/)[1];
+    const text = rule.match(/--sheet-text:(#[a-f0-9]+)/)[1];
+    assert.ok(contrast(bg, text) >= 4.5, `${theme} body contrast`);
+  }
+  const workspace = await readFile(`${root}styles/NovelWorkspace.module.css`, 'utf8');
+  assert.match(workspace, /button\[aria-pressed="true"\]\[class~="aria-pressed:bg-sky-900"\]/);
+  assert.ok(contrast('#264f47', '#ffffff') >= 4.5);
+});

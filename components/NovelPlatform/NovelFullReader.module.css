@@ -95,3 +95,23 @@
   line-height: 1.4;
   margin: 1.4em 0 .8em;
 }
+
+/* Color choices apply independently from scroll/book layout. */
+.themePicker{display:flex;flex-wrap:wrap;gap:4px;padding:4px;background:#f1f3f5;border:1px solid #dce2e7;border-radius:10px}
+.themePicker .themeButton{border:0;border-radius:7px;padding:7px 10px;font-size:12px;color:#526171;background:transparent;min-height:32px;cursor:pointer}
+.themePicker .themeButton[aria-pressed="true"]{background:#264f47!important;color:#fff!important;font-weight:600}
+.readerRoot [data-reader-theme="light"]{--sheet-bg:#fff;--sheet-text:#344054;--sheet-muted:#667085;--sheet-panel:#f7f8fa;--sheet-line:#dce2e7;--sheet-accent:#376951}
+.readerRoot [data-reader-theme="warm"]{--sheet-bg:#faf4e8;--sheet-text:#443b30;--sheet-muted:#756956;--sheet-panel:#f0e7d7;--sheet-line:#d7cbb7;--sheet-accent:#526344}
+.readerRoot [data-reader-theme="dark"]{--sheet-bg:#1b2029;--sheet-text:#e4e9ef;--sheet-muted:#b1bbc9;--sheet-panel:#252d39;--sheet-line:#465263;--sheet-accent:#b7d6c5}
+.readerRoot [data-reading-sheet][data-reader-theme]{background:var(--sheet-bg)!important;background-image:none!important;color:var(--sheet-text)!important;border-color:var(--sheet-line)!important;box-shadow:none!important;color-scheme:light}
+.readerRoot [data-reading-sheet][data-reader-theme="dark"]{color-scheme:dark}
+.readerRoot [data-reader-theme] :global([class*="bg-zinc-"]),.readerRoot [data-reader-theme] :global([class*="bg-stone-"]){background-color:var(--sheet-panel)!important}
+.readerRoot [data-reader-theme] :global([class*="text-zinc-"]),.readerRoot [data-reader-theme] :global([class*="text-stone-"]),.readerRoot [data-reader-theme] :global([class~="text-white"]){color:var(--sheet-text)!important}
+.readerRoot [data-reader-theme] :global([class*="border-zinc-"]),.readerRoot [data-reader-theme] :global([class*="border-stone-"]){border-color:var(--sheet-line)!important}
+.readerRoot [data-reader-theme] :global([class*="text-amber-"]){color:var(--sheet-accent)!important}
+.readerRoot [data-reader-theme] :global(.novel-math-prose),.readerRoot [data-reader-theme] :global(.novel-math-prose p),.readerRoot [data-reader-theme] :global(.novel-math-prose li),.readerRoot [data-reader-theme] :global(.novel-math-prose strong),.readerRoot [data-reader-theme] :global(.novel-math-prose h2),.readerRoot [data-reader-theme] :global(.novel-math-prose h3){color:var(--sheet-text)!important}
+.readerRoot [data-reader-theme] :global(.prose){--tw-prose-body:var(--sheet-text);--tw-prose-headings:var(--sheet-text);--tw-prose-bold:var(--sheet-text);--tw-prose-quotes:var(--sheet-muted);--tw-prose-invert-body:var(--sheet-text);--tw-prose-invert-headings:var(--sheet-text);--tw-prose-invert-bold:var(--sheet-text)}
+
+.readerRoot [data-reader-theme] :global([class*="text-[#"]){color:var(--sheet-text)!important}
+.readerRoot [data-reader-theme] :global([class~="bg-[#201d19]"]),.readerRoot [data-reader-theme] :global([class~="bg-[#141311]/50"]){background-color:var(--sheet-panel)!important;border-color:var(--sheet-line)!important}
+.readerRoot [data-reader-theme="dark"] :global([class*="text-sky-"]),.readerRoot [data-reader-theme="dark"] :global([class*="text-blue-"]){color:#a8d7f2!important}

@@ -40,3 +40,10 @@
 
 /* Keep the page canvas distinct from the white editor surfaces. */
 .workspace :global([class*="bg-zinc-950"]),.workspace :global([class*="bg-stone-950"]),.workspace :global([class*="bg-gray-950"]){background-color:#f7f8fa!important}
+
+/* Selected review actions need their own foreground as well as background. */
+.workspace :global(button[aria-pressed="true"][class~="aria-pressed:bg-sky-900"]),
+.workspace :global(button[aria-pressed="true"][class~="aria-pressed:bg-blue-900"]),
+.workspace :global(button[aria-pressed="true"][class~="aria-pressed:bg-emerald-900"]),
+.workspace :global([class~="bg-sky-700"]),.workspace :global([class~="bg-sky-800"]),.workspace :global([class~="bg-sky-900"]){background-color:#264f47!important;color:#fff!important;border-color:#264f47!important}
+.workspace :global(button[aria-pressed="true"][class~="aria-pressed:bg-sky-900"]) :global(span){color:#fff!important}

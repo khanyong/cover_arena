@@ -473,6 +473,7 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
 
   // 뷰 모드 (스크롤 vs 양면 책)
   const [viewMode, setViewMode] = useState<'scroll' | 'book'>('scroll');
+  const [readingTheme, setReadingTheme] = useState<'light' | 'warm' | 'dark'>('light');
   const [editingSceneId, setEditingSceneId] = useState<string | null>(null);
   const [editingSceneTitle, setEditingSceneTitle] = useState<string>('');
 
@@ -811,6 +812,13 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
           </span>
           </>}
 
+          <div role="group" aria-label="본문 화면 테마" className={styles.themePicker}>
+            {([{ value: 'light', label: '밝은 화면' }, { value: 'warm', label: '따뜻한 화면' }, { value: 'dark', label: '어두운 화면' }] as const).map(theme => (
+              <button key={theme.value} type="button" aria-pressed={readingTheme === theme.value} onClick={() => keepReadingPosition(() => setReadingTheme(theme.value))} className={styles.themeButton}>{theme.label}</button>
+            ))}
+          </div>
+          {/* Layout is independent of the reading palette. */}
+          {!readingOnly && <>
           {/* View Mode Toggle */}
           <div className="flex items-center gap-1 bg-zinc-950 p-1 rounded-xl border border-zinc-800 ml-1">
             <button
@@ -820,7 +828,7 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                 viewMode === 'scroll' ? 'bg-amber-500 text-zinc-950 shadow' : 'text-zinc-400 hover:text-zinc-200'
               }`}
             >
-              {readingOnly ? '어두운 화면' : '📜 스크롤'}
+              스크롤
             </button>
             <button
               type="button" aria-pressed={viewMode === 'book'}
@@ -829,9 +837,10 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                 viewMode === 'book' ? 'bg-[#3a352c] text-[#e0d6c8] shadow' : 'text-zinc-400 hover:text-zinc-200'
               }`}
             >
-              {readingOnly ? '따뜻한 화면' : '📖 책 모드'}
+              책 모드
             </button>
           </div>
+          </>}
 
           <div className="flex items-center gap-2 ml-1">
             <span className="text-zinc-500 text-xs">🔍</span>
@@ -916,7 +925,7 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
       />}
 
       {/* Full Novel Document Sheet */}
-      <div data-reading-sheet data-reading-width={readingWidth} data-reading-spacing={readingSpacing} data-reading-font={readingFont} className={`${readingOnly ? styles.readingSheet : ''} border rounded-3xl p-4 sm:p-8 lg:p-12 shadow-2xl space-y-12 ${
+      <div data-reading-sheet data-reader-theme={readingTheme} data-reading-width={readingWidth} data-reading-spacing={readingSpacing} data-reading-font={readingFont} className={`${readingOnly ? styles.readingSheet : ''} border rounded-3xl p-4 sm:p-8 lg:p-12 shadow-2xl space-y-12 ${
         viewMode === 'book' 
           ? 'bg-[#1a1815] bg-[radial-gradient(#2a2620_1px,transparent_1px)] [background-size:20px_20px] text-[#e0d6c8] border-[#3a352c] shadow-[inset_0_0_120px_rgba(0,0,0,0.8)]' 
           : 'bg-zinc-900/80 border-zinc-800 text-zinc-200'
