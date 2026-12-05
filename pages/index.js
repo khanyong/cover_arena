@@ -1,23 +1,12 @@
-import { useEffect, useState } from 'react'
 import Head from 'next/head'
 import LandingPage from '../shared/components/landing/LandingPage'
 
 export default function Home() {
-  const [mounted, setMounted] = useState(false)
-
-  useEffect(() => {
-    setMounted(true)
-  }, [])
-
-  if (!mounted) {
-    return null
-  }
-
   return (
     <>
       <Head>
-        <title>Developer Portfolio | Full-Stack Web Applications</title>
-        <meta name="description" content="Professional portfolio showcasing full-stack web applications with real-time systems, data visualization, and machine learning" />
+        <title>PROJECTS | 프로젝트 모음</title>
+        <meta name="description" content="프로젝트 소개와 서비스 바로가기를 한곳에서 확인하세요." />
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <LandingPage />

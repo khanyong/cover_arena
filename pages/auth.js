@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import Head from 'next/head'
+import styles from '../styles/Auth.module.css'
 import Link from 'next/link'
 import { auth, supabase } from '../shared/lib/supabase'
 import { getSafeAuthReturnPath } from '../shared/lib/authReturnPath'
@@ -11,6 +12,7 @@ export default function Auth() {
   const [password, setPassword] = useState('')
   const [username, setUsername] = useState('')
   const [loading, setLoading] = useState(false)
+  const [showPassword, setShowPassword] = useState(false)
   const [message, setMessage] = useState('')
   const router = useRouter()
   const returnPath = getSafeAuthReturnPath(router.query.next)
@@ -94,104 +96,61 @@ export default function Auth() {
     }
   }
 
+  const switchMode = (login) => {
+    if (loading || login === isLogin) return
+    setIsLogin(login)
+    setMessage('')
+    setPassword('')
+    setShowPassword(false)
+  }
+
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900 flex items-center justify-center">
-      <Head>
-        <title>{isLogin ? '로그인' : '회원가입'} - Cover Battle Arena 100</title>
-      </Head>
-      
-      <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-8 w-96">
-        <div className="text-center mb-6">
-          <h1 className="text-2xl font-bold text-white mb-2">
-            {isLogin ? '🔐 로그인' : '📝 회원가입'}
-          </h1>
-          <p className="text-gray-300">
-            Cover Battle Arena 100에 {isLogin ? '로그인' : '가입'}하세요
-          </p>
-        </div>
-        
-        <form onSubmit={handleSubmit} className="space-y-4">
-          {!isLogin && (
-            <div>
-              <label className="block text-gray-300 text-sm mb-2">사용자명</label>
-              <input
-                type="text"
-                value={username}
-                onChange={(e) => setUsername(e.target.value)}
-                placeholder="사용자명을 입력하세요"
-                required={!isLogin}
-                className="w-full px-4 py-2 rounded-lg bg-white bg-opacity-20 text-white placeholder-gray-300 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-blue-500"
-              />
-            </div>
-          )}
-          
-          <div>
-            <label className="block text-gray-300 text-sm mb-2">이메일</label>
-            <input
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              placeholder="이메일을 입력하세요"
-              required
-              className="w-full px-4 py-2 rounded-lg bg-white bg-opacity-20 text-white placeholder-gray-300 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-blue-500"
-            />
+    <main className={styles.page}>
+      <Head><title>{isLogin ? '로그인' : '회원가입'} - 공통 계정</title></Head>
+      <header className={styles.header}>
+        <Link href="/" className={styles.brand}><span className={styles.brandIcon} aria-hidden="true">✳</span> PROJECTS <span className={styles.brandLabel}>공통 계정</span></Link>
+        <Link href="/" className={styles.back}>홈으로 <span aria-hidden="true">↗</span></Link>
+      </header>
+      <div className={styles.layout}>
+        <section className={styles.intro} aria-label="공통 계정 안내">
+          <span className={styles.eyebrow}>SHARED ACCOUNT</span>
+          <h1>모든 프로젝트를<br />하나의 계정으로<span>.</span></h1>
+          <p>하나의 계정으로 로그인하고<br />이용하던 페이지로 돌아가세요.</p>
+        </section>
+        <section className={styles.card} aria-labelledby="auth-heading">
+          <div className={styles.tabs} aria-label="계정 메뉴">
+            <button type="button" aria-pressed={isLogin} disabled={loading} onClick={() => switchMode(true)}>로그인</button>
+            <button type="button" aria-pressed={!isLogin} disabled={loading} onClick={() => switchMode(false)}>회원가입</button>
           </div>
-          
-          <div>
-            <label className="block text-gray-300 text-sm mb-2">비밀번호</label>
-            <input
-              type="password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              placeholder="비밀번호를 입력하세요"
-              required
-              minLength={6}
-              className="w-full px-4 py-2 rounded-lg bg-white bg-opacity-20 text-white placeholder-gray-300 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-blue-500"
-            />
+          <div className={styles.cardHeading}>
+            <h2 id="auth-heading">{isLogin ? '다시 만나 반가워요' : '새로운 시작을 함께해요'}</h2>
+            <p>{isLogin ? '공통 계정의 이메일과 비밀번호를 입력해주세요.' : '모든 프로젝트에서 사용할 계정을 만드세요.'}</p>
           </div>
-          
-          {message && (
-            <div className={`p-3 rounded-lg text-sm ${
-              message.includes('완료') ? 'bg-green-600 text-white' : 'bg-red-600 text-white'
-            }`}>
-              {message}
+          <form onSubmit={handleSubmit} className={styles.form} aria-busy={loading}>
+            {!isLogin && <div className={styles.field}>
+              <label htmlFor="auth-username">사용자명</label>
+              <input id="auth-username" name="username" autoComplete="nickname" value={username} onChange={e => setUsername(e.target.value)} placeholder="사용할 이름을 입력하세요" required disabled={loading} />
+            </div>}
+            <div className={styles.field}>
+              <label htmlFor="auth-email">이메일</label>
+              <input id="auth-email" name="email" type="email" autoComplete="email" autoCapitalize="none" spellCheck={false} value={email} onChange={e => setEmail(e.target.value)} placeholder="name@example.com" required disabled={loading} />
             </div>
-          )}
-          
-          <button
-            type="submit"
-            disabled={loading || !router.isReady}
-            className={`w-full px-4 py-2 rounded-lg font-semibold transition-colors ${
-              loading
-                ? 'bg-gray-600 text-gray-400 cursor-not-allowed'
-                : 'bg-blue-600 text-white hover:bg-blue-700'
-            }`}
-          >
-            {loading ? '처리 중...' : (isLogin ? '로그인' : '회원가입')}
-          </button>
-        </form>
-        
-        <div className="mt-6 text-center">
-          <button
-            onClick={() => {
-              setIsLogin(!isLogin)
-              setMessage('')
-              setEmail('')
-              setPassword('')
-              setUsername('')
-            }}
-            className="text-gray-300 hover:text-white transition-colors"
-          >
-            {isLogin ? '계정이 없으신가요? 회원가입' : '이미 계정이 있으신가요? 로그인'}
-          </button>
-        </div>
-        
-        <div className="mt-4 text-center">
-          <Link href="/" className="text-gray-300 hover:text-white">
-            ← 메인 페이지로 돌아가기
-          </Link>
-        </div>
+            <div className={styles.field}>
+              <label htmlFor="auth-password">비밀번호</label>
+              <div className={styles.password}>
+                <input id="auth-password" name="password" type={showPassword ? 'text' : 'password'} autoComplete={isLogin ? 'current-password' : 'new-password'} value={password} onChange={e => setPassword(e.target.value)} placeholder={isLogin ? '비밀번호를 입력하세요' : '6자 이상 입력하세요'} required minLength={isLogin ? undefined : 6} disabled={loading} aria-describedby={!isLogin ? 'password-hint' : undefined} />
+                <button type="button" onClick={() => setShowPassword(!showPassword)} aria-label={showPassword ? '비밀번호 숨기기' : '비밀번호 보기'} aria-pressed={showPassword}>{showPassword ? '숨기기' : '보기'}</button>
+              </div>
+              {!isLogin && <span id="password-hint" className={styles.hint}>비밀번호는 6자 이상으로 설정해주세요.</span>}
+            </div>
+            {message && <div role={message.includes('완료') ? 'status' : 'alert'} className={`${styles.message} ${message.includes('완료') ? styles.success : styles.error}`}>{message}</div>}
+            <button type="submit" disabled={loading || !router.isReady} className={styles.submit}>{loading ? '처리 중…' : isLogin ? '로그인' : '계정 만들기'}{!loading && <span aria-hidden="true">→</span>}</button>
+          </form>
+          <p className={styles.switch}>{isLogin ? '아직 계정이 없으신가요?' : '이미 계정이 있으신가요?'} <button type="button" disabled={loading} onClick={() => switchMode(!isLogin)}>{isLogin ? '회원가입' : '로그인'}</button></p>
+          <div className={styles.cardFooter}><span aria-hidden="true">◇</span> 모든 프로젝트에 함께 사용하는 공통 계정입니다.</div>
+        </section>
       </div>
-    </div>
+      <footer className={styles.footer}>공통 계정 · 로그인 및 회원가입</footer>
+    </main>
   )
-} 
+}
