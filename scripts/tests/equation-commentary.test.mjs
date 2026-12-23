@@ -23,6 +23,23 @@ test('all companion entries have language-specific anchors and occurrence-specif
 test('inline-on-a-line display delimiters render display math without changing source',()=>{
  const source='$$ V_{\\epsilon}(r) \\sim \\frac{1}{r^2+\\epsilon^2} $$';assert.match(renderBookParagraph(source),/katex-display/);assert.equal(normalizeDisplayMath(source),'$$\nV_{\\epsilon}(r) \\sim \\frac{1}{r^2+\\epsilon^2}\n$$');
 });
+test('reordered Act 3 and refined Korean equation commentary headings render styled boxes',()=>{
+ for(const [heading,expectedNote] of [
+  ['수식 해설 93: 대기 상대속도가 정하는 압력의 척도',93],
+  ['Equation note 93: Speed through the air sets the pressure scale',93],
+  ['수식 해설 94: 기울어진 가속도의 횡방향 성분',94],
+  ['Equation note 94: A tilted acceleration has a sideways component',94],
+  ['수식 해설 95–96: 기준계를 기술하는 것은 힘을 만들어 내는 것이 아니다',95],
+  ['Equation note 95–96: Describing a frame is not creating a force',95],
+  ['수식 해설 15–16: 수개월 규모의 주기',15],
+  ['수식 해설 98: 제어기가 무엇을 더 가치 있게 세도록 요청받는가',98],
+  ['수식 해설 99–100: 상쇄 뒤에도 나머지가 남을 수 있다',99],
+ ]){
+  const h=renderBookParagraph(`> **${heading}**\n>\n> Commentary body.`);
+  assert.match(h,/class="equation-commentary"/);
+  assert.ok(h.includes(`data-equation-note="${expectedNote}"`));
+ }
+});
 test('EPUB destinations accept only generated chapter targets; unsafe links remain blocked',()=>{
  const h=renderBookParagraph(`> **${index.groups[0].titles.en}**\n>\n> Body.`,'mathml',{resolve:()=> 'chapter-56.xhtml#equation-detail-en-1'});assert.ok(h.includes('href="chapter-56.xhtml#equation-detail-en-1"'));
  assert.ok(!renderBookParagraph('[x](javascript:alert%281%29)').includes('href="javascript:'));

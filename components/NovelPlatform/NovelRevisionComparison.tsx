@@ -8,7 +8,7 @@ import {supabase,novels} from '../../shared/lib/supabase';
 import {revisionComparisonRows} from '../../shared/lib/novelRevisionComparison.mjs';
 import {remarkEquationCommentary,normalizeDisplayMath} from '../../shared/lib/equationCommentary';
 
-export function NovelRevisionComparison({managedSceneId,novel,sceneId,initialLanguage='ko',candidateComparison=false}:{candidateComparison?:boolean;managedSceneId?:string;novel?:any;sceneId?:string;initialLanguage?:'en'|'ko'}) {
+export function NovelRevisionComparison({managedSceneId,novel,sceneId,initialLanguage='ko',candidateComparison=false,fontSizeClass='text-lg'}:{candidateComparison?:boolean;managedSceneId?:string;novel?:any;sceneId?:string;initialLanguage?:'en'|'ko';fontSizeClass?:string}) {
  const [resolvedId,setResolvedId]=useState(managedSceneId||'');
  const [resolutionError,setResolutionError]=useState('');
  useEffect(()=>{
@@ -57,7 +57,7 @@ export function NovelRevisionComparison({managedSceneId,novel,sceneId,initialLan
  },[resolvedId,retry,candidateComparison,novel,sceneId]);
  if(resolutionError)return <p role="alert">{resolutionError}</p>;
  if(!resolvedId)return <p role="status">대응 장면의 수정 이력을 확인하고 있습니다…</p>;
- if(localDraft)return <NovelLocalReview key={localDraft} embedded reviewId={localDraft} initialLanguage={initialLanguage} initialMode={candidateComparison?'correspondence':undefined}/>;
+ if(localDraft)return <NovelLocalReview key={localDraft} embedded reviewId={localDraft} initialLanguage={initialLanguage} initialMode={candidateComparison?'correspondence':undefined} fontSizeClass={fontSizeClass}/>;
  if(candidateComparison)return <div role="status">{loading?'저장된 선택·직접 수정 후보를 확인하고 있습니다…':error||'이 장면에 접근 가능한 로컬 검토판이 없습니다. 운영 원문으로 대체하지 않았습니다.'}</div>;
  const publication=history.find(p=>p.id===selected);
  let rows:any[]=[];let mappingError=false;

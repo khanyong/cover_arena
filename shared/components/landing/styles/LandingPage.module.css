@@ -270,6 +270,7 @@
 
 .projectsGrid {
   display: grid;
+  grid-auto-rows: 1fr;
   grid-template-columns: 1fr;
   gap: 2rem;
 }

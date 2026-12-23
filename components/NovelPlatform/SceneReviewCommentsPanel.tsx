@@ -18,11 +18,11 @@ export function SceneReviewCommentsPanel({ scene, comments, guidelines, readerSl
   const [exportBusy, setExportBusy] = useState(false);
   const [guidelinePending, setGuidelinePending] = useState(false);
   const [guidelineSaving, setGuidelineSaving] = useState(false);
-  const exportScene = async (format: 'markdown' | 'json') => {
+  const exportScene = async (format: 'markdown' | 'json' | 'txt') => {
     setExportBusy(true); setMessage('');
     try {
       const fullPacket = await onBuildScenePacket();
-      if (!downloadReviewFile(fullPacket[format], `${fullPacket.baseFilename}.${format === 'json' ? 'json' : 'md'}`, format === 'json' ? 'application/json' : 'text/markdown')) throw new Error('브라우저 다운로드를 사용할 수 없습니다.');
+      if (!downloadReviewFile(fullPacket[format === 'txt' ? 'markdown' : format], `${fullPacket.baseFilename}.${format === 'json' ? 'json' : format === 'txt' ? 'txt' : 'md'}`, format === 'json' ? 'application/json' : format === 'txt' ? 'text/plain;charset=utf-8' : 'text/markdown')) throw new Error('브라우저 다운로드를 사용할 수 없습니다.');
       setMessage('Scene 전문·공통 지침·위치별 요청을 한 파일로 다운로드했습니다. 검토용 표시는 원고에 저장되지 않습니다.');
     } catch (cause: any) { setMessage(`검토본 다운로드 실패: ${cause.message || cause}`); }
     finally { setExportBusy(false); }
@@ -31,16 +31,16 @@ export function SceneReviewCommentsPanel({ scene, comments, guidelines, readerSl
     : filter === 'required' ? c.priority === 'required' && !['resolved', 'withdrawn'].includes(c.status)
     : !['resolved', 'withdrawn', 'held'].includes(c.status)));
   const packet = buildReviewExport(comments, { sceneId: scene.id, sceneTitle: scene.title || '', readerSlug, currentCompositionId: scene.managedReviewCompositionId });
-  const exportFile = (format: 'markdown' | 'json') => {
+  const exportFile = (format: 'markdown' | 'json' | 'txt') => {
     if (!packet.count) return;
-    downloadReviewFile(packet[format], `${packet.baseFilename}.${format === 'json' ? 'json' : 'md'}`, format === 'json' ? 'application/json' : 'text/markdown');
-    setMessage(`${packet.count}개 코멘트와 작성 당시 원문을 ${format === 'json' ? 'JSON' : 'Markdown'}으로 다운로드했습니다.`);
+    downloadReviewFile(packet[format === 'txt' ? 'markdown' : format], `${packet.baseFilename}.${format === 'json' ? 'json' : format === 'txt' ? 'txt' : 'md'}`, format === 'json' ? 'application/json' : format === 'txt' ? 'text/plain;charset=utf-8' : 'text/markdown');
+    setMessage(`${packet.count}개 코멘트와 작성 당시 원문을 ${format === 'json' ? 'JSON' : format === 'txt' ? 'TXT' : 'Markdown'}으로 다운로드했습니다.`);
   };
   return <section aria-label="Scene 검토 코멘트 목록" className="rounded-2xl border border-blue-500/30 bg-zinc-900 p-5 space-y-4">
     <div className="flex justify-between gap-4"><div><h3 className="font-semibold text-white">Scene 검토본 · {scene.title}</h3><p className="text-xs text-zinc-400 mt-1">Scene 전문에 작품·인물 공통 지침, Scene 지침, 문장별 요청을 연결해 전달합니다. 보류·완료·철회 항목은 제외됩니다.</p></div><button type="button" aria-label="코멘트 목록 닫기" disabled={exportBusy || !!busyId || guidelineSaving} onClick={() => { if (!guidelinePending || window.confirm('저장하지 않은 지침이 있습니다. 입력을 버리고 목록을 닫을까요?')) onClose(); }} className="text-zinc-300 disabled:opacity-40">닫기</button></div>
     <div className="rounded-xl bg-blue-950/20 border border-blue-500/20 p-4 space-y-3">
       <p className="text-sm text-zinc-300">전문을 포함한 검토본입니다. 인물 지침은 지정 범위의 검토 방향이며, 연결된 문장은 예시입니다. 지침 간 충돌은 reviewer가 확인하며 원고를 자동 수정하지 않습니다.</p>
-      <div className="flex flex-wrap gap-2"><button type="button" onClick={() => void exportScene('markdown')} disabled={loading || !!error || exportBusy || guidelinePending || !!busyId || scene.managedReadOnly} className="rounded-lg bg-blue-500 text-white px-3 py-2 text-sm disabled:opacity-40">{exportBusy ? '검토본 생성 중…' : 'Scene 전체 + 지침 다운로드 (Markdown)'}</button><button type="button" onClick={() => void exportScene('json')} disabled={loading || !!error || exportBusy || guidelinePending || !!busyId || scene.managedReadOnly} className="rounded-lg bg-zinc-800 text-zinc-200 px-3 py-2 text-sm disabled:opacity-40">Scene 검토본 JSON</button></div>
+      <div className="flex flex-wrap gap-2"><button type="button" onClick={() => void exportScene('txt')} disabled={loading || !!error || exportBusy || guidelinePending || !!busyId || scene.managedReadOnly} className="rounded-lg bg-blue-500 text-white px-3 py-2 text-sm disabled:opacity-40">의견 포함 검토본 TXT 다운로드</button><button type="button" onClick={() => void exportScene('markdown')} disabled={loading || !!error || exportBusy || guidelinePending || !!busyId || scene.managedReadOnly} className="rounded-lg bg-blue-500 text-white px-3 py-2 text-sm disabled:opacity-40">{exportBusy ? '검토본 생성 중…' : 'Scene 전체 + 지침 다운로드 (Markdown)'}</button><button type="button" onClick={() => void exportScene('json')} disabled={loading || !!error || exportBusy || guidelinePending || !!busyId || scene.managedReadOnly} className="rounded-lg bg-zinc-800 text-zinc-200 px-3 py-2 text-sm disabled:opacity-40">Scene 검토본 JSON</button></div>
       <p className="text-xs text-zinc-500">저장된 지침만 포함됩니다. 작성 중인 입력을 먼저 저장하세요. 다른 Scene 원문과 기존 AI 지시 이력은 자동 포함되지 않습니다.</p>
     </div>
     <ReviewGuidelinesPanel scene={scene} guidelines={guidelines} loading={loading || exportBusy || !!busyId} error={error} onSave={onSaveGuideline} onPendingChange={setGuidelinePending} onSavingChange={setGuidelineSaving} />
@@ -48,6 +48,7 @@ export function SceneReviewCommentsPanel({ scene, comments, guidelines, readerSl
     <div className="flex flex-wrap gap-2 items-center">
       <label className="text-sm text-zinc-300">목록 필터 <select aria-label="코멘트 목록 필터" value={filter} onChange={e => setFilter(e.target.value)} className="bg-zinc-950 border border-zinc-700 rounded p-2"><option value="open">열린 코멘트</option><option value="included">편집 요청 포함</option><option value="required">필수</option><option value="all">전체 이력 포함</option></select></label>
       <button type="button" onClick={onReload} disabled={loading || exportBusy || guidelineSaving || !!busyId} className="text-sm text-blue-300 p-2 disabled:opacity-40">새로 조회</button>
+      <button type="button" disabled={loading || !!error || !packet.count || exportBusy || guidelineSaving || !!busyId} onClick={() => exportFile('txt')} className="rounded-lg bg-zinc-800 text-white px-3 py-2 text-sm disabled:opacity-40">의견과 기준 문장만 TXT</button>
       <button type="button" disabled={loading || !!error || !packet.count || exportBusy || guidelineSaving || !!busyId} onClick={() => exportFile('markdown')} className="rounded-lg bg-zinc-800 text-white px-3 py-2 text-sm disabled:opacity-40">발췌 요청만 {packet.count}건 Markdown</button>
       <button type="button" disabled={loading || !!error || !packet.count || exportBusy || guidelineSaving || !!busyId} onClick={() => exportFile('json')} className="rounded-lg bg-zinc-800 text-zinc-200 px-3 py-2 text-sm disabled:opacity-40">발췌 요청만 JSON</button>
     </div>

@@ -1,9 +1,9 @@
 import WholeSceneReview from './WholeSceneReview';
 import LocalLatestPair, {LatestReadingStatus} from './LocalLatestPair';
-import SceneIllustration, {PrologueIllustrations} from './SceneIllustration';
+import SceneIllustration from './SceneIllustration';
 import { NovelRevisionComparison } from './NovelRevisionComparison';
 import { remarkEquationCommentary, normalizeDisplayMath } from '../../shared/lib/equationCommentary';
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { NovelDetails, NovelParagraph, NovelScene, getParagraphText, getSceneTitle } from './novelData';
 import { NovelDiffViewer } from './NovelDiffViewer';
 import { SceneRevisionBadge } from './SceneRevisionBadge';
@@ -142,7 +142,8 @@ interface NovelFullReaderProps {
   onManagedRevisionChange?: (sceneId: string, viewKey: string) => Promise<boolean>;
   requestedComparisonSceneId?: string;
   requestedComparisonKey?: number;
-  onComparisonSceneChange?: (sceneId: string) => void;
+  onComparisonSceneChange?: (sceneId: string | null) => void;
+  globalReadMode?: 'ko' | 'en' | 'both';
 }
 
 export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
@@ -172,8 +173,13 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
   onManagedRevisionChange,
   requestedComparisonSceneId,
   onComparisonSceneChange,
-  requestedComparisonKey = 0
+  requestedComparisonKey = 0,
+  globalReadMode,
 }) => {
+  const [wholeReading, setWholeReading] = useState<Record<string, boolean>>({});
+  const onWholeReadingChange = useCallback((sceneId: string, active: boolean) => {
+    setWholeReading(prev => (prev[sceneId] === active ? prev : { ...prev, [sceneId]: active }));
+  }, []);
   const readingOnlyRef = useRef(readingOnly);
   readingOnlyRef.current = readingOnly;
   // 현재 클릭해서 편집 중인 단락 상태
@@ -212,6 +218,7 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
   const consumedComparisonRequest = useRef('');
   const canCompareNovel = novel.slug === 'quantum-vibration-novel' || novel.slug === 'quantum-vibration-novel-en';
   const isComparableScene = (scene: NovelScene) => novel.slug === 'quantum-vibration-novel'
+    && !(scene as any).localLatestReading
     && supportsSceneTranslationComparison(scene)
     && scene.paragraphs.every(paragraph => !customVersionMap[paragraph.id] || customVersionMap[paragraph.id] === paragraph.activeVersion);
   const readingComparisonScene = allScenes.find(scene => scene.id === comparisonSceneId);
@@ -273,7 +280,7 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
     let cancelled = false;
     const sequence = ++comparisonReadSequence.current;
     setComparisonState({ scope: comparisonScope, value: null, loading: Boolean(comparisonScene && commentActorId), error: comparisonScene && commentActorId === null ? '로그인 후 영한 비교를 열어 주세요.' : '' });
-    if (comparisonScene && commentActorId && !(comparisonScene as any).localLatestReading) {
+    if (comparisonScene && commentActorId) {
       loadSceneTranslationComparison({ scene: comparisonScene, client: supabase }).then((value: TranslationComparison) => {
         if (!cancelled && sequence === comparisonReadSequence.current && commentActorRef.current === commentActorId
           && activeComparisonScope.current === comparisonScope) {
@@ -282,6 +289,10 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
       }).catch((caught: unknown) => {
         if (!cancelled && sequence === comparisonReadSequence.current && activeComparisonScope.current === comparisonScope) {
           const message = caught && typeof caught === 'object' && 'message' in caught && typeof caught.message === 'string' ? caught.message : '영한 대응을 불러오지 못했습니다.';
+          if (message.includes('블록 수') || message.includes('직렬화 계약') || message.includes('원문 대응') || message.includes('비교 기준')) {
+            setComparisonMode('parallel');
+            return;
+          }
           setComparisonState({ scope: comparisonScope, value: null, loading: false, error: message });
         }
       });
@@ -365,16 +376,26 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
 
   useEffect(() => {
     const requestScope = `${novel.slug}:${requestedComparisonSceneId || ''}:${requestedComparisonKey}`;
-    if (!requestedComparisonSceneId) { consumedComparisonRequest.current = ''; return; }
+    if (!requestedComparisonSceneId) {
+      consumedComparisonRequest.current = '';
+      setComparisonSceneId(null);
+      return;
+    }
     if (!commentActorId) return;
     const requestedScene = canCompareNovel && allScenes.find(scene => scene.id === requestedComparisonSceneId);
     if (!requestedScene || consumedComparisonRequest.current === requestScope) return;
     consumedComparisonRequest.current = requestScope;
+    if (process.env.NODE_ENV === 'development' && (wholeReading[requestedScene.id] || (requestedScene as any).localLatestReading)) {
+      setComparisonSceneId(null);
+      requestAnimationFrame(() => document.getElementById(`scene-${requestedScene.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+      return;
+    }
     if (requestedScene.id === comparisonSceneId) return;
     comparisonReturnAnchor.current = requestedScene.paragraphs[0]?.id || null;
     setComparisonMode(isComparableScene(requestedScene) ? 'aligned' : 'parallel');
     setComparisonSceneId(requestedScene.id);
-  }, [novel.slug, commentActorId, requestedComparisonSceneId, requestedComparisonKey, allScenes.map(scene => `${scene.id}:${scene.compositionRevisionId}`).join('|')]);
+    requestAnimationFrame(() => document.getElementById(`scene-${requestedScene.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  }, [novel.slug, commentActorId, requestedComparisonSceneId, requestedComparisonKey, wholeReading, allScenes.map(scene => `${scene.id}:${scene.compositionRevisionId}`).join('|')]);
 
   const persistReviewComment = async (scene: NovelScene, paragraph: NovelParagraph, input: any, existing?: any) => {
     if (readingOnlyRef.current) throw new Error('인라인 수정 모드에서만 코멘트를 저장할 수 있습니다.');
@@ -471,11 +492,13 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
   const closeBilingualComparison = (scene: NovelScene) => {
     const anchor = comparisonReturnAnchor.current;
     setComparisonSceneId(null);
+    onComparisonSceneChange?.(null);
     requestAnimationFrame(() => document.getElementById(anchor ? `paragraph-${anchor}` : `scene-${scene.id}`)?.scrollIntoView({ block: 'center' }));
   };
 
   // 뷰 모드 (스크롤 vs 양면 책)
   const [viewMode, setViewMode] = useState<'scroll' | 'book'>('scroll');
+  const [readingTheme, setReadingTheme] = useState<'light' | 'warm' | 'dark'>('light');
   const [editingSceneId, setEditingSceneId] = useState<string | null>(null);
   const [editingSceneTitle, setEditingSceneTitle] = useState<string>('');
 
@@ -788,7 +811,6 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
             책 다운로드 · PDF / Kindle
           </summary>
           <div className="grid gap-3 p-3 pt-1 lg:grid-cols-2">
-            {allScenes.some(s=>(s as any).localLatestReading) && <p className="w-full text-sm text-amber-200">아래 PDF·EPUB는 기존 운영판입니다. 현재 화면의 D1 최신 열람본은 아직 포함되지 않습니다.</p>}
             <BookPdfDownload slug={novel.slug} hasOpenEditor={hasOpenEditor} />
             <BookEpubDownload slug={novel.slug} hasOpenEditor={hasOpenEditor} />
           </div>
@@ -815,6 +837,13 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
           </span>
           </>}
 
+          <div role="group" aria-label="본문 화면 테마" className={styles.themePicker}>
+            {([{ value: 'light', label: '밝은 화면' }, { value: 'warm', label: '따뜻한 화면' }, { value: 'dark', label: '어두운 화면' }] as const).map(theme => (
+              <button key={theme.value} type="button" aria-pressed={readingTheme === theme.value} onClick={() => keepReadingPosition(() => setReadingTheme(theme.value))} className={styles.themeButton}>{theme.label}</button>
+            ))}
+          </div>
+          {/* Layout is independent of the reading palette. */}
+          {!readingOnly && <>
           {/* View Mode Toggle */}
           <div className="flex items-center gap-1 bg-zinc-950 p-1 rounded-xl border border-zinc-800 ml-1">
             <button
@@ -824,7 +853,7 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                 viewMode === 'scroll' ? 'bg-amber-500 text-zinc-950 shadow' : 'text-zinc-400 hover:text-zinc-200'
               }`}
             >
-              {readingOnly ? '어두운 화면' : '📜 스크롤'}
+              스크롤
             </button>
             <button
               type="button" aria-pressed={viewMode === 'book'}
@@ -833,9 +862,10 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                 viewMode === 'book' ? 'bg-[#3a352c] text-[#e0d6c8] shadow' : 'text-zinc-400 hover:text-zinc-200'
               }`}
             >
-              {readingOnly ? '따뜻한 화면' : '📖 책 모드'}
+              책 모드
             </button>
           </div>
+          </>}
 
           <div className="flex items-center gap-2 ml-1">
             <span className="text-zinc-500 text-xs">🔍</span>
@@ -920,7 +950,7 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
       />}
 
       {/* Full Novel Document Sheet */}
-      <div data-reading-sheet data-reading-width={readingWidth} data-reading-spacing={readingSpacing} data-reading-font={readingFont} className={`${readingOnly ? styles.readingSheet : ''} border rounded-3xl p-4 sm:p-8 lg:p-12 shadow-2xl space-y-12 ${
+      <div data-reading-sheet data-reader-theme={readingTheme} data-reading-width={readingWidth} data-reading-spacing={readingSpacing} data-reading-font={readingFont} className={`${readingOnly ? styles.readingSheet : ''} border rounded-3xl p-4 sm:p-8 lg:p-12 shadow-2xl space-y-12 ${
         viewMode === 'book' 
           ? 'bg-[#1a1815] bg-[radial-gradient(#2a2620_1px,transparent_1px)] [background-size:20px_20px] text-[#e0d6c8] border-[#3a352c] shadow-[inset_0_0_120px_rgba(0,0,0,0.8)]' 
           : 'bg-zinc-900/80 border-zinc-800 text-zinc-200'
@@ -1028,8 +1058,6 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                 </>
               )}
             </div>
-
-            {act.chapters.some(ch => ch.scenes.some(scene => scene.id === 'b48a4f04')) && <PrologueIllustrations language={novel.slug.endsWith('-en')?'en':'ko'}/>}
 
             {/* Chapters */}
             {act.chapters.map((ch) => (
@@ -1184,12 +1212,12 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                             }}
                             title={!readingOnly && onUpdateSceneMetadata && scene.storageModel !== 'ros-ko-block-v1' ? "클릭하여 씬 제목 수정" : undefined}
                           >
-                            {(scene as any).localLatestReading ? <LatestReadingStatus pair={(scene as any).localLatestReading}/> : <SceneRevisionBadge scene={scene} />}
-                            <KoreanTranslationBadge novelSlug={novel.slug} actNumber={act.number} scene={scene} customVersionMap={customVersionMap} />
+                            {!wholeReading[scene.id] && ((scene as any).localLatestReading ? <LatestReadingStatus pair={(scene as any).localLatestReading}/> : <SceneRevisionBadge scene={scene} />)}
+                            {!wholeReading[scene.id] && <KoreanTranslationBadge novelSlug={novel.slug} actNumber={act.number} scene={scene} customVersionMap={customVersionMap} />}
                             {getSceneTitle(scene, customVersionMap)}
                           </h4>
                         )}
-                        {!(scene as any).localLatestReading && scene.storageModel === 'ros-ko-block-v1' && onManagedRevisionChange && (
+                        {!wholeReading[scene.id] && !(scene as any).localLatestReading && scene.storageModel === 'ros-ko-block-v1' && onManagedRevisionChange && (
                           <select
                             aria-label={`${getSceneTitle(scene, customVersionMap)} 구성 리비전 선택`}
                             value={scene.managedViewKey || scene.compositionRevisionId || ''}
@@ -1208,11 +1236,11 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                           setCommentPanelSceneId(scene.id);
                           requestAnimationFrame(() => document.querySelector('[aria-label="Scene 검토 코멘트 목록"]')?.scrollIntoView({ behavior: 'smooth', block: 'center' }));
                         }} className="shrink-0 text-xs px-3 py-1 rounded border border-blue-500/30 text-blue-300 bg-blue-500/10">Scene 검토본 · 지침/코멘트 {reviewComments.filter(c => c.managed_scene_id === scene.managedSceneId && !['resolved', 'withdrawn'].includes(c.status)).length} · 다운로드</button>}
-                        {(scene.managedSceneId || novel.slug === 'quantum-vibration-novel-en') && <button type="button" aria-pressed={revisionSceneId === scene.id} onClick={()=>setRevisionSceneId(revisionSceneId===scene.id?null:scene.id)} className="rounded border border-sky-500 px-3 py-1 text-xs text-sky-200">수정 전후 비교</button>}
-                        {canCompareNovel && <button type="button" aria-pressed={comparisonSceneId === scene.id} onClick={() => comparisonSceneId === scene.id ? closeBilingualComparison(scene) : openBilingualComparison(scene)} className="shrink-0 rounded border border-sky-500/40 bg-sky-500/10 px-3 py-1 text-xs text-sky-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400">{comparisonSceneId === scene.id ? '한 언어로 읽기' : '영한 비교'}</button>}
+                        {!wholeReading[scene.id] && (scene.managedSceneId || novel.slug === 'quantum-vibration-novel-en') && <button type="button" aria-pressed={revisionSceneId === scene.id} onClick={()=>setRevisionSceneId(revisionSceneId===scene.id?null:scene.id)} className="rounded border border-sky-500 px-3 py-1 text-xs text-sky-200">수정 전후 비교</button>}
                         <button
                           type="button"
                           data-copy-scene-id={scene.id}
+                          hidden={Boolean(wholeReading[scene.id])}
                           onClick={() => void copySceneToClipboard(scene)}
                           aria-label={`${getSceneTitle(scene, customVersionMap)} Scene 전체 본문 복사`}
                           title="현재 선택된 Version으로 Scene 본문 전체를 복사합니다"
@@ -1236,10 +1264,13 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                         )}
                       </div>
                       
-                      <WholeSceneReview key={scene.id} sceneId={scene.id}/>
                       <SceneIllustration sceneId={scene.id} language={novel.slug.endsWith('-en')?'en':'ko'}/>
-                      {revisionSceneId === scene.id && <NovelRevisionComparison key={`${novel.slug}:${scene.id}`} managedSceneId={scene.managedSceneId} novel={novel} sceneId={scene.id} initialLanguage={novel.slug.endsWith('-en') ? 'en' : 'ko'} />}
-                      {comparisonSceneId === scene.id && canCompareNovel ? <div className="space-y-3">
+                      <WholeSceneReview key={scene.id} sceneId={scene.id} title={scene.title} fontSizeClass={getFontSizeClass()} globalReadMode={globalReadMode} onReadingChange={onWholeReadingChange}/>
+                      <div hidden={Boolean(wholeReading[scene.id])}>
+                      {revisionSceneId === scene.id && <NovelRevisionComparison key={`${novel.slug}:${scene.id}`} managedSceneId={scene.managedSceneId} novel={novel} sceneId={scene.id} initialLanguage={novel.slug.endsWith('-en') ? 'en' : 'ko'} fontSizeClass={getFontSizeClass()} />}
+                      {revisionSceneId !== scene.id && ((globalReadMode === 'both' && (scene as any).localLatestReading) ? (
+                        <LocalLatestPair pair={(scene as any).localLatestReading}/>
+                      ) : (comparisonSceneId === scene.id && canCompareNovel ? <div className="space-y-3">
                       <div className="flex flex-wrap items-center gap-2 rounded border border-zinc-700 p-2 text-xs text-zinc-200">
                         <label htmlFor={`comparison-navigation-${scene.id}`}>비교하며 Scene 이동</label>
                         <select id={`comparison-navigation-${scene.id}`} value={scene.id} onChange={event => navigateBilingualComparison(event.target.value)} className="min-w-0 max-w-full flex-1 rounded border border-zinc-700 bg-zinc-900 p-2">
@@ -1248,11 +1279,11 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                         <button type="button" disabled={allScenes[0]?.id === scene.id} onClick={() => navigateBilingualComparison(allScenes[allScenes.findIndex(item => item.id === scene.id) - 1]?.id)} className="rounded border border-zinc-700 px-3 py-2 disabled:opacity-40">이전 Scene</button>
                         <button type="button" disabled={allScenes[allScenes.length - 1]?.id === scene.id} onClick={() => navigateBilingualComparison(allScenes[allScenes.findIndex(item => item.id === scene.id) + 1]?.id)} className="rounded border border-zinc-700 px-3 py-2 disabled:opacity-40">다음 Scene</button>
                       </div>
-                      {process.env.NODE_ENV!=='development' && isComparableScene(scene) && <div role="group" aria-label="영한 비교 방식" className="flex flex-wrap gap-2 text-xs">
+                      {process.env.NODE_ENV !== 'development' && isComparableScene(scene) && <div role="group" aria-label="영한 비교 방식" className="flex flex-wrap gap-2 text-xs">
                         <button type="button" aria-pressed={comparisonMode === 'aligned'} onClick={() => setComparisonMode('aligned')} className={`rounded border px-3 py-2 ${comparisonMode === 'aligned' ? 'border-sky-400 text-sky-200' : 'border-zinc-700 text-zinc-400'}`}>대응 블록 비교</button>
                         <button type="button" aria-pressed={comparisonMode === 'parallel'} onClick={() => setComparisonMode('parallel')} className={`rounded border px-3 py-2 ${comparisonMode === 'parallel' ? 'border-sky-400 text-sky-200' : 'border-zinc-700 text-zinc-400'}`}>문장·단락 나란히 읽기</button>
                       </div>}
-                      {(scene as any).localLatestReading ? <LocalLatestPair pair={(scene as any).localLatestReading}/> : process.env.NODE_ENV==='development' ? <NovelRevisionComparison key={`candidate:${scene.id}`} candidateComparison managedSceneId={scene.managedSceneId} novel={novel} sceneId={scene.id} initialLanguage={novel.slug.endsWith('-en')?'en':'ko'}/> : isComparableScene(scene) && comparisonMode === 'aligned' ? <NovelBilingualReader
+                      {(scene as any).localLatestReading ? <LocalLatestPair pair={(scene as any).localLatestReading}/> : process.env.NODE_ENV==='development' ? <NovelRevisionComparison key={`candidate:${scene.id}`} candidateComparison managedSceneId={scene.managedSceneId} novel={novel} sceneId={scene.id} initialLanguage={novel.slug.endsWith('-en')?'en':'ko'} fontSizeClass={getFontSizeClass()}/> : isComparableScene(scene) && comparisonMode === 'aligned' ? <NovelBilingualReader
                         key={comparisonScope}
                         readingOnly={readingOnly}
                         scene={scene}
@@ -1388,7 +1419,8 @@ export const NovelFullReader: React.FC<NovelFullReaderProps> = ({
                       </div>
                     );
                   })}
-                      </div>}
+                      </div>))}
+                      </div>
                     </div>
                   ))}
                 </div>

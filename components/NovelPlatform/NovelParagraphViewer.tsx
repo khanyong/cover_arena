@@ -1,5 +1,7 @@
+import ReviewCommentsDownload from './ReviewCommentsDownload';
+import {legacyCommentPacket,legacySceneCommentPacket} from '../../shared/lib/novelCommentExport.mjs';
 import React, { useState } from 'react';
-import { NovelParagraph, getParagraphText } from './novelData';
+import { NovelParagraph, NovelScene, getParagraphText } from './novelData';
 import { NovelDiffViewer } from './NovelDiffViewer';
 import ReactMarkdown from 'react-markdown';
 import remarkMath from 'remark-math';
@@ -7,6 +9,9 @@ import rehypeKatex from 'rehype-katex';
 
 interface NovelParagraphViewerProps {
   paragraph: NovelParagraph;
+  sceneContext?: NovelScene;
+  selectedVersions?: Record<string,string>;
+  language?: 'en'|'ko';
   allVersions: string[];
   selectedVersion: string;
   onVersionChange: (paragraphId: string, versionKey: string) => void;
@@ -15,7 +20,7 @@ interface NovelParagraphViewerProps {
 }
 
 export const NovelParagraphViewer: React.FC<NovelParagraphViewerProps> = ({
-  paragraph,
+  paragraph, sceneContext, selectedVersions = {}, language = 'ko',
   allVersions,
   selectedVersion,
   onVersionChange,
@@ -332,6 +337,7 @@ export const NovelParagraphViewer: React.FC<NovelParagraphViewerProps> = ({
         </div>
       )}
 
+      <ReviewCommentsDownload scopeKey={paragraph.id+":"+selectedVersion} disabled={isEditing||isEditingPrompt} build={()=>sceneContext?legacySceneCommentPacket(sceneContext,selectedVersions,language,getParagraphText):legacyCommentPacket(paragraph,selectedVersion,currentText)}/>
       {/* AI 코멘트 편집 영역 */}
       {isEditingPrompt && (
         <div className="bg-zinc-950 border border-blue-500/30 rounded-lg p-4 mt-3 mb-3 shadow-lg">

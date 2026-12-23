@@ -1,3 +1,4 @@
+import { AtomicFontManifestPlugin } from './lib/dev/atomic-font-manifest.mjs';
 import { PHASE_PRODUCTION_BUILD } from 'next/constants.js';
 import { verifyV4PdfArtifact } from './lib/temsco/v4-pdf-artifact.mjs';
 import { verifyPreNdaPdfArtifact } from './lib/temsco/pre-nda-pdf-artifact.mjs';
@@ -5,6 +6,10 @@ import { verifyPreNdaPdfArtifact } from './lib/temsco/pre-nda-pdf-artifact.mjs';
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  webpack(config, { dev }) {
+    if (dev) config.plugins.push(new AtomicFontManifestPlugin());
+    return config;
+  },
   devIndicators: false,
   outputFileTracingRoot: process.cwd(),
   turbopack: { root: process.cwd() },

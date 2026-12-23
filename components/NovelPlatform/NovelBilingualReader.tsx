@@ -1,6 +1,7 @@
 import { remarkEquationCommentary, normalizeDisplayMath } from '../../shared/lib/equationCommentary';
 import React, { useState } from 'react';
 import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import { NovelParagraph, NovelScene } from './novelData';
@@ -47,9 +48,13 @@ export interface TranslationComparison {
 
 const buttonClass = 'rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs text-zinc-200 hover:bg-zinc-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400 disabled:opacity-40 disabled:cursor-not-allowed';
 
-export function BilingualBlockText({ body }: { body: string }) {
-  return <div className="novel-math-prose prose prose-invert max-w-none whitespace-pre-wrap break-words leading-relaxed">
-    <ReactMarkdown remarkPlugins={[remarkMath, remarkEquationCommentary]} rehypePlugins={[rehypeKatex]}>{normalizeDisplayMath(body)}</ReactMarkdown>
+export function BilingualBlockText({ body, readerOnly = false }: { body: string; readerOnly?: boolean }) {
+  const mdComponents = {
+    table: ({ children }: any) => <div className="novel-table-scroll"><table>{children}</table></div>,
+    ...(readerOnly ? { a: ({ href, children }: any) => href?.startsWith('/novel') ? <span title="상세 해설은 별도 제공 예정입니다.">{children}</span> : <a href={href} rel="noreferrer">{children}</a> } : {}),
+  };
+  return <div className="novel-math-prose prose prose-invert max-w-none break-words leading-relaxed">
+    <ReactMarkdown components={mdComponents} remarkPlugins={[remarkGfm, remarkMath, remarkEquationCommentary]} rehypePlugins={[rehypeKatex]}>{normalizeDisplayMath(body)}</ReactMarkdown>
   </div>;
 }
 
@@ -142,16 +147,16 @@ export function NovelBilingualReader({ scene, comparison, loading, error, fontSi
         const englishVersion = englishMode === 'source' ? row.en_version_id : row.en_latest_version_id;
         const commentCount = readingOnly ? 0 : commentCounts.get(row.ko_unit_id) || 0;
         const choose = () => { if (readingOnlyRef.current) return; setSelectedId(row.ko_unit_id); onSelectBlock(paragraph); };
-        return <article key={row.ko_unit_id} data-alignment-id={row.alignment_id} data-bilingual-position={row.position} className={`grid gap-0 overflow-hidden rounded-lg border md:grid-cols-2 ${isSelected ? 'border-sky-400 bg-sky-950/20 ring-1 ring-sky-500/30' : 'border-zinc-800 bg-zinc-900/20'}`}>
-          <div id={`paragraph-${paragraph.id}`} data-managed-block-id={paragraph.id} data-managed-unit-id={row.ko_unit_id} data-managed-position={paragraph.sourceKey} onClick={readingOnly ? undefined : choose} className={`min-w-0 space-y-3 p-4 ${fontSizeClass}`}>
-            <div className="flex flex-wrap items-center justify-between gap-2"><span className="text-xs text-sky-300">{readingOnly ? 'KO · 읽기 전용' : `KO B${String(row.position).padStart(4, '0')}`}{commentCount ? ` · 💬 ${commentCount}` : ''}</span>{!readingOnly && <button type="button" className={buttonClass} disabled={scene.managedReadOnly} onClick={event => { if (readingOnlyRef.current) return; event.stopPropagation(); choose(); onOpenBlock(paragraph); }} aria-label={`B${String(row.position).padStart(4, '0')} 한국어 검토 및 수정`}>{scene.managedReadOnly ? '과거판 · 읽기 전용' : '검토 · 수정'}</button>}</div>
+        return <article key={row.ko_unit_id} data-alignment-id={row.alignment_id} data-bilingual-position={row.position} className={`grid gap-6 rounded-md px-2 py-2.5 md:grid-cols-2 md:gap-10 md:divide-x md:divide-zinc-300/40 ${isSelected ? 'border-l-2 border-sky-500 pl-3 ring-1 ring-sky-500/30' : ''}`}>
+          <div id={`paragraph-${paragraph.id}`} data-managed-block-id={paragraph.id} data-managed-unit-id={row.ko_unit_id} data-managed-position={paragraph.sourceKey} onClick={readingOnly ? undefined : choose} className={`min-w-0 space-y-2 break-keep ${fontSizeClass}`}>
+            {!readingOnly && <div className="flex flex-wrap items-center justify-between gap-2 font-sans"><span className="text-xs text-sky-300">{`KO B${String(row.position).padStart(4, '0')}`}{commentCount ? ` · 💬 ${commentCount}` : ''}</span><button type="button" className={buttonClass} disabled={scene.managedReadOnly} onClick={event => { if (readingOnlyRef.current) return; event.stopPropagation(); choose(); onOpenBlock(paragraph); }} aria-label={`B${String(row.position).padStart(4, '0')} 한국어 검토 및 수정`}>{scene.managedReadOnly ? '과거판 · 읽기 전용' : '검토 · 수정'}</button></div>}
             <BilingualBlockText body={row.ko_body} />
-            {!readingOnly && <details className="text-[10px] text-zinc-500"><summary className="cursor-pointer">KO Unit·Version</summary><p className="break-all">{row.ko_unit_id}<br />{row.ko_version_id}</p></details>}
+            {!readingOnly && <details className="font-sans text-[10px] text-zinc-500"><summary className="cursor-pointer">KO Unit·Version</summary><p className="break-all">{row.ko_unit_id}<br />{row.ko_version_id}</p></details>}
           </div>
-          <div lang="en" data-en-unit-id={row.en_unit_id} data-en-version-id={englishVersion || undefined} onClick={readingOnly ? undefined : choose} className={`min-w-0 space-y-3 border-t border-zinc-800 bg-zinc-950/40 p-4 md:border-l md:border-t-0 ${fontSizeClass}`}>
-            <p className="text-xs text-emerald-300">EN · {englishMode === 'source' ? '고정 기준' : '조회 시점 최신'} · 읽기 전용 {row.en_status === 'changed' ? '· 기준 이후 변경 있음' : row.en_status === 'unavailable' ? '· 최신 대응 미확인' : ''}</p>
-            {typeof englishBody === 'string' ? <BilingualBlockText body={englishBody} /> : <p role="status" className="text-sm text-amber-200">최신 EN 대응을 확인할 수 없습니다. 고정 기준은 위 선택기에서 별도로 확인하세요.</p>}
-            {!readingOnly && <details className="text-[10px] text-zinc-500"><summary className="cursor-pointer">EN Unit·Version</summary><p className="break-all">{row.en_unit_id}<br />{englishVersion || '미확인'}</p></details>}
+          <div lang="en" data-en-unit-id={row.en_unit_id} data-en-version-id={englishVersion || undefined} onClick={readingOnly ? undefined : choose} className={`min-w-0 space-y-2 md:pl-10 ${fontSizeClass}`}>
+            {!readingOnly && <p className="font-sans text-xs text-emerald-300">EN · {englishMode === 'source' ? '고정 기준' : '조회 시점 최신'} · 읽기 전용 {row.en_status === 'changed' ? '· 기준 이후 변경 있음' : row.en_status === 'unavailable' ? '· 최신 대응 미확인' : ''}</p>}
+            {typeof englishBody === 'string' ? <BilingualBlockText body={englishBody} /> : <p role="status" className="font-sans text-sm text-amber-200">최신 EN 대응을 확인할 수 없습니다. 고정 기준은 위 선택기에서 별도로 확인하세요.</p>}
+            {!readingOnly && <details className="font-sans text-[10px] text-zinc-500"><summary className="cursor-pointer">EN Unit·Version</summary><p className="break-all">{row.en_unit_id}<br />{englishVersion || '미확인'}</p></details>}
           </div>
         </article>;
       })}

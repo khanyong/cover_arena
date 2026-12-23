@@ -15,6 +15,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
     return <div className={styles.loading}>Loading...</div>
   }
 
+  const isNovel = project.slug === 'quantum-vibration-novel'
   const statusColors = {
     active: styles.statusActive,
     development: styles.statusDevelopment,
@@ -22,7 +23,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
   }
 
   return (
-    <div className={styles.container}>
+    <div className={`${styles.container} ${isNovel ? styles.novelProject : ''}`}>
       {/* Navigation */}
       <nav className={styles.nav}>
         <Link href="/" className={styles.backLink}>
@@ -175,7 +176,13 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
 
         {/* CTA Section */}
         <section className={styles.ctaSection}>
-          {project.path ? (
+          {isNovel ? (
+            <div className="flex flex-wrap justify-center gap-3" aria-label="소설 읽기와 작업실">
+              <Link href="/read/quantum-vibration-novel?lang=ko" className={styles.ctaPrimary}>독자로 읽기 →</Link>
+              <Link href="/novel/quantum-vibration-novel" className={styles.ctaSecondary}>작가 작업실 →</Link>
+              <Link href="/novel" className={styles.ctaSecondary}>1–4권 작품 목록 →</Link>
+            </div>
+          ) : project.path ? (
             <a
               href={project.path}
               target="_blank"

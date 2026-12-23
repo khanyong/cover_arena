@@ -1,3 +1,5 @@
+import ReviewCommentsDownload from './ReviewCommentsDownload';
+import {localCommentPacket} from '../../shared/lib/novelCommentExport.mjs';
 import Body from './ReviewBody';
 import React,{useEffect,useState} from 'react';
 import Head from 'next/head';
@@ -8,12 +10,13 @@ import {useRouter} from 'next/router';
 import {supabase} from '../../shared/lib/supabase';
 
 
-export default function NovelLocalReview({embedded=false,reviewId,initialLanguage,initialMode}:{initialMode?:'correspondence';embedded?:boolean;reviewId?:string;initialLanguage?:'en'|'ko'}){
+export default function NovelLocalReview({embedded=false,reviewId,initialLanguage,initialMode,fontSizeClass='text-lg'}:{initialMode?:'correspondence';embedded?:boolean;reviewId?:string;initialLanguage?:'en'|'ko';fontSizeClass?:string}){
  const router=useRouter();const [review,setReview]=useState<any>(null),[error,setError]=useState(''),[loading,setLoading]=useState(true);
  const [language,setLanguage]=useState('ko'),[mode,setMode]=useState('compare'),[side,setSide]=useState('after'),[only,setOnly]=useState(true),[highlight,setHighlight]=useState(true),[item,setItem]=useState('R01');
  const [comment,setComment]=useState(''),[feedback,setFeedback]=useState('');
  const id=reviewId||(typeof router.query.id==='string'?router.query.id:'');
  const [dirtyRows,setDirtyRows]=useState<string[]>([]);
+ const [activeEmbeddedRow,setActiveEmbeddedRow]=useState<string|null>(null);
  const [finalId,setFinalId]=useState('');
  const [continuous,setContinuous]=useState<any[]>([]);
  const [continuousError,setContinuousError]=useState('');
@@ -84,6 +87,105 @@ export default function NovelLocalReview({embedded=false,reviewId,initialLanguag
    const url=URL.createObjectURL(await response.blob());const a=document.createElement('a');a.href=url;a.download=`ROS_로컬수정후판모음_${language}.txt`;a.click();URL.revokeObjectURL(url);
   }catch(e){setError(e instanceof Error?e.message:'다운로드 실패');}
  };
+ if(embedded){
+  const totalComments=review?.comments?.length||0;
+  const saveEmbeddedComment=async(rowId:string)=>{
+   setFeedback('저장 중…');
+   try{
+    const entry=await request('POST',{item:rowId,text:comment});
+    setReview((r:any)=>({...r,comments:[...r.comments,entry]}));
+    setComment('');setFeedback('메모 저장 완료');
+   }catch(e:any){setFeedback(e.message);}
+  };
+  return <section data-whole-mode={mode==='correspondence'||mode==='bilingual'||mode==='compare'?'both':'ko'} className="my-3 space-y-5">
+   <div className="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-700/60 pb-2.5 font-sans text-xs">
+    <nav aria-label="내장 검토 읽기 방식" className="flex flex-wrap items-center gap-1.5">
+     <button type="button" aria-pressed={mode==='candidate'&&language==='ko'} className="rounded-md border border-zinc-600 px-3 py-1.5 text-xs font-medium aria-pressed:bg-sky-900" onClick={()=>{if(!dirtyRows.length||window.confirm('저장하지 않은 수정을 버리고 이동할까요?')){setLanguage('ko');setMode('candidate');setActiveEmbeddedRow(null);}}}>국문 정독</button>
+     <button type="button" aria-pressed={mode==='candidate'&&language==='en'} className="rounded-md border border-zinc-600 px-3 py-1.5 text-xs font-medium aria-pressed:bg-sky-900" onClick={()=>{if(!dirtyRows.length||window.confirm('저장하지 않은 수정을 버리고 이동할까요?')){setLanguage('en');setMode('candidate');setActiveEmbeddedRow(null);}}}>영문 정독</button>
+     <button type="button" aria-pressed={mode==='correspondence'||mode==='bilingual'} className="rounded-md border border-zinc-600 px-3 py-1.5 text-xs font-medium aria-pressed:bg-sky-900" onClick={()=>{if(!dirtyRows.length||window.confirm('저장하지 않은 수정을 버리고 이동할까요?')){setMode('correspondence');setActiveEmbeddedRow(null);}}}>영한 대역 검수</button>
+     <button type="button" aria-pressed={mode==='compare'} className="rounded-md border border-zinc-600 px-3 py-1.5 text-xs font-medium aria-pressed:bg-sky-900" onClick={()=>{if(!dirtyRows.length||window.confirm('저장하지 않은 수정을 버리고 이동할까요?')){setMode('compare');setActiveEmbeddedRow(null);}}}>구간 전후·직접 수정</button>
+     {review&&<span className="ml-2 text-zinc-400">{revision} · {decision} · 단락 클릭 시 메모{totalComments?` (💬 ${totalComments})`:''}</span>}
+    </nav>
+    {review&&<details className="relative">
+     <summary className="cursor-pointer select-none rounded-md border border-zinc-600 px-3 py-1.5 text-zinc-300 hover:bg-zinc-800/50">검토 · 다운로드 · 확정 도구</summary>
+     <div className="mt-2 w-[min(92vw,38rem)] space-y-3 rounded-xl border border-zinc-700 bg-zinc-900 p-4 shadow-lg sm:right-0">
+      <p className="text-xs text-zinc-400">{review.manifest.scene} · {review.manifest.title} · 검토판 {review.manifest.id}</p>
+      <ReviewCommentsDownload scopeKey={id+":"+review.decisions.revision+":"+mode+":"+side+":"+finalId} disabled={savingChoice||dirtyRows.length>0||!!comment.trim()} build={async()=>{const latest=await request();if(latest.decisions.revision!==review.decisions.revision)throw Error("저장된 결정이 바뀌었습니다. 새로고침 후 다운로드하세요.");return localCommentPacket(latest,{mode,side,finalId});}}/>
+      {!review.manifest.finalizationBlocked&&review.decisions?.candidates&&<fieldset disabled={dirtyRows.length>0||savingChoice} className="border-t border-zinc-700 pt-3"><ReviewFinalization key={`${id}-${language}-${review.decisions.revision}`} state={review.decisions} language={language} mode={mode} onRead={()=>{setMode('candidate');}} onCorrespondence={()=>{setMode('correspondence');}} onAction={finalAction} onShowFinal={(value:string)=>{setFinalId(value);setMode('final');}}/></fieldset>}
+     </div>
+    </details>}
+   </div>
+
+   {loading&&<p role="status" className="font-sans text-xs text-zinc-400">검토 원고를 불러오는 중…</p>}
+   {error&&<div role="alert" className="font-sans text-xs text-red-400">{error} <a href={login} className="underline">로그인</a></div>}
+
+   {review&&<div className={fontSizeClass}>
+    {(mode==='correspondence'||mode==='bilingual') && (
+     <div className="py-2">
+      {review.rows.map((row:any)=>{
+       const isSelected=activeEmbeddedRow===row.id;
+       const rowComments=(review.comments||[]).filter((c:any)=>c.item===row.id);
+       return <div key={row.id} id={`${id}-${row.id}`} onClick={()=>{if(activeEmbeddedRow!==row.id){setActiveEmbeddedRow(row.id);setItem(row.id);setComment('');setFeedback('');}}} className={`group cursor-text rounded-md px-2 py-2.5 transition-colors ${isSelected?'border-l-2 border-sky-600 pl-3':'hover:bg-zinc-500/[0.04]'}`}>
+        <div className="grid gap-6 md:grid-cols-2 md:gap-10 md:divide-x md:divide-zinc-300/40">
+         <div><Body texts={candidateTexts(row,'ko')} language="ko"/></div>
+         <div className="md:pl-10"><Body texts={candidateTexts(row,'en')} language="en"/></div>
+        </div>
+        {(rowComments.length>0||isSelected)&&<div className="mt-2 space-y-2 font-sans text-xs" onClick={e=>e.stopPropagation()}>
+         {rowComments.map((c:any,ci:number)=><p key={ci} className="rounded border-l-2 border-amber-600/60 bg-amber-500/10 px-3 py-1.5 text-xs">✎ 메모: {c.text}</p>)}
+         {isSelected&&<div className="space-y-2 rounded-lg border border-zinc-600/50 bg-zinc-900/60 p-3">
+          <div className="flex items-center justify-between"><span className="font-medium text-zinc-300">구간 {row.id} 검수 메모</span><button type="button" className="rounded border border-zinc-600 px-2 py-1" onClick={()=>{setActiveEmbeddedRow(null);setComment('');setFeedback('');}}>닫기</button></div>
+          <textarea aria-label="검토 의견" rows={2} placeholder="이 대목에 대한 수정 의견이나 검수 메모를 입력하세요…" className="w-full rounded border border-zinc-600 bg-zinc-900 p-2 text-sm" value={comment} onChange={e=>setComment(e.target.value)} maxLength={4000}/>
+          <div className="flex items-center justify-between"><span className="text-emerald-400">{feedback}</span><button type="button" className="rounded bg-sky-800 px-3 py-1.5 font-medium text-white disabled:opacity-40" disabled={!comment.trim()} onClick={()=>void saveEmbeddedComment(row.id)}>검토 의견 저장</button></div>
+         </div>}
+        </div>}
+       </div>;
+      })}
+     </div>
+    )}
+
+    {(mode==='candidate'||mode==='read'||mode==='final') && (
+     <div className="mx-auto max-w-[44rem] py-3">
+      {mode==='final'&&finalVersion ? (
+       <Body texts={finalVersion.language?finalVersion.paragraphs:finalVersion[language].paragraphs} language={language as 'ko'|'en'}/>
+      ) : review.rows.map((row:any)=>{
+       const isSelected=activeEmbeddedRow===row.id;
+       const rowComments=(review.comments||[]).filter((c:any)=>c.item===row.id);
+       return <div key={row.id} id={`${id}-${row.id}`} onClick={()=>{if(activeEmbeddedRow!==row.id){setActiveEmbeddedRow(row.id);setItem(row.id);setComment('');setFeedback('');}}} className={`cursor-text rounded-md px-2 py-2.5 transition-colors ${isSelected?'border-l-2 border-sky-600 pl-3':'hover:bg-zinc-500/[0.04]'}`}>
+        <Body texts={candidateTexts(row,language)} language={language as 'ko'|'en'}/>
+        {(rowComments.length>0||isSelected)&&<div className="mt-2 space-y-2 font-sans text-xs" onClick={e=>e.stopPropagation()}>
+         {rowComments.map((c:any,ci:number)=><p key={ci} className="rounded border-l-2 border-amber-600/60 bg-amber-500/10 px-3 py-1.5 text-xs">✎ 메모: {c.text}</p>)}
+         {isSelected&&<div className="space-y-2 rounded-lg border border-zinc-600/50 bg-zinc-900/60 p-3">
+          <div className="flex items-center justify-between"><span className="font-medium text-zinc-300">구간 {row.id} 검수 메모</span><button type="button" className="rounded border border-zinc-600 px-2 py-1" onClick={()=>{setActiveEmbeddedRow(null);setComment('');setFeedback('');}}>닫기</button></div>
+          <textarea aria-label="검토 의견" rows={2} placeholder="이 대목에 대한 수정 의견이나 검수 메모를 입력하세요…" className="w-full rounded border border-zinc-600 bg-zinc-900 p-2 text-sm" value={comment} onChange={e=>setComment(e.target.value)} maxLength={4000}/>
+          <div className="flex items-center justify-between"><span className="text-emerald-400">{feedback}</span><button type="button" className="rounded bg-sky-800 px-3 py-1.5 font-medium text-white disabled:opacity-40" disabled={!comment.trim()} onClick={()=>void saveEmbeddedComment(row.id)}>검토 의견 저장</button></div>
+         </div>}
+        </div>}
+       </div>;
+      })}
+     </div>
+    )}
+
+    {mode==='compare' && (
+     <div className="space-y-5 py-2">
+      <div className="flex flex-wrap items-center gap-3 font-sans text-xs">
+       <select aria-label="검토 언어" className="rounded border border-zinc-600 bg-zinc-900 px-2.5 py-1.5" value={language} onChange={e=>{if(!dirtyRows.length||window.confirm('저장하지 않은 수정을 버리고 언어를 바꿀까요?'))changeView({lang:e.target.value});}}><option value="ko">한국어 전후 비교</option><option value="en">English 전후 비교</option></select>
+       <label className="inline-flex items-center gap-1.5"><input type="checkbox" checked={only} onChange={e=>setOnly(e.target.checked)}/> 변경 구간만 보기</label>
+      </div>
+      {review.rows.filter((r:any)=>!only||r.changed||supplemental(r)).map((row:any)=>(
+       <section id={`${id}-${row.id}`} key={row.id} data-review-row={row.id} className="space-y-3 border-t border-zinc-700/50 pt-4">
+        {row.changed&&<p className="font-sans text-xs font-medium text-sky-400">{row.id} · {row.title}</p>}
+        {row.changed&&<ReviewChoice key={`${id}-${row.id}-${language}`} row={row} defaultChoice={review.manifest.defaultChoice} reassessment={review.manifest.reassessment} language={language} onDirty={(dirty:boolean)=>setDirtyRows(old=>dirty?(old.includes(row.id)?old:[...old,row.id]):old.includes(row.id)?old.filter(v=>v!==row.id):old)} englishDecision={review.decisions?.choices[`en:${row.id}`]} decision={review.decisions?.choices[`${language}:${row.id}`]} disabled={savingChoice} onSave={(choice:string,texts?:string[],englishTexts?:string[])=>selectChoice(row,choice,texts,englishTexts)}/>}
+        <div className="grid gap-6 md:grid-cols-2 md:gap-10 md:divide-x md:divide-zinc-300/40">
+         {(['before','after'] as const).map(s=><div key={s} className={s==='after'?'md:pl-10':''}><p className="mb-2 font-sans text-xs font-semibold text-zinc-400">{s==='before'?'수정 전 · 기준판':`${revision} 수정 후`}</p><Body texts={row.content[language][s]} language={language as 'ko'|'en'}/></div>)}
+        </div>
+       </section>
+      ))}
+     </div>
+    )}
+   </div>}
+  </section>;
+ }
+
  return <main onClickCapture={e=>{if(dirtyRows.length&&(e.target as HTMLElement).closest('a')&&!window.confirm('저장하지 않은 수정이 있습니다. 버리고 이동할까요?'))e.preventDefault();}} className={`local-review ${embedded?'embedded':''}`}>{!embedded&&<Head><title>{`${review?.manifest.title||'로컬 검토 목록'} · 작가 검토`}</title><meta name="robots" content="noindex,nofollow"/></Head>}
   <header><p><a href="/novel-local-review?id=PRO-C01-S01-D1-20261102&lang=ko&mode=d1">프롤로그 D1 수정 후 읽기 · 국문</a></p>{!review?.manifest.reassessment&&catalog.length>0&&<nav aria-label="로컬 검토판 목록" className="scene-list"><ol>{catalog.map(c=><li key={c.id} aria-current={c.id===id?'page':undefined}>{c.loaded===false?<><span>{c.scene} · {c.title} · 로컬 검토판 미적재 (누락)</span>{c.readerPath&&<> · <a href={c.readerPath}>기존 Reader·게시 이력</a></>}</>:<a href={`/novel-local-review?id=${encodeURIComponent(c.id)}&lang=${language}&mode=${mode}&side=${side}`}>{c.scene} · {c.title} · {c.id.split('-').at(-1)} · {c.finalAdoptionId?'영한 최종 채택':c.confirmedLanguages?.length?c.confirmedLanguages.join('/')+' 전문 확정':'이번 회차 미채택'}</a>}</li>)}</ol></nav>}<h1>{review?.manifest.reassessment?(mode==='d1'?'프롤로그 D1 수정 후 전문':mode==='continuous'?'프롤로그 D1 전체 이어 읽기':mode==='candidate'?'프롤로그 현재 결정본':'프롤로그 D1 별도 검토 · CURRENT_BEFORE ↔ D1'):'수정 전 · 수정 후 비교'}</h1><p>{review?.manifest.reassessment?'D1 최종 채택 0/5 · 기존 회차 채택/게시는 별도로 보존합니다.':`이번 회차 영한 최종 채택 ${catalog.filter(c=>c.finalAdoptionId).length}/52 · 과거 채택·게시 이력은 별도입니다.`}</p>{!review?.manifest.reassessment&&<FinalEditionDownloads language={language}/>}{!review?.manifest.reassessment&&<><p>이번 재검토: 국문부터 선택·수정할 수 있습니다. 미선택 구간은 수정 후를 유지합니다. 구간 선택은 영한 장면 전체 최종 채택이나 게시가 아닙니다. 아래 다운로드는 기존 수정 후판이며 저장한 선택·직접 수정은 포함하지 않습니다.</p><button onClick={downloadLocal}>로컬 수정 후판 모음 다운로드 (현재 언어)</button><p>적재된 수정 후판을 모읍니다. 미적재 장면은 본문 없이 누락으로 표시합니다. 전권 조합은 마스터 조합본에서 이용하세요.</p></>}<p>{review?.manifest.scene} · {review?.manifest.title} · {revision} / 과거 검토 상태: {decision} / 운영 기존판 유지</p>
    {review&&!review.manifest.reassessment&&review.manifest.id.startsWith('PRO-')&&<p><a href={`/novel-local-review?id=${review.manifest.id.replace(/-r\d{2}$/, '-D1-20261102')}&lang=ko&mode=d1`}>프롤로그 D1 수정 후 읽기</a></p>}
@@ -108,6 +210,7 @@ export default function NovelLocalReview({embedded=false,reviewId,initialLanguag
    </section>):mode==='read'||mode==='candidate'||mode==='d1'?<article className="reading" data-d1-reading={mode==='d1'?id:undefined}>{review.rows.map(row=><section id={`${id}-${row.id}`} key={row.id} data-review-row={row.id} className={highlight&&row.changed?'changed':''}>{mode!=='d1'&&highlight&&row.changed&&<p className="label">{row.id} · {row.title}</p>}<Body texts={mode==='candidate'?candidateTexts(row,language):row.content[language][mode==='d1'?'after':side]}/></section>)}</article>:<article>{bilingualRows.map((pair,i)=><section id={pair.anchor?`${id}-${pair.anchor}`:undefined} key={i} data-bilingual-row={i+1} className={highlight&&pair.change?'changed':''}><div className="columns"><div><Body texts={[pair.en]}/></div><div><Body texts={[pair.ko]}/></div></div></section>)}</article>}
    {dirtyRows.length>0&&<div role="status" style={{border:"1px solid #f59e0b",padding:12}}><p>저장하지 않은 수정 내용이 있어 전문 확정을 잠시 막았습니다. 각 구간에서 수정 내용을 저장하거나 취소해 주세요. 입력만으로는 저장되지 않습니다.</p>{dirtyRows.map(key=><button key={key} onClick={()=>go(key)}>{key} 편집창으로 이동</button>)}</div>}
    {review.manifest.finalizationBlocked&&<p role="status">별도 D1 후보 선택만 저장됩니다. 최신 주석·공식 매핑 검증 전에는 전문 확정·최종 채택이 열리지 않습니다.</p>}{!review.manifest.finalizationBlocked&&review.decisions?.candidates&&<fieldset disabled={dirtyRows.length>0||savingChoice}><ReviewFinalization key={`${id}-${language}-${review.decisions.revision}`} state={review.decisions} language={language} mode={mode} onRead={()=>{setMode('candidate');document.getElementById(`${id}-body-start`)?.scrollIntoView({block:'start'});}} onCorrespondence={()=>{setMode('correspondence');document.getElementById(`${id}-body-start`)?.scrollIntoView({block:'start'});}} onAction={finalAction} onShowFinal={value=>{setFinalId(value);setMode('final');document.getElementById(`${id}-body-start`)?.scrollIntoView({block:'start'});}}/></fieldset>}
+   <ReviewCommentsDownload scopeKey={id+":"+review.decisions.revision+":"+mode+":"+side+":"+finalId} disabled={savingChoice||dirtyRows.length>0||!!comment.trim()} build={async()=>{const latest=await request();if(latest.decisions.revision!==review.decisions.revision)throw Error("저장된 결정이 바뀌었습니다. 새로고침 후 다운로드하세요.");return localCommentPacket(latest,{mode,side,finalId});}}/>
    <nav aria-label="장면 이어 읽기">{adjacent(-1)&&<a href={sceneLink(adjacent(-1))}>← 이전 적재 장면: {adjacent(-1).title}</a>}{adjacent(1)&&<a href={sceneLink(adjacent(1))}>다음 적재 장면: {adjacent(1).title} →</a>}</nav><details className="comments"><summary>이 검토판에 의견 남기기 ({review.comments.length})</summary><p>{id} · {item} · 고정 기준판에 연결됩니다. 기존 운영 댓글은 변경하지 않습니다.</p><textarea aria-label="검토 의견" value={comment} onChange={e=>setComment(e.target.value)} maxLength={4000}/><button disabled={!comment.trim()} onClick={save}>검토 의견 저장</button><p role="status">{feedback}</p>{review.comments.map((c,i)=><p key={i}>{c.item} · {c.createdAt} · {c.text}</p>)}</details>
   </>}
   <style jsx>{`.local-review{background:#09090b;color:#e4e4e7;padding:16px;max-width:1600px;margin:16px auto;border:1px solid #0369a1;border-radius:12px}.local-review:not(.embedded){min-height:100vh}.scene-list ol{padding-left:24px;width:100%;font-size:13px}.scene-list li{margin:8px 0}.scene-list [aria-current=page]{font-weight:700}header{padding-bottom:12px}h1{font-size:inherit;font-weight:700}header p,summary{font-size:12px;color:#a1a1aa;margin:8px 0}details p{overflow-wrap:anywhere}nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0}button,select{border:1px solid #3f3f46;border-radius:4px;padding:8px;background:#27272a;color:#e4e4e7;font:inherit}button:disabled{opacity:.4}.columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.columns>div{min-width:0}.version-column{border:1px solid #52525b;border-radius:6px;padding:12px}.version-label{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 12px;margin:-12px -12px 16px;border-bottom:2px solid #71717a;background:#27272a}.version-label strong{font-size:16px;white-space:nowrap}.version-label span{font-size:12px;color:#d4d4d8}.version-column.selected-version{border:2px solid #34d399;background:#0b2922}.selected-version .version-label{background:#123e32;border-bottom-color:#34d399}.selected-badge{color:#6ee7b7;font-size:13px!important}section{scroll-margin-top:420px;padding:16px 0;border-top:1px solid #3f3f46;line-height:1.625;overflow-wrap:anywhere}.label{font-size:12px;color:#7dd3fc;margin-bottom:8px}.changed .label{font-weight:600}.reading{max-width:800px;margin:auto}.reading section{border:0;padding:0}.comments{margin:32px 0}.comments textarea{display:block;width:100%;min-height:100px;border:1px solid #52525b;background:#27272a;color:#e4e4e7}`}</style>

@@ -1,3 +1,5 @@
+const readerInFlight = new Map();
+import {readerLoadMark} from './readerLoadDiagnostics.mjs'
 import { loadNovelActFragments } from './loadNovelActFragments.mjs'
 import { applyLocalLatestReading } from './localLatestReading.mjs'
 import { loadBilingualCapture } from './loadBilingualCapture.mjs'
@@ -370,12 +372,23 @@ export const novels = {
 
   // 특정 slug의 소설 불러오기 (파편화 지원)
   async getNovelBySlug(slug) {
+    if (typeof window === 'undefined') return this._getNovelBySlug(slug);
+    const {data, error} = await supabase.auth.getSession();
+    if (error) return {data:null,error};
+    const key=JSON.stringify([data.session?.user?.id||null,slug]);
+    let pending=readerInFlight.get(key);
+    if(!pending){pending=this._getNovelBySlug(slug).finally(()=>{if(readerInFlight.get(key)===pending)readerInFlight.delete(key);});readerInFlight.set(key,pending);}
+    return structuredClone(await pending);
+  },
+  async _getNovelBySlug(slug) {
+    const mark=stage=>readerLoadMark(slug,stage);mark('root:start');
     const { data: mainData, error: mainError } = await supabase
       .from('novel_documents')
       .select('id, slug, data')
       .eq('slug', slug)
       .single();
     
+    mark('root:end');
     if (mainError || !mainData) {
       return {
         data: null,
@@ -444,7 +457,8 @@ export const novels = {
     if (novel && novel.acts && novel.acts.length > 0) {
       const actSlugs = novel.acts.map(act => `${slug}-act-${act.number}`);
       
-      const { data: actRows, error: actError } = await loadNovelActFragments(supabase, actSlugs);
+      mark('fragments:start');
+      const { data: actRows, error: actError } = await loadNovelActFragments(supabase, actSlugs,{onProgress:stage=>mark('fragment:'+stage)});mark('fragments:end');
 
       if (actError) {
         return {
@@ -550,7 +564,8 @@ export const novels = {
       const {data: sessionData} = await supabase.auth.getSession();
       const actorId = sessionData.session?.user?.id;
       if (actorId) {
-        const {data: captured, error: captureError} = await loadBilingualCapture(supabase);
+        mark('capture:start');
+        const {data: captured, error: captureError} = await loadBilingualCapture(supabase,{onProgress:stage=>mark('capture:'+stage)});mark('capture:end');
         const root = captured?.documents?.find(d => d.id === slug && d.slug === slug);
         // Existing EN-only readers keep their access; they cannot capture KO.
         const bothRoots = captured?.documents?.filter(d => ['quantum-vibration-novel','quantum-vibration-novel-en'].includes(d.id)).length === 2;
@@ -574,7 +589,9 @@ export const novels = {
         }
       }
     }
+    mark('overlay:start');
     const managedOverlay = capturedManaged ? {data:novel,error:null} : await overlayManagedScenes(novel);
+    mark('overlay:end');
     if (managedOverlay.error) {
       return {
         data: null,
@@ -594,11 +611,13 @@ export const novels = {
       try {
         const {data}=await supabase.auth.getSession();
         if(!data.session)throw Error('LOGIN_REQUIRED');
+        mark('local-latest:start');
         const response=await fetch('/api/novel-local-latest',{headers:{Authorization:`Bearer ${data.session.access_token}`},cache:'no-store'});
         if(!response.ok)throw Error('LATEST_READING_UNAVAILABLE');
-        applyLocalLatestReading(managedOverlay.data,await response.json(),slug.endsWith('-en')?'en':'ko');
+        applyLocalLatestReading(managedOverlay.data,await response.json(),slug.endsWith('-en')?'en':'ko');mark('local-latest:end');
       } catch(error) { return {data:null,error:managedReaderError('LATEST_READING_UNAVAILABLE','최신 열람본을 불러오지 못했습니다. 이전 판본으로 대체하지 않았습니다.',error)}; }
     }
+    mark('ready');
     return {
       data: managedOverlay.data,
       error: null,
@@ -849,6 +868,16 @@ export const novels = {
       .eq('agent_id', agentId)
       .eq('is_active', true)
       .select();
+    return { data, error };
+  },
+
+  // 에이전트 쿼리 템플릿·타겟 목록만 안전하게 저장 (managed scene 보호 유지)
+  async saveQueryData(slug, defaultQuery, agentQueries) {
+    const { data, error } = await supabase.rpc('ros_reader_save_queries', {
+      p_slug: slug,
+      p_default_query: defaultQuery ?? '',
+      p_agent_queries: Array.isArray(agentQueries) ? agentQueries : [],
+    });
     return { data, error };
   }
 }

@@ -108,12 +108,14 @@ export interface SceneDetails {
 export interface AgentQuery {
   id: string;
   agentName: string;
+  email?: string;
   agency?: string;
   targetNotes?: string;
   customIntro?: string;
   status?: 'Draft' | 'Sent' | 'Rejected' | 'Full Request';
   isOverride?: boolean;
   fullQueryOverride?: string;
+  latestInviteId?: string;
 }
 
 export interface NovelDetails {

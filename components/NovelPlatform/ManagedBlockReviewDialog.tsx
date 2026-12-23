@@ -1,3 +1,4 @@
+import {downloadReviewFile} from '../../shared/lib/novelReviewComments';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkMath from 'remark-math';
@@ -20,6 +21,7 @@ interface ManagedBlockReviewDialogProps {
   onSaveComment: (input: any, existing?: any) => Promise<boolean>;
   onSaveGuideline?: (input: any) => Promise<boolean>;
   onSaveBody: (body: string, note: string) => Promise<boolean>;
+  onBuildScenePacket?: () => Promise<{markdown:string;json:string;baseFilename:string}>;
   onCopyScene: () => Promise<void>;
   onCopyText: (text: string) => Promise<void>;
 }
@@ -78,7 +80,7 @@ function editableComment(comment: any) {
 /** The comment form never sends a manuscript update. Its target is the captured block version. */
 export const ManagedBlockReviewDialog: React.FC<ManagedBlockReviewDialogProps> = ({
   scene, paragraph, comments, loading = false, loadError, initialSelection, onClose, onSaveComment, onSaveGuideline, onSaveBody,
-  onCopyScene, onCopyText, englishSource, englishSourceLoading = false, englishSourceError,
+  onCopyScene, onCopyText, onBuildScenePacket, englishSource, englishSourceLoading = false, englishSourceError,
 }) => {
   const originalBody = getParagraphText(paragraph, paragraph.activeVersion);
   const unitId = paragraph.unitId || paragraph.id;
@@ -225,6 +227,7 @@ export const ManagedBlockReviewDialog: React.FC<ManagedBlockReviewDialogProps> =
             </div>
             <button type="button" aria-label="검토창 닫기" onClick={requestClose} disabled={busy} className={`${buttonClass} !px-2 !py-1 text-lg`}>×</button>
           </div>
+          {onBuildScenePacket&&<div className="my-3"><button type="button" disabled={busy||dirty||loading||!!loadError||isReadOnly} className={buttonClass} onClick={async()=>{setBusy(true);setError('');try{const packet=await onBuildScenePacket();if(!downloadReviewFile(packet.markdown,packet.baseFilename+'.txt','text/plain;charset=utf-8'))throw Error('다운로드를 사용할 수 없습니다.');setNotice('저장된 Scene 전문·의견·지침을 TXT로 다운로드했습니다.');}catch(e){setError(errorMessage(e,'의견 다운로드 실패'));}finally{setBusy(false);}}}>의견 포함 검토본 TXT 다운로드</button><p className="mt-2 text-xs text-zinc-400">저장된 Scene 전문과 편집 요청 포함 의견을 함께 내려받습니다. 작성 중인 입력은 먼저 저장하세요.</p></div>}
           <div role="tablist" aria-label="블록 작업" className="mt-4 flex gap-1">
             {tabLabels.map(([value, text], index) => <button key={value} ref={index === 0 ? firstTabRef : undefined} type="button" role="tab" aria-selected={tab === value}
               aria-controls={`managed-${value}-panel`} id={`managed-${value}-tab`} disabled={busy} onClick={() => { setTab(value); setError(''); }}

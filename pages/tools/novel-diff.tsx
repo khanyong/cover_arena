@@ -1,3 +1,4 @@
+import NovelWorkspace from '../../components/NovelPlatform/NovelWorkspace';
 import React, { useState, useEffect } from 'react';
 import Head from 'next/head';
 import { useRouter } from 'next/router';
@@ -6,7 +7,7 @@ import Link from 'next/link';
 import { NovelSideBySideDiff } from '../../components/NovelPlatform/NovelSideBySideDiff';
 import { novelsMap, initialNovelData } from '../../components/NovelPlatform/novelData';
 
-export default function NovelDiffToolPage() {
+function NovelDiffToolPage() {
   // 프리셋 소설 선택 상태
   const [selectedNovelKey, setSelectedNovelKey] = useState<string>('spatial-vibration-novel');
   const currentNovel = novelsMap[selectedNovelKey] || initialNovelData;
@@ -332,4 +333,8 @@ export default function NovelDiffToolPage() {
       </div>
     </div>
   );
+}
+
+export default function ThemedNovelPage() {
+  return <NovelWorkspace><NovelDiffToolPage /></NovelWorkspace>;
 }

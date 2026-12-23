@@ -11,7 +11,8 @@ export function applyLocalLatestReading(novel,payload,language){
   const scene=targets.find(s=>s.id===entry.sceneId);
   scene.localLatestReading=entry;
   scene.managedReadOnly=true;
-  scene.paragraphs=entry.paragraphs.map((p,i)=>({id:`local-latest:${entry.reviewId}:${i}`,activeVersion:'latest-reading',versions:{'latest-reading':{version:'latest-reading',content:p[language]}},separatorAfter:i===entry.paragraphs.length-1?'\n':'\n\n'}));
+  const reading=entry.texts ? entry.texts[language].split('\n\n').map(text=>({[language]:text})) : entry.paragraphs;
+  scene.paragraphs=reading.map((p,i)=>({id:`local-latest:${entry.reviewId}:${i}`,activeVersion:'latest-reading',versions:{'latest-reading':{version:'latest-reading',content:p[language]}},separatorAfter:i===reading.length-1?(entry.texts?'':'\n'):'\n\n'}));
  }
  return novel;
 }

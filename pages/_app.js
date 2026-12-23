@@ -6,6 +6,7 @@ import 'katex/dist/katex.min.css'
 import '../styles/globals.css'
 import '../styles/UnivExam.css'
 import { useEffect } from 'react'
+import Head from 'next/head'
 import { useRouter } from 'next/router'
 
 // Google Analytics 페이지 뷰 추적
@@ -23,7 +24,7 @@ export default function App({ Component, pageProps }) {
     defaultOptions: {
       queries: {
         staleTime: 60 * 1000, // 1분간 데이터는 신선한 것으로 간주 (재요청 안함)
-        refetchOnWindowFocus: true, // 창 포커스 시 자동 갱신
+        refetchOnWindowFocus: false,
       },
     },
   }))
@@ -42,6 +43,9 @@ export default function App({ Component, pageProps }) {
 
   return (
     <QueryClientProvider client={queryClient}>
+      <Head>
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+      </Head>
       <Component {...pageProps} />
     </QueryClientProvider>
   )

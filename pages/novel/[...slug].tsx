@@ -1,3 +1,5 @@
+import NovelWorkspace from '../../components/NovelPlatform/NovelWorkspace';
+import {AuthorStudioBoundary} from '../../components/NovelPlatform/AuthorStudioBoundary';
 import React, { useState, useEffect } from 'react';
 import { SceneRevisionBadge } from '../../components/NovelPlatform/SceneRevisionBadge';
 import { KoreanTranslationBadge } from '../../components/NovelPlatform/KoreanTranslationBadge';
@@ -43,6 +45,8 @@ import { CharacterGlossary } from '../../components/NovelPlatform/CharacterGloss
 import { SceneGlossary } from '../../components/NovelPlatform/SceneGlossary';
 import { LocationGlossary } from '../../components/NovelPlatform/LocationGlossary';
 import { QueryManager } from '../../components/NovelPlatform/QueryManager';
+import BookTimeline from '../../components/NovelPlatform/BookTimeline';
+import BookHistory from '../../components/NovelPlatform/BookHistory';
 import { novels } from '../../shared/lib/supabase';
 import { ReaderAccountControls, ReaderSessionBoundary } from '../../components/NovelPlatform/ReaderSessionBoundary';
 import { findSceneById, findSceneByParagraphId } from '../../shared/lib/rosKoBlockModel';
@@ -60,8 +64,8 @@ type ReaderLoadState =
   | { status: 'ready'; requestedSlug: string; loadedSlug: string }
   | { status: 'error'; requestedSlug: string; message: string };
 
-export default function NovelStudioPage() {
-  return <ReaderSessionBoundary><NovelStudioContent /></ReaderSessionBoundary>;
+function NovelStudioPage() {
+  return <AuthorStudioBoundary><NovelStudioContent /></AuthorStudioBoundary>;
 }
 
 function NovelStudioContent() {
@@ -125,7 +129,28 @@ function NovelStudioContent() {
   
   // 현재 선택된 메인 탭
   const [mainTab, setMainTab] = useState<'story' | 'characters' | 'scenes' | 'locations' | 'diff' | 'queries'>('story');
+  const [appendixView, setAppendixView] = useState<'timeline' | 'history' | null>(null);
   const [comparisonRequestKey, setComparisonRequestKey] = useState(0);
+
+  useEffect(() => {
+    if (!router.isReady) return;
+    const requestedTab = typeof router.query.tab === 'string' ? router.query.tab : '';
+    if (
+      requestedTab === 'story' ||
+      requestedTab === 'characters' ||
+      requestedTab === 'scenes' ||
+      requestedTab === 'locations' ||
+      requestedTab === 'diff' ||
+      requestedTab === 'queries'
+    ) {
+      setMainTab(requestedTab);
+    }
+    const requestedAppendix = typeof router.query.appendix === 'string' ? router.query.appendix : '';
+    if (requestedAppendix === 'timeline' || requestedAppendix === 'history') {
+      setMainTab('story');
+      setAppendixView(requestedAppendix);
+    }
+  }, [router.isReady, router.query.tab, router.query.appendix]);
 
   // 버전 비교 탭용 상태
   const [diffActNumber, setDiffActNumber] = useState<number>(1);
@@ -317,11 +342,53 @@ function NovelStudioContent() {
     };
   }, [isCurrentReaderReady, dbSlug, novel, mainTab, activeTab]);
 
+  const languageSceneAnchor = activeSceneId ? `#scene-${encodeURIComponent(activeSceneId)}` : '';
   const readerSceneIds = novel?.acts.flatMap(act => act.chapters.flatMap(chapter => chapter.scenes.map(scene => scene.id))) || [];
-  // Keep the entry visible before scroll-spy has selected a Scene as well.
-  const pinnedComparisonScene = typeof router.query.compare === 'string' && readerSceneIds.includes(router.query.compare) ? router.query.compare : '';
-  const comparisonTargetId = pinnedComparisonScene || (readerSceneIds.includes(activeSceneId) ? activeSceneId : readerSceneIds[0]);
-  const languageSceneAnchor = pinnedComparisonScene ? `?compare=${encodeURIComponent(pinnedComparisonScene)}#scene-${encodeURIComponent(pinnedComparisonScene)}` : activeSceneId ? `#scene-${encodeURIComponent(activeSceneId)}` : '';
+  const firstNarrativeSceneId = novel?.acts
+    .filter(act => act.number !== 1 && act.title !== 'Unknown Act')
+    .flatMap(act => act.chapters.flatMap(chapter => chapter.scenes.filter(scene => scene.title !== 'Opening').map(scene => scene.id)))[0]
+    || readerSceneIds[0];
+  const comparisonTargetId = readerSceneIds.includes(activeSceneId) && !['05885dab', '51cfc7a5', '4fb242ca'].includes(activeSceneId)
+    ? activeSceneId
+    : firstNarrativeSceneId;
+  const activeCompareSceneId = typeof router.query.compare === 'string' && readerSceneIds.includes(router.query.compare)
+    ? router.query.compare
+    : undefined;
+  const isComparing = Boolean(activeCompareSceneId && mainTab === 'story' && activeTab === 'reader');
+
+  const updateCompareQuery = (nextSceneId: string | null) => {
+    const currentCompare = typeof router.query.compare === 'string' ? router.query.compare : null;
+    const anchor = nextSceneId || activeSceneId;
+    const targetHash = anchor ? `#scene-${anchor}` : '';
+    if (currentCompare === nextSceneId) {
+      if (typeof window !== 'undefined' && window.location.hash !== targetHash) {
+        const nextUrl = `${window.location.pathname}${window.location.search}${targetHash}`;
+        window.history.replaceState(window.history.state, '', nextUrl);
+      }
+      return;
+    }
+    const nextQuery = { ...router.query };
+    if (nextSceneId) {
+      nextQuery.compare = nextSceneId;
+    } else {
+      delete nextQuery.compare;
+    }
+    void router
+      .replace(
+        { pathname: router.pathname, query: nextQuery, hash: anchor ? `scene-${anchor}` : undefined },
+        undefined,
+        { shallow: true, scroll: false }
+      )
+      .catch((err: unknown) => {
+        const isCancelled = Boolean(
+          (err && typeof err === 'object' && 'cancelled' in err && (err as { cancelled?: boolean }).cancelled)
+          || (err instanceof Error && err.message === 'Cancel rendering route')
+        );
+        if (!isCancelled) {
+          console.error('Failed to update compare query:', err);
+        }
+      });
+  };
 
   // Scroll Spy 구현 (Intersection Observer)
   useEffect(() => {
@@ -724,8 +791,8 @@ function NovelStudioContent() {
     setImportDraftText('');
   };
 
-  // 목차 클릭 시 부드럽게 스크롤
-  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, elementId: string) => {
+  // 목차 클릭 시 부드럽게 스크롤 (영한 비교 활성 시 해당 장의 첫 Scene으로 비교 전환)
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, elementId: string, firstChapterSceneId?: string) => {
     e.preventDefault();
     
     isNavigating.current = true;
@@ -735,9 +802,15 @@ function NovelStudioContent() {
       [elementId]: true
     }));
 
-    const el = document.getElementById(elementId);
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (isComparing && firstChapterSceneId) {
+      setActiveSceneId(firstChapterSceneId);
+      setComparisonRequestKey(key => key + 1);
+      updateCompareQuery(firstChapterSceneId);
+    } else {
+      const el = document.getElementById(elementId);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
 
     setTimeout(() => {
@@ -780,6 +853,12 @@ function NovelStudioContent() {
             >
               다시 시도
             </button>
+            <Link
+              href="/novel/reader-access"
+              className="rounded-lg border border-amber-500/40 bg-amber-500/15 px-4 py-2 text-sm font-semibold text-amber-200 hover:bg-amber-500/25"
+            >
+              🔐 초대·권한 관리
+            </Link>
             <Link
               href="/novel"
               className="rounded-lg border border-zinc-700 bg-zinc-800 px-4 py-2 text-sm font-semibold text-zinc-200 hover:bg-zinc-700"
@@ -837,35 +916,65 @@ function NovelStudioContent() {
               {novel.title}
             </h1>
 
-            {/* Language Toggle */}
+            {/* Unified Language & Bilingual Mode Switch */}
             {novelId && (
-              <div className="ml-4 flex items-center bg-zinc-800 rounded-md p-0.5 border border-zinc-700">
+              <div role="group" aria-label="언어 및 영한 비교 모드" className="ml-4 flex items-center bg-zinc-800 rounded-md p-0.5 border border-zinc-700">
                 <Link
                   href={`/novel/${novelId}${languageSceneAnchor}`}
-                  className={`text-xs px-2.5 py-1 rounded-sm font-semibold transition-colors ${lang !== 'en' ? 'bg-amber-500 text-zinc-950' : 'text-zinc-400 hover:text-zinc-200'}`}
+                  onClick={(e) => {
+                    if (lang !== 'en' && isComparing) {
+                      e.preventDefault();
+                      updateCompareQuery(null);
+                    }
+                  }}
+                  aria-current={lang !== 'en' && !isComparing ? 'page' : undefined}
+                  className={`text-xs px-2.5 py-1 rounded-sm font-semibold transition-colors ${lang !== 'en' && !isComparing ? 'bg-amber-500 text-zinc-950' : 'text-zinc-400 hover:text-zinc-200'}`}
                 >
                   KOR
                 </Link>
                 <Link
                   href={`/novel/${novelId}/en${languageSceneAnchor}`}
-                  className={`text-xs px-2.5 py-1 rounded-sm font-semibold transition-colors ${lang === 'en' ? 'bg-amber-500 text-zinc-950' : 'text-zinc-400 hover:text-zinc-200'}`}
+                  onClick={(e) => {
+                    if (lang === 'en' && isComparing) {
+                      e.preventDefault();
+                      updateCompareQuery(null);
+                    }
+                  }}
+                  aria-current={lang === 'en' && !isComparing ? 'page' : undefined}
+                  className={`text-xs px-2.5 py-1 rounded-sm font-semibold transition-colors ${lang === 'en' && !isComparing ? 'bg-amber-500 text-zinc-950' : 'text-zinc-400 hover:text-zinc-200'}`}
                 >
                   ENG
                 </Link>
                 {novelId === 'quantum-vibration-novel' && comparisonTargetId && (
-                  <Link
-                    href={`/novel/quantum-vibration-novel${lang === 'en' ? '/en' : ''}?compare=${encodeURIComponent(comparisonTargetId)}#scene-${encodeURIComponent(comparisonTargetId)}`}
-                    onClick={() => { setMainTab('story'); setActiveTab('reader'); setComparisonRequestKey(key => key + 1); }}
-                    title="현재 Scene의 국문·영문 문장/단락 비교"
-                    className="text-xs px-2.5 py-1 rounded-sm font-semibold text-sky-300 hover:bg-sky-500/10"
-                  >영한 비교</Link>
+                  <button
+                    type="button"
+                    aria-pressed={isComparing}
+                    onClick={() => {
+                      if (isComparing) {
+                        updateCompareQuery(null);
+                      } else {
+                        setMainTab('story');
+                        setActiveTab('reader');
+                        setComparisonRequestKey(key => key + 1);
+                        updateCompareQuery(comparisonTargetId);
+                      }
+                    }}
+                    title="현재 장면의 국문·영문 비교 모드 켜기/끄기"
+                    className={`text-xs px-2.5 py-1 rounded-sm font-semibold transition-colors ${
+                      isComparing
+                        ? 'bg-sky-400 text-zinc-950 shadow-sm'
+                        : 'text-sky-300 hover:bg-sky-500/15'
+                    }`}
+                  >
+                    영한 비교
+                  </button>
                 )}
               </div>
             )}
           </div>
 
           {/* Top Center Tabs */}
-          <div className="flex gap-1 bg-zinc-950 p-1 rounded-lg border border-zinc-800 shrink-0">
+          <div className="flex flex-wrap gap-1 bg-zinc-950 p-1 rounded-lg border border-zinc-800">
             <button
               onClick={() => setMainTab('story')}
               className={`px-4 py-1.5 text-sm font-bold rounded-md transition-colors ${
@@ -910,7 +1019,7 @@ function NovelStudioContent() {
               onClick={() => setMainTab('queries')}
               className={`px-4 py-1.5 text-sm font-bold rounded-md transition-colors ${
                 mainTab === 'queries' 
-                  ? 'bg-indigo-500 text-white shadow-sm' 
+                  ? 'bg-amber-500 text-zinc-950 shadow-sm' 
                   : 'text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800'
               }`}
             >
@@ -926,6 +1035,13 @@ function NovelStudioContent() {
             >
               ⚖️ 버전 비교
             </button>
+            <Link
+              href="/novel/reader-access"
+              className="px-4 py-1.5 text-sm font-bold rounded-md transition-colors text-amber-300 hover:text-amber-200 hover:bg-amber-500/15"
+              title="매직링크 발급·회수 및 열람 허용 장면 선택 페이지"
+            >
+              🔐 초대·권한 관리
+            </Link>
           </div>
 
           {/* 탭 & 컨트롤 (본문 편집 시에만 표시) */}
@@ -940,9 +1056,12 @@ function NovelStudioContent() {
 
               <div className="bg-zinc-950 p-1 rounded-xl border border-zinc-800 flex flex-wrap items-center text-xs">
                 <button
-                  onClick={() => setActiveTab('reader')}
+                  onClick={() => {
+                    setAppendixView(null);
+                    setActiveTab('reader');
+                  }}
                   className={`px-3.5 py-1.5 rounded-lg font-bold transition-all ${
-                    activeTab === 'reader'
+                    !appendixView && activeTab === 'reader'
                       ? 'bg-amber-500 text-zinc-950 shadow-md'
                       : 'text-zinc-400 hover:text-zinc-200'
                   }`}
@@ -950,9 +1069,12 @@ function NovelStudioContent() {
                   📖 전체 정독
                 </button>
                 <button
-                  onClick={() => setActiveTab('editor')}
+                  onClick={() => {
+                    setAppendixView(null);
+                    setActiveTab('editor');
+                  }}
                   className={`px-3.5 py-1.5 rounded-lg font-bold transition-all ${
-                    activeTab === 'editor'
+                    !appendixView && activeTab === 'editor'
                       ? 'bg-amber-500 text-zinc-950 shadow-md'
                       : 'text-zinc-400 hover:text-zinc-200'
                   }`}
@@ -960,9 +1082,12 @@ function NovelStudioContent() {
                   📝 단락 카드 비교
                 </button>
                 <button
-                  onClick={() => setActiveTab('mosaic')}
+                  onClick={() => {
+                    setAppendixView(null);
+                    setActiveTab('mosaic');
+                  }}
                   className={`px-3.5 py-1.5 rounded-lg font-bold transition-all ${
-                    activeTab === 'mosaic'
+                    !appendixView && activeTab === 'mosaic'
                       ? 'bg-amber-500 text-zinc-950 shadow-md'
                       : 'text-zinc-400 hover:text-zinc-200'
                   }`}
@@ -1023,9 +1148,6 @@ function NovelStudioContent() {
                     <div className="font-bold text-amber-300 flex items-center gap-1.5">
                       <span>🎬</span> {act.title === 'Unknown Act' ? 'Front Matter' : act.title}
                     </div>
-                    {activeTab === 'reader' && act.chapters.some(ch => ch.scenes.some(scene => scene.id === 'b48a4f04')) && (
-                      <a href="#prologue-illustrations" onClick={e => handleNavClick(e, 'prologue-illustrations')} className="block pl-4 py-2 text-sky-300 hover:text-sky-100">🖼 {novel.slug.endsWith('-en') ? 'Facility illustrations (2)' : '시설 삽화 2장'}</a>
-                    )}
                     <div className="pl-3 space-y-1 border-l border-zinc-800">
                       {act.chapters.map((ch) => {
                         const chapterTitle = getTocTitle(tocTitles.chapters.get(chapterTocKey(act.number, ch.number)), ch.title);
@@ -1048,9 +1170,12 @@ function NovelStudioContent() {
                                 id={`nav-${targetId}`}
                                 title={chapterTitle}
                                 href={`#${targetId}`}
-                                onClick={(e) => handleNavClick(e, targetId)}
+                                onClick={(e) => {
+                                  setAppendixView(null);
+                                  handleNavClick(e, targetId, ch.scenes?.[0]?.id);
+                                }}
                                 className={`flex-1 min-w-0 transition-all py-1.5 px-1.5 rounded-md whitespace-normal break-words duration-150 ${
-                                  isActive
+                                  !appendixView && isActive
                                     ? 'text-amber-300 font-bold bg-amber-500/10 border border-amber-500/20 translate-x-1'
                                     : 'text-zinc-400 hover:text-amber-300 hover:translate-x-1 hover:bg-zinc-800/50'
                                 }`}
@@ -1072,10 +1197,16 @@ function NovelStudioContent() {
                                     href={`#scene-${scene.id}`}
                                     onClick={(e) => {
                                       e.preventDefault();
-                                      window.history.replaceState(window.history.state, '', `#scene-${encodeURIComponent(scene.id)}`);
+                                      setAppendixView(null);
                                       setActiveSceneId(scene.id);
-                                      const el = document.getElementById(`scene-${scene.id}`);
-                                      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                      if (isComparing) {
+                                        setComparisonRequestKey(key => key + 1);
+                                        updateCompareQuery(scene.id);
+                                      } else {
+                                        window.history.replaceState(window.history.state, '', `#scene-${encodeURIComponent(scene.id)}`);
+                                        const el = document.getElementById(`scene-${scene.id}`);
+                                        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                      }
                                     }}
                                     className="block transition-all py-1 px-2 rounded-md whitespace-normal break-words duration-150 text-[11px] text-zinc-500 hover:text-amber-200 hover:bg-zinc-800/50"
                                   >
@@ -1088,6 +1219,46 @@ function NovelStudioContent() {
                           </div>
                         );
                       })}
+                      {(act.title.includes('부록') || /appendix/i.test(act.title)) && (
+                        <>
+                          <div className="flex items-center group">
+                            <span className="px-1.5 py-1 text-[10px] text-zinc-500 font-mono">TL</span>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setMainTab('story');
+                                setAppendixView('timeline');
+                                window.scrollTo({ top: 0, behavior: 'smooth' });
+                              }}
+                              className={`flex-1 min-w-0 text-left transition-all py-1.5 px-1.5 rounded-md whitespace-normal break-words duration-150 ${
+                                appendixView === 'timeline'
+                                  ? 'text-amber-300 font-bold bg-amber-500/10 border border-amber-500/20 translate-x-1'
+                                  : 'text-zinc-400 hover:text-amber-300 hover:translate-x-1 hover:bg-zinc-800/50'
+                              }`}
+                            >
+                              제1권 연대기
+                            </button>
+                          </div>
+                          <div className="flex items-center group">
+                            <span className="px-1.5 py-1 text-[10px] text-zinc-500 font-mono">RH</span>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setMainTab('story');
+                                setAppendixView('history');
+                                window.scrollTo({ top: 0, behavior: 'smooth' });
+                              }}
+                              className={`flex-1 min-w-0 text-left transition-all py-1.5 px-1.5 rounded-md whitespace-normal break-words duration-150 ${
+                                appendixView === 'history'
+                                  ? 'text-amber-300 font-bold bg-amber-500/10 border border-amber-500/20 translate-x-1'
+                                  : 'text-zinc-400 hover:text-amber-300 hover:translate-x-1 hover:bg-zinc-800/50'
+                              }`}
+                            >
+                              개정 히스토리
+                            </button>
+                          </div>
+                        </>
+                      )}
                     </div>
                   </div>
                 ))}
@@ -1130,6 +1301,9 @@ function NovelStudioContent() {
             <QueryManager
               novel={novel}
               onUpdateNovel={handleUpdateNovel}
+              onQueriesChange={(defaultQuery, agentQueries) => {
+                setNovel(prev => ({ ...prev, defaultQuery, agentQueries }));
+              }}
             />
           )}
 
@@ -1269,17 +1443,82 @@ function NovelStudioContent() {
           })()}
 
           {mainTab === 'story' && (
-            activeTab === 'reader' ? (
+            appendixView ? (
+              <div
+                className="rounded-2xl border border-zinc-800 bg-zinc-950 p-5 sm:p-7 text-zinc-100"
+                style={
+                  {
+                    '--surface': '#ffffff',
+                    '--line': '#dce2e7',
+                    '--muted': '#5c667a',
+                    '--accent': '#264f47',
+                    '--soft': '#eaf3ed',
+                  } as React.CSSProperties
+                }
+              >
+                <div className="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-zinc-800 text-xs">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => setAppendixView(null)}
+                      className="px-3 py-1.5 rounded-lg border border-zinc-700 bg-zinc-900 text-zinc-300 hover:text-zinc-100 font-semibold"
+                    >
+                      ← 본문으로 돌아가기
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setAppendixView('timeline')}
+                      className={`px-3 py-1.5 rounded-lg font-bold transition-colors ${
+                        appendixView === 'timeline'
+                          ? 'bg-emerald-600 text-white'
+                          : 'bg-zinc-900 border border-zinc-700 text-zinc-300 hover:text-zinc-100'
+                      }`}
+                    >
+                      TL · 제1권 연대기
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setAppendixView('history')}
+                      className={`px-3 py-1.5 rounded-lg font-bold transition-colors ${
+                        appendixView === 'history'
+                          ? 'bg-emerald-600 text-white'
+                          : 'bg-zinc-900 border border-zinc-700 text-zinc-300 hover:text-zinc-100'
+                      }`}
+                    >
+                      RH · 개정 히스토리
+                    </button>
+                  </div>
+                  <Link
+                    href={`/read/quantum-vibration-novel?lang=ko&scene=${appendixView === 'timeline' ? 'TIMELINE' : 'HISTORY'}`}
+                    className="underline text-zinc-300 hover:text-zinc-100"
+                  >
+                    독자 화면에서 열기 ↗
+                  </Link>
+                </div>
+                {appendixView === 'timeline' ? (
+                  <BookTimeline
+                    language="ko"
+                    buildSceneHref={(id) => `/read/quantum-vibration-novel?lang=ko&scene=${encodeURIComponent(id)}`}
+                  />
+                ) : (
+                  <BookHistory
+                    language="ko"
+                    buildSceneHref={(id) => `/read/quantum-vibration-novel?lang=ko&scene=${encodeURIComponent(id)}`}
+                  />
+                )}
+              </div>
+            ) : activeTab === 'reader' ? (
               /* 전체 연속 정독 & 인라인 수정 뷰어 (메인 모드) */
               <NovelFullReader
                 readingOnly={readerReadingOnly}
                 onReadingOnlyChange={setReaderReadingOnly}
                 focusMode={isFocusedReader}
                 onFocusModeChange={setReaderFocusMode}
-                requestedComparisonSceneId={typeof router.query.compare === 'string' && readerSceneIds.includes(router.query.compare) ? router.query.compare : undefined}
+                globalReadMode={isComparing ? 'both' : (lang === 'en' ? 'en' : 'ko')}
+                requestedComparisonSceneId={activeCompareSceneId}
                 requestedComparisonKey={comparisonRequestKey}
                 onComparisonSceneChange={sceneId => {
-                  void router.replace({ pathname: router.pathname, query: { ...router.query, compare: sceneId }, hash: `scene-${sceneId}` }, undefined, { shallow: true, scroll: false });
+                  updateCompareQuery(sceneId);
                 }}
                 novel={novel}
                 customVersionMap={customVersionMap}
@@ -1304,7 +1543,7 @@ function NovelStudioContent() {
               />
             ) : activeTab === 'mosaic' ? (
               /* 마스터 최종본 조합 스튜디오 */
-              <NovelMosaicMixer novel={novel} customVersionMap={customVersionMap} language={lang} />
+              <NovelMosaicMixer novel={novel} customVersionMap={customVersionMap} />
             ) : (
               /* 단락별 집필 및 버전 비교 모드 */
               <div>
@@ -1575,4 +1814,8 @@ function NovelStudioContent() {
       )}
     </div>
   );
+}
+
+export default function ThemedNovelPage() {
+  return <NovelWorkspace><NovelStudioPage /></NovelWorkspace>;
 }
