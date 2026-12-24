@@ -260,8 +260,8 @@ export default function BookHistory({ language, buildSceneHref, readableSceneIds
 
       <aside className={styles.footerNote}>
         {isEn
-          ? 'Note: Release-blob counts (3,591) reflect ros-reader-store snapshots through rev 115 (including early full-book sync passes). Main-session edit/write calls (1,198/311) and Vercel deployments (145, through rev 115 deploy dpl_yftD57Xw1HcK4pXdcMzzR61o1rei) span 2026-12-05 through 2026-12-23 KST; rev 113 wave edits ran across 15 dedicated subagents, rev 114 applied 65 verified edits across 26 scenes, and rev 115 polished 2 Act 2 EN sentences (read-only rev 112 backup preserved). Earlier sessions before Dec 5 are reconstructed from Git commits, Notion backups, and legacy scripts.'
-          : '안내: 불변 스냅샷 총수(3,591개)는 rev 115까지 ros-reader-store에 누적된 수치이며, 초기 동기화 시 변경되지 않은 씬도 포함됩니다. 직접 편집/생성 호출(1,198/311)과 Vercel 배포(145회, rev 115 배포 dpl_yftD57Xw1HcK4pXdcMzzR61o1rei 포함)는 2026-12-05 ~ 12-23 KST 메인 세션 실측치이며, rev 113 배치 서브에이전트 15개 편집, rev 114 검증 교정(26장면·65건), rev 115 2막 영문 미세 정돈(2건 · rev 112 읽기 전용 백업 보존)은 별도 수행되었습니다. 12월 5일 이전 작업은 Git 커밋·노션 보관본·루트 개편 스크립트 기준입니다.'}
+          ? 'Note: Release-blob counts (3,592) reflect ros-reader-store snapshots through rev 116 (including early full-book sync passes). rev 113 wave edits ran across 15 dedicated subagents, rev 114 applied 65 verified edits across 26 scenes, rev 115 polished 2 Act 2 EN sentences, and rev 116 removed 1 stray trailing quote in A1-C04-S01 after a full pre-print mechanical scan (read-only rev 112 backup preserved).'
+          : '안내: 불변 스냅샷 총수(3,592개)는 rev 116까지 ros-reader-store에 누적된 수치이며, 초기 동기화 시 변경되지 않은 씬도 포함됩니다. rev 113 배치 서브에이전트 15개 편집, rev 114 검증 교정(26장면·65건), rev 115 2막 영문 미세 정돈(2건), rev 116 인쇄 전 전수 기계 교열(A1-C04-S01 잉여 작은따옴표 1자 보정)이 반영되었으며 rev 112 읽기 전용 백업은 보존되어 있습니다.'}
       </aside>
     </section>
   );

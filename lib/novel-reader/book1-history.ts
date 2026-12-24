@@ -26,24 +26,24 @@ export interface HistoryPhase {
   bullets: Array<{ ko: string; en: string }>;
 }
 
-export const HISTORY_SNAPSHOT_DATE = '2026-12-23';
-export const HISTORY_REVISION = 115;
+export const HISTORY_SNAPSHOT_DATE = '2026-12-24';
+export const HISTORY_REVISION = 116;
 
 export const HISTORY_METRICS: HistoryMetric[] = [
   {
     value: { ko: '약 5개월', en: '~5 mo' },
     label: { ko: '총 집필·개정 기간', en: 'Active Span' },
-    note: { ko: '2026-07-24 ~ 2026-12-23 (152일)', en: 'Jul 24 – Dec 23, 2026 (152d)' },
+    note: { ko: '2026-07-24 ~ 2026-12-24 (153일)', en: 'Jul 24 – Dec 24, 2026 (153d)' },
   },
   {
-    value: { ko: '115회', en: '115' },
+    value: { ko: '116회', en: '116' },
     label: { ko: '공식 리비전 커밋', en: 'Store Revisions' },
-    note: { ko: 'ros-reader-store rev 001–115', en: 'ros-reader-store rev 001–115' },
+    note: { ko: 'ros-reader-store rev 001–116', en: 'ros-reader-store rev 001–116' },
   },
   {
     value: { ko: '68장면', en: '68' },
     label: { ko: '최종 장면 수', en: 'Final Scenes' },
-    note: { ko: '7,273문단 · 209,641 영문 단어 (rev 115)', en: '7,273 paras · 209,641 EN words (rev 115)' },
+    note: { ko: '7,273문단 · 209,641 영문 단어 (rev 116)', en: '7,273 paras · 209,641 EN words (rev 116)' },
   },
   {
     value: { ko: '18회+', en: '18+' },
@@ -51,14 +51,14 @@ export const HISTORY_METRICS: HistoryMetric[] = [
     note: { ko: '초고·기준본·9단계 확장·비평 4차·문체·정합 교정', en: 'Scripts, baselines, 9 expansions, 4 reviews, prose & audit' },
   },
   {
-    value: { ko: '3,591개', en: '3,591' },
+    value: { ko: '3,592개', en: '3,592' },
     label: { ko: '불변 씬 스냅샷', en: 'Release Blobs' },
-    note: { ko: 'releases/*.json (rev 115까지 누적)', en: 'Cumulative blobs through rev 115' },
+    note: { ko: 'releases/*.json (rev 116까지 누적)', en: 'Cumulative blobs through rev 116' },
   },
   {
-    value: { ko: '145회', en: '145' },
+    value: { ko: '147회', en: '147' },
     label: { ko: 'Vercel 프로덕션 배포', en: 'Prod Deploys' },
-    note: { ko: '고유 dpl_* 기준 (12-06 ~ 12-23 KST)', en: 'Unique dpl_* IDs (Dec 6–23 KST)' },
+    note: { ko: '고유 dpl_* 기준 (12-06 ~ 12-24 KST)', en: 'Unique dpl_* IDs (Dec 6–24 KST)' },
   },
   {
     value: { ko: '1,198 / 311', en: '1,198 / 311' },
@@ -66,9 +66,9 @@ export const HISTORY_METRICS: HistoryMetric[] = [
     note: { ko: '메인 세션 · 416턴 · 337개 파일 (배치 별도)', en: 'Main session · 416 turns · 337 files' },
   },
   {
-    value: { ko: '108회', en: '108' },
+    value: { ko: '110회', en: '110' },
     label: { ko: '소설·리더 Git 커밋', en: 'Git Commits' },
-    note: { ko: '전체 371건 중 (플랫폼 직접 38건)', en: 'Of 371 total (38 direct platform)' },
+    note: { ko: '전체 373건 중 (플랫폼 직접 40건)', en: 'Of 373 total (40 direct platform)' },
   },
 ];
 
@@ -88,6 +88,7 @@ export const SCENE_GROWTH_SERIES: GrowthPoint[] = [
   { rev: 113, date: '12-23', scenes: 68, note: { ko: '전 68장면 영·한 스타카토 호흡 복원', en: '68-scene EN/KO staccato-breathing pass' } },
   { rev: 114, date: '12-23', scenes: 68, note: { ko: '검증 보고서 반영 · 26장면 국소 교정 동결', en: 'Audit fixes & cadence pass (26 scenes)' } },
   { rev: 115, date: '12-23', scenes: 68, note: { ko: '2막 영문 미세 2곳(비교 대상·주어) 최종 정돈', en: 'Act 2 EN micro-polish (2 sentences)' } },
+  { rev: 116, date: '12-24', scenes: 68, note: { ko: '전수 기계 교열 · A1 4-1 영문 잉여 따옴표 1자 보정 · PDF/EPUB/합본 갱신', en: 'Full proofread · A1 4-1 stray quote fix · PDF/EPUB/bundles rebuilt' } },
 ];
 
 export const TOP_REVISED_SCENES: TopSceneStat[] = [
@@ -179,12 +180,12 @@ export const HISTORY_PHASES: HistoryPhase[] = [
   },
   {
     id: 'phase-6',
-    period: '2026-12-22 ~ 12-23',
+    period: '2026-12-22 ~ 12-24',
     badge: 'PHASE 6',
-    title: { ko: '영·한 문체 개편 및 최종 검증 교정 (rev 113 → 115)', en: 'Bilingual Prose Pass & Final Audit (rev 113 → 115)' },
+    title: { ko: '영·한 문체 개편 및 최종 검증·교열 (rev 113 → 116)', en: 'Bilingual Prose Pass, Audit & Print Proofread (rev 113 → 116)' },
     summary: {
-      ko: '전 68장면(136파일) 스타카토 호흡 복원(rev 113), 독립 검증 교정 26장면·65건(rev 114), 2막 영문 비교·주어 미세 정돈 2건(rev 115)까지 마친 최종 정본.',
-      en: 'Full 68-scene EN/KO staccato-breathing pass (rev 113), 65 surgical audit fixes across 26 scenes (rev 114), and 2 final Act 2 EN polish edits (rev 115).',
+      ko: '전 68장면(136파일) 스타카토 호흡 복원(rev 113), 독립 검증 교정 26장면·65건(rev 114), 2막 영문 미세 정돈 2건(rev 115), 인쇄 직전 전수 기계 교열 및 A1 4-1 잉여 작은따옴표 1자 보정(rev 116)까지 마친 최종 정본.',
+      en: 'Full 68-scene EN/KO staccato-breathing pass (rev 113), 65 surgical audit fixes across 26 scenes (rev 114), 2 Act 2 EN polish edits (rev 115), and final pre-print mechanical proofread fixing 1 stray quote in A1-C04-S01 (rev 116).',
     },
     bullets: [
       { ko: 'rev 113: EN em-dash 2,544 → 166 (-93.5%) · KO 1,289 → 141 (-89.1%) · 장문 96~98% 축소', en: 'rev 113: EN em-dashes 2,544 → 166 (-93.5%) · KO 1,289 → 141 (-89.1%) · long sentences cut 96–98%' },
