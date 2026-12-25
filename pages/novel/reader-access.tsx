@@ -5,6 +5,7 @@ import Link from 'next/link';
 import {ReaderSessionBoundary,ReaderAccountControls} from '../../components/NovelPlatform/ReaderSessionBoundary';
 import {useNovelReaderAccount,readerMessage} from '../../components/NovelPlatform/useNovelReaderAccount';
 import {BilingualBlockText} from '../../components/NovelPlatform/NovelBilingualReader';
+import {isDeviceExcludedFromAnalytics,setDeviceExcludedFromAnalytics} from '../../lib/novel-reader/anonVisit';
 
 const ACT_BUTTONS: Array<[string,string]> = [
  ['PRO','프롤로그'],
@@ -42,7 +43,21 @@ function AccessPanel(){
  // Batch edition JSON upload state
  const [batchItems,setBatchItems]=useState<any[]|null>(null),
   [batchLabel,setBatchLabel]=useState(''),
-  [batchConfirmed,setBatchConfirmed]=useState(false);
+  [batchConfirmed,setBatchConfirmed]=useState(false),
+  [visitStats,setVisitStats]=useState<any>(null),
+  [visitBusy,setVisitBusy]=useState(false),
+  [visitError,setVisitError]=useState(''),
+  [deviceExcluded,setDeviceExcluded]=useState(false);
+
+ useEffect(()=>{
+  setDeviceExcluded(isDeviceExcludedFromAnalytics());
+ },[]);
+
+ const toggleDeviceExcluded=()=>{
+  const next=!deviceExcluded;
+  setDeviceExcludedFromAnalytics(next);
+  setDeviceExcluded(next);
+ };
 
  useEffect(()=>{setTexts({en:'',ko:''});setLabel('');setConfirmed(false);},[selected.join('|')]);
 
@@ -63,8 +78,27 @@ function AccessPanel(){
   return value;
  }
 
+ async function loadVisitStats(){
+  if(!account.token)return;
+  setVisitBusy(true);setVisitError('');
+  try{
+   const r=await fetch('/api/novel-visit',{
+    method:'GET',
+    headers:{Authorization:'Bearer '+account.token},
+    cache:'no-store',
+   });
+   const val=await r.json();
+   if(!r.ok)throw Error(val?.error||'STATS_UNAVAILABLE');
+   setVisitStats(val);
+  }catch(e:any){
+   setVisitError(e instanceof Error?e.message:'방문자 통계 조회 실패');
+  }finally{
+   setVisitBusy(false);
+  }
+ }
+
  useEffect(()=>{
-  let active=true;setData(null);
+  let active=true;setData(null);setVisitStats(null);
   if(!account.ready||!account.token)return;
   request('?admin=1').then(d=>{
    if(active){
@@ -73,6 +107,7 @@ function AccessPanel(){
     if(proIds.length)setSelected(proIds);
    }
   }).catch(e=>{if(active)setStatus(e.message);});
+  void loadVisitStats();
   return()=>{active=false;};
  },[account.ready,account.token,account.epoch]);
 
@@ -215,6 +250,116 @@ function AccessPanel(){
 
     {data&&(
      <>
+      <section className="mb-6 rounded-xl border border-zinc-800 bg-zinc-900/50 p-5 text-sm">
+       <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <div>
+         <h2 className="text-lg font-semibold text-stone-100">📊 비로그인 방문자 현황</h2>
+         <p className="text-xs text-stone-400 mt-0.5">
+          로그인 세션 · 매직링크 초대 · 봇/크롤러 · localhost 제외 · 동일 방문자·페이지 30분 중복 방지 · IP/개인정보 미저장
+         </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+         <button
+          type="button"
+          onClick={toggleDeviceExcluded}
+          className={
+           deviceExcluded
+            ? 'rounded border border-emerald-400/60 bg-emerald-500/20 px-3 py-1.5 text-xs font-semibold text-emerald-200 hover:bg-emerald-500/30'
+            : 'rounded border border-zinc-600 bg-zinc-950 px-3 py-1.5 text-xs text-stone-200 hover:bg-zinc-800'
+          }
+         >
+          {deviceExcluded?'✓ 이 기기 제외됨':'이 기기 방문 제외'}
+         </button>
+         <button
+          type="button"
+          disabled={visitBusy}
+          onClick={()=>void loadVisitStats()}
+          className="rounded border border-zinc-700 bg-zinc-950 px-3 py-1.5 text-xs hover:bg-zinc-800 disabled:opacity-40"
+         >
+          {visitBusy?'집계 중…':'새로고침'}
+         </button>
+        </div>
+       </div>
+       {visitError&&<p className="text-xs text-rose-300 mb-3">통계 불러오기 실패: {visitError}</p>}
+       {visitStats?(
+        <div className="space-y-4">
+         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+          <div className="rounded-lg border border-emerald-500/30 bg-emerald-950/20 p-3.5">
+           <div className="text-xs text-emerald-200/80">오늘 고유 방문자</div>
+           <div className="text-2xl font-bold text-emerald-100 mt-1">{Number(visitStats.todayUnique||0).toLocaleString()}명</div>
+           <div className="text-[11px] text-stone-400 mt-0.5">열람 {Number(visitStats.todayViews||0).toLocaleString()}회 ({visitStats.asOfDay})</div>
+          </div>
+          <div className="rounded-lg border border-zinc-800 bg-zinc-950/70 p-3.5">
+           <div className="text-xs text-stone-400">최근 7일 고유 방문자</div>
+           <div className="text-2xl font-bold text-stone-100 mt-1">{Number(visitStats.last7dUnique||0).toLocaleString()}명</div>
+           <div className="text-[11px] text-stone-400 mt-0.5">열람 {Number(visitStats.last7dViews||0).toLocaleString()}회</div>
+          </div>
+          <div className="rounded-lg border border-zinc-800 bg-zinc-950/70 p-3.5">
+           <div className="text-xs text-stone-400">누적 고유 방문자</div>
+           <div className="text-2xl font-bold text-stone-100 mt-1">{Number(visitStats.totalUnique||0).toLocaleString()}명</div>
+           <div className="text-[11px] text-stone-400 mt-0.5">전체 기간 (익명 해시 기준)</div>
+          </div>
+          <div className="rounded-lg border border-zinc-800 bg-zinc-950/70 p-3.5">
+           <div className="text-xs text-stone-400">누적 총 열람</div>
+           <div className="text-2xl font-bold text-stone-100 mt-1">{Number(visitStats.totalViews||0).toLocaleString()}회</div>
+           <div className="text-[11px] text-stone-400 mt-0.5">홈 + 리더 + 장면</div>
+          </div>
+         </div>
+         {Number(visitStats.totalViews||0)===0?(
+          <p className="text-xs text-stone-400 rounded-lg border border-dashed border-zinc-800 px-4 py-3">
+           아직 집계된 비로그인 방문 기록이 없습니다. 외부 독자가 사이트에 접속하면 자동으로 표시됩니다.
+          </p>
+         ):(
+          <div className="grid md:grid-cols-3 gap-4 text-xs">
+           <div className="rounded-lg border border-zinc-800 bg-zinc-950/60 p-3.5">
+            <div className="font-semibold text-stone-200 mb-2">유입 경로 TOP</div>
+            <ul className="space-y-1.5">
+             {(visitStats.topSources||[]).map((s:any)=>(
+              <li key={s.source} className="flex items-center justify-between gap-2 text-stone-300">
+               <span className="truncate font-mono">{s.source==='direct'?'직접 접속 (direct)':s.source}</span>
+               <span className="text-stone-400 whitespace-nowrap">{s.unique}명 · {s.views}회</span>
+              </li>
+             ))}
+            </ul>
+           </div>
+           <div className="rounded-lg border border-zinc-800 bg-zinc-950/60 p-3.5">
+            <div className="font-semibold text-stone-200 mb-2">인기 공개 장면</div>
+            {(visitStats.topScenes||[]).length===0?(
+             <p className="text-stone-500">장면 열람 기록 없음</p>
+            ):(
+             <ul className="space-y-1.5">
+              {(visitStats.topScenes||[]).map((sc:any)=>(
+               <li key={sc.sceneId} className="flex items-center justify-between gap-2 text-stone-300">
+                <span className="font-mono">{sc.sceneId}</span>
+                <span className="text-stone-400 whitespace-nowrap">{sc.unique}명 · {sc.views}회</span>
+               </li>
+              ))}
+             </ul>
+            )}
+           </div>
+           <div className="rounded-lg border border-zinc-800 bg-zinc-950/60 p-3.5">
+            <div className="font-semibold text-stone-200 mb-2">최근 14일 추이</div>
+            <ul className="space-y-1.5">
+             {(visitStats.byDay||[]).map((d:any)=>{
+              const maxViews=Math.max(1,...(visitStats.byDay||[]).map((x:any)=>Number(x.views||0)));
+              const pct=Math.max(4,Math.round((Number(d.views||0)/maxViews)*100));
+              return(
+               <li key={d.day} className="flex items-center gap-2">
+                <span className="font-mono text-[11px] text-stone-400 w-20 shrink-0">{String(d.day).slice(5)}</span>
+                <span className="flex-1 h-2 rounded bg-zinc-800 overflow-hidden"><span className="block h-full bg-emerald-400/80" style={{width:pct+'%'}}/></span>
+                <span className="text-stone-300 whitespace-nowrap w-20 text-right">{d.unique}명/{d.views}</span>
+               </li>
+              );
+             })}
+            </ul>
+           </div>
+          </div>
+         )}
+        </div>
+       ):(
+        !visitError&&<p className="text-xs text-stone-500">방문자 통계를 불러오는 중…</p>
+       )}
+      </section>
       {scenes.some((s:any)=>!s.ready)&&(
        <section className="mb-6 rounded-xl border border-emerald-500/50 bg-emerald-950/30 p-4 flex flex-wrap items-center justify-between gap-3 text-sm">
         <div>

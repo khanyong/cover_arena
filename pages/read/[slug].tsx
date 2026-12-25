@@ -10,6 +10,7 @@ import Link from 'next/link';
 import {useRouter} from 'next/router';
 import {BilingualBlockText} from '../../components/NovelPlatform/NovelBilingualReader';
 import {useNovelReaderAccount,readerMessage} from '../../components/NovelPlatform/useNovelReaderAccount';
+import {trackAnonVisit} from '../../lib/novel-reader/anonVisit';
 import {PwaInstallButton,clearPwaShellCache} from '../../components/NovelPlatform/PwaReaderSupport';
 import {BookSearchModal,SearchHit} from '../../components/NovelPlatform/BookSearchModal';
 import {useReaderHighlight,JumpTarget} from '../../components/NovelPlatform/useReaderHighlight';
@@ -582,6 +583,25 @@ export default function PublicReader(){
  const isStaticAppendix=STATIC_APPENDIX_IDS.has(sceneId);
  const activeStaticAppendix=isStaticAppendix?APPENDIX_BY_ID[sceneId as StaticAppendixId]:null;
  const isAppendix=isTimeline||isHistory||isStaticAppendix;
+ const anonTrackedRef=useRef('');
+ useEffect(()=>{
+  if(!router.isReady||!account.ready||!inviteReady)return;
+  if(account.token||inviteToken||isInviteActive)return;
+  if(!sceneId){
+   if(anonTrackedRef.current!=='reader'){
+    anonTrackedRef.current='reader';
+    trackAnonVisit({pageKind:'reader'});
+   }
+   return;
+  }
+  if(!loading&&!error&&loadedBody&&!isAppendix){
+   const key=`scene:${sceneId}:${mode}`;
+   if(anonTrackedRef.current!==key){
+    anonTrackedRef.current=key;
+    trackAnonVisit({pageKind:'scene',sceneId,lang:mode});
+   }
+  }
+ },[router.isReady,account.ready,account.token,inviteReady,inviteToken,isInviteActive,sceneId,loading,error,loadedBody,isAppendix,mode]);
  const epiScene=scenes.find((s:any)=>s.id==='EPI-OPENING');
  const canViewTimeline=!inviteModeLocked&&Boolean(index?.owner||(epiScene?.ready&&epiScene?.canRead)||IS_LOCAL_DEV_READER);
  const readableSceneIds=useMemo(()=>new Set<string>(scenes.filter((s:any)=>s.ready&&s.canRead).map((s:any)=>String(s.id))),[scenes]);
